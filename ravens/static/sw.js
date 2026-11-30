@@ -1,7 +1,7 @@
-// Offline support for the Huginn & Muninn app.
+﻿// Offline support for the Huginn & Muninn app.
 // Pages and data: network first, so each morning's report shows as soon as it's published;
 // the last copy is kept for reading offline. Fonts and icons: cache first.
-const CACHE = "ravens-v1";
+const CACHE = "ravens-v2";
 const SHELL = ["./", "./index.html", "./review.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", (e) => {

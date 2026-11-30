@@ -171,7 +171,15 @@ body[data-mode=upsc] .lens.upsc,body[data-mode=fsot] .lens.fsot{display:block}
 .revlink{font:600 15px/1 Cinzel,serif;color:var(--frost);text-decoration:none;border:1px solid color-mix(in srgb,var(--frost) 50%,transparent);border-radius:999px;padding:12px 16px;min-height:42px;display:inline-flex;align-items:center;transition:background .2s}
 .revlink:hover{background:color-mix(in srgb,var(--frost) 14%,transparent)}
 .revlink.sunday{background:var(--frost);color:var(--bg);border-color:var(--frost)}
-.install{font:600 15px/1 Cinzel,serif;color:var(--bg);background:var(--gold);border:0;border-radius:999px;padding:12px 18px;min-height:44px;cursor:pointer;margin-top:6px}
+.install{font:700 15px/1 Cinzel,serif;color:var(--bg);background:var(--gold);border:0;border-radius:999px;padding:12px 18px;min-height:44px;cursor:pointer;flex:none}
+.getapp{display:flex;align-items:center;gap:14px;margin:16px max(5vw,16px) 0;padding:12px 12px 12px 14px;background:var(--bg2);border:1px solid color-mix(in srgb,var(--gold) 45%,transparent);border-radius:4px 18px 4px 18px}
+.getapp img{width:48px;height:48px;border-radius:12px;flex:none}
+.ga-text{flex:1;font-size:15px;line-height:1.4}
+.ga-text b{display:block;font:700 16px/1.2 Cinzel,serif;color:var(--gold);margin-bottom:2px}
+.ga-text span{color:#d8d2c2}
+.ga-close{flex:none;width:44px;height:44px;border:0;background:transparent;color:var(--dim);font-size:18px;cursor:pointer;border-radius:50%}
+.ga-close:hover{background:#1c2430}
+@media(max-width:520px){.getapp{flex-wrap:wrap}.getapp .install{order:3;width:100%}.ga-text{flex:1 1 60%}}
 .desk{margin-top:44px}
 .desk>header h2{font-size:clamp(28px,3.2vw,40px);color:var(--x)}
 .desk>header p{margin:8px 0 20px;color:var(--dim);max-width:46em}
@@ -238,6 +246,13 @@ body[data-mode=upsc] .lens.upsc,body[data-mode=fsot] .lens.fsot{display:block}
   <a class="raven h" id="r-h" href="#reports" aria-label="Huginn, raven of thought: jump to the reports"></a>
 </section>
 <div class="knot" aria-hidden="true"></div>
+
+<aside class="getapp" id="getapp" hidden>
+  <img src="__BASE__icon-192.png" alt="" width="48" height="48">
+  <div class="ga-text"><b>Get the Ravens app</b><span id="ga-how">Install it for a home-screen icon, full-screen reading and offline access.</span></div>
+  <button class="install" id="install" type="button" hidden>Install</button>
+  <button class="ga-close" id="ga-close" type="button" aria-label="Hide this">✕</button>
+</aside>
 
 <section class="band counsel">
   <div class="wrap">
@@ -341,7 +356,7 @@ ${tl}
 document.getElementById('threads').innerHTML=(H.threads_to_watch||[]).map(w=>`<span>${esc(w)}</span>`).join('');
 
 const arch=(D.archive||[]).slice(0,30).map(d=>`<a href="${esc(BASE)}archive/${esc(d)}.html"${d===D.date?' aria-current="page"':''}>${esc(fmt(d,{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}))}</a>`).join('');
-document.getElementById('foot').innerHTML=`<p><button class="install" id="install" type="button" hidden>Install the Ravens app</button></p><p>${esc(C.method||'')}</p>${H.notes?`<p><b>Huginn's caveats:</b> ${esc(H.notes)}</p>`:''}${M.notes?`<p><b>Muninn's caveats:</b> ${esc(M.notes)}</p>`:''}${arch?`<h3>Earlier reports</h3><nav class="arch">${BASE?`<a href="${esc(BASE)}index.html">Latest</a>`:''}${arch}</nav>`:''}`;
+document.getElementById('foot').innerHTML=`<p>${esc(C.method||'')}</p>${H.notes?`<p><b>Huginn's caveats:</b> ${esc(H.notes)}</p>`:''}${M.notes?`<p><b>Muninn's caveats:</b> ${esc(M.notes)}</p>`:''}${arch?`<h3>Earlier reports</h3><nav class="arch">${BASE?`<a href="${esc(BASE)}index.html">Latest</a>`:''}${arch}</nav>`:''}`;
 
 /* exam modes */
 const DESK={upsc:{title:'India desk',sub:'India-centric news from the last 48 hours for Prelims and GS Mains, with the syllabus link to revise.'},fsot:{title:'Washington desk',sub:'US government, policy and society news from the last 48 hours, mapped to the FSOT Job Knowledge areas.'}};
@@ -388,10 +403,24 @@ document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('clic
 
 /* app: offline support + install button (Chrome on Android offers it) */
 if('serviceWorker' in navigator&&location.protocol!=='file:')navigator.serviceWorker.register(BASE+'sw.js',{scope:BASE||'./'}).catch(()=>{});
-let deferred=null;const inst=document.getElementById('install');
-addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e;inst.hidden=false});
+// Install banner: a real Install button when Chrome offers it, otherwise instructions for this browser.
+let deferred=null;const inst=document.getElementById('install'),ga=document.getElementById('getapp'),how=document.getElementById('ga-how');
+const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+let dismissed=false;try{dismissed=localStorage.getItem('ravens-getapp')==='hidden'}catch(e){}
+const ua=navigator.userAgent,android=/Android/i.test(ua);
+const miBrowser=/MiuiBrowser|XiaoMi\/|HeyTapBrowser/i.test(ua),inApp=/; wv\)|FBAN|FBAV|Instagram|Line\/|Telegram|WhatsApp/i.test(ua);
+const chrome=/Chrome\/\d/.test(ua)&&!/EdgA|OPR|SamsungBrowser|MiuiBrowser|YaBrowser/i.test(ua)&&!inApp;
+if(!standalone&&!dismissed&&location.protocol!=='file:'){
+  ga.hidden=false;
+  how.textContent=inApp||miBrowser?'Open this page in Chrome first (tap ⋮ or the share icon → Open in Chrome), then install it from there.'
+    :android&&chrome?'Tap Install below. If it doesn\'t appear, use Chrome\'s ⋮ menu → Add to home screen → Install.'
+    :/iPhone|iPad/.test(ua)?'In Safari, tap Share → Add to Home Screen.'
+    :'Use your browser\'s menu → Install app, or Add to home screen.';
+}
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e;if(standalone)return;inst.hidden=false;ga.hidden=false;how.textContent='Install it for a home-screen icon, full-screen reading and offline access.'});
 inst.addEventListener('click',async()=>{if(!deferred)return;deferred.prompt();try{await deferred.userChoice}catch(e){}deferred=null;inst.hidden=true});
-addEventListener('appinstalled',()=>{inst.hidden=true});
+addEventListener('appinstalled',()=>{ga.hidden=true});
+document.getElementById('ga-close').addEventListener('click',()=>{ga.hidden=true;try{localStorage.setItem('ravens-getapp','hidden')}catch(e){}});
 
 let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
 document.getElementById('stars').innerHTML=Array.from({length:170},()=>{const x=rnd()*1600,y=rnd()*420,r=rnd()*1.3+.3;return `<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${r.toFixed(2)}" fill="#fff" opacity="${(.4+rnd()*.6).toFixed(2)}" ${rnd()<.35?`class="tw" style="animation-delay:-${(rnd()*4).toFixed(1)}s"`:''}/>`}).join('');
