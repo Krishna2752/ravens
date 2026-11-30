@@ -1,0 +1,15 @@
+{
+  "name": "huginn-muninn",
+  "private": true,
+  "type": "module",
+  "description": "A daily news report from Odin's two ravens, published as a static site.",
+  "scripts": {
+    "fly": "node ravens/fly.mjs",
+    "build": "node ravens/build.mjs",
+    "preview": "node ravens/build.mjs && npx --yes serve site"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0"
+  }
+}

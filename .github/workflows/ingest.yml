@@ -1,0 +1,48 @@
+# The Claude Code scheduled task pushes each morning's report to a claude/* branch.
+# This copies the new report onto main and triggers the publish workflow.
+name: Take in the ravens' report
+
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["ravens/data/**"]
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: ingest
+  cancel-in-progress: false
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Copy new reports from the raven branch
+        env:
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          git fetch origin "$BRANCH"
+          git checkout "origin/$BRANCH" -- ravens/data
+          for f in $(git diff --cached --name-only -- ravens/data); do node ravens/validate.mjs "$f"; done
+      - name: Commit to main and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          git config user.name "huginn-muninn[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --cached --quiet; then echo "No new report"; exit 0; fi
+          git commit -m "Ravens' report from $BRANCH"
+          git push origin main
+          # Pushes made with the workflow token don't trigger other workflows, so start the publish explicitly.
+          gh workflow run deploy.yml --ref main
+          git push origin --delete "$BRANCH" || true

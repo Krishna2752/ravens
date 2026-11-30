@@ -1,0 +1,1250 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T08:04:15.223Z",
+  "huginn": {
+    "raven": "Huginn",
+    "date": "2026-11-30",
+    "overview": "Two things set the mood today. The Iran war's fight over the Strait of Hormuz is getting worse, with new mine strikes on tankers. In Europe, the map is shifting: Spain swung to the right in a snap election, and Estonia is shutting its land border with Russia. Underneath both runs a quieter set of legal fights over sovereignty and ownership, from a law-of-the-sea ruling on the Falklands to Benin's push to get looted treasures back from Paris.",
+    "stories": [
+      {
+        "headline": "Third tanker hits a mine in the Strait of Hormuz as Iran keeps the waterway shut",
+        "category": "geopolitics",
+        "region": "Middle East, Persian Gulf",
+        "summary": "Iran's Revolutionary Guard says a third tanker has struck a naval mine near Ghanam Island, and that the crew abandoned it after an explosion and fire. US Central Command says it destroyed an Iranian uncrewed boat that was laying mines, and that the main shipping lanes are still clear. Iran's army chief says the strait stays closed until Washington accepts Tehran's terms, which include ending the war and lifting the US blockade of Iranian ports.",
+        "analysis": "Hormuz is the world's most important oil chokepoint. Mines give Iran a cheap way to keep it closed even while it is losing the conventional war. The International Energy Agency has already called this the largest disruption ever to global oil and gas trade. The war is also spreading: the Saudi-led coalition is fighting the Houthis in Yemen, and the Houthis have threatened Saudi Red Sea ports, which are the main detour around Hormuz.",
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html"
+          },
+          {
+            "name": "CNN",
+            "url": "https://www.cnn.com/2026/11/22/middleeast/hormuz-attacks-highest-levels-iran-war-intl"
+          },
+          {
+            "name": "Asharq Al-Awsat",
+            "url": "https://english.aawsat.com/world/5347179-us-says-struck-iranian-vessel-laying-sea-mines-hormuz"
+          }
+        ],
+        "watch": "Whether the Qatar-hosted talks or Oman's ceasefire plan gets traction before shippers abandon both Hormuz and the Red Sea detour."
+      },
+      {
+        "headline": "Spain swings right: the PP and far-right Vox win a majority, ending Sánchez's eight years in power",
+        "category": "geopolitics",
+        "region": "Europe, Spain",
+        "summary": "In the 29 November snap election, the conservative People's Party reportedly won 132 seats and Vox 52, together eight more than the 176 needed for a majority. The Socialists took 116 seats and Pedro Sánchez conceded. Vox wants cabinet posts in proportion to its seats, rather than only backing a PP minority government from outside.",
+        "analysis": "If Vox joins the cabinet, it will be the first far-right party in a Spanish national government since the return to democracy. The coalition talks will show whether Feijóo can keep Vox at arm's length or has to share real power with it. Policy on Catalonia, migration and the EU is likely to shift. Watch how Catalan and Basque parties react.",
+        "sources": [
+          {
+            "name": "France 24",
+            "url": "https://www.france24.com/en/europe/20261130-spain-snap-election-right-wing-win-pedro-sanchez"
+          },
+          {
+            "name": "ABC News (Australia)",
+            "url": "https://www.abc.net.au/news/2026-11-30/spain-election-results-may-bring-far-right-party-into-coalition/107441758"
+          },
+          {
+            "name": "Euronews",
+            "url": "https://www.euronews.com/2026/11/30/europe-today-spain-shifts-right-as-far-right-vox-eyes-a-role-in-government"
+          }
+        ],
+        "watch": "Whether Feijóo gives Vox ministries or keeps it outside the cabinet, and how Catalan and Basque parties respond."
+      },
+      {
+        "headline": "Estonia seals its land border with Russia, and Moscow warns of a 'new Iron Curtain'",
+        "category": "geopolitics",
+        "region": "Europe, Baltic",
+        "summary": "The last travellers crossed at Narva today as Estonia closes its road and pedestrian crossings with Russia for at least six months. Prime Minister Kristen Michal cites national security after a foiled arson attempt on a drone factory near Tallinn, which Estonia blames on Moscow. Russia has threatened retaliation.",
+        "analysis": "Russia's sabotage campaign against NATO's eastern flank is now changing physical borders, not just raising tension. More than 95% of Narva's 50,000 residents speak Russian, so the closure also tests the loyalty and livelihoods of a frontier community. Watch whether Latvia and Finland coordinate a common Baltic border policy.",
+        "sources": [
+          {
+            "name": "Euronews",
+            "url": "https://www.euronews.com/2026/11/30/last-people-cross-from-estonia-into-russia-ahead-of-border-closure-after-alleged-sabotage-"
+          },
+          {
+            "name": "NBC News",
+            "url": "https://www.nbcnews.com/world/europe/estonia-close-border-russia-moscow-decries-new-iron-curtain-rcna610652"
+          }
+        ],
+        "watch": "Russia's promised retaliation, and whether Latvia and Finland coordinate a common Baltic border policy."
+      },
+      {
+        "headline": "Zelensky rejects a US-brokered deal that 'makes Ukraine pay' as drone barrages continue",
+        "category": "geopolitics",
+        "region": "Europe, Ukraine and Russia",
+        "summary": "Zelensky said he would reject any US-mediated deal that makes Ukraine pay, while saying he is ready for a ceasefire along the current front line. Russia says it shot down more than 1,000 Ukrainian drones for a second night running, and Russian strikes hit homes in Zaporizhzhia and Odesa. Three-way talks brokered by the US have been held in Abu Dhabi.",
+        "analysis": "Offering to freeze the front line is a large concession on paper. Refusing terms that 'make Ukraine pay' marks where Zelensky will not go further, most likely on handing over territory or limits on Ukraine's army. Both sides are using mass drone strikes to gain leverage. Watch whether European governments get the seat at the talks that Kyiv wants.",
+        "sources": [
+          {
+            "name": "Yahoo News",
+            "url": "https://www.yahoo.com/news/politics/articles/zelensky-rejects-us-mediated-peace-140104468.html"
+          },
+          {
+            "name": "Fox News",
+            "url": "https://www.foxnews.com/world/russia-ukraine-trade-massive-drone-barrages-killing-4-us-peace-talks-continue"
+          },
+          {
+            "name": "UNITED24 Media",
+            "url": "https://united24media.com/war-in-ukraine/ukraine-ready-for-ceasefire-along-current-front-line-and-peace-talks-zelenskyy-says-24811"
+          }
+        ],
+        "watch": "Moscow's answer to the front-line ceasefire offer, and whether Europe gets a seat at the table."
+      },
+      {
+        "headline": "Law-of-the-sea tribunal rejects Argentina's bid to halt Falklands oil drilling",
+        "category": "geopolitics",
+        "region": "Americas, South Atlantic",
+        "summary": "The International Tribunal for the Law of the Sea voted 18–3 not to halt the Sea Lion oil project, saying the case cannot be separated from the dispute over who owns the islands. It noted the UK's assurance that drilling won't start before March 2027 and urged both sides to set up an arbitration panel. President Milei rejected the outcome.",
+        "analysis": "The ruling puts the old sovereignty quarrel back on top of energy money just as the Iran war pushes up oil prices. The tribunal sidestepped sovereignty, so the conflict moves to arbitration and to economic pressure from Buenos Aires. Watch what penalties Argentina imposes on firms linked to Sea Lion.",
+        "sources": [
+          {
+            "name": "UN News",
+            "url": "https://news.un.org/en/story/2026/11/1168895"
+          },
+          {
+            "name": "CBS News",
+            "url": "https://www.cbsnews.com/news/argentina-united-kingdom-falkland-islands-oil-drilling-international-court/"
+          },
+          {
+            "name": "Euronews",
+            "url": "https://www.euronews.com/2026/11/28/argentina-loses-bid-to-halt-oil-drilling-off-falkland-islands"
+          }
+        ],
+        "watch": "How the arbitration panel is formed, and which penalties Buenos Aires imposes on firms linked to Sea Lion."
+      },
+      {
+        "headline": "Benin asks Paris for 35 more looted treasures, testing France's new restitution law",
+        "category": "culture",
+        "region": "Africa and Europe, Benin and France",
+        "summary": "Benin is asking for 35 more objects, most held at the Musée du Quai Branly in Paris, including an iron statue of the god Gou, a divination tray and weapons. The request rests on a French law adopted in May 2026 that allows returns without a separate act of parliament for each object.",
+        "analysis": "This is one of the first big tests of the new French framework. The outcome will show other African states whether Paris has really moved from one-off gestures to a system they can use. The law's exclusions could keep some items in France, including weapons used in combat. Watch for copycat claims from Senegal, Côte d'Ivoire and others.",
+        "sources": [
+          {
+            "name": "TheGrio",
+            "url": "https://thegrio.com/2026/11/27/benin-france-african-artifact-repatriation/"
+          },
+          {
+            "name": "Seneweb",
+            "url": "https://www.seneweb.com/en/news/Afrique/a-paris-le-president-beninois-wadagni-reclame-la-restitution-de-35-biens-culturels-pilles-par-la-france_n_999000008.html"
+          }
+        ],
+        "watch": "Whether France rules that the statue of Gou counts as a 'military object' outside the new law, and copycat claims from other African states."
+      },
+      {
+        "headline": "Ptolemaic foundation, tunnel and wall unearthed in Alexandria's Shallalat Gardens",
+        "category": "history",
+        "region": "North Africa, Egypt",
+        "summary": "Researchers from the Hellenic Research Institute of Alexandrian Civilization uncovered a limestone foundation, a tunnel and a surrounding wall at Shallalat Gardens. Officials think the foundation held up a tall building, possibly a funerary monument.",
+        "analysis": "Most of ancient Alexandria lies under the modern city or the sea, so even pieces of a Ptolemaic monumental building are valuable. The site sits near the presumed royal quarter, the Brucheion, long linked to the lost tomb of Alexander. Researchers have made no such claim, so treat that link as speculation. Watch for dating results.",
+        "sources": [
+          {
+            "name": "Archaeology Magazine",
+            "url": "https://archaeology.org/news/2026/11/25/ptolemaic-foundation-unearthed-in-alexandria/"
+          }
+        ],
+        "watch": "Dating results and what the excavators publish about the building's purpose."
+      }
+    ],
+    "threads_to_watch": [
+      "Mine warfare in Hormuz and the Qatar-hosted talks",
+      "Houthi threats to Saudi Red Sea ports",
+      "PP–Vox coalition talks in Madrid",
+      "Russian retaliation for Estonia's border closure",
+      "Moscow's reply to Zelensky's ceasefire offer",
+      "Falklands arbitration panel",
+      "Papua New Guinea expels Taiwan's office for Chinese backing",
+      "South Sudan's first election, date still disputed"
+    ],
+    "notes": "Little was indexed precisely for 30 November, so most items are from 28–30 November and still developing. Spain's seat totals are early counts. Sources disagree on when Estonia's closure starts (Monday evening or 1 December) and on the procedure for Benin's request. The Alexandria find comes from a single source."
+  },
+  "muninn": {
+    "date": "2026-11-29",
+    "overview": "Most of today's headlines are moments when months of build-up turn into consequences. The Hormuz mine strikes follow a blockade that has dragged on since April. Spain's result follows a year of regional defeats for the Socialists, Estonia's closure follows two Russian-linked arson plots, and the ITLOS ruling closes a legal campaign that began in September. The security stories share one pattern: coercion short of open war keeps pushing states to close borders and harden their positions.",
+    "on_this_day": {
+      "year": "1939",
+      "event": "On 30 November 1939 the Soviet Union invaded Finland, starting the Winter War, after Helsinki refused to give up border territory.",
+      "why_it_matters": "It speaks directly to today's Estonia and Ukraine stories. A small neighbour of Moscow, pressed to give up land, fought on and kept its independence, though it lost territory in the March 1940 peace. That memory is why Finland and the Baltic states seal borders rather than gamble on Russian restraint."
+    },
+    "memories": [
+      {
+        "story": 1,
+        "yesterday": "No reporting from 28–29 November on the third strike could be found. The run-up is clear, though: in mid-November Iran's navy and Revolutionary Guard reported several tankers burning or exploding after hitting mines east of the strait. A Washington Institute tally counted at least 10 ships hit in the first 10 days of November, after 37 attacks in October.",
+        "backstory": "The US and Israel launched the war on Iran in February 2026, and Iran closed Hormuz in response. On 13 April US Central Command began blockading Iranian ports, and Iran reclosed the strait until the blockade ends. The blockade was lifted and then reimposed in July. Qatar, Oman and Pakistan have mediated since August, while the Houthis declared a maritime blockade of Saudi Arabia. Tehran's price for a deal is an end to the blockade and a return to a June memorandum of understanding.",
+        "precedent": "The 1980s 'Tanker War': in 1987–88 Iranian mines hit the reflagged tanker Bridgeton and the frigate USS Samuel B. Roberts, drawing US convoys and direct naval clashes. Cheap mines can choke the strait for months, and escorts alone don't end the danger without a political settlement.",
+        "timeline": [
+          {
+            "date": "Feb 2026",
+            "event": "US and Israel launch war on Iran; Hormuz closed"
+          },
+          {
+            "date": "13 Apr 2026",
+            "event": "US blockade of Iranian ports begins"
+          },
+          {
+            "date": "Jul 2026",
+            "event": "Blockade lifted, then reimposed"
+          },
+          {
+            "date": "Aug 2026",
+            "event": "Qatar, Oman and Pakistan begin mediating"
+          },
+          {
+            "date": "Mid-Nov 2026",
+            "event": "Several tankers reported hit by mines"
+          }
+        ],
+        "sources": [
+          {
+            "name": "ABC News: 4 phases of the Iran war",
+            "url": "https://www.goodmorningamerica.com/news/story/4-phases-iran-war-key-moments-start-epic-132703824"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news-analysis/2026/9/14/temporary-hormuz-solution-deferred-as-iran-arab-summit-falls-through"
+          },
+          {
+            "name": "Canberra Times",
+            "url": "https://www.canberratimes.com.au/story/9390187/irans-military-reports-explosions-on-two-oil-tankers/"
+          }
+        ]
+      },
+      {
+        "story": 2,
+        "yesterday": "Spaniards voted in the snap general election on Sunday 29 November. Going in, the PP and Vox led every poll: a Sigma Dos tracker gave PP 30.8%, PSOE 25.3% and Vox 19.6%, enough for a majority, though the Socialists had been gaining in mid-November.",
+        "backstory": "The right's rise began in the regions. The PP and Vox did well in Extremadura (December 2025) and Aragón and formed coalitions there, and the Socialists had their worst result in Andalusia in May 2026. On 5 October Sánchez dissolved parliament after Congress rejected his emergency housing decrees, calling the vote for 29 November rather than wait until August 2027. Vox's demand for cabinet seats follows its regional deals, where it already shares power with the PP.",
+        "precedent": "Austria in 2000, when the conservative ÖVP brought the far-right FPÖ into national government and the other 14 EU states imposed diplomatic sanctions, dropped within months. How much power the far right gets, and which ministries, shapes Europe's reaction more than the coalition arithmetic.",
+        "timeline": [
+          {
+            "date": "Dec 2025",
+            "event": "PP wins Extremadura snap vote; Vox doubles its seats"
+          },
+          {
+            "date": "17 May 2026",
+            "event": "Socialists' worst result in Andalusia"
+          },
+          {
+            "date": "5 Oct 2026",
+            "event": "Sánchez dissolves parliament over housing defeat"
+          },
+          {
+            "date": "29 Nov 2026",
+            "event": "Snap general election held"
+          }
+        ],
+        "sources": [
+          {
+            "name": "AP via News4Jax",
+            "url": "https://news4jax.com/news/world/2026/10/05/spains-prime-minister-calls-early-elections-as-pressure-mounts-over-housing-crisis"
+          },
+          {
+            "name": "The Star",
+            "url": "https://www.thestar.com.my/news/world/2026/11/16/spain039s-right-retains-firm-poll-lead-despite-socialist-gains"
+          },
+          {
+            "name": "Demócrata (Sigma Dos tracking)",
+            "url": "https://www.democrata.es/en/center-of-surveys-and-electoral-polls/general-elections/pp-and-vox-kick-off-the-campaign-with-up-to-202-seats-and-an-absolute-majority-daily-tracking-by-sigma-dos-for-the-29n-elections/"
+          }
+        ]
+      },
+      {
+        "story": 3,
+        "yesterday": "The weekend was the last window before Estonia's road crossings at Narva, Luhamaa and Koidula close on 1 December. In the days after the announcement, Kremlin spokesman Dmitry Peskov called the closure a 'wall' that 'never brought anything good' to those who built it, and Moscow called it 'unbridled Russophobia'.",
+        "backstory": "In mid-November police foiled an arson attempt on Threod Systems, a drone maker near Tallinn, and detained eight people. On 15 November Foreign Minister Margus Tsahkna said there was 'clear evidence' that Russia's military intelligence, the GRU, ordered it. That followed an August arson attack on Milrem Robotics, also blamed on Russia. Prime Minister Kristen Michal called for an indefinite closure, citing sanctions evasion as well. Russia denies involvement.",
+        "precedent": "Finland shut its entire land border with Russia in late 2023 over what it called weaponised migration, and it has stayed shut since. 'Temporary' Nordic and Baltic closures tend to become permanent once hybrid attacks are treated as state policy.",
+        "timeline": [
+          {
+            "date": "Dec 2023",
+            "event": "Finland closes all land crossings with Russia"
+          },
+          {
+            "date": "Aug 2026",
+            "event": "Arson attack on Milrem Robotics, blamed on Russia"
+          },
+          {
+            "date": "15 Nov 2026",
+            "event": "Estonia blames GRU for drone-factory plot"
+          },
+          {
+            "date": "1 Dec 2026",
+            "event": "Road crossings, including Narva, close"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/15/estonia-to-close-border-crossings-with-russia-after-attack-on-drone-maker"
+          },
+          {
+            "name": "Kyiv Independent",
+            "url": "https://kyivindependent.com/estonia-to-close-border-with-russia-after-moscow-linked-sabotage-attempt-on-drone-maker/"
+          },
+          {
+            "name": "MENAFN",
+            "url": "https://menafn.com/1111968763/Kremlin-Slams-Estonias-Border-Wall-After-Arson-Plot-Claim"
+          }
+        ]
+      },
+      {
+        "story": 4,
+        "yesterday": "The drone war has been escalating all month. In November Russia said it intercepted 1,336 Ukrainian drones in what appeared to be Kyiv's largest aerial attack of the war, and Zelensky said Russia fired more than 2,300 attack drones and 1,590 glide bombs at Ukraine in a single week.",
+        "backstory": "In November 2025 Trump's team pushed a 28-point plan in which Ukraine would cede territory, halve its army and shelve NATO membership. By December Kyiv and Washington agreed on most points except Donbas and the Zaporizhzhia nuclear plant. Mid-November talks in Abu Dhabi produced a swap of more than 1,000 prisoners but no breakthrough, and US negotiators reportedly floated a Donbas-for-NATO trade. Zelensky says Ukrainians would reject giving up Donbas but might accept freezing the current line without recognising Russian sovereignty, which is the basis of today's offer.",
+        "precedent": "The 1953 Korean Armistice froze the war on the battle line with no peace treaty and no recognition of claims, and that line has held for over 70 years. A ceasefire on the current line can last without settling sovereignty, but only with credible guarantees behind it.",
+        "timeline": [
+          {
+            "date": "Nov 2025",
+            "event": "US 28-point plan proposes territorial concessions"
+          },
+          {
+            "date": "Dec 2025",
+            "event": "Most points agreed; Donbas left unresolved"
+          },
+          {
+            "date": "Feb 2026",
+            "event": "Zelensky says US set a June deadline"
+          },
+          {
+            "date": "Mid-Nov 2026",
+            "event": "Abu Dhabi talks: prisoner swap, no breakthrough"
+          }
+        ],
+        "sources": [
+          {
+            "name": "AP via Boston Globe",
+            "url": "https://www.bostonglobe.com/2026/11/14/world/zelensky-says-new-european-security-framework-floated-by-us-could-benefit-putin/"
+          },
+          {
+            "name": "Kyiv Post",
+            "url": "https://www.kyivpost.com/post/70282"
+          },
+          {
+            "name": "AP via AJC",
+            "url": "https://www.ajc.com/news/2026/11/russia-says-its-air-defenses-intercept-over-1300-ukrainian-drones-in-massive-aerial-attack/"
+          }
+        ]
+      },
+      {
+        "story": 5,
+        "yesterday": "The tribunal delivered its order in Hamburg at noon on Saturday 28 November. The UK had asked it to reject all of Argentina's requests, arguing they depend on the sovereignty dispute, which is outside the tribunal's remit.",
+        "backstory": "Navitas Petroleum and Rockhopper finally took the investment decision on Sea Lion Phase 1 in December 2025, after nearly a decade of delays, with first oil targeted for 2028. In September 2026 the Milei government announced sanctions against the companies and began arbitration under the UN Convention on the Law of the Sea. In October it asked ITLOS to halt the project until that tribunal is formed, and an Argentine judge separately ordered a halt that London ignored.",
+        "precedent": "Ghana v Côte d'Ivoire (2015): an ITLOS chamber refused to suspend Ghana's oil work in disputed waters, and the final 2017 ruling largely favoured Ghana. ITLOS rarely halts projects already under way at the provisional stage. The real fight is over the final boundary.",
+        "timeline": [
+          {
+            "date": "10 Dec 2025",
+            "event": "Sea Lion Phase 1 investment approved"
+          },
+          {
+            "date": "28 Sep 2026",
+            "event": "Argentina starts arbitration against the UK"
+          },
+          {
+            "date": "13 Oct 2026",
+            "event": "Argentina asks ITLOS to halt drilling"
+          },
+          {
+            "date": "28 Nov 2026",
+            "event": "ITLOS delivers its order in Hamburg"
+          }
+        ],
+        "sources": [
+          {
+            "name": "King & Spalding",
+            "url": "https://www.kslaw.com/Insights/Articles/Malvinas-Falklands-Update-ITLOS-Considers-Argentina’s-Request-to-Halt-Sea-Lion-as-Sanctions-Bill"
+          },
+          {
+            "name": "World Oil",
+            "url": "https://worldoil.com/news/2025/12/10/fid-secured-for-sea-lion-field-offshore-falklands-first-oil-targeted-2028/"
+          },
+          {
+            "name": "Opinio Juris",
+            "url": "https://opiniojuris.org/2026/10/12/sea-lion-goes-to-hamburg-provisional-measures-pending-the-constitution-of-an-annex-vii-tribunal/"
+          }
+        ]
+      },
+      {
+        "story": 6,
+        "yesterday": "This week's coverage is the formal follow-up to a request President Romuald Wadagni put to Emmanuel Macron at the Élysée on 5 October 2026.",
+        "backstory": "French troops looted the royal palaces of Abomey during the 1892–94 conquest of Dahomey. The iron statue of Gou, god of iron and war, was given to a Paris museum by Colonel Eugène Fonssagrives, an officer in that campaign, and now sits in the Quai Branly. France returned 26 Abomey treasures in 2021 under a special one-off law, but Gou was not among them. The framework law of 9 May 2026 covers objects taken illicitly between 1815 and 1972, though commentators ask whether Gou could be classed as a military object and excluded.",
+        "precedent": "France's 2021 return of the 26 Abomey treasures, including the royal statues of Glèlè and Béhanzin, took a special law and four years of pressure after Macron's 2017 Ouagadougou pledge. The 2026 law is meant to make such returns routine rather than exceptional.",
+        "timeline": [
+          {
+            "date": "1892",
+            "event": "French forces take Abomey; royal treasures looted"
+          },
+          {
+            "date": "Nov 2021",
+            "event": "France returns 26 Abomey treasures"
+          },
+          {
+            "date": "9 May 2026",
+            "event": "French framework restitution law promulgated"
+          },
+          {
+            "date": "5 Oct 2026",
+            "event": "Wadagni presses Macron for 35 more"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Benin Web TV",
+            "url": "https://beninwebtv.bj/en/cultural-property-restitution-benin-demands-35-new-works-from-france/"
+          },
+          {
+            "name": "The Art Newspaper",
+            "url": "https://www.theartnewspaper.com/2026/04/14/frances-new-restitution-law-passes-final-vote"
+          },
+          {
+            "name": "Modern Ghana",
+            "url": "https://www.modernghana.com/news/1526919/will-gou-go-home-soon-to-benin.html"
+          }
+        ]
+      },
+      {
+        "story": 7,
+        "yesterday": "The find was reported on 25 November and caps a Greek-led excavation that has worked the Shallalat Gardens for nearly two decades.",
+        "backstory": "Kalliopi Limneou-Papakosta's Hellenic Institute for the Research of Alexandrian Culture was granted permission to survey the gardens in 2007, funded privately. In 2015 the team found a large Ptolemaic public building about 10 m down, and in 2017 a carved tunnel inside it. Papakosta argues the site lies in the Ptolemies' Royal Quarter described by Strabo. The new foundation, tunnel and wall fit that long search, and by extension the hunt for Alexander's lost tomb.",
+        "precedent": "Franck Goddio's underwater survey of Alexandria's Eastern Harbour from 1996 mapped sunken palace and temple remains of the royal district. The royal city is still there, but in pieces, and it comes back find by find.",
+        "timeline": [
+          {
+            "date": "2007",
+            "event": "Greek mission begins surveying Shallalat Gardens"
+          },
+          {
+            "date": "2015",
+            "event": "Ptolemaic public building found 10 m down"
+          },
+          {
+            "date": "Jul 2017",
+            "event": "Carved tunnel found inside the building"
+          },
+          {
+            "date": "25 Nov 2026",
+            "event": "Foundation, tunnel and wall reported"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Archaeology Wiki",
+            "url": "https://www.archaeology.wiki/blog/2017/07/13/ancient-carved-tunnel-discovered-in-shallalat-gardens/"
+          },
+          {
+            "name": "Greek Reporter",
+            "url": "https://greekreporter.com/2017/07/10/greek-archaeologist-discovers-ancient-buildings-in-alexandria-egypt/"
+          }
+        ]
+      }
+    ],
+    "notes": "Muninn's search index had thin coverage for 27–30 November, so where no event on 29 November was found, it used the latest verified run-up instead. It could not independently confirm several of Huginn's specifics: the third tanker strike, Spain's final seat totals, the ITLOS 18–3 vote, and Zelensky's exact wording. Several mine-strike reports come from Iranian state media. The historical precedents are standard history and were not re-searched."
+  },
+  "counsel": {
+    "overview": "Both ravens bring back the same picture: power is being renegotiated at chokepoints and borders, not on open battlefields. Mines in Hormuz, sabotage near Tallinn and drone barrages over Ukraine are all coercion short of open war, and each is pushing states to close borders and harden their terms. Spain's swing right shows Europe hardening at home as well. Running quietly beneath it all, courts and laws are deciding who owns what, from the Falklands seabed to the gods of Dahomey.",
+    "omens": [
+      {
+        "title": "One sea lane, two chokepoints",
+        "detail": "The Hormuz mines and the Houthi threat to Saudi Red Sea ports are now one problem. If both routes close, the oil shock deepens, and so does pressure on Iran's terms."
+      },
+      {
+        "title": "Hybrid war redraws borders",
+        "detail": "Estonia is following Finland's 2023 closure, and Muninn's precedent suggests 'six months' will become indefinite. Watch Narva."
+      },
+      {
+        "title": "Armistice, not peace",
+        "detail": "Zelensky's offer to freeze the front points toward a Korea-style armistice: fighting stops, but nothing is settled. Moscow's reply will show whether that's on the table."
+      },
+      {
+        "title": "Law as the new frontier",
+        "detail": "The ITLOS order and France's restitution law both move old colonial and sovereignty quarrels into courts. The next rulings will set precedents far beyond these cases."
+      }
+    ],
+    "method": "Huginn searched today's news first. Muninn then flew one memory flight per story, in parallel, to find what led up to it, while the UPSC and FSOT researchers wrote exam lenses and desks. Odin's counsel combines both ravens' reports. The ravens use live web search, so check early figures against the linked sources."
+  },
+  "exam": {
+    "upsc": {
+      "lenses": [
+        {
+          "story": 1,
+          "papers": [
+            "Prelims",
+            "GS2",
+            "GS3"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Energy security",
+            "Security challenges and their management in border areas"
+          ],
+          "angle": "Before the war, India sent about 40% of its crude imports, 60% of its LNG and 90% of its LPG through Hormuz. The Petroleum Ministry said in March 2026 that about 70% of crude imports were now coming from outside the strait. The Gulf hosts India's largest diaspora, Indian seafarers have been killed in the conflict, and the Indian Navy has escorted Indian-flagged ships in the Gulf of Oman. If the Houthis also threaten Saudi Red Sea ports, India could face a second chokepoint at Bab-el-Mandeb.",
+          "static": "Revise the geography of the Strait of Hormuz: it joins the Persian Gulf to the Gulf of Oman, between Iran and Oman's Musandam peninsula. Also revise 'transit passage' under UNCLOS Part III, India's Strategic Petroleum Reserves (Visakhapatnam, Mangaluru, Padur) and Chabahar port, which lies outside the strait.",
+          "facts": [
+            "On 29-30 Nov 2026 Iran's IRGC claimed a third tanker hit a mine near Ghanam Island; there is no independent confirmation.",
+            "US CENTCOM said it struck an Iranian unmanned surface vessel trying to lay mines, and that no mines are on the main route.",
+            "Iran has restricted Hormuz shipping since the US-Israeli war on Iran began on 28 February 2026.",
+            "India's Strategic Petroleum Reserves are at Visakhapatnam, Mangaluru and Padur, with about 5.33 MMT of capacity."
+          ],
+          "mcq": {
+            "question": "Consider the following statements:\n1. The Strait of Hormuz connects the Persian Gulf with the Gulf of Oman.\n2. The Musandam peninsula, which overlooks the Strait of Hormuz, is part of the United Arab Emirates.\n3. Chabahar port lies on the Gulf of Oman, outside the Strait of Hormuz.\nWhich of the statements given above are correct?",
+            "options": [
+              "1 and 2 only",
+              "2 and 3 only",
+              "1 and 3 only",
+              "1, 2 and 3"
+            ],
+            "answer": 2,
+            "explain": "Musandam is an exclave of Oman, not the UAE. Chabahar sits on Iran's Makran coast on the Gulf of Oman, which is why it matters as a route that avoids Hormuz."
+          },
+          "mains": "Repeated disruptions at the Strait of Hormuz and the Red Sea show how exposed India's energy security is to West Asian chokepoints. Critically examine the steps India has taken to diversify its supply routes and reserves, and suggest further measures. (250 words)"
+        },
+        {
+          "story": 2,
+          "papers": [
+            "Prelims",
+            "GS2"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Comparison of the Indian constitutional scheme with that of other countries"
+          ],
+          "angle": "India's link is indirect but real. Spain is an EU partner whose support counts in the India-EU FTA and in EU positions on migration and trade. Airbus Spain is the partner in the Tata-Airbus C295 final assembly line at Vadodara, and 2026 is the India-Spain Dual Year of Culture, Tourism and AI. A far-right party in a European government is also a case study in the wider rise of populism in Europe.",
+          "static": "Revise parliamentary government under a constitutional monarchy (King Felipe VI), the 350-seat Congress of Deputies elected by D'Hondt proportional representation in provincial constituencies, and Spain's accession to the EEC in 1986 and NATO in 1982.",
+          "facts": [
+            "Pedro Sánchez called the snap election in October 2026 after Parliament rejected his minority government's housing measures.",
+            "Vox won 52 seats (about 16.1% of the vote), up from 33 in 2023 and equal to its 2019 best.",
+            "The provisional count gave PP and Vox a combined majority above the 176 needed in the 350-seat Congress.",
+            "PP leader Alberto Núñez Feijóo is expected to become PM; Vox is seeking cabinet seats."
+          ],
+          "mcq": {
+            "question": "With reference to Spain, consider the following statements:\n1. Its lower house, the Congress of Deputies, has 350 members.\n2. It joined the European Economic Community in 1986.\n3. It was a founding member of NATO in 1949.\nWhich of the statements given above are correct?",
+            "options": [
+              "1 and 2 only",
+              "2 and 3 only",
+              "1 and 3 only",
+              "1, 2 and 3"
+            ],
+            "answer": 0,
+            "explain": "Spain joined the EEC together with Portugal in 1986. It joined NATO only in 1982, after the transition to democracy, so it was not a founding member."
+          },
+          "mains": "The rise of right-wing populist parties across Europe could change the EU's positions on trade, migration and strategic autonomy. Discuss what this means for India-EU relations. (150 words)"
+        },
+        {
+          "story": 3,
+          "papers": [
+            "Prelims",
+            "GS2",
+            "GS3"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Important International institutions, agencies and fora",
+            "Role of external state and non-state actors in creating challenges to internal security"
+          ],
+          "angle": "India's link is indirect. The story shows the NATO-Russia confrontation spreading into hybrid warfare such as sabotage, arson by proxies and attacks on defence industry. That bears on India's balancing between Russia and the West and on its own defence-industrial security. It also shows hard borders being used as a security response.",
+          "static": "Revise NATO Articles 4 (consultation) and 5 (collective defence), hybrid or grey-zone warfare, and Baltic geography. The Narva river runs from Lake Peipus to the Gulf of Finland, with Narva (Estonia) facing Ivangorod (Russia). Estonia joined both NATO and the EU in 2004.",
+          "facts": [
+            "Estonia's Internal Security Service said the foiled 14 Nov arson attack on drone maker Threod Systems was ordered by Russia's GRU.",
+            "Eight Latvian nationals were detained. Russia called Estonia's response 'unbridled Russophobia'.",
+            "Estonia will close all three road crossings with Russia (Narva, Luhamaa, Koidula) from 1 December 2026, with no reopening date.",
+            "In August 2026, arsonists also struck Milrem Robotics, a Tallinn firm that builds ground robots for Ukraine."
+          ],
+          "mcq": {
+            "question": "Consider the following statements:\n1. Lithuania shares a land border with Russia.\n2. The Narva river flows from Lake Peipus into the Gulf of Finland.\n3. Estonia joined NATO and the European Union in the same year.\nWhich of the statements given above are correct?",
+            "options": [
+              "1 and 2 only",
+              "2 and 3 only",
+              "1 and 3 only",
+              "1, 2 and 3"
+            ],
+            "answer": 3,
+            "explain": "Lithuania borders Russia's Kaliningrad exclave. The Narva drains Lake Peipus into the Gulf of Finland. Estonia joined both NATO and the EU in 2004."
+          },
+          "mains": "'Hybrid warfare is blurring the line between war and peace.' Using recent examples from Europe, discuss what lessons this holds for India's internal security architecture. (150 words)"
+        },
+        {
+          "story": 4,
+          "papers": [
+            "Prelims",
+            "GS2"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests"
+          ],
+          "angle": "India has consistently called for 'dialogue and diplomacy' and said 'this is not an era of war'. It has avoided condemning Russia at the UN while keeping ties with Ukraine and the West. How the war ends affects India's discounted Russian oil imports, its defence supplies, fertiliser and food prices, and its standing as a possible bridge between the two sides.",
+          "static": "Revise the 1994 Budapest Memorandum (security assurances to Ukraine for giving up its nuclear weapons), the Minsk agreements, and the idea of a ceasefire along the line of contact (compare the 1953 Korean armistice). Also revise Black Sea geography.",
+          "facts": [
+            "In a 29 Nov 2026 Al Jazeera interview, Zelensky offered a ceasefire along the current front line but rejected a deal that 'makes Ukraine pay'.",
+            "Zelensky said Ukraine will never recognise occupied territory as Russian.",
+            "The US-brokered talks in Abu Dhabi in November produced a prisoner exchange of over 1,000 people but no ceasefire.",
+            "Zelensky said US negotiators had floated Ukraine leaving Donbas in return for NATO membership."
+          ],
+          "mcq": {
+            "question": "Consider the following countries:\n1. Bulgaria\n2. Moldova\n3. Georgia\n4. Romania\nHow many of the above countries have a coastline on the Black Sea?",
+            "options": [
+              "Only one",
+              "Only two",
+              "Only three",
+              "All four"
+            ],
+            "answer": 2,
+            "explain": "Bulgaria, Georgia and Romania border the Black Sea. Moldova is landlocked and only touches the Danube near Giurgiulești."
+          },
+          "mains": "'A ceasefire along the line of contact may freeze a conflict without resolving it.' Critically examine this statement in the context of the Russia-Ukraine war, and assess the role India can play in the peace process. (250 words)"
+        },
+        {
+          "story": 5,
+          "papers": [
+            "Prelims",
+            "GS2"
+          ],
+          "topics": [
+            "Important International institutions, agencies and fora",
+            "Effect of policies and politics of developed and developing countries on India's interests"
+          ],
+          "angle": "India's link is indirect. India is a party to UNCLOS (ratified 1995) and settled its own maritime boundary with Bangladesh through an Annex VII arbitration (award in 2014). Its position on the South China Sea rests on a rules-based order under UNCLOS, so how ITLOS separates maritime claims from sovereignty disputes is directly relevant. India also has growing lithium and energy ties with Argentina.",
+          "static": "Revise UNCLOS Part XV. Article 287 lets states choose ITLOS, the ICJ or arbitration, and Annex VII arbitration is the default. Article 290(5) lets ITLOS prescribe provisional measures until an Annex VII tribunal is set up. ITLOS sits in Hamburg and has 21 judges.",
+          "facts": [
+            "On 28 Nov 2026, ITLOS voted 18-3 to reject Argentina's request for provisional measures against the Sea Lion oil project.",
+            "ITLOS held that the dispute cannot be separated from the sovereignty dispute over the Falklands (Malvinas). The order does not prejudge the merits.",
+            "ITLOS recorded UK assurances that drilling will not start before 21 March 2027 or extraction before March 2028.",
+            "Argentina began Annex VII arbitration on 28 Sept 2026."
+          ],
+          "mcq": {
+            "question": "With reference to the International Tribunal for the Law of the Sea (ITLOS), consider the following statements:\n1. It is seated in Hamburg.\n2. It consists of 21 independent members.\n3. Under UNCLOS, if the parties to a dispute have not accepted the same dispute-settlement procedure, the dispute goes to the International Court of Justice by default.\nWhich of the statements given above are correct?",
+            "options": [
+              "1 and 2 only",
+              "2 and 3 only",
+              "1 and 3 only",
+              "1, 2 and 3"
+            ],
+            "answer": 0,
+            "explain": "Under Article 287 of UNCLOS, the default procedure is arbitration under Annex VII, not the ICJ. That is why Argentina went to an Annex VII tribunal and asked ITLOS only for interim measures."
+          },
+          "mains": "Can international courts settle maritime disputes that are bound up with unresolved questions of territorial sovereignty? Discuss with reference to the Falklands (Malvinas) Sea Lion case and its relevance to India's maritime interests. (150 words)"
+        },
+        {
+          "story": 6,
+          "papers": [
+            "Prelims",
+            "GS1",
+            "GS2"
+          ],
+          "topics": [
+            "Indian culture: art forms, literature and architecture from ancient to modern times",
+            "Important International institutions, agencies and fora"
+          ],
+          "angle": "India also seeks the return of its cultural objects, from the Kohinoor debate to hundreds of antiquities recovered from the US, Australia and the UK. India and the US signed a Cultural Property Agreement in 2024. France's framework law sets a template India can cite, though India's link to this case is indirect.",
+          "static": "Revise the UNESCO 1970 Convention on illicit trafficking of cultural property (in force since 24 April 1972; India ratified it in 1977), the UNIDROIT 1995 Convention, and India's Antiquities and Art Treasures Act, 1972, under which an antiquity is generally at least 100 years old.",
+          "facts": [
+            "France's framework restitution law was promulgated on 9 May 2026.",
+            "The law covers cultural property unlawfully acquired between 1815 and 1972. Military and archaeological objects are excluded.",
+            "Benin's President Romuald Wadagni asked Macron for 35 objects, including the statue of the god Gou and King Toffa's throne.",
+            "France returned 26 Abomey royal treasures to Benin in 2021 under a special 2020 law."
+          ],
+          "mcq": {
+            "question": "Consider the following statements:\n1. India has ratified the UNESCO 1970 Convention on the Means of Prohibiting and Preventing the Illicit Import, Export and Transfer of Ownership of Cultural Property.\n2. France's restitution law of May 2026 covers cultural property unlawfully acquired between 1815 and 1972.\n3. Under India's Antiquities and Art Treasures Act, 1972, any object at least 50 years old is classified as an 'antiquity'.\nWhich of the statements given above are correct?",
+            "options": [
+              "1 only",
+              "1 and 2 only",
+              "2 and 3 only",
+              "1, 2 and 3"
+            ],
+            "answer": 1,
+            "explain": "India ratified the 1970 Convention in 1977. Under the 1972 Act an antiquity must generally be at least 100 years old (75 years for manuscripts and records), so statement 3 is wrong."
+          },
+          "mains": "'Restitution of colonial-era cultural property is as much about justice as about diplomacy.' Discuss this statement in light of recent European restitution laws and India's efforts to recover its antiquities. (150 words)"
+        },
+        {
+          "story": 7,
+          "papers": [
+            "Prelims",
+            "GS1"
+          ],
+          "topics": [
+            "Indian culture: art forms, literature and architecture from ancient to modern times",
+            "History of the world"
+          ],
+          "angle": "India's link is indirect and historical. The Ptolemies of Egypt were in contact with the Mauryas: Ashoka's Rock Edict XIII names Ptolemy II (Turamaya) among the Hellenistic kings who received his dhamma missions. Indo-Mediterranean trade later ran through Alexandria. The site is a good example of the Hellenistic links that appear in Prelims ancient-history questions.",
+          "static": "Alexander founded Alexandria in 331 BCE. The Ptolemaic dynasty ruled Egypt until Cleopatra VII died in 30 BCE. Revise Ashoka's Rock Edict XIII and the five Greek kings it names (Antiochus II, Ptolemy II, Antigonus Gonatas, Magas, Alexander).",
+          "facts": [
+            "In November 2026, the Hellenic Research Institute of Alexandrian Civilization reported a limestone foundation, a tunnel and a wall at Shallalat Gardens, Alexandria.",
+            "The site lies in what ancient sources, especially Strabo, describe as the Ptolemaic Royal Quarter.",
+            "A committee suggested a tall building possibly linked to a royal tomb of Ptolemy IV. This is unconfirmed.",
+            "Ptolemy IV Philopator ruled Egypt from 222 to 205 BCE."
+          ],
+          "mcq": {
+            "question": "Which one of the following Hellenistic rulers is mentioned in Ashoka's Rock Edict XIII?",
+            "options": [
+              "Seleucus I Nicator",
+              "Ptolemy II Philadelphus",
+              "Demetrius I of Bactria",
+              "Menander I"
+            ],
+            "answer": 1,
+            "explain": "Rock Edict XIII names Ptolemy II of Egypt as 'Turamaya', along with Antiochus II, Antigonus Gonatas, Magas and Alexander. Seleucus I came before Ashoka, and Demetrius and Menander were later Indo-Greek kings."
+          },
+          "mains": "Trace the cultural and commercial contacts between India and the Hellenistic world from the Mauryan period to the early centuries CE. How did these exchanges influence Indian art and polity? (150 words)"
+        }
+      ],
+      "desk": [
+        {
+          "headline": "Constitution (132nd Amendment) Bill, 2026 introduced in the Lok Sabha on the first day of the special session",
+          "category": "Polity",
+          "papers": [
+            "Prelims",
+            "GS2"
+          ],
+          "summary": "On 30 November 2026, Law Minister Arjun Ram Meghwal introduced the Constitution (132nd Amendment) Bill, 2026 in the Lok Sabha, along with the Delimitation (Second) Bill, 2026. The bills aim to bring in 33% reservation for women in the Lok Sabha and State Assemblies before the 2029 general election, through a delimitation that raises each State's seats by 50%. The earlier 131st Amendment Bill was defeated in the Lok Sabha on 17 April 2026. The vote is scheduled for 1 December.",
+          "why": "The bill brings together constitutional amendment procedure, delimitation, federalism and women's political representation, all frequent in Prelims and GS2. Revise Article 368 (special majority, and State ratification under the proviso to 368(2)), Articles 81, 82 and 170, Article 334A (added by the 106th Amendment, Nari Shakti Vandan Adhiniyam, 2023) and the Delimitation Commission.",
+          "facts": [
+            "Reported ceilings: Lok Sabha up to 850 seats (815 from States, 35 from UTs); State Assembly ceiling raised from 500 to 650.",
+            "Each State's seats rise by 50%; reports say relative shares stay frozen until after 2051.",
+            "The earlier 131st Amendment Bill failed in the Lok Sabha on 17 April 2026 by 298–230, short of the special majority.",
+            "The government says the Bill will go to State legislatures for ratification under Article 368(2)."
+          ],
+          "mcq": {
+            "question": "A Constitution Amendment Bill that changes the representation of States in Parliament must, after being passed by both Houses with a special majority, also be:",
+            "options": [
+              "Ratified by the legislatures of at least half of the States, under the proviso to Article 368(2)",
+              "Approved by the Election Commission of India",
+              "Referred to the Supreme Court for an advisory opinion under Article 143",
+              "Passed at a joint sitting of both Houses under Article 108"
+            ],
+            "answer": 0,
+            "explain": "The proviso to Article 368(2) requires ratification by at least half the State legislatures for amendments affecting, among other things, the representation of States in Parliament. Article 108 joint sittings do not apply to Constitution Amendment Bills."
+          },
+          "sources": [
+            {
+              "name": "ETV Bharat",
+              "url": "https://www.etvbharat.com/en/bharat/live-blog--parliament-special-session-2026-live-lok-sabha-rajya-sabha-constitution-amendment-bill-delimitation-womens-reservation-bjp-congress-nda-opposition-india-bloc-enn26113000607"
+            },
+            {
+              "name": "IANS via OmmCom News",
+              "url": "https://ommcomnews.com/india-news/constitution-132nd-amendment-bill-tabled-in-ls-adjourned-amid-heavy-oppn-sloganeering/"
+            },
+            {
+              "name": "PRS Legislative Research",
+              "url": "https://prsindia.org/billtrack/the-delimitation-bill-2026"
+            }
+          ]
+        },
+        {
+          "headline": "MoSPI releases Q2 FY27 (July–September 2026) GDP estimates on 30 November",
+          "category": "Economy",
+          "papers": [
+            "Prelims",
+            "GS3"
+          ],
+          "summary": "MoSPI is releasing GDP estimates for July–September 2026 on 30 November. Growth in Q1 FY27 was 7.8%. Before the release, a Reuters poll of 43 economists expected 7.6% year-on-year growth, while the RBI had projected 7.2% for the quarter. Investment is expected to lead: India Ratings estimates gross fixed capital formation rose 10.5%.",
+          "why": "Quarterly GDP data is basic material for GS3 questions on growth, investment and consumption. Revise the National Statistics Office under MoSPI, GDP versus GVA (GVA + product taxes − product subsidies = GDP), real versus nominal GDP, and the expenditure components (PFCE, GFCF).",
+          "facts": [
+            "Q1 FY27 (April–June 2026) real GDP growth was 7.8%.",
+            "The RBI projected Q2 FY27 growth at 7.2%.",
+            "Reuters poll of 43 economists: 7.6%. Check the official figure in the MoSPI release.",
+            "GDP = GVA + product taxes − product subsidies."
+          ],
+          "mcq": {
+            "question": "Quarterly estimates of India's Gross Domestic Product are officially released by:",
+            "options": [
+              "National Statistics Office, Ministry of Statistics and Programme Implementation",
+              "Reserve Bank of India",
+              "Department of Economic Affairs, Ministry of Finance",
+              "NITI Aayog"
+            ],
+            "answer": 0,
+            "explain": "The NSO under MoSPI compiles and releases India's national accounts, including quarterly GDP estimates. The RBI publishes growth projections, not the official estimates."
+          },
+          "sources": [
+            {
+              "name": "Business Today",
+              "url": "https://www.businesstoday.in/india/story/indias-q2-gdp-data-out-today-will-growth-remain-above-7-heres-what-to-expect-570190-2026-11-30"
+            },
+            {
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/economy/news/gdp-q2fy27-due-today-institutions-project-growth-in-the-range-of-7-5-8-126113000283_1.html"
+            }
+          ]
+        },
+        {
+          "headline": "Guggul revival helps restore Chambal's eroded ravines in Morena, Madhya Pradesh",
+          "category": "Environment",
+          "papers": [
+            "Prelims",
+            "GS3"
+          ],
+          "summary": "Down To Earth reports that Sujagriti, a non-profit in Morena district, has grown 200,000 guggul plants (Commiphora wightii) over 400 hectares of the Chambal ravines, starting with 10,000 saplings in 2008. Guggul was depleted in the region by destructive gum tapping and by ravine erosion.",
+          "why": "It combines species conservation and land degradation, two common Prelims and GS3 themes. Revise ravine (gully) erosion and badlands, the National Chambal Sanctuary across MP, Rajasthan and UP, India's land-degradation-neutrality target under the UNCCD (26 million ha by 2030), and threatened medicinal plants.",
+          "facts": [
+            "Guggul's scientific name is Commiphora wightii; its gum resin is used in Ayurveda.",
+            "Down To Earth cites ICAR journals describing it as critically endangered in India due to over-exploitation.",
+            "Sujagriti has grown 200,000 guggul plants over 400 hectares in Morena."
+          ],
+          "mcq": {
+            "question": "Guggul (Commiphora wightii), recently in news for ravine restoration in the Chambal region, is economically valued mainly for its:",
+            "options": [
+              "Oleo-gum resin used in traditional medicine",
+              "High-quality timber",
+              "Edible oil-bearing seeds",
+              "Bast fibre used in textiles"
+            ],
+            "answer": 0,
+            "explain": "Guggul is tapped for its oleo-gum resin, used in Ayurveda. Over-tapping with deep incisions killed many plants and threatened the species."
+          },
+          "sources": [
+            {
+              "name": "Down To Earth",
+              "url": "https://www.downtoearth.org.in/wildlife-biodiversity/healing-ravines-revival-of-guggul-helps-revive-chambals-barren-lands"
+            }
+          ]
+        },
+        {
+          "headline": "India and Denmark adopt a Joint Action Plan for 2026–2031",
+          "category": "International relations",
+          "papers": [
+            "Prelims",
+            "GS2"
+          ],
+          "summary": "On 28 November 2026 in New Delhi, External Affairs Minister S. Jaishankar and Danish Foreign Minister Lars Løkke Rasmussen co-chaired the 5th India–Denmark Joint Commission Meeting and adopted the Joint Action Plan 2026–2031. They exchanged MoUs on cultural exchange and skill development, and signed one between IFSCA and the Danish Financial Supervisory Authority. They also reviewed the Green Strategic Partnership on water, shipping and renewable energy.",
+          "why": "It shows India's relations with Nordic and EU partners and its climate diplomacy, both relevant to GS2. Revise the India–Denmark Green Strategic Partnership (2020), the India–Nordic Summits, the India–EU FTA negotiations, and IFSCA, the regulator for GIFT City IFSC.",
+          "facts": [
+            "5th India–Denmark Joint Commission Meeting held in New Delhi on 28 November 2026.",
+            "Joint Action Plan 2026–2031 adopted.",
+            "An MoU was signed between IFSCA and the Danish Financial Supervisory Authority.",
+            "India and Denmark have had a Green Strategic Partnership since 2020."
+          ],
+          "mcq": {
+            "question": "The bilateral relationship between India and Denmark is officially described as a:",
+            "options": [
+              "Special Strategic and Global Partnership",
+              "Green Strategic Partnership",
+              "Comprehensive Strategic and Global Partnership",
+              "Privileged Partnership"
+            ],
+            "answer": 1,
+            "explain": "India and Denmark set up a Green Strategic Partnership in 2020, focused on green growth, water, renewable energy and climate."
+          },
+          "sources": [
+            {
+              "name": "The Tribune / ANI",
+              "url": "https://tribuneindia.com/news/bilateral-cooperation/india-denmark-adopt-joint-action-plan-2026-2031-exchange-mous-to-deepen-bilateral-cooperation-jaishankar"
+            }
+          ]
+        },
+        {
+          "headline": "Kashi Tamil Sangamam 5.0 opens in Varanasi with the theme 'Thirukkural Payilvom'",
+          "category": "Culture",
+          "papers": [
+            "Prelims",
+            "GS1"
+          ],
+          "summary": "On 28 November 2026, Vice-President C.P. Radhakrishnan inaugurated the fifth Kashi Tamil Sangamam at Namo Ghat, Varanasi. The theme is 'Thirukkural Payilvom' ('Let Us Learn Thirukkural'), and translations of the Thirukkural into 50 languages were released. The event runs until 12 December across Varanasi, Prayagraj and Ayodhya.",
+          "why": "It links to Ek Bharat Shreshtha Bharat and to Tamil literary heritage, both in GS1 and Prelims culture questions. Revise Sangam literature, Thiruvalluvar and the Thirukkural (its three sections: aram, porul, inbam), and Tamil's status as the first language declared classical, in 2004.",
+          "facts": [
+            "Inaugurated on 28 November 2026 at Namo Ghat, Varanasi, by Vice-President C.P. Radhakrishnan.",
+            "Theme 'Thirukkural Payilvom' means 'Let Us Learn Thirukkural'.",
+            "The event runs until 12 December across Varanasi, Prayagraj and Ayodhya.",
+            "Tamil was the first language declared a classical language of India, in 2004."
+          ],
+          "mcq": {
+            "question": "The Thirukkural, the theme text of Kashi Tamil Sangamam 5.0, was composed by:",
+            "options": [
+              "Thiruvalluvar",
+              "Ilango Adigal",
+              "Kambar",
+              "Tolkappiyar"
+            ],
+            "answer": 0,
+            "explain": "Thiruvalluvar wrote the Thirukkural. Ilango Adigal wrote the Silappatikaram, Kambar the Tamil Ramayana (Ramavataram), and Tolkappiyar the grammar Tolkappiyam."
+          },
+          "sources": [
+            {
+              "name": "PIB",
+              "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2343027&reg=48&lang=2"
+            },
+            {
+              "name": "ETV Bharat",
+              "url": "https://www.etvbharat.com/en/state/kashi-tamil-sangamam-5-dot-0-begins-in-varanasi-celebrating-cultural-ties-between-north-and-south-india-enn26112803467"
+            }
+          ]
+        }
+      ],
+      "notes": "The GDP item was compiled before MoSPI published the Q2 figure, so check the official number. The polity figures (850 seats, 2051 freeze) come from reports on the day the bill was introduced; check them against the bill text on PRS. Guggul's 'critically endangered' status is Down To Earth citing ICAR, not an IUCN listing."
+    },
+    "fsot": {
+      "lenses": [
+        {
+          "story": 1,
+          "areas": [
+            "U.S. Government, History, and Society",
+            "World History and Geography",
+            "Economics"
+          ],
+          "angle": "The US wants freedom of navigation and stable energy markets in a strait that carries about a fifth of the world's oil. It also wants to protect partners in the Gulf and the Red Sea while it is at war with Iran and blockading Iranian ports. The main actors are DoD/CENTCOM (Tampa) and the Fifth Fleet (Bahrain), State's Bureau of Near Eastern Affairs (NEA), and Treasury/OFAC sanctions under IEEPA. The War Powers Resolution sets the terms of Congress's oversight of the hostilities, and Qatar, which hosts Al Udeid Air Base, is acting as mediator.",
+          "static": "Revise the Tanker War: in Operation Earnest Will (1987–88) the US reflagged and escorted Kuwaiti tankers, and after the mine strike on USS Samuel B. Roberts it launched Operation Praying Mantis (April 1988). Also revise transit passage through international straits under UNCLOS, which the US has not ratified but treats as customary law.",
+          "facts": [
+            "The Strait of Hormuz links the Persian Gulf to the Gulf of Oman and the Arabian Sea.",
+            "The US Navy's Fifth Fleet is headquartered in Manama, Bahrain; CENTCOM headquarters is in Tampa, Florida.",
+            "The War Powers Resolution (1973) requires a report within 48 hours and limits unauthorized hostilities to 60 days, plus 30 days to withdraw.",
+            "In April 1988 the US launched Operation Praying Mantis against Iran after the USS Samuel B. Roberts hit an Iranian mine."
+          ],
+          "mcq": {
+            "question": "Under the War Powers Resolution of 1973, how soon must the President report to Congress after introducing US armed forces into hostilities?",
+            "options": [
+              "Within 24 hours",
+              "Within 48 hours",
+              "Within 7 days",
+              "Within 60 days"
+            ],
+            "answer": 1,
+            "explain": "The WPR requires a written report within 48 hours. The 60-day figure is the limit on continuing hostilities without congressional authorization, with up to 30 more days allowed for withdrawal."
+          },
+          "essay": "Should Congress pass a specific authorization for the use of military force (AUMF) before the US continues military operations against Iran, or are the President's Article II powers sufficient? Argue for or against."
+        },
+        {
+          "story": 2,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "Spain is a NATO ally and hosts important US bases at Rota (naval) and Morón (air), so Washington's interest is continuity on defense, the Mediterranean, migration and Latin America policy. State's Bureau of European and Eurasian Affairs (EUR) and Embassy Madrid would track the coalition talks. A PP–Vox government could change Madrid's positions within the EU on migration, climate and burden-sharing.",
+          "static": "Revise how parliamentary government works: the King nominates a candidate, and the Congress of Deputies confirms the prime minister by investiture vote (absolute majority on the first ballot, simple majority on the second). Spain's democratic transition produced the 1978 Constitution after Franco's death in 1975.",
+          "facts": [
+            "Spain's Congress of Deputies has 350 seats, so a majority is 176.",
+            "Spain is a parliamentary monarchy under the 1978 Constitution; the head of state is King Felipe VI.",
+            "Spain joined NATO in 1982 and the European Communities in 1986.",
+            "Naval Station Rota and Morón Air Base host US forces under a bilateral defense agreement."
+          ],
+          "mcq": {
+            "question": "In what year did Spain join NATO?",
+            "options": [
+              "1949",
+              "1955",
+              "1982",
+              "1999"
+            ],
+            "answer": 2,
+            "explain": "Spain joined NATO in 1982, after its transition to democracy. It was not a 1949 founding member, West Germany joined in 1955, and Poland, Hungary and the Czech Republic joined in 1999."
+          },
+          "essay": "Should the United States openly engage populist or far-right parties when they enter European governing coalitions, or keep its distance to signal support for liberal-democratic norms? Argue one side."
+        },
+        {
+          "story": 3,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "The US interest is the credibility of NATO deterrence on the Alliance's eastern flank and countering Russian hybrid warfare (sabotage and arson against defense production for Ukraine). The actors are State's EUR bureau, DoD/EUCOM, and the intelligence and law-enforcement channels that counter GRU operations. The US can impose sanctions on GRU-linked individuals under IEEPA-based executive orders and CAATSA.",
+          "static": "Revise the NATO treaty: Article 4 provides for consultations when a member's security is threatened, and Article 5 provides for collective defense, which has been invoked only once, after 9/11. Also revise the 2004 NATO enlargement that brought in the Baltic states.",
+          "facts": [
+            "Narva, on the Narva River, faces Russia's Ivangorod and is Estonia's main land crossing to Russia.",
+            "Estonia, Latvia and Lithuania joined both NATO and the EU in 2004.",
+            "The GRU is Russia's military intelligence service, also known as the GU.",
+            "NATO's Article 5 has been invoked once, after the 11 September 2001 attacks."
+          ],
+          "mcq": {
+            "question": "Which article of the North Atlantic Treaty provides for consultations when a member believes its territorial integrity, political independence or security is threatened?",
+            "options": [
+              "Article 2",
+              "Article 4",
+              "Article 5",
+              "Article 10"
+            ],
+            "answer": 1,
+            "explain": "Article 4 is the consultation clause. Article 5 covers collective defense, Article 2 economic and political cooperation, and Article 10 the admission of new members."
+          },
+          "essay": "Should NATO treat state-directed sabotage, such as arson against allied defense factories, as an 'armed attack' capable of triggering Article 5? Argue for or against."
+        },
+        {
+          "story": 4,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "Washington's interests are ending the war on terms that deter further Russian aggression, limiting the cost of US aid, and keeping allies united. The work is led by the White House, State (EUR) and special envoys, with the UAE hosting the talks. Any binding US security guarantee in treaty form would need the advice and consent of two-thirds of senators present (Article II, Section 2).",
+          "static": "Revise the 1994 Budapest Memorandum, under which Ukraine gave up its Soviet nuclear arsenal in return for security assurances. Also revise the failed Minsk agreements (2014–15) and the 1953 Korean Armistice as a model of a ceasefire line without a peace treaty.",
+          "facts": [
+            "Russia annexed Crimea in 2014 and launched its full-scale invasion of Ukraine on 24 February 2022.",
+            "In the 1994 Budapest Memorandum the US, UK and Russia gave Ukraine security assurances for giving up nuclear weapons.",
+            "The 1953 Korean Armistice ended the fighting without a peace treaty.",
+            "Treaties need the advice and consent of two-thirds of senators present (Article II, Section 2)."
+          ],
+          "mcq": {
+            "question": "Which three states signed the 1994 Budapest Memorandum giving Ukraine security assurances in exchange for joining the NPT as a non-nuclear state?",
+            "options": [
+              "United States, France and Germany",
+              "United States, United Kingdom and Russia",
+              "Russia, China and the United States",
+              "United Kingdom, France and Poland"
+            ],
+            "answer": 1,
+            "explain": "The memorandum was signed by the US, UK and Russia. France and China gave separate, weaker assurances and did not sign it."
+          },
+          "essay": "Should the United States back a ceasefire that freezes Ukraine's current front line without a final peace treaty, on the model of the Korean armistice? Argue for or against."
+        },
+        {
+          "story": 5,
+          "areas": [
+            "World History and Geography",
+            "Economics",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "The US balances its 'special relationship' with the UK against its ties with Argentina, and it wants the dispute settled peacefully under international law. The bureaus involved are State's Western Hemisphere Affairs (WHA) and EUR, plus the Office of the Legal Adviser (L). Because the US has not ratified UNCLOS, it cannot use ITLOS or Annex VII arbitration itself, even though it treats most of the Convention as customary law.",
+          "static": "Revise UNCLOS Part XV dispute settlement, where Annex VII arbitration is the default forum and ITLOS can order provisional measures. Also revise the 1982 Falklands War and the US role: Haig's shuttle diplomacy, then support for the UK.",
+          "facts": [
+            "ITLOS sits in Hamburg, Germany, and has 21 judges.",
+            "Under UNCLOS Part XV, Annex VII arbitration is the default procedure when parties have not chosen a forum.",
+            "Argentina invaded the Falklands in April 1982; British forces retook them by June 1982.",
+            "The US signed the 1994 Implementation Agreement but has never ratified UNCLOS."
+          ],
+          "mcq": {
+            "question": "Where is the International Tribunal for the Law of the Sea (ITLOS) seated?",
+            "options": [
+              "The Hague, Netherlands",
+              "Hamburg, Germany",
+              "Geneva, Switzerland",
+              "Kingston, Jamaica"
+            ],
+            "answer": 1,
+            "explain": "ITLOS sits in Hamburg. The ICJ is in The Hague, and Kingston hosts the International Seabed Authority, another UNCLOS body."
+          },
+          "essay": "Should the United States ratify UNCLOS so it can use bodies such as ITLOS to defend its maritime interests? Argue for or against."
+        },
+        {
+          "story": 6,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "The US has a public-diplomacy and soft-power interest in cultural heritage and in its ties with coastal West Africa, where Benin is a security partner against Sahelian jihadist spillover. The actors are State's Bureau of African Affairs (AF) and the Cultural Heritage Center in the Bureau of Educational and Cultural Affairs (ECA), which runs the Ambassadors Fund for Cultural Preservation. In US law, the Cultural Property Implementation Act (1983) and NAGPRA (1990) govern import controls and repatriation.",
+          "static": "Revise the 1970 UNESCO Convention on illicit trafficking of cultural property, which the US implemented in 1983. Also revise the 2018 Sarr–Savoy report and France's 2021 return of 26 Abomey treasures, taken when French troops sacked Abomey in 1892.",
+          "facts": [
+            "French forces looted the Dahomey royal palaces at Abomey in 1892.",
+            "France returned 26 Abomey royal treasures to Benin in November 2021.",
+            "The 1970 UNESCO Convention targets illicit import, export and transfer of ownership of cultural property.",
+            "Benin's official capital is Porto-Novo; Cotonou is the seat of government and largest city."
+          ],
+          "mcq": {
+            "question": "Which international agreement, implemented in the United States by the Convention on Cultural Property Implementation Act of 1983, targets the illicit import, export and transfer of ownership of cultural property?",
+            "options": [
+              "The 1954 Hague Convention",
+              "The 1970 UNESCO Convention",
+              "The 1972 World Heritage Convention",
+              "The 2003 Convention for the Safeguarding of the Intangible Cultural Heritage"
+            ],
+            "answer": 1,
+            "explain": "The CPIA implements the 1970 UNESCO Convention. The 1954 Hague Convention covers armed conflict, the 1972 convention covers World Heritage Sites, and the 2003 convention covers intangible heritage."
+          },
+          "essay": "Should US museums be required to return cultural objects acquired during colonial conquest to their countries of origin, even where acquisition was legal at the time? Argue for or against."
+        },
+        {
+          "story": 7,
+          "areas": [
+            "World History and Geography"
+          ],
+          "angle": "Egypt is a key US partner. It is a party to the 1979 peace treaty with Israel and one of the largest recipients of US Foreign Military Financing, so cultural cooperation supports the wider relationship. The bureaus involved are State's NEA and ECA's Cultural Heritage Center, which runs the Ambassadors Fund for Cultural Preservation.",
+          "static": "Revise the Hellenistic period: Alexander the Great founded Alexandria in 331 BC, and his general Ptolemy I founded the Ptolemaic dynasty. The dynasty ended with Cleopatra VII and Rome's annexation of Egypt in 30 BC, after the Battle of Actium (31 BC).",
+          "facts": [
+            "Alexander the Great founded Alexandria in 331 BC.",
+            "The Ptolemaic dynasty ruled Egypt from Ptolemy I until Cleopatra VII's death in 30 BC.",
+            "Ptolemaic Alexandria's Royal Quarter (the Brucheion) contained the palaces and, by tradition, the Library and Museum.",
+            "The Pharos lighthouse of Alexandria was one of the Seven Wonders of the Ancient World."
+          ],
+          "mcq": {
+            "question": "The Ptolemaic dynasty's rule over Egypt ended in 30 BC when Egypt was annexed by which power?",
+            "options": [
+              "The Achaemenid Persian Empire",
+              "Rome",
+              "The Rashidun Caliphate",
+              "The Ottoman Empire"
+            ],
+            "answer": 1,
+            "explain": "After Octavian defeated Antony and Cleopatra at Actium in 31 BC, Cleopatra VII died in 30 BC and Egypt became a Roman province. Persian rule came before the Ptolemies, and Arab and Ottoman rule came centuries later."
+          },
+          "essay": "Should the US government spend public diplomacy funds on cultural heritage preservation abroad, such as archaeological sites in Egypt, rather than on security or economic aid? Argue for or against."
+        }
+      ],
+      "desk": [
+        {
+          "headline": "Trump calls Zelenskyy's offer of a ceasefire along the current front line \"progress\"",
+          "category": "Foreign policy",
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "summary": "On November 29, 2026, President Trump told reporters at the White House that Ukrainian President Zelenskyy's readiness to halt fighting along the current line of contact was a positive step. Zelenskyy made the offer in an Al Jazeera interview and called it a \"very big compromise.\" The Kremlin signalled it was not ready to pause fighting.",
+          "why": "U.S.-mediated diplomacy over Russia's war in Ukraine is a central foreign-policy issue that the FSOT can test from several angles. Revise the 2014 annexation of Crimea, the February 2022 full-scale invasion, the 1994 Budapest Memorandum, and the difference between a ceasefire, an armistice and a peace treaty.",
+          "facts": [
+            "Trump called Zelenskyy's front-line ceasefire offer progress on November 29, 2026.",
+            "Zelenskyy made the offer in an Al Jazeera interview and called it a 'very big compromise.'",
+            "Trump said a deal leaving Russia in control of Ukrainian territory might only freeze the conflict.",
+            "The Kremlin signalled it was not ready to pause fighting."
+          ],
+          "mcq": {
+            "question": "A ceasefire 'along the current line of contact' that stops the fighting without settling sovereignty or borders is best described as:",
+            "options": [
+              "A peace treaty ratified under Article II of the U.S. Constitution",
+              "A frozen conflict",
+              "A collective-defense commitment under NATO Article 5",
+              "An economic sanctions regime"
+            ],
+            "answer": 1,
+            "explain": "Stopping the fighting at current positions without a political settlement is called a 'frozen conflict'. A treaty would settle the dispute formally. Article 5 and sanctions are unrelated mechanisms."
+          },
+          "sources": [
+            {
+              "name": "RFE/RL",
+              "url": "https://www.rferl.org/a/trump-russia-zelenskyy-ceasefire-putin-frontline/33908215.html"
+            },
+            {
+              "name": "Meduza",
+              "url": "https://meduza.io/en/news/2026/11/30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-front-line-calling-it-a-very-big-compromise"
+            }
+          ]
+        },
+        {
+          "headline": "Supreme Court opens its December sitting with an Alaska pilot's Excessive Fines challenge (Jouppi v. Alaska)",
+          "category": "Government",
+          "areas": [
+            "U.S. Government, History, and Society"
+          ],
+          "summary": "The Supreme Court's December argument session begins November 30, 2026. On December 1 the Court hears Jouppi v. Alaska (No. 25-246), in which an Alaska bush pilot challenges the state's forfeiture of his plane after he was convicted of trying to fly beer into a community where alcohol is banned. The federal government is supporting Alaska at oral argument.",
+          "why": "Civil liberties, the Bill of Rights and incorporation are core U.S. Government topics. Revise the Eighth Amendment (excessive bail, excessive fines, cruel and unusual punishment), the 'gross disproportionality' test from United States v. Bajakajian (1998), and Timbs v. Indiana (2019), which applied the Excessive Fines Clause to the states through the 14th Amendment.",
+          "facts": [
+            "The Supreme Court's December sitting runs November 30 to December 2 and December 7 to 9, 2026.",
+            "Jouppi v. Alaska (No. 25-246) is argued December 1 under the Eighth Amendment's Excessive Fines Clause.",
+            "A trial court valued the seized Cessna at $95,000.",
+            "Timbs v. Indiana (2019) applied the Excessive Fines Clause to the states."
+          ],
+          "mcq": {
+            "question": "Jouppi v. Alaska asks whether a state forfeiture violates which constitutional provision?",
+            "options": [
+              "The Fourth Amendment's warrant requirement",
+              "The Fifth Amendment's Takings Clause",
+              "The Eighth Amendment's Excessive Fines Clause",
+              "The Sixth Amendment's right to counsel"
+            ],
+            "answer": 2,
+            "explain": "Jouppi argues the forfeiture of his plane is an excessive fine under the Eighth Amendment. Timbs v. Indiana (2019) held that this clause applies to the states."
+          },
+          "sources": [
+            {
+              "name": "SCOTUSblog",
+              "url": "https://www.scotusblog.com/2026/11/court-to-determine-if-alaskas-seizure-of-pilots-plane-for-carrying-beer-violates-the-eighth-amen/"
+            },
+            {
+              "name": "Newsweek",
+              "url": "https://www.newsweek.com/trump-admin-to-defend-plane-seizure-over-beer-in-supreme-court-case-12776836"
+            },
+            {
+              "name": "Supreme Court December 2026 calendar",
+              "url": "https://www.supremecourt.gov/oral_arguments/argument_calendars/MonthlyArgumentCalDecember2026.pdf"
+            }
+          ]
+        },
+        {
+          "headline": "Black Friday online spending hits a record $13.1 billion, Adobe says",
+          "category": "Economy",
+          "areas": [
+            "Economics",
+            "Mathematics and Statistics"
+          ],
+          "summary": "Adobe Analytics reported that U.S. shoppers spent a record $13.1 billion online on Black Friday, November 27, 2026. That is up about 11% from $11.8 billion in 2025 and above Adobe's forecast of about $12.9 billion. Reports noted that in-store visits fell and that inflation accounts for part of the nominal gain.",
+          "why": "Consumer spending makes up roughly two-thirds of U.S. GDP, so holiday sales are watched as a guide to the economy. Revise nominal versus real growth, how to calculate a percentage change, and the shift from physical stores to e-commerce.",
+          "facts": [
+            "Black Friday 2026 U.S. online spending: a record $13.1 billion (Adobe Analytics).",
+            "That is about 11% above the $11.8 billion spent on Black Friday 2025.",
+            "Thanksgiving Day online spending was a record $7.1 billion, 63.2% of it on mobile.",
+            "Consumer spending is roughly two-thirds of U.S. GDP."
+          ],
+          "mcq": {
+            "question": "Online Black Friday spending rose from $11.8 billion to $13.1 billion. What is the approximate percentage increase?",
+            "options": [
+              "1.3%",
+              "9.9%",
+              "11.0%",
+              "13.1%"
+            ],
+            "answer": 2,
+            "explain": "(13.1 - 11.8) / 11.8 = 1.3 / 11.8, or about 0.110, so roughly 11%. Answer 9.9% wrongly divides by the new value (1.3 / 13.1)."
+          },
+          "sources": [
+            {
+              "name": "The Detroit News",
+              "url": "https://www.detroitnews.com/story/business/retail/2026/11/28/black-friday-online-shopping-rises-to-13-1-billion-in-u-s/92992601007/"
+            },
+            {
+              "name": "StockAnalysis",
+              "url": "https://stockanalysis.com/news/black-friday-spending-rises-2026/"
+            }
+          ]
+        },
+        {
+          "headline": "Inside the Smithsonian's oldest building, being renovated as the National Museum of the American Latino",
+          "category": "Society",
+          "areas": [
+            "U.S. Government, History, and Society"
+          ],
+          "summary": "An NPR feature on November 29, 2026 looks at the Arts and Industries Building on the National Mall. Built in 1881 and effectively closed since 2014, it is being renovated to house the National Museum of the American Latino, which Congress authorized in 2020 and which plans to open in 2036.",
+          "why": "The FSOT tests major U.S. cultural institutions, and the Smithsonian is a federal trust institution with a distinctive structure. Revise its founding (1846, from James Smithson's bequest), its Board of Regents (which includes the Chief Justice and the Vice President), and the National Museum of African American History and Culture (2016).",
+          "facts": [
+            "The Arts and Industries Building on the National Mall was built in 1881.",
+            "It will house the National Museum of the American Latino, authorized by Congress in 2020.",
+            "The museum plans to open to the public in 2036.",
+            "The Smithsonian was founded in 1846 from James Smithson's bequest."
+          ],
+          "mcq": {
+            "question": "The Smithsonian Institution, which will run the new National Museum of the American Latino, was founded with a bequest from:",
+            "options": [
+              "Andrew Carnegie",
+              "James Smithson",
+              "John D. Rockefeller",
+              "Benjamin Franklin"
+            ],
+            "answer": 1,
+            "explain": "The British scientist James Smithson left his fortune to the United States, and Congress established the Smithsonian in 1846."
+          },
+          "sources": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/11/29/nx-s1-5999509/inside-the-smithsonians-oldest-and-newest-museum"
+            }
+          ]
+        },
+        {
+          "headline": "Spain's conservatives win the election and need far-right Vox to govern",
+          "category": "World",
+          "areas": [
+            "World History and Geography"
+          ],
+          "summary": "In Spain's November 29, 2026 general election, the Popular Party under Alberto Núñez Feijóo came first, and Vox rose from 33 to 52 seats, giving the two a majority in the 350-seat Congress of Deputies. Pedro Sánchez's Socialists won 116 seats and become the main opposition. Results are provisional until the formal count, which begins December 4.",
+          "why": "A change of government in a NATO and EU ally affects transatlantic relations, and the FSOT often tests European parliamentary systems. Revise how parliamentary government formation works (investiture votes, coalitions), Spain's constitutional monarchy, and its transition to democracy after Franco's death in 1975.",
+          "facts": [
+            "Vox won 52 seats, up from 33.",
+            "A majority in Spain's Congress of Deputies is 176 seats.",
+            "PSOE fell to 116 seats, ending Pedro Sánchez's roughly eight years as prime minister.",
+            "Results are provisional until the formal count, which begins December 4."
+          ],
+          "mcq": {
+            "question": "How many seats are needed for an absolute majority in Spain's 350-seat Congress of Deputies?",
+            "options": [
+              "151",
+              "175",
+              "176",
+              "234"
+            ],
+            "answer": 2,
+            "explain": "An absolute majority of 350 is more than half, which is 176 seats. That is why the PP needs Vox to govern."
+          },
+          "sources": [
+            {
+              "name": "CNN",
+              "url": "https://www.cnn.com/2026/11/29/europe/spain-election-results-sanchez-intl"
+            },
+            {
+              "name": "Euronews",
+              "url": "https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox"
+            }
+          ]
+        }
+      ],
+      "notes": "The Ukraine item relies on RFE/RL and Meduza; no AP, Reuters or State Department readout turned up. The Black Friday figure comes from outlets citing Adobe Analytics, not Adobe's own release. Spain's seat totals are provisional. Background facts in the 'why' fields come from general knowledge, not the search results. Areas follow the four Job Knowledge areas used since the October 2025 FSOT update."
+    }
+  }
+}

@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Huginn & Muninn</title>
+<meta name="description" content="A daily report from Odin's two ravens: Huginn brings back today's news, Muninn remembers what led to it.">
+<meta name="theme-color" content="#0b0f14">
+<link rel="manifest" href="__BASE__manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="__BASE__icon-192.png">
+<link rel="apple-touch-icon" href="__BASE__apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Noto+Sans+Runic&display=swap" rel="stylesheet">
+<style>
+/* Odin's high seat at night. Two ravens circle it. Each of Huginn's stories (gold, today)
+   sits beside Muninn's memory of what led to it (frost, the past), joined by a timeline. */
+:root{color-scheme:dark;--bg:#0b0f14;--bg2:#121820;--stone:#161d27;--line:#2a3442;--ink:#ece6d6;--dim:#a9a596;--gold:#e3a947;--frost:#9cc8db;--blood:#c8452f}
+*{box-sizing:border-box;min-width:0}
+html,body{background:var(--bg);margin:0}
+body{color:var(--ink);font:17px/1.6 Alegreya,Georgia,serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+[hidden]{display:none!important}
+.band{padding-block:clamp(32px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:Cinzel,serif;line-height:1.08;letter-spacing:-.01em;margin:0}
+.rn{font-family:"Noto Sans Runic",serif}
+
+/* scene */
+.scene{position:relative;height:clamp(460px,72svh,760px);overflow:hidden;background:#070a10}
+.scene>svg{position:absolute;inset:0;width:100%;height:100%}
+.title{position:absolute;z-index:5;left:max(5vw,16px,env(safe-area-inset-left,0px));top:calc(env(safe-area-inset-top,0px) + clamp(28px,6vh,64px));right:max(5vw,16px);max-width:640px}
+.title h1{font-size:clamp(40px,7vw,76px);font-weight:900;text-shadow:0 2px 0 #000}
+.title .futh{font-size:clamp(15px,1.6vw,19px);color:var(--dim);letter-spacing:.3em;margin:10px 0 0}
+.title p.sub{margin:14px 0 0;font-size:clamp(17px,1.7vw,20px);color:#d8d2c2;max-width:34em}
+.title time{color:var(--gold)}
+.raven{position:absolute;left:0;top:0;z-index:4;width:120px;height:70px;cursor:pointer;will-change:transform;margin:-35px 0 0 -60px}
+.raven svg{width:100%;height:100%;overflow:visible}
+.raven .wing{transform-box:view-box;transform-origin:58px 31px;animation:flap .62s ease-in-out infinite}
+.raven .far{animation-delay:-.08s}
+.raven.glide .wing{animation-play-state:paused}
+.raven.m .wing{animation-duration:.74s}
+@keyframes flap{0%,100%{transform:scaleY(1)}50%{transform:scaleY(-.72)}}
+.raven .tag{position:absolute;left:50%;top:100%;transform:translateX(-50%);font:600 13px/1 Cinzel,serif;letter-spacing:.08em;white-space:nowrap;opacity:0;transition:opacity .3s}
+.raven:hover .tag,.raven:focus .tag{opacity:1}
+.tw{animation:tw 3.4s ease-in-out infinite}
+@keyframes tw{50%{opacity:.25}}
+.aur{animation:sway 18s ease-in-out infinite alternate;transform-box:view-box;transform-origin:800px 200px}
+.aur.b{animation-duration:26s;animation-direction:alternate-reverse}
+@keyframes sway{0%{transform:translateX(-60px) scaleY(.92);opacity:.55}100%{transform:translateX(60px) scaleY(1.08);opacity:.9}}
+.mist{animation:drift 40s linear infinite}
+@keyframes drift{from{transform:translateX(-200px)}to{transform:translateX(200px)}}
+.glow{animation:glow 4s ease-in-out infinite}
+@keyframes glow{50%{opacity:.35}}
+.knot{height:18px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='18'%3E%3Cpath d='M0 9 C9 0 9 18 18 9 S27 0 36 9' fill='none' stroke='%23e3a947' stroke-opacity='.55' stroke-width='1.6'/%3E%3Cpath d='M0 9 C9 18 9 0 18 9 S27 18 36 9' fill='none' stroke='%239cc8db' stroke-opacity='.45' stroke-width='1.6'/%3E%3C/svg%3E") repeat-x center}
+
+/* counsel */
+.counsel{background:linear-gradient(180deg,#0e131a,var(--bg))}
+.counsel .head{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.counsel h2{font-size:clamp(32px,4vw,48px)}
+.counsel .lede{font-size:clamp(18px,1.8vw,21px);margin:16px 0 0;max-width:40em}
+.otd{border:1px solid var(--line);background:var(--stone);border-radius:4px 28px 4px 4px;padding:22px 24px}
+.otd h3{font-size:18px;color:var(--frost)}
+.otd .yr{font:700 clamp(36px,4vw,48px)/1 Cinzel,serif;margin:8px 0 8px}
+.otd p{margin:6px 0 0}
+.omens{margin-top:clamp(28px,4vw,44px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:2px;background:var(--line);border:1px solid var(--line)}
+.omen{background:var(--bg2);padding:18px 20px}
+.omen h3{font-size:18px;line-height:1.25;color:var(--gold)}
+.omen h3 .rn{color:var(--blood);margin-right:8px}
+.omen p{margin:8px 0 0;font-size:16px}
+
+/* legend + filters */
+.legend{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between;margin-bottom:28px;padding-bottom:20px;border-bottom:1px solid var(--line)}
+.who{display:flex;gap:22px;flex-wrap:wrap}
+.who div{display:flex;gap:10px;align-items:center}
+.who svg{width:60px;height:35px;flex:none}
+.who b{font-family:Cinzel,serif;font-size:19px;display:block;line-height:1.1}
+.who span{color:var(--dim);font-size:15px}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.filters button{font:600 15px/1 Cinzel,serif;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:999px;padding:12px 18px;min-height:44px;cursor:pointer;transition:background .2s,border-color .2s}
+.filters button:hover{border-color:var(--gold)}
+.filters button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.filters .rn{margin-right:6px}
+
+/* paired story */
+.pair{margin-bottom:28px;background:var(--stone);border:1px solid var(--line);border-radius:4px 26px 4px 26px;overflow:hidden;animation:rise .7s both;transition:border-color .3s}
+.pair:hover{border-color:#3d4b5e}
+@keyframes rise{from{transform:translateY(14px)}}
+.ph{display:grid;grid-template-columns:48px minmax(0,1fr);gap:16px;padding:22px 24px 18px}
+.mk{font-size:32px;line-height:1;color:var(--gold);text-align:center;padding-top:2px;transition:text-shadow .3s}
+.pair:hover .mk{text-shadow:0 0 16px var(--gold)}
+.where{margin:0 0 6px;color:var(--dim);font-size:15px}
+.ph h3{font-size:clamp(21px,2vw,26px);line-height:1.2}
+.tl{list-style:none;margin:0;padding:6px 24px 20px;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);position:relative;counter-reset:n}
+.tl::before{content:"";position:absolute;left:24px;right:24px;top:15px;height:2px;background:linear-gradient(90deg,color-mix(in srgb,var(--frost) 30%,transparent),var(--frost) 70%,var(--gold))}
+.tl li{position:relative;padding:20px 10px 0 0;font-size:14px;line-height:1.35}
+.tl li::before{content:"";position:absolute;top:4px;left:0;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--frost)}
+.tl li.now::before{background:var(--gold);border-color:var(--gold);box-shadow:0 0 0 4px color-mix(in srgb,var(--gold) 25%,transparent)}
+.tl b{display:block;font:600 13px/1.2 Cinzel,serif;color:var(--frost);margin-bottom:2px;white-space:nowrap}
+.tl li.now b{color:var(--gold)}
+.tl span{color:var(--dim)}
+.pg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-top:1px solid var(--line)}
+.pg>section{padding:20px 24px 22px}
+.mem{background:#121a23;border-right:1px solid var(--line)}
+.lab{display:flex;align-items:center;gap:8px;font:700 14px/1 Cinzel,serif;letter-spacing:.06em;margin:0 0 12px}
+.mem .lab{color:var(--frost)}.tho .lab{color:var(--gold)}
+.lab svg{width:34px;height:20px}
+.pg h4{font:600 14px/1 Cinzel,serif;margin:16px 0 0;letter-spacing:.04em;color:var(--dim)}
+.pg p{margin:8px 0 0}
+.pg p:first-of-type{margin-top:0}
+.echo{margin:16px 0 0;padding:12px 14px;background:#0d131a;border-left:2px solid var(--blood);font-style:italic;font-size:16px}
+.echo b{font-style:normal;font-family:Cinzel,serif;font-size:13px;color:var(--blood);display:block;margin-bottom:2px;letter-spacing:.05em}
+.watchline{margin-top:16px;padding:12px 14px;border:1px dashed color-mix(in srgb,var(--gold) 45%,transparent);font-size:16px}
+.watchline b{font-family:Cinzel,serif;font-size:13px;color:var(--gold);display:block;margin-bottom:2px;letter-spacing:.05em}
+.src{font-size:14px;color:var(--dim);margin-top:14px!important}
+.src a{text-underline-offset:3px;overflow-wrap:anywhere}
+.mem .src a{color:var(--frost)}.tho .src a{color:var(--gold)}
+.nomem{color:var(--dim);font-style:italic}
+.threads{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0}
+.threads span{border:1px solid color-mix(in srgb,var(--gold) 45%,transparent);border-radius:3px;padding:6px 10px;font-size:15px}
+
+footer{color:var(--dim);font-size:15px;border-top:1px solid var(--line)}
+footer p{max-width:62em;margin:0 0 10px}
+footer h3{font-size:15px;color:var(--ink);margin:22px 0 8px}
+.arch{display:flex;flex-wrap:wrap;gap:6px 14px}
+.arch a{color:var(--frost);text-underline-offset:3px}
+.arch a[aria-current]{color:var(--gold);text-decoration:none}
+
+/* exam modes */
+:root{--upsc:#7fc4a0;--fsot:#b3a6f0}
+body[data-mode=upsc]{--x:var(--upsc)}body[data-mode=fsot]{--x:var(--fsot)}
+.modebar{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin:0 0 22px;padding:14px 16px;background:var(--bg2);border:1px solid var(--line);border-radius:4px 18px 4px 18px}
+.modes{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;gap:2px}
+.modes button{font:600 15px/1 Cinzel,serif;color:var(--ink);background:transparent;border:0;border-radius:999px;padding:11px 16px;min-height:42px;cursor:pointer;transition:background .2s,color .2s}
+.modes button:hover{background:#1c2430}
+.modes button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.modes button[aria-checked=true]{background:var(--ink);color:var(--bg)}
+.modes button[data-m=upsc][aria-checked=true]{background:var(--upsc)}
+.modes button[data-m=fsot][aria-checked=true]{background:var(--fsot)}
+.modebar p{margin:0;color:var(--dim);font-size:15px;flex:1 1 260px}
+.modebar #score{flex:0 0 auto;font:600 15px/1.2 Cinzel,serif;color:var(--x,var(--dim))}
+.lens{display:none;border-top:1px solid var(--line);padding:20px 24px 22px;background:color-mix(in srgb,var(--x) 6%,var(--stone))}
+body[data-mode=upsc] .lens.upsc,body[data-mode=fsot] .lens.fsot{display:block}
+.lens .lab{color:var(--x)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+.tags span{font-size:14px;line-height:1.3;padding:4px 9px;border-radius:3px;border:1px solid color-mix(in srgb,var(--x) 50%,transparent);color:var(--ink)}
+.tags span.p{background:var(--x);color:var(--bg);border-color:var(--x);font-weight:700}
+.lg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.lens h4,.desk h4{font:600 14px/1 Cinzel,serif;margin:16px 0 0;letter-spacing:.04em;color:var(--x)}
+.lens h4:first-child,.desk h4:first-child{margin-top:0}
+.lens p,.desk p{margin:8px 0 0}
+.facts{margin:8px 0 0;padding-left:20px}
+.facts li{margin:4px 0}
+.facts li::marker{color:var(--x)}
+.mcq{background:#0d131a;border:1px solid var(--line);padding:14px 16px;border-radius:3px}
+.mcq .q{margin:0 0 10px;white-space:pre-line;font-weight:500}
+.mcq .q::before{content:"Practice question";display:block;font:600 13px/1 Cinzel,serif;color:var(--x);margin-bottom:8px;letter-spacing:.05em}
+.opts{display:grid;gap:6px}
+.opts button{display:flex;gap:10px;align-items:flex-start;text-align:left;font:16px/1.4 Alegreya,Georgia,serif;color:var(--ink);background:var(--stone);border:1px solid var(--line);border-radius:3px;padding:10px 12px;min-height:44px;cursor:pointer;transition:border-color .2s,background .2s}
+.opts button:hover:not(:disabled){border-color:var(--x)}
+.opts button:focus-visible{outline:2px solid var(--x);outline-offset:1px}
+.opts button span{font:700 14px/1.4 Cinzel,serif;color:var(--x);flex:none}
+.opts button:disabled{cursor:default}
+.opts button.right{border-color:#6fbf73;background:color-mix(in srgb,#6fbf73 16%,var(--stone))}
+.opts button.wrong{border-color:var(--blood);background:color-mix(in srgb,var(--blood) 16%,var(--stone))}
+.mcq .ex{margin:10px 0 0;font-size:16px}
+.mcq .ex b{font-family:Cinzel,serif}
+.prompt{margin-top:12px;padding:12px 14px;border:1px dashed color-mix(in srgb,var(--x) 55%,transparent);font-size:16px}
+.prompt b{display:block;font:600 13px/1 Cinzel,serif;color:var(--x);margin-bottom:6px;letter-spacing:.05em}
+.revlink{font:600 15px/1 Cinzel,serif;color:var(--frost);text-decoration:none;border:1px solid color-mix(in srgb,var(--frost) 50%,transparent);border-radius:999px;padding:12px 16px;min-height:42px;display:inline-flex;align-items:center;transition:background .2s}
+.revlink:hover{background:color-mix(in srgb,var(--frost) 14%,transparent)}
+.revlink.sunday{background:var(--frost);color:var(--bg);border-color:var(--frost)}
+.install{font:600 15px/1 Cinzel,serif;color:var(--bg);background:var(--gold);border:0;border-radius:999px;padding:12px 18px;min-height:44px;cursor:pointer;margin-top:6px}
+.desk{margin-top:44px}
+.desk>header h2{font-size:clamp(28px,3.2vw,40px);color:var(--x)}
+.desk>header p{margin:8px 0 20px;color:var(--dim);max-width:46em}
+.dgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px}
+.ditem{background:var(--stone);border:1px solid var(--line);border-top:3px solid var(--x);border-radius:3px;padding:20px 22px}
+.ditem h3{font-size:20px;line-height:1.22;margin:0 0 4px}
+@media(max-width:860px){.counsel .head,.pg,.lg{grid-template-columns:minmax(0,1fr)}.mem{border-right:0;border-bottom:1px solid var(--line)}}
+@media(max-width:620px){
+  .tl{grid-auto-flow:row;padding:4px 20px 18px 40px}
+  .tl::before{left:25px;right:auto;top:10px;bottom:24px;width:2px;height:auto;background:linear-gradient(180deg,color-mix(in srgb,var(--frost) 30%,transparent),var(--frost) 70%,var(--gold))}
+  .tl li{padding:0 0 10px}.tl li::before{left:-20px;top:4px}
+  .ph{grid-template-columns:minmax(0,1fr);padding:18px 18px 14px}.mk{text-align:left}
+  .pg>section{padding:18px}
+  .raven{width:84px;height:49px;margin:-25px 0 0 -42px}
+}
+@media(prefers-reduced-motion:reduce){.wing,.tw,.aur,.mist,.glow,.pair{animation:none!important}}
+</style>
+</head>
+<body>
+
+<section class="scene" aria-label="Odin's high seat at night, with two ravens circling">
+  <svg viewBox="0 0 1600 700" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="g-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05070c"/><stop offset=".6" stop-color="#0d1a26"/><stop offset="1" stop-color="#1a2a36"/></linearGradient>
+      <linearGradient id="g-aur" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fe3b4" stop-opacity="0"/><stop offset=".55" stop-color="#5fd3a8" stop-opacity=".35"/><stop offset="1" stop-color="#2a8f8a" stop-opacity="0"/></linearGradient>
+      <linearGradient id="g-aur2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a7bff" stop-opacity="0"/><stop offset=".6" stop-color="#7b8cff" stop-opacity=".22"/><stop offset="1" stop-color="#3a6f9f" stop-opacity="0"/></linearGradient>
+      <radialGradient id="g-moon"><stop offset="0" stop-color="#f3eedd"/><stop offset="1" stop-color="#cfc8b3"/></radialGradient>
+      <linearGradient id="g-crag" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#151c24"/><stop offset="1" stop-color="#0a0e13"/></linearGradient>
+    </defs>
+    <rect width="1600" height="700" fill="url(#g-sky)"/>
+    <g id="stars"></g>
+    <path class="aur" d="M-100 260 C150 120 350 300 600 170 S1050 60 1300 190 S1650 120 1800 210 L1800 60 C1500 0 1200 -10 900 20 S300 40 -100 80 Z" fill="url(#g-aur)"/>
+    <path class="aur b" d="M-100 300 C200 200 420 340 700 230 S1150 150 1400 250 S1700 200 1800 260 L1800 140 C1450 80 1150 90 850 110 S250 130 -100 160 Z" fill="url(#g-aur2)"/>
+    <circle cx="1270" cy="150" r="120" fill="#e9e2cc" opacity=".05"/>
+    <circle cx="1270" cy="150" r="82" fill="#e9e2cc" opacity=".07"/>
+    <circle cx="1270" cy="150" r="56" fill="url(#g-moon)"/>
+    <circle cx="1252" cy="140" r="9" fill="#bdb59e" opacity=".5"/><circle cx="1284" cy="168" r="6" fill="#bdb59e" opacity=".45"/><circle cx="1290" cy="134" r="4" fill="#bdb59e" opacity=".4"/>
+    <path d="M0 520 L120 430 L210 470 L330 380 L430 450 L560 360 L690 440 L820 390 L960 450 L1090 370 L1220 440 L1360 380 L1480 450 L1600 400 L1600 700 L0 700 Z" fill="#1b2a37" opacity=".85"/>
+    <path d="M330 380 L360 402 L345 400 L330 412 L318 398 L300 404 Z M560 360 L592 386 L572 382 L556 394 L544 380 L528 388 Z M1090 370 L1118 392 L1100 390 L1086 400 L1074 388 L1060 394 Z" fill="#c9d6de" opacity=".55"/>
+    <path d="M0 600 L150 520 L300 570 L450 500 L600 560 L760 510 L880 545 L1000 500 L1150 560 L1300 510 L1450 570 L1600 530 L1600 700 L0 700 Z" fill="#121c26"/>
+    <g class="mist" opacity=".14"><ellipse cx="400" cy="590" rx="380" ry="26" fill="#c9d6de"/><ellipse cx="1150" cy="610" rx="420" ry="22" fill="#c9d6de"/></g>
+    <path d="M760 700 C780 600 820 540 860 500 L900 470 L960 470 L1000 500 C1040 540 1080 610 1110 700 Z" fill="url(#g-crag)"/>
+    <path d="M900 470 L960 470 L1000 500 L940 520 Z" fill="#1f2a35"/>
+    <g fill="#0a0d12" stroke="#2c3946" stroke-width="2">
+      <rect x="896" y="408" width="68" height="40" rx="3"/>
+      <rect x="890" y="446" width="80" height="14" rx="2"/>
+      <path d="M896 448 L896 360 C896 346 884 344 880 352 C876 360 886 366 892 360"/>
+      <path d="M964 448 L964 360 C964 346 976 344 980 352 C984 360 974 366 968 360"/>
+      <path d="M904 408 L904 378 L956 378 L956 408"/>
+      <path d="M892 460 L892 470 M968 460 L968 470"/>
+    </g>
+    <text x="930" y="400" text-anchor="middle" class="rn glow" font-size="16" fill="#e3a947">ᚨ</text>
+    <path d="M190 700 L196 560 C198 520 226 500 252 506 C282 512 296 540 298 580 L304 700 Z" fill="#2b3540" stroke="#3a4754" stroke-width="2"/>
+    <path d="M206 690 L212 572 C214 540 232 524 250 527 C272 531 282 552 284 584 L288 690" fill="none" stroke="#c8452f" stroke-width="2.5" stroke-opacity=".55" class="glow"/>
+    <text class="rn glow" font-size="18" fill="#c8452f" fill-opacity=".8" transform="translate(250 560) rotate(90)">ᚺᚢᚷᛁᚾᛉ·ᛗᚢᚾᛁᚾᛉ</text>
+    <path d="M0 700 L0 640 C120 620 240 650 380 640 C560 628 700 660 760 700 Z M1110 700 C1200 650 1360 640 1600 650 L1600 700 Z" fill="#070a0e"/>
+  </svg>
+  <div class="title">
+    <h1>Huginn &amp; Muninn</h1>
+    <p class="futh rn">ᚺᚢᚷᛁᚾ ᛫ ᛗᚢᚾᛁᚾ</p>
+    <p class="sub">The ravens' report for <time id="today"></time>. Huginn brings back what the world is doing today, and Muninn remembers what led to it.</p>
+  </div>
+  <a class="raven m" id="r-m" href="#reports" aria-label="Muninn, raven of memory: jump to the reports"></a>
+  <a class="raven h" id="r-h" href="#reports" aria-label="Huginn, raven of thought: jump to the reports"></a>
+</section>
+<div class="knot" aria-hidden="true"></div>
+
+<section class="band counsel">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <h2>Odin's counsel</h2>
+        <p class="lede" id="c-lede"></p>
+      </div>
+      <aside class="otd" id="otd"></aside>
+    </div>
+    <div class="omens" id="omens"></div>
+  </div>
+</section>
+
+<section class="band" id="reports" style="padding-top:8px">
+  <div class="wrap">
+    <div class="modebar">
+      <div class="modes" role="radiogroup" aria-label="Reading mode">
+        <button role="radio" aria-checked="true" data-m="reader">Reader</button>
+        <button role="radio" aria-checked="false" data-m="upsc">UPSC GS</button>
+        <button role="radio" aria-checked="false" data-m="fsot">FSOT</button>
+      </div>
+      <p id="modehint"></p>
+      <span id="score" aria-live="polite"></span>
+      <a class="revlink" id="revlink" href="__BASE__review.html">Muninn's weekly review</a>
+    </div>
+    <div class="legend">
+      <div class="who">
+        <div><svg viewBox="0 0 120 70" style="--c:#9cc8db" aria-hidden="true"><use href="#raven-sym"/></svg><p style="margin:0"><b style="color:var(--frost)">Muninn</b><span>Memory: what led here</span></p></div>
+        <div><svg viewBox="0 0 120 70" style="--c:#e3a947" aria-hidden="true"><use href="#raven-sym"/></svg><p style="margin:0"><b style="color:var(--gold)">Huginn</b><span>Thought: what is happening now</span></p></div>
+      </div>
+      <div class="filters" role="group" aria-label="Filter stories">
+        <button aria-pressed="true" data-f="all">All tidings</button>
+        <button aria-pressed="false" data-f="geopolitics"><span class="rn">ᛏ</span>Geopolitics</button>
+        <button aria-pressed="false" data-f="culture"><span class="rn">ᚨ</span>Culture</button>
+        <button aria-pressed="false" data-f="history"><span class="rn">ᛟ</span>History</button>
+      </div>
+    </div>
+    <div id="pairs"></div>
+    <h3 style="font:600 16px/1 Cinzel,serif;color:var(--gold);margin:12px 0 4px">More threads Huginn is watching</h3>
+    <div class="threads" id="threads"></div>
+    <section class="desk" id="desk" hidden></section>
+  </div>
+</section>
+
+<footer class="band"><div class="wrap" id="foot"></div></footer>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="raven-sym" viewBox="0 0 120 70">
+    <path d="M58 30 C50 14 36 4 14 2 L22 8 L10 8 L22 13 L12 15 L26 19 L18 22 C32 26 46 29 58 33 Z" fill="#2a3240"/>
+    <path d="M22 36 L2 32 L6 39 L1 45 L22 41 Z" fill="#06070a"/>
+    <path d="M18 34 C26 30 40 28 56 29 C66 26 78 22 88 23 C93 23 97 25 99 27 L99 31 C96 34 92 36 86 37 C76 40 62 41 50 41 C40 42 28 41 18 41 Z" fill="#06070a" stroke="#2a3240" stroke-width=".8"/>
+    <path d="M97 24 L113 29 L97 32 Z" fill="#14171c"/>
+    <circle cx="91" cy="27" r="1.9" fill="var(--c)"/>
+  </symbol>
+</svg>
+
+<script id="data" type="application/json">__DATA__</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('data').textContent);
+const H=D.huginn||{},M=D.muninn||{},C=D.counsel||{},BASE=D.base||'';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const RUNE={geopolitics:'ᛏ',culture:'ᚨ',history:'ᛟ'};
+const CAT={geopolitics:'Geopolitics',culture:'Culture',history:'History'};
+const OMEN=['ᚠ','ᚱ','ᚲ','ᚷ','ᚹ','ᚾ'];
+const fmt=(d,o)=>{try{return new Date(d+'T12:00:00Z').toLocaleDateString('en-GB',o||{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'UTC'})}catch(e){return d}};
+const safeUrl=u=>/^https?:\/\//i.test(u||'')?u:'#';
+const links=a=>(a||[]).length?`<p class="src">Sources: ${a.map(x=>`<a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">${esc(x.name||'link')}</a>`).join(', ')}</p>`:'';
+const ravenMini=c=>`<svg viewBox="0 0 120 70" style="--c:${c}" aria-hidden="true"><use href="#raven-sym"/></svg>`;
+
+document.title=`Huginn & Muninn · ${fmt(D.date,{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'})}`;
+document.getElementById('today').textContent=fmt(D.date);
+document.getElementById('c-lede').textContent=C.overview||'';
+const o=M.on_this_day;
+document.getElementById('otd').innerHTML=o?`<h3>On this day, Muninn recalls</h3><div class="yr">${esc(o.year)}</div><p><b>${esc(o.event)}</b></p><p style="color:var(--dim)">${esc(o.why_it_matters)}</p>`:'';
+document.getElementById('otd').hidden=!o;
+document.getElementById('omens').innerHTML=(C.omens||[]).map((x,i)=>`<div class="omen"><h3><span class="rn">${OMEN[i%OMEN.length]}</span>${esc(x.title)}</h3><p>${esc(x.detail)}</p></div>`).join('');
+
+const mem={};(M.memories||[]).forEach(m=>mem[m.story]=m);
+const X=D.exam||{},LU={},LF={};((X.upsc||{}).lenses||[]).forEach(l=>LU[l.story]=l);((X.fsot||{}).lenses||[]).forEach(l=>LF[l.story]=l);
+const ANS_KEY='ravens-answers';
+const loadAns=()=>{try{return JSON.parse(localStorage.getItem(ANS_KEY)||'{}')}catch(e){return {}}};
+const saveAns=(id,r)=>{try{const a=loadAns();a[id]={r,t:Date.now()};localStorage.setItem(ANS_KEY,JSON.stringify(a))}catch(e){}};
+const mcq=(q,id)=>q&&q.options&&q.options.length?`<div class="mcq" data-a="${Number(q.answer)}" data-id="${esc(id||'')}"><p class="q">${esc(q.question)}</p><div class="opts">${q.options.map((o,i)=>`<button type="button" data-i="${i}"><span>${'ABCD'[i]||i+1}</span>${esc(o)}</button>`).join('')}</div><p class="ex" hidden><b></b> ${esc(q.explain)}</p></div>`:'';
+const factList=f=>(f||[]).length?`<ul class="facts">${f.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'';
+const lens=(kind,L)=>{if(!L)return '';const u=kind==='upsc',qid=`${D.date}|${kind}|lens|${L.story}`;
+  const tags=u?(L.papers||[]).map(p=>`<span class="p">${esc(p)}</span>`).join('')+(L.topics||[]).map(t=>`<span>${esc(t)}</span>`).join(''):(L.areas||[]).map(t=>`<span>${esc(t)}</span>`).join('');
+  return `<div class="lens ${kind}"><p class="lab">${u?'UPSC lens':'FSOT lens'}</p><div class="tags">${tags}</div><div class="lg"><div><h4>${u?'India angle':'US policy angle'}</h4><p>${esc(L.angle)}</p><h4>Revise</h4><p>${esc(L.static)}</p><h4>Facts to remember</h4>${factList(L.facts)}</div><div>${mcq(L.mcq,qid)}${(u?L.mains:L.essay)?`<div class="prompt"><b>${u?'Mains practice':'Argue it (oral assessment practice)'}</b>${esc(u?L.mains:L.essay)}</div>`:''}</div></div></div>`};
+document.getElementById('pairs').innerHTML=(H.stories||[]).map((s,i)=>{
+  const c=(s.category||'').toLowerCase(),m=mem[i+1];
+  const tl=m&&m.timeline&&m.timeline.length?`<ol class="tl" aria-label="Timeline">${m.timeline.map(t=>`<li><b>${esc(t.date)}</b><span>${esc(t.event)}</span></li>`).join('')}<li class="now"><b>Today</b><span>${esc(fmt(D.date,{day:'numeric',month:'short',timeZone:'UTC'}))}</span></li></ol>`:'';
+  const left=m?`<p><b>Yesterday.</b> ${esc(m.yesterday)}</p><h4>How we got here</h4><p>${esc(m.backstory)}</p>${m.precedent?`<div class="echo"><b>Echo of the past</b>${esc(m.precedent)}</div>`:''}${links(m.sources)}`:`<p class="nomem">Muninn's memory flight for this story didn't return.</p>`;
+  return `<article class="pair" data-cat="${esc(c)}" style="animation-delay:${i*70}ms">
+<div class="ph"><div class="mk rn" title="${esc(CAT[c]||'')}">${RUNE[c]||'ᚱ'}</div><div><p class="where">${esc(s.region)} · ${esc(CAT[c]||c)}</p><h3>${esc(s.headline)}</h3></div></div>
+${tl}
+<div class="pg">
+<section class="mem"><p class="lab">${ravenMini('#9cc8db')}Muninn remembers</p>${left}</section>
+<section class="tho"><p class="lab">${ravenMini('#e3a947')}Huginn sees</p><p>${esc(s.summary)}</p><h4>Why it matters</h4><p>${esc(s.analysis)}</p>${s.watch?`<div class="watchline"><b>Watch for</b>${esc(s.watch)}</div>`:''}${links(s.sources)}</section>
+</div>${lens('upsc',LU[i+1])}${lens('fsot',LF[i+1])}</article>`}).join('')||'<p class="nomem">The ravens came back empty-beaked today.</p>';
+document.getElementById('threads').innerHTML=(H.threads_to_watch||[]).map(w=>`<span>${esc(w)}</span>`).join('');
+
+const arch=(D.archive||[]).slice(0,30).map(d=>`<a href="${esc(BASE)}archive/${esc(d)}.html"${d===D.date?' aria-current="page"':''}>${esc(fmt(d,{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}))}</a>`).join('');
+document.getElementById('foot').innerHTML=`<p><button class="install" id="install" type="button" hidden>Install the Ravens app</button></p><p>${esc(C.method||'')}</p>${H.notes?`<p><b>Huginn's caveats:</b> ${esc(H.notes)}</p>`:''}${M.notes?`<p><b>Muninn's caveats:</b> ${esc(M.notes)}</p>`:''}${arch?`<h3>Earlier reports</h3><nav class="arch">${BASE?`<a href="${esc(BASE)}index.html">Latest</a>`:''}${arch}</nav>`:''}`;
+
+/* exam modes */
+const DESK={upsc:{title:'India desk',sub:'India-centric news from the last 48 hours for Prelims and GS Mains, with the syllabus link to revise.'},fsot:{title:'Washington desk',sub:'US government, policy and society news from the last 48 hours, mapped to the FSOT Job Knowledge areas.'}};
+const HINT={reader:'Reading the ravens as they flew. Switch to an exam mode to add syllabus tags, facts to remember and practice questions to every story.',upsc:'UPSC mode: each story gets its GS paper, India angle, what to revise, facts and a practice question. The India desk is below the stories.',fsot:'FSOT mode: each story gets its Job Knowledge areas, US policy angle, what to revise, facts and a practice question. The Washington desk is below the stories.'};
+const deskEl=document.getElementById('desk');
+const renderDesk=m=>{const d=(X[m]||{}).desk||[];if(m==='reader'||!d.length){deskEl.hidden=true;deskEl.innerHTML='';return}
+  const u=m==='upsc';deskEl.hidden=false;
+  deskEl.innerHTML=`<header><h2>${DESK[m].title}</h2><p>${DESK[m].sub}</p></header><div class="dgrid">${d.map((it,di)=>`<article class="ditem"><p class="where">${esc(it.category)}</p><div class="tags">${((u?it.papers:it.areas)||[]).map(t=>`<span class="${u?'p':''}">${esc(t)}</span>`).join('')}</div><h3>${esc(it.headline)}</h3><p>${esc(it.summary)}</p><h4>Why it matters for the exam</h4><p>${esc(it.why)}</p><h4>Facts to remember</h4>${factList(it.facts)}<div style="margin-top:14px">${mcq(it.mcq,`${D.date}|${m}|desk|${di}`)}</div>${links(it.sources)}</article>`).join('')}</div>${(X[m]||{}).notes?`<p class="src">${esc(X[m].notes)}</p>`:''}`;
+  restore(deskEl);
+};
+const mark=(box,i,silent)=>{const a=Number(box.dataset.a),btns=box.querySelectorAll('.opts button');
+  btns.forEach(x=>x.disabled=true);btns[a]&&btns[a].classList.add('right');if(i!==a&&btns[i])btns[i].classList.add('wrong');
+  box.dataset.done=i===a?'right':'wrong';const ex=box.querySelector('.ex');ex.hidden=false;
+  ex.querySelector('b').textContent=i===a?'Correct.':`Not quite. The answer is ${'ABCD'[a]}.`;
+  if(!silent&&box.dataset.id)saveAns(box.dataset.id,i===a?'right':'wrong')};
+// Answers persist on this device so reopening the app keeps today's progress.
+const restore=root=>{const s=loadAns();root.querySelectorAll('.mcq[data-id]').forEach(box=>{const v=s[box.dataset.id];
+  if(v&&!box.dataset.done){const a=Number(box.dataset.a);mark(box,v.r==='right'?a:(a+1)%4,true);box.dataset.done=v.r;
+    if(v.r==='wrong'){box.querySelector('.ex b').textContent=`You missed this one. The answer is ${'ABCD'[a]}.`;box.querySelectorAll('.opts button.wrong').forEach(x=>x.classList.remove('wrong'))}}})};
+restore(document.getElementById('pairs'));
+const scoreEl=document.getElementById('score');
+const score=()=>{const m=document.body.dataset.mode;if(m==='reader'){scoreEl.textContent='';return}
+  const qs=[...document.querySelectorAll(`.lens.${m} .mcq, #desk .mcq`)],done=qs.filter(q=>q.dataset.done),right=done.filter(q=>q.dataset.done==='right');
+  scoreEl.textContent=qs.length?`${right.length} of ${done.length} right · ${qs.length-done.length} left`:''};
+const setMode=(m,push)=>{if(!HINT[m])m='reader';document.body.dataset.mode=m;
+  document.querySelectorAll('.modes button').forEach(b=>b.setAttribute('aria-checked',b.dataset.m===m));
+  document.getElementById('modehint').textContent=HINT[m];renderDesk(m);score();
+  try{localStorage.setItem('ravens-mode',m)}catch(e){}
+  if(push)history.replaceState(null,'',m==='reader'?location.pathname+location.search:'#'+m)};
+document.querySelectorAll('.modes button').forEach(b=>b.addEventListener('click',()=>setMode(b.dataset.m,true)));
+document.addEventListener('click',e=>{const b=e.target.closest('.mcq .opts button');if(!b||b.disabled)return;
+  mark(b.closest('.mcq'),Number(b.dataset.i),false);score()});
+if(new Date().getDay()===0){const r=document.getElementById('revlink');r.classList.add('sunday');r.textContent="It's Sunday: take Muninn's weekly review"}
+let saved=null;try{saved=localStorage.getItem('ravens-mode')}catch(e){}
+const fromHash=()=>{const h=location.hash.slice(1);return HINT[h]&&h!=='reader'?h:null};
+setMode(fromHash()||saved||'reader',false);
+addEventListener('hashchange',()=>{const h=fromHash();if(h)setMode(h,false)});
+if(!X.upsc&&!X.fsot)document.querySelector('.modebar').hidden=true;
+
+document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  const f=b.dataset.f;document.querySelectorAll('.pair').forEach(p=>p.hidden=!(f==='all'||p.dataset.cat===f));
+}));
+
+/* app: offline support + install button (Chrome on Android offers it) */
+if('serviceWorker' in navigator&&location.protocol!=='file:')navigator.serviceWorker.register(BASE+'sw.js',{scope:BASE||'./'}).catch(()=>{});
+let deferred=null;const inst=document.getElementById('install');
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e;inst.hidden=false});
+inst.addEventListener('click',async()=>{if(!deferred)return;deferred.prompt();try{await deferred.userChoice}catch(e){}deferred=null;inst.hidden=true});
+addEventListener('appinstalled',()=>{inst.hidden=true});
+
+let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+document.getElementById('stars').innerHTML=Array.from({length:170},()=>{const x=rnd()*1600,y=rnd()*420,r=rnd()*1.3+.3;return `<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${r.toFixed(2)}" fill="#fff" opacity="${(.4+rnd()*.6).toFixed(2)}" ${rnd()<.35?`class="tw" style="animation-delay:-${(rnd()*4).toFixed(1)}s"`:''}/>`}).join('');
+
+const ravenSVG=c=>`<svg viewBox="0 0 120 70"><g class="wing far"><path d="M58 30 C50 14 38 6 20 6 L27 11 L16 12 L27 16 L18 19 L30 22 C40 26 48 29 58 33 Z" fill="#232a35" transform="translate(-3 -1)"/></g>
+<path d="M22 36 L2 32 L6 39 L1 45 L22 41 Z" fill="#05060a"/>
+<path d="M18 34 C26 30 40 28 56 29 C66 26 78 22 88 23 C93 23 97 25 99 27 L99 31 C96 34 92 36 86 37 C76 40 62 41 50 41 C40 42 28 41 18 41 Z" fill="#05060a"/>
+<path d="M40 31 C54 28 70 26 86 25" stroke="#3b4a6b" stroke-width="1.6" fill="none" opacity=".7"/>
+<path d="M88 33 L84 41 L91 36 Z" fill="#05060a"/>
+<path d="M97 24 L113 29 L97 32 Z" fill="#171a20"/><path d="M99 28 L112 29" stroke="#2c313a" stroke-width=".8"/>
+<circle cx="91" cy="26.6" r="1.8" fill="${c}"/>
+<g class="wing"><path d="M58 30 C50 14 36 4 14 2 L22 8 L10 8 L22 13 L12 15 L26 19 L18 22 C32 26 46 29 58 33 Z" fill="#0b0d12" stroke="#2a3140" stroke-width=".6"/></g></svg>`;
+const rm=document.getElementById('r-m'),rh=document.getElementById('r-h');
+rm.innerHTML=ravenSVG('#9cc8db')+'<span class="tag" style="color:#9cc8db">Muninn</span>';
+rh.innerHTML=ravenSVG('#e3a947')+'<span class="tag" style="color:#e3a947">Huginn</span>';
+const scene=document.querySelector('.scene');
+const R=[{el:rm,ph:Math.PI,sp:.00031,from:-1},{el:rh,ph:0,sp:.00031,from:1}];
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let g={};const geo=()=>{const W=scene.clientWidth,Hh=scene.clientHeight,s=Math.max(W/1600,Hh/700),ox=(W-1600*s)/2,oy=Hh-700*s;
+  g={W,H:Hh,cx:ox+930*s,cy:oy+300*s,rx:Math.min(W*.34,430*s*1.4),ry:Math.min(90,60*s+30)}};
+const ro=new ResizeObserver(geo);ro.observe(scene);geo();
+const t0=performance.now();
+const place=(r,t)=>{const a=still?r.ph+.6:(t-t0)*r.sp+r.ph;
+  let x=g.cx+Math.cos(a)*g.rx,y=g.cy+Math.sin(a)*g.ry+Math.sin(t*.002+r.ph)*6;
+  const depth=(Math.sin(a)+1)/2,sc=.6+.55*depth,face=-Math.sin(a)>=0?1:-1,tilt=Math.cos(a)*7*face;
+  const e=still?1:Math.min(1,(t-t0)/2600),k=1-Math.pow(1-e,3);
+  if(k<1){const sx=r.from<0?-160:g.W+160,sy=g.cy-120;x=sx+(x-sx)*k;y=sy+(y-sy)*k}
+  const f=k<1?(r.from<0?1:-1):face;
+  r.el.style.transform=`translate(${x.toFixed(1)}px,${y.toFixed(1)}px) scale(${(sc*f).toFixed(3)},${sc.toFixed(3)}) rotate(${(k<1?0:tilt).toFixed(1)}deg)`;
+  r.el.style.zIndex=depth>.5?6:4;r.el.style.filter=`brightness(${(.75+.35*depth).toFixed(2)})`;
+  r.el.querySelector('.tag').style.transform=`translateX(-50%) scaleX(${f})`;
+};
+const loop=t=>{R.forEach(r=>place(r,t));if(!still)requestAnimationFrame(loop)};
+requestAnimationFrame(loop);
+if(!still)setInterval(()=>{R.forEach(r=>{if(Math.random()<.45){r.el.classList.add('glide');setTimeout(()=>r.el.classList.remove('glide'),900+Math.random()*900)}})},2600);
+}
+</script>
+</body>
+</html>

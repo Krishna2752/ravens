@@ -1,0 +1,22 @@
+{
+  "name": "Huginn & Muninn",
+  "short_name": "Ravens",
+  "description": "A daily report from Odin's two ravens: today's news, the memory behind it, and UPSC/FSOT practice.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0f14",
+  "theme_color": "#0b0f14",
+  "categories": ["news", "education"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Today's report", "url": "./", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "Weekly review", "url": "./review.html", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] }
+  ]
+}

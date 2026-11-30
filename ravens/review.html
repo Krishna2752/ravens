@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Muninn's Weekly Review</title>
+<meta name="theme-color" content="#0b0f14">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Muninn's weekly review: one question at a time from the past 7 days.
+   Missed questions come first, then ones not yet tried. Answers stay on this device. */
+:root{color-scheme:dark;--bg:#0b0f14;--bg2:#121820;--stone:#161d27;--line:#2a3442;--ink:#ece6d6;--dim:#a9a596;--gold:#e3a947;--frost:#9cc8db;--blood:#c8452f;--upsc:#7fc4a0;--fsot:#b3a6f0;--x:var(--frost)}
+*{box-sizing:border-box;min-width:0}
+html,body{background:var(--bg);margin:0}
+body{color:var(--ink);font:17px/1.6 Alegreya,Georgia,serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+[hidden]{display:none!important}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:760px;margin:0 auto}
+h1,h2{font-family:Cinzel,serif;line-height:1.08;letter-spacing:-.01em;margin:0}
+header.band{background:radial-gradient(120% 140% at 85% 0%,#1d3346 0%,#0d1824 50%,var(--bg) 100%);padding-top:calc(env(safe-area-inset-top,0px) + clamp(24px,5vw,56px))}
+.top{display:flex;gap:16px;align-items:center}
+.top svg{width:92px;height:54px;flex:none}
+h1{font-size:clamp(30px,5vw,46px);font-weight:900}
+.sub{color:#d8d2c2;margin:10px 0 0;max-width:36em}
+.back{display:inline-block;margin-bottom:18px;color:var(--gold);font:600 15px/1 Cinzel,serif;text-decoration:none;padding:10px 0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(7.5em,1fr));gap:2px;margin-top:22px;background:var(--line);border:1px solid var(--line)}
+.stats div{background:var(--bg2);padding:12px 14px}
+.stats b{display:block;font:700 clamp(24px,4vw,32px)/1.1 Cinzel,serif}
+.stats span{color:var(--dim);font-size:14px}
+.stats .w b{color:var(--blood)}.stats .r b{color:#6fbf73}.stats .n b{color:var(--frost)}
+.controls{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-bottom:18px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;gap:2px}
+.seg button{font:600 15px/1 Cinzel,serif;color:var(--ink);background:transparent;border:0;border-radius:999px;padding:11px 15px;min-height:42px;cursor:pointer}
+.seg button[aria-checked=true]{background:var(--ink);color:var(--bg)}
+.seg button[data-e=upsc][aria-checked=true]{background:var(--upsc)}
+.seg button[data-e=fsot][aria-checked=true]{background:var(--fsot)}
+.seg button:focus-visible,.btn:focus-visible,.opts button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+label.chk{display:flex;gap:8px;align-items:center;color:var(--dim);font-size:16px;cursor:pointer;min-height:44px}
+label.chk input{width:20px;height:20px;accent-color:var(--frost)}
+.card{background:var(--stone);border:1px solid var(--line);border-top:3px solid var(--x);border-radius:3px 20px 3px 20px;padding:22px 22px 20px}
+.prog{display:flex;justify-content:space-between;gap:12px;color:var(--dim);font-size:15px;margin-bottom:10px}
+.bar{height:4px;background:var(--line);border-radius:2px;margin-bottom:18px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--x);transition:width .3s}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.tags span{font-size:14px;line-height:1.3;padding:4px 9px;border-radius:3px;border:1px solid color-mix(in srgb,var(--x) 50%,transparent)}
+.tags span.e{background:var(--x);color:var(--bg);border-color:var(--x);font-weight:700}
+.tags span.miss{border-color:var(--blood);color:#f0b2a6}
+.from{color:var(--dim);font-size:15px;margin:0 0 12px}
+.from a{color:var(--gold);text-underline-offset:3px}
+.q{font-size:clamp(18px,2.2vw,20px);font-weight:500;white-space:pre-line;margin:0 0 14px}
+.opts{display:grid;gap:8px}
+.opts button{display:flex;gap:10px;align-items:flex-start;text-align:left;font:17px/1.4 Alegreya,Georgia,serif;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:3px;padding:12px 14px;min-height:48px;cursor:pointer;transition:border-color .2s,background .2s}
+.opts button:hover:not(:disabled){border-color:var(--x)}
+.opts button span{font:700 15px/1.4 Cinzel,serif;color:var(--x);flex:none}
+.opts button:disabled{cursor:default}
+.opts button.right{border-color:#6fbf73;background:color-mix(in srgb,#6fbf73 16%,var(--bg2))}
+.opts button.wrong{border-color:var(--blood);background:color-mix(in srgb,var(--blood) 16%,var(--bg2))}
+.ex{margin:14px 0 0;padding:12px 14px;background:#0d131a;border-left:2px solid var(--x)}
+.ex b{font-family:Cinzel,serif}
+.nav{display:flex;justify-content:flex-end;margin-top:16px}
+.btn{font:700 16px/1 Cinzel,serif;color:var(--bg);background:var(--gold);border:0;border-radius:999px;padding:14px 22px;min-height:48px;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.done{text-align:center;padding:30px 22px}
+.done .big{font:900 clamp(44px,8vw,64px)/1 Cinzel,serif;color:var(--gold);margin:10px 0}
+.done p{margin:8px auto 0;max-width:30em}
+.done .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:20px}
+.empty{color:var(--dim);font-style:italic}
+footer{color:var(--dim);font-size:15px}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <a class="back" href="./">← Today's report</a>
+    <div class="top">
+      <svg viewBox="0 0 120 70" aria-hidden="true"><path d="M22 36 L2 32 L6 39 L1 45 L22 41 Z" fill="#05060a"/><path d="M18 34 C26 30 40 28 56 29 C66 26 78 22 88 23 C93 23 97 25 99 27 L99 31 C96 34 92 36 86 37 C76 40 62 41 50 41 C40 42 28 41 18 41 Z" fill="#05060a" stroke="#2a3240"/><path d="M58 30 C50 14 36 4 14 2 L22 8 L10 8 L22 13 L12 15 L26 19 L18 22 C32 26 46 29 58 33 Z" fill="#0b0d12" stroke="#2a3140"/><path d="M97 24 L113 29 L97 32 Z" fill="#171a20"/><circle cx="91" cy="26.6" r="2" fill="#9cc8db"/></svg>
+      <div><h1>Muninn's weekly review</h1></div>
+    </div>
+    <p class="sub" id="sub"></p>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+
+<main class="band" style="padding-top:20px">
+  <div class="wrap">
+    <div class="controls">
+      <div class="seg" role="radiogroup" aria-label="Exam">
+        <button role="radio" aria-checked="true" data-e="both">Both</button>
+        <button role="radio" aria-checked="false" data-e="upsc">UPSC</button>
+        <button role="radio" aria-checked="false" data-e="fsot">FSOT</button>
+      </div>
+      <label class="chk"><input type="checkbox" id="all"> Include ones I got right</label>
+    </div>
+    <div id="quiz"></div>
+  </div>
+</main>
+<footer class="band" style="padding-top:0"><div class="wrap"><p>Your answers are saved only on this device. Questions you miss come back at the front of next week's review until you get them right.</p></div></footer>
+
+<script id="data" type="application/json">__DATA__</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('data').textContent);
+const Q=D.questions||[];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=(d,o)=>{try{return new Date(d+'T12:00:00Z').toLocaleDateString('en-GB',Object.assign({timeZone:'UTC'},o))}catch(e){return d}};
+const KEY='ravens-answers';
+const load=()=>{try{return JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){return {}}};
+const save=(id,r)=>{try{const a=load();a[id]={r,t:Date.now()};localStorage.setItem(KEY,JSON.stringify(a))}catch(e){}};
+let exam='both',deck=[],pos=0,got=0,answered=0;
+try{const s=localStorage.getItem('ravens-mode');if(s==='upsc'||s==='fsot')exam=s}catch(e){}
+
+const range=D.dates&&D.dates.length?`${fmt(D.dates[D.dates.length-1],{day:'numeric',month:'short'})} to ${fmt(D.dates[0],{day:'numeric',month:'short',year:'numeric'})}`:'';
+document.getElementById('sub').textContent=`Practice questions from the past week${range?` (${range})`:''}. The ones you missed come first, then the ones you haven't tried.`;
+
+const pool=()=>Q.filter(q=>exam==='both'||q.exam===exam);
+const stats=()=>{const s=load(),p=pool();let w=0,r=0,n=0;p.forEach(q=>{const v=s[q.id];if(!v)n++;else if(v.r==='right')r++;else w++});
+  document.getElementById('stats').innerHTML=`<div><b>${p.length}</b><span>questions this week</span></div><div class="w"><b>${w}</b><span>to revisit</span></div><div class="n"><b>${n}</b><span>not yet tried</span></div><div class="r"><b>${r}</b><span>got right</span></div>`;return {w,r,n}};
+
+const build=()=>{const s=load(),incl=document.getElementById('all').checked;
+  const rank=q=>{const v=s[q.id];return !v?1:v.r==='wrong'?0:2};
+  deck=pool().filter(q=>incl||rank(q)<2).sort((a,b)=>rank(a)-rank(b)||(b.date>a.date?1:b.date<a.date?-1:0));
+  pos=0;got=0;answered=0;show()};
+
+const show=()=>{const el=document.getElementById('quiz'),st=stats();
+  if(!deck.length){el.innerHTML=`<div class="card done"><h2>Nothing due</h2><p>${pool().length?'You have answered every question this week correctly. Tick "Include ones I got right" to go through them again.':'No practice questions in the past week yet. They arrive with each morning\'s report.'}</p></div>`;return}
+  if(pos>=deck.length){const pct=answered?Math.round(got/answered*100):0;
+    el.innerHTML=`<div class="card done"><h2>Review complete</h2><div class="big">${got} / ${answered}</div><p>${pct>=80?'Muninn is pleased. Your memory holds.':pct>=50?'A fair flight. The ones you missed will come back first next time.':'The ravens will bring these back. Read the source stories again and try once more.'}</p><p style="color:var(--dim)">${st.w} question${st.w===1?'':'s'} left to revisit this week.</p><div class="row"><button class="btn" id="again" type="button">Go again</button><a class="btn ghost" href="./" style="text-decoration:none;display:inline-flex;align-items:center">Back to today</a></div></div>`;
+    document.getElementById('again').onclick=build;return}
+  const q=deck[pos],s=load(),prev=s[q.id],c=q.exam==='upsc'?'var(--upsc)':'var(--fsot)';
+  el.innerHTML=`<div class="card" style="--x:${c}"><div class="prog"><span>Question ${pos+1} of ${deck.length}</span><span>${got} right so far</span></div><div class="bar"><i style="width:${pos/deck.length*100}%"></i></div>
+  <div class="tags"><span class="e">${q.exam==='upsc'?'UPSC':'FSOT'}</span>${(q.tags||[]).slice(0,3).map(t=>`<span>${esc(t)}</span>`).join('')}${prev&&prev.r==='wrong'?'<span class="miss">Missed before</span>':''}</div>
+  <p class="from">From ${esc(fmt(q.date,{weekday:'long',day:'numeric',month:'short'}))}: <a href="${esc(q.href)}">${esc(q.title)}</a></p>
+  <p class="q">${esc(q.question)}</p>
+  <div class="opts">${q.options.map((o,i)=>`<button type="button" data-i="${i}"><span>${'ABCD'[i]||i+1}</span>${esc(o)}</button>`).join('')}</div>
+  <div class="ex" hidden><b></b> ${esc(q.explain)}</div>
+  <div class="nav" hidden><button class="btn" id="next" type="button">${pos+1<deck.length?'Next question':'See my score'}</button></div></div>`;
+  el.querySelectorAll('.opts button').forEach(b=>b.onclick=()=>{const i=Number(b.dataset.i),a=Number(q.answer),btns=el.querySelectorAll('.opts button');
+    btns.forEach(x=>x.disabled=true);btns[a]&&btns[a].classList.add('right');if(i!==a)b.classList.add('wrong');
+    answered++;if(i===a)got++;save(q.id,i===a?'right':'wrong');
+    const ex=el.querySelector('.ex');ex.hidden=false;ex.querySelector('b').textContent=i===a?'Correct.':`Not quite. The answer is ${'ABCD'[a]}.`;
+    el.querySelector('.nav').hidden=false;const n=document.getElementById('next');n.onclick=()=>{pos++;show();window.scrollTo({top:0,behavior:'smooth'})};n.focus({preventScroll:true});stats()})};
+
+document.querySelectorAll('.seg button').forEach(b=>{b.setAttribute('aria-checked',b.dataset.e===exam);b.onclick=()=>{exam=b.dataset.e;document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-checked',x===b));build()}});
+document.getElementById('all').onchange=build;
+if('serviceWorker' in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('sw.js').catch(()=>{});
+build();
+}
+</script>
+</body>
+</html>
