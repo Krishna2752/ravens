@@ -413,7 +413,7 @@ const chrome=/Chrome\/\d/.test(ua)&&!/EdgA|OPR|SamsungBrowser|MiuiBrowser|YaBrow
 if(!standalone&&!dismissed&&location.protocol!=='file:'){
   ga.hidden=false;
   how.textContent=inApp||miBrowser?'Open this page in Chrome first (tap ⋮ or the share icon → Open in Chrome), then install it from there.'
-    :android&&chrome?'Tap Install below. If it doesn\'t appear, use Chrome\'s ⋮ menu → Add to home screen → Install.'
+    :android&&chrome?'Tap Install below. If it doesn\'t appear, use Chrome\'s ⋮ menu → Add to home screen → Install. (Installing doesn\'t work in Incognito tabs.)'
     :/iPhone|iPad/.test(ua)?'In Safari, tap Share → Add to Home Screen.'
     :'Use your browser\'s menu → Install app, or Add to home screen.';
 }
