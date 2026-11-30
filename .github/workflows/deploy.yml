@@ -18,6 +18,8 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    env:
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
@@ -36,3 +38,24 @@ jobs:
           path: site
       - id: deploy
         uses: actions/deploy-pages@v4
+
+      # Morning notification via ntfy (free Android app). Only for a new report, not for code changes.
+      - name: Notify phone
+        if: ${{ env.NTFY_TOPIC != '' && (github.event_name == 'workflow_dispatch' || startsWith(github.event.head_commit.message, 'Ravens')) }}
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          SITE: ${{ steps.deploy.outputs.page_url }}
+        run: |
+          MSG=$(node -e '
+            const fs=require("fs");const f=fs.readdirSync("ravens/data").filter(x=>/^\d{4}-\d{2}-\d{2}\.json$/.test(x)).sort().pop();
+            const d=JSON.parse(fs.readFileSync("ravens/data/"+f,"utf8"));const s=d.huginn?.stories||[];
+            const day=new Date(d.date+"T12:00:00Z").toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short",timeZone:"UTC"});
+            const q=["upsc","fsot"].reduce((n,k)=>n+(d.exam?.[k]?.lenses||[]).length+(d.exam?.[k]?.desk||[]).length,0);
+            console.log(`${day}: ${s[0]?.headline||"New report"}${s.length>1?` (+${s.length-1} more)`:""}. ${q} practice questions ready.`)')
+          curl -fsS \
+            -H "Title: The ravens have returned" \
+            -H "Tags: bird" \
+            -H "Click: ${SITE}" \
+            -H "Icon: ${SITE}icon-192.png" \
+            -d "$MSG" "https://ntfy.sh/${NTFY_TOPIC}" > /dev/null
+          echo "Notified: $MSG"
