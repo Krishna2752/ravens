@@ -1,0 +1,583 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T06:30:00+05:30",
+  "huginn": {
+    "date": "2026-12-01",
+    "overview": "The world is on a war footing in two places and in an uneasy pause in a third. The US-Iran war is in its ninth month, with mines in the Strait of Hormuz and a US naval blockade. Gaza's ceasefire is fraying under Israeli strikes, and Ukraine says it will stop at the current line to open talks. Taiwan's local elections ended in a split verdict, and a run of Mediterranean archaeological finds and a UNESCO heritage session offer a quieter counterpoint.",
+    "stories": [
+      {
+        "headline": "US and Iran trade fire over Hormuz mines as indirect talks stall in the ninth month of war",
+        "category": "geopolitics",
+        "region": "Middle East / Persian Gulf",
+        "summary": "US Central Command says its forces destroyed an Iranian unmanned surface vessel that was trying to lay mines in the Strait of Hormuz. The IRGC Navy says two more tankers struck mines on 29 November. Iran's foreign minister Abbas Araghchi says there are 'no new developments' in indirect talks with Washington, and his proposal remains on the table. Under it, the US would lift its naval blockade of Iranian ports and ease sanctions, and Iran would reopen the strait within 48 hours.",
+        "analysis": "The blockade began in April 2026 after US-Iran talks in Pakistan collapsed, following a short ceasefire earlier that month. It left both sides with a coercive lever. The US squeezes Iranian oil exports, and Iran holds commercial shipping hostage through mines and threats. Roughly a fifth of the world's oil normally passes through Hormuz, so even a limited standoff moves energy prices and the calculations of importers such as India, China, Japan and Europe. Qatar is acting as a go-between, and Iranian officials say they are preparing to break the blockade, so an accident could escalate quickly. Reports conflict on whether the talks have made progress, which is typical of a war fought as much through messaging as through force.",
+        "watch": "Whether Qatari mediation produces a sequenced deal on lifting the blockade and reopening the strait, or Iran tries to break the blockade by force.",
+        "sources": [
+          {"name": "Al Jazeera live blog, 30 Nov", "url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?update=5199252"},
+          {"name": "ABC News live updates", "url": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648"},
+          {"name": "NPR (April blockade background)", "url": "https://www.npr.org/2026/04/13/nx-s1-5782654/trump-says-us-will-blockade-iranian-ports-after-peace-talks-fail"}
+        ]
+      },
+      {
+        "headline": "Board of Peace warns it may hand back its Gaza mandate as Israel steps up targeted killings",
+        "category": "geopolitics",
+        "region": "Middle East / Gaza",
+        "summary": "The Board of Peace, the US-led body overseeing Gaza's postwar arrangements, told the UN Security Council that the ceasefire is at risk. Its envoy, Nickolay Mladenov, said both Israel and Hamas have fallen short of their commitments. CNN reports that Israel has intensified assassinations of Hamas figures while Washington urges Netanyahu to proceed with the ceasefire plan. Mladenov welcomed Israel's decision to allow an initial deployment of an international stabilisation force.",
+        "analysis": "The ceasefire framework rests on UN Security Council Resolution 2803, which made the Board of Peace the interim authority. It depends on a sequence of steps: Israeli pullback, the arrival of a stabilisation force and technocratic administration, and Hamas disarmament. Each side says the other must move first. Netanyahu says Hamas must disarm, and the Board says Israel must stop strikes and allow the interim administration in. A threat to return the mandate is a rare public rebuke from a body created by an allied US administration. It shows how little leverage mediators have once the main parties stop treating the deal as binding.",
+        "watch": "Whether the stabilisation force actually deploys and whether Trump meets the Board and presses Netanyahu to pull back.",
+        "sources": [
+          {"name": "CNN, 26 Nov", "url": "https://www.cnn.com/2026/11/26/middleeast/israel-gaza-assassinations-intl"},
+          {"name": "Al Jazeera, 18 Nov", "url": "https://www.aljazeera.com/news/2026/11/18/board-of-peace-warns-gaza-ceasefire-faces-imminent-collapse-without-action"},
+          {"name": "Times of Israel", "url": "https://www.timesofisrael.com/board-of-peace-warns-pm-it-will-return-gaza-mandate-if-he-doesnt-uphold-commitments/"},
+          {"name": "France 24 live, 30 Nov", "url": "https://www.france24.com/en/middle-east/20261130-live-israel-gaza-access-international-stabilisation-force"}
+        ]
+      },
+      {
+        "headline": "Taiwan's local elections: KMT holds Taipei, DPP widens its local footprint",
+        "category": "geopolitics",
+        "region": "East Asia",
+        "summary": "The KMT's Chiang Wan-an won a second term as Taipei mayor on 28 November, beating the DPP's Puma Shen with about 53.7 percent to 45.7 percent on 72 percent turnout. Shen, an outspoken critic of Beijing, conceded. Reporting says the DPP nonetheless expanded the number of cities and counties it controls. Chiang's margin is much narrower than the more than 67 percent he won earlier.",
+        "analysis": "Local elections in Taiwan turn on governance and personality, but they are read as a verdict on cross-strait policy ahead of the 2028 presidential race. The DPP gaining ground while losing the capital suggests voters are not rewarding a hard-line image in the island's biggest prize. The KMT keeps its pro-engagement argument alive in Taipei. Beijing watches for any sign that voters are tiring of the DPP, and it has warned that unification cannot be stopped.",
+        "watch": "How Beijing responds to the results, and the Xi-Trump meeting reportedly planned at the G20 in Miami on 14-15 December, where Taiwan will be on the agenda.",
+        "sources": [
+          {"name": "Taiwan Plus", "url": "https://www.taiwanplus.com/news/taiwan-news/politics/261129002/kmt-taipei-mayor-chiang-wan-an-wins-second-term-as-dpp-expands-local-footprint"},
+          {"name": "Wikipedia, 2026 Taipei City local election", "url": "https://en.wikipedia.org/wiki/2026_Taipei_City_local_election"}
+        ]
+      },
+      {
+        "headline": "Zelensky offers to stop at the current line as Russia prepares a winter grid assault",
+        "category": "geopolitics",
+        "region": "Eastern Europe",
+        "summary": "Zelensky told Al Jazeera that Ukraine is ready to halt hostilities along the current line of contact to open diplomatic talks, though Kyiv will not formally recognise Russia's annexation of occupied territory. Ukrainian forces reported 131 combat engagements in one day on 29 November. Reports say Russia is preparing a major strike on Ukraine's power grid for the winter, and Ukraine has hit targets in Zaporizhzhia and around Crimea.",
+        "analysis": "The offer separates a ceasefire from legal recognition, which is the same distinction used for divided Korea and Cyprus. It lets Kyiv accept a freeze without conceding sovereignty. Moscow has long demanded recognition of its gains and a bar on Ukraine joining NATO, so the gap is unchanged. Winter strikes on energy infrastructure raise the humanitarian cost and put pressure on European backers. Most battlefield figures here come from Ukrainian military claims and have not been independently verified.",
+        "watch": "Russia's formal reply to the freeze proposal, and the scale of the first major winter attack on the grid.",
+        "sources": [
+          {"name": "Yahoo News UK live blog", "url": "https://uk.news.yahoo.com/ukraine-russia-war-latest-kyiv-051647837.html"},
+          {"name": "EMPR Media, 29 Nov update", "url": "https://empr.media/news/war/russia-ukraine-war-updates-key-developments-as-of-november-29-2026/"}
+        ]
+      },
+      {
+        "headline": "UNESCO's living-heritage committee sits in Xiamen with 64 nominations on the table",
+        "category": "culture",
+        "region": "East Asia / Global",
+        "summary": "The 21st session of UNESCO's Intergovernmental Committee for the Safeguarding of Intangible Cultural Heritage is under way in Xiamen, China, and runs to 5 December. It is reviewing 64 nominations submitted by 82 countries, including 18 multinational bids. Of these, 59 are for the Representative List and four for the Urgent Safeguarding List. Eswatini, Lesotho, South Sudan and Tanzania are reported to be in line for their first inscriptions.",
+        "analysis": "The 2003 Convention protects practices, such as crafts, festivals, oral traditions and foodways, rather than monuments. Last December's session in New Delhi added 67 elements, bringing the lists to 849 elements across 157 countries. Heritage listing is also a form of soft power, so the host's role matters. Multinational nominations show states using culture to build shared identity across borders, and first-time African inscriptions widen a list that has long leaned toward Europe and Asia. Exact start dates and nomination counts differ slightly between sources.",
+        "watch": "The inscription decisions expected by 5 December, and which first-time countries make the list.",
+        "sources": [
+          {"name": "Wisevoter, session report", "url": "https://wisevoter.com/world/2026/11/29/unesco-heritage-committee-xiamen-session"},
+          {"name": "UNESCO, 67 practices inscribed (2025)", "url": "https://www.unesco.org/en/articles/unesco-intangible-cultural-heritage-67-cultural-practices-inscribed"},
+          {"name": "UNESCO ICH, China to host 2026 session", "url": "https://ich.unesco.org/en/news/china-to-host-the-21st-session-of-the-committee-in-2026-13578"}
+        ]
+      },
+      {
+        "headline": "A 2,600-year-old Nile Delta structure detected from space",
+        "category": "history",
+        "region": "Egypt",
+        "summary": "Researchers have detected a structure about 2,600 years old hidden beneath Nile mud in the Delta, in the area of ancient Buto, using space-based imaging. The study says it may show how ancient builders adapted their techniques to soft, flood-prone ground. CNN reported it on 26 November.",
+        "analysis": "The date points to Egypt's Late Period, around the Saite 26th Dynasty (664-525 BCE), when the Delta was the political centre. The Delta's silt buries and degrades remains much faster than the dry Nile Valley, so remote sensing is one of the few ways to map sites there before they are lost to farming and urban growth. Techniques for building on unstable alluvium are a real engineering question, and the find gives evidence on foundations. Details come from press coverage, and the underlying paper should be checked before relying on specifics.",
+        "watch": "Whether ground excavation is approved and whether the underlying study is peer reviewed and published in full.",
+        "sources": [
+          {"name": "CNN, 26 Nov", "url": "https://www.cnn.com/2026/11/26/science/egypt-structure-buto-ancient-building-techniques"},
+          {"name": "KEYT/CNN syndication", "url": "https://keyt.com/news/national-world/cnn-other/2026/11/26/discovery-of-an-egyptian-structure-hidden-for-2600-years-offers-clues-to-ancient-engineering/"}
+        ]
+      },
+      {
+        "headline": "Ptolemaic foundation in Alexandria and a Roman wall at Carthage emerge in the same week",
+        "category": "history",
+        "region": "Egypt / Tunisia / Mediterranean",
+        "summary": "Archaeologists in Alexandria's Shallalat Gardens uncovered a limestone foundation, a tunnel and a surrounding wall that may relate to a royal tomb built by Ptolemy IV Philopater (reigned 221-205 BCE). On 27 November Tunisia's National Heritage Institute announced a Roman-era enclosure wall and stone blocks at Carthage that may have formed part of a breakwater at the Punic ports.",
+        "analysis": "Alexandria's royal tombs, including Alexander's, have been sought for centuries, and the Ptolemies built a Greek dynasty into a pharaonic one. Carthage was destroyed by Rome in 146 BCE and rebuilt as a Roman city, so the same harbours carry layers of Punic and Roman history. The two finds show how much of the ancient Mediterranean is still being recovered, both under modern cities and underwater. The Alexandria link to Ptolemy IV is a hypothesis from committee members and not an established identification.",
+        "watch": "Further excavation reports from Shallalat and any confirmation that the Carthage blocks belonged to the ancient port structures.",
+        "sources": [
+          {"name": "Archaeology Magazine, 25 Nov", "url": "https://archaeology.org/news/2026/11/25/ptolemaic-foundation-unearthed-in-alexandria/"},
+          {"name": "Ad-hoc-news, Carthage report", "url": "https://www.ad-hoc-news.de/unterhaltung/reisen/archaeologists-uncover-a-roman-wall-at-carthage-on-27-november/70564255"}
+        ]
+      }
+    ],
+    "threads_to_watch": [
+      "Hormuz mines and the US blockade",
+      "Qatari mediation with Iran",
+      "Gaza stabilisation force deployment",
+      "Board of Peace mandate threat",
+      "Ukraine freeze offer and Russian reply",
+      "Winter strikes on Ukraine's grid",
+      "Xi-Trump meeting at G20 Miami, 14-15 Dec",
+      "UNESCO ICH inscriptions by 5 Dec"
+    ],
+    "notes": "Coverage of 1 December itself was thin, so most items date from 26-30 November and are still developing. This edition has four geopolitics stories, one culture story and two history stories. Africa, Latin America, South Asia and Europe beyond Ukraine were not covered. Battlefield claims in the Ukraine item are mostly Ukrainian military figures, and details of the Hormuz item rest partly on secondary summaries, so check them against the linked sources."
+  },
+  "muninn": {
+    "date": "2026-11-30",
+    "overview": "Today's stories share a pattern: ceasefires and negotiated frontiers that exist on paper while the underlying fighting, mines, strikes and killings continue. The Iran war, Gaza and Ukraine each show mediators holding mandates without enforcement power. The Taiwan vote shows local politics refusing to follow the national script.",
+    "on_this_day": {
+      "year": "1939",
+      "event": "On 30 November 1939 the Soviet Union invaded Finland, beginning the Winter War, which ended in March 1940 with Finland ceding territory but keeping its independence.",
+      "why_it_matters": "It is a historical parallel for Ukraine's offer to freeze the line in a bitter winter. A small state held out against a larger neighbour, then accepted a line that cost it land."
+    },
+    "memories": [
+      {
+        "story": 1,
+        "yesterday": "Reporting through the autumn describes a pattern of exchanged fire around the strait, with mine hazards still central to shipping risk and indirect, mediator-run talks repeatedly stalling. Detailed coverage of the last 72 hours was thin.",
+        "backstory": "The war began roughly nine months ago and Iran seeded the Strait of Hormuz with mines; US officials said about a dozen were identified, while the NYT reported Iran could not locate all it had laid. The first high-level US-Iran meetings since 1979 took place in Islamabad in April, and US warships began mine-clearing transits around 11 April. Indirect technical talks followed in Doha via Qatar and Pakistan, and Trump said at one point that no talks were under way. In late August Iran and Oman discussed a temporary Hormuz corridor, and in September mediators said major hurdles remained and that several efforts to secure safe shipping had failed. Iran has said the strait stays shut until the US meets its terms for an interim deal.",
+        "precedent": "The 1984 Red Sea mine campaign and the 1987-88 Tanker War, which ended in Operation Praying Mantis, show that cheap mines can hold a chokepoint hostage long after the shooting dies down. They also show that clearance and convoy escorts become a diplomatic bargaining chip, not just a naval task.",
+        "timeline": [
+          {"date": "2026-04", "event": "Islamabad talks, the highest-level US-Iran meetings since 1979"},
+          {"date": "2026-04-11", "event": "US warships transit Hormuz to begin mine clearance"},
+          {"date": "2026-06-30", "event": "US and Iran agree to indirect talks (Semafor reporting)"},
+          {"date": "2026-08-26", "event": "Iran and Oman discuss a temporary Hormuz corridor"},
+          {"date": "2026-09-28", "event": "Mediators say major hurdles remain to a US-Iran deal"}
+        ],
+        "sources": [
+          {"name": "CBS News on Hormuz mines", "url": "https://www.cbsnews.com/news/strait-of-hormuz-mines-iran-talks-officials"},
+          {"name": "Al Jazeera, mine-clearing transit", "url": "https://www.aljazeera.com/news/2026/4/11/us-says-two-naval-ships-transited-strait-of-hormuz-for-mine-clearing"},
+          {"name": "Semafor, indirect talks", "url": "https://www.semafor.com/article/06/30/2026/us-iran-to-hold-indirect-talks-complicating-efforts-to-end-conflict"},
+          {"name": "Boston Globe, mediators", "url": "https://www.bostonglobe.com/2026/09/28/world/mediators-are-working-broker-us-iran-deal-major-hurdles-remain/"}
+        ]
+      },
+      {
+        "story": 2,
+        "yesterday": "Israeli targeted killings of Hamas operatives have continued under the ceasefire, and the Board's leadership has been under pressure over whether it can deliver disarmament and withdrawal.",
+        "backstory": "The October 2025 Gaza ceasefire rested on Trump's plan, and UN Security Council Resolution 2803 gave the Board of Peace a limited mandate. Trump announced the Board's formation in January 2026, with Nickolay Mladenov as its senior figure on the ground. The Board oversees a Palestinian technocratic committee meant to run Gaza after Hamas gives up control. By summer a tentative deal had Hamas agreeing to disarm if Israel withdrew, but Netanyahu reportedly said Israel had not agreed to the Board's terms. Critics say the board is underfunded and that its charter goes beyond its UN mandate.",
+        "precedent": "Britain handing the Palestine Mandate back to the UN in 1947 is the closest parallel. A custodian with responsibility but not enough force or consent to enforce it eventually returns the problem to its sender. It teaches that mandates without enforcement power tend to end in withdrawal.",
+        "timeline": [
+          {"date": "2025-10", "event": "Gaza ceasefire takes effect under Trump's plan"},
+          {"date": "2025-11", "event": "UNSC Resolution 2803 endorses the Board of Peace with a limited mandate"},
+          {"date": "2026-01", "event": "Trump announces the Board of Peace has been formed"},
+          {"date": "2026-05", "event": "Reports the Board is short of funds and sidelined by Israel"},
+          {"date": "2026-08-03", "event": "Mladenov warns about attacks in Gaza (UPI)"}
+        ],
+        "sources": [
+          {"name": "Al-Monitor, Board of Peace formed", "url": "https://www.al-monitor.com/originals/2026/01/trump-announces-board-peace-formed-gaza"},
+          {"name": "UPI, Mladenov and attacks", "url": "https://www.upi.com/Top_News/World-News/2026/08/03/attacks-Gaza-Nickolay-Mladenov-Peace-Board/1011785726270/"},
+          {"name": "AP via ClickOnDetroit, disarmament test", "url": "https://www.clickondetroit.com/news/2026/07/31/a-high-stakes-test-for-trumps-gaza-ceasefire-board-as-hamas-disarmament-looms/"}
+        ]
+      },
+      {
+        "story": 3,
+        "yesterday": "Voters went to the polls on 28 November. Chiang Wan-an held Taipei for the KMT, 53.7 to 45.7 over Puma Shen. The margin was far wider than some pre-election polls suggested.",
+        "backstory": "Chiang first won Taipei in 2022, when the KMT swept the local elections and Tsai Ing-wen resigned as DPP chair. Shen is a DPP legislator and a prominent critic of Beijing, and the DPP picked him to take the capital. Pre-election polling was contradictory, with some showing Shen ahead and others showing Chiang far ahead. The race was read as a referendum on cross-strait posture and on Lai Ching-te's government, ahead of the 2028 presidential contest.",
+        "precedent": "The 2018 local elections handed the KMT a sweep and forced Tsai to resign as party leader, yet she won re-election in 2020 after the Hong Kong protests reset the debate. Local results are an unreliable guide to presidential outcomes.",
+        "timeline": [
+          {"date": "2022-11-26", "event": "Chiang Wan-an wins Taipei as the KMT sweeps the local elections and Tsai quits as DPP chair"},
+          {"date": "2026-10", "event": "Chiang and Shen campaign; Shen denies cash-gift rumors"},
+          {"date": "2026-11-28", "event": "Local elections held; Chiang re-elected (per Huginn)"}
+        ],
+        "sources": [
+          {"name": "Focus Taiwan, campaign coverage", "url": "https://focustaiwan.tw/politics/202610180010"},
+          {"name": "PBS, Tsai resigns after 2022 losses", "url": "https://www.pbs.org/newshour/world/taiwans-president-resigns-as-party-leader-after-local-election-losses"},
+          {"name": "Bloomberg, Chiang 2022 win", "url": "https://www.bloomberg.com/news/articles/2022-11-26/dpp-candidate-concedes-defeats-in-key-taiwan-election-contest"}
+        ]
+      },
+      {
+        "story": 4,
+        "yesterday": "Zelensky signalled readiness to stop at the current line while Russia reportedly readies a winter strike campaign on the grid.",
+        "backstory": "Russia has hit Ukraine's energy system for years. Ukraine's energy minister counted 612 attacks on energy sites over the past year. Zelensky offered an energy ceasefire in December 2025 and Peskov rejected it on 10 December, saying Russia was working towards peace, not a ceasefire. By late December 2025 about half of generation capacity was reported damaged. In October 2026 Russia bombarded Ukraine the day before planned peace talks. Kyiv has therefore moved from demanding full restoration of its borders towards accepting a freeze.",
+        "precedent": "The 1953 Korean armistice froze a line without a peace treaty and has lasted over seven decades, but only because a security guarantee backed it. A freeze without guarantees invites the war to resume.",
+        "timeline": [
+          {"date": "2025-12-09", "event": "Zelensky offers an energy ceasefire after massed strikes"},
+          {"date": "2025-12-10", "event": "Kremlin rejects the energy truce"},
+          {"date": "2025-12", "event": "Roughly half of Ukraine's generation capacity reported damaged"},
+          {"date": "2026-01", "event": "Energy minister calls the grid situation unprecedented"},
+          {"date": "2026-10-10", "event": "Russia bombards Ukraine the day before planned peace talks"}
+        ],
+        "sources": [
+          {"name": "WTOP, grid challenge", "url": "https://wtop.com/russia-ukraine-war-news/2026/01/ukraines-battered-power-grid-faces-unprecedented-challenge-energy-minister-says/"},
+          {"name": "Ukrainska Pravda, Zelensky on strikes", "url": "https://www.pravda.com.ua/eng/news/2025/12/09/8011131/index.amp"},
+          {"name": "Moscow Times, Oct 2026 bombardment", "url": "https://www.themoscowtimes.com/2026/10/10/russia-bombards-ukraine-day-before-planned-peace-talks"}
+        ]
+      },
+      {
+        "story": 5,
+        "yesterday": "The Committee opened on 30 November in Xiamen and runs to 5 December. Early decisions on nominations were not yet reported.",
+        "backstory": "The Committee oversees the 2003 Convention for the Safeguarding of the Intangible Cultural Heritage. At its 20th session in New Delhi in December 2025 it chose Xiamen to host this one, and also added China's Hezhen Yimakan storytelling to the Representative List. UNESCO documents list 59 Representative List nominations and 4 Urgent Safeguarding nominations, so the headline figure of 64 may include another category. China is a heavy user of the list, and hosting gives it visibility.",
+        "precedent": "The 2003 Convention was created to counter the monument-centred 1972 World Heritage model, which favoured European architecture. It has since become a stage for national soft power, as with Korean kimchi-making and Chinese Spring Festival inscriptions.",
+        "timeline": [
+          {"date": "2003", "event": "UNESCO adopts the Convention for the Safeguarding of the Intangible Cultural Heritage"},
+          {"date": "2025-12", "event": "20th session in New Delhi picks Xiamen as the next host"},
+          {"date": "2026-09", "event": "UNESCO holds an information meeting for the 21st session"},
+          {"date": "2026-11-30", "event": "21st session opens in Xiamen"}
+        ],
+        "sources": [
+          {"name": "UNESCO ICH, 21st session page", "url": "https://ich.unesco.org/en/21com"},
+          {"name": "UNESCO, China to host the 21st session", "url": "https://ich.unesco.org/en/news/china-to-host-the-21st-session-of-the-committee-in-2026-13578"},
+          {"name": "The Star, Xiamen to host", "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2025/12/14/xiamen-to-host-unesco-2026-meeting"}
+        ]
+      },
+      {
+        "story": 6,
+        "yesterday": "Coverage of the Buto finding has circulated since the summer; it is a recent publication rather than a fresh dig result.",
+        "backstory": "Buto (Tell el-Fara'in) in the north-western Delta was the cult centre of the cobra goddess Wadjet and an early royal centre. Researchers used Sentinel-1 radar plus electrical resistivity tomography to map a buried structure about 128 by 62 m, dated to about 2,600 years ago (Saite, 26th Dynasty). They read it as a probable temple, and they found a sand layer that may be an artificial foundation to stabilise the building in waterlogged clay. The Delta is hard to excavate because of the high water table and silt, which makes remote sensing especially useful there.",
+        "precedent": "Sarah Parcak's satellite surveys of the early 2010s, including work at Tanis, showed that remote sensing can locate buried Egyptian settlements before any excavation. They taught that survey is only a hypothesis until it is ground-truthed.",
+        "timeline": [
+          {"date": "c. 600 BC", "event": "Saite-period building constructed at Buto"},
+          {"date": "2011", "event": "Satellite-assisted surveys of buried Egyptian sites gain wide attention"},
+          {"date": "2026-06", "event": "Study and press coverage on the Buto structure"}
+        ],
+        "sources": [
+          {"name": "Live Science", "url": "https://www.livescience.com/archaeology/ancient-egyptians/buried-for-2-600-years-beneath-nile-mud-a-massive-ancient-egyptian-complex-was-just-found-from-space"},
+          {"name": "Gulf News", "url": "https://gulfnews.com/world/mena/egypt-unearths-2600-year-old-structure-buried-beneath-nile-delta-1.500740361"},
+          {"name": "Arkeonews", "url": "https://arkeonews.net/satellite-scan-reveals-2600-year-old-hidden-structure-beneath-egypts-nile-delta/"}
+        ]
+      },
+      {
+        "story": 7,
+        "yesterday": "The two finds were reported in the same week; details are as given in the day's reports, with no further confirmation yet.",
+        "backstory": "Alexandria's Ptolemaic quarter lies under a modern city, so finds usually come from construction surveys, as with the 2018 Sidi Gaber tomb and its large black granite sarcophagus. Ptolemy IV's tomb has never been located, and sources disagree about whether an inscription from an earlier find names him. The search for royal tombs near Alexandria, including Cleopatra's, has driven the Taposiris Magna excavation since the 2000s, where a foundation deposit named Ptolemy IV as the temple's builder. Carthage was razed by Rome in 146 BC and refounded as a Roman colony, so its walls are layered across several periods.",
+        "precedent": "The long hunt for Alexander the Great's tomb in Alexandria shows how a plausible foundation or tomb can attract identifications that never survive scrutiny. A claim made from a single structure needs inscriptions to hold up.",
+        "timeline": [
+          {"date": "c. 331 BC", "event": "Alexander founds Alexandria"},
+          {"date": "146 BC", "event": "Rome destroys Carthage"},
+          {"date": "2010", "event": "Taposiris Magna team finds a Ptolemy IV statue and foundation deposits"},
+          {"date": "2018-07", "event": "Sidi Gaber tomb with a large granite sarcophagus found in Alexandria"}
+        ],
+        "sources": [
+          {"name": "HeritageDaily, 2018 Alexandria tomb", "url": "https://www.heritagedaily.com/2018/07/ptolemaic-tomb-discovered-in-alexandria/121020"},
+          {"name": "Ancient Origins, lost temple of Ptolemy IV", "url": "https://www.ancient-origins.net/node/12670"}
+        ]
+      }
+    ],
+    "notes": "Search coverage was thin, so several of today's developments are not independently confirmed beyond the linked reports: the latest Hormuz exchange, the Board of Peace warning, Zelensky's offer, the Taiwan vote count, the 64-nomination figure and the Alexandria and Carthage finds. The journal name for the Buto study is cited differently by different outlets. The Board of Peace, Korean armistice, Winter War and Tanker War parallels, and the dates for the war's start and the Gaza ceasefire, come from general background knowledge rather than the linked sources."
+  },
+  "exam": {
+    "upsc": {
+      "lenses": [
+        {
+          "story": 1,
+          "papers": ["Prelims", "GS2", "GS3"],
+          "topics": ["Effect of policies and politics of developed and developing countries on India's interests", "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests", "Indian Economy and issues relating to planning, mobilization of resources (energy security)"],
+          "angle": "India imports over 85% of its crude and a large share of LNG and LPG, much of it through Hormuz, so mining and blockade directly threaten energy security, freight and insurance costs, inflation and the Gulf diaspora. The blockade also hits Chabahar, India's gateway to Afghanistan and Central Asia, and tests India's strategic autonomy between the US and Iran.",
+          "static": "UNCLOS 1982: innocent passage v. transit passage (Arts 37-44); freedom of navigation; India's energy security tools (Strategic Petroleum Reserves, diversification); Chabahar and INSTC.",
+          "facts": [
+            "The Strait of Hormuz links the Persian Gulf to the Gulf of Oman, between Iran and Oman's Musandam peninsula.",
+            "Roughly one-fifth of global oil consumption passes through Hormuz, making it the world's most important oil chokepoint.",
+            "India ratified UNCLOS in 1995; the US has signed but never ratified it, and Iran has signed but not ratified.",
+            "Under UNCLOS, transit passage through straits used for international navigation cannot be suspended by the coastal state."
+          ],
+          "mcq": {
+            "question": "With reference to the Strait of Hormuz and the law of the sea, consider the following statements:\n1. It connects the Persian Gulf with the Gulf of Oman.\n2. It lies between Iran and the Musandam peninsula of Oman.\n3. Under UNCLOS, the right of transit passage through such straits cannot be suspended by the coastal state.\nWhich of the statements given above are correct?",
+            "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
+            "answer": 3,
+            "explain": "All three are correct. Hormuz joins the Persian Gulf and Gulf of Oman, borders Iran and Oman's Musandam, and UNCLOS bars suspension of transit passage (unlike innocent passage)."
+          },
+          "mains": "The closure or mining of the Strait of Hormuz exposes the vulnerability of India's energy security. Examine India's options to insulate its economy from such chokepoint disruptions. (150 words)"
+        },
+        {
+          "story": 2,
+          "papers": ["Prelims", "GS2"],
+          "topics": ["Important International institutions, agencies and fora, their structure, mandate", "Effect of policies and politics of developed and developing countries on India's interests", "India and its neighbourhood- relations (West Asia policy)"],
+          "angle": "India backs a negotiated two-state solution and has voted for humanitarian ceasefires, so a collapse of the Gaza transition arrangement hurts its West Asia balancing between Israel and Arab states. It also affects Indian interests in the Gulf, the IMEC corridor and any role India might play in reconstruction or peacekeeping.",
+          "static": "UNSC composition, voting and Chapter VII powers; difference between UN peacekeeping and a UNSC-authorised multinational force; India's Palestine policy; IMEC.",
+          "facts": [
+            "UNSC Resolution 2803 (November 2025) endorsed the Gaza peace plan and authorised the Board of Peace and an international stabilisation force; Russia and China abstained.",
+            "The UNSC has 15 members: five permanent with veto and ten elected for two-year terms.",
+            "India recognised the State of Palestine in 1988 and supports a two-state solution.",
+            "Nickolay Mladenov, a Bulgarian diplomat, is the Board of Peace's envoy for Gaza; he was earlier UN Special Coordinator for the Middle East Peace Process."
+          ],
+          "mcq": {
+            "question": "Under the UN Charter, a substantive resolution of the Security Council is adopted when it receives:",
+            "options": ["Affirmative votes of nine members, including all five permanent members", "Affirmative votes of nine members, with no permanent member casting a negative vote", "A simple majority of eight members, whatever the permanent members do", "Two-thirds of the members of the Security Council, including at least three permanent members"],
+            "answer": 1,
+            "explain": "Article 27 requires nine affirmative votes with no veto by a permanent member. A permanent member's abstention is not a veto, which is how resolutions pass despite Russian or Chinese abstentions."
+          },
+          "mains": "The UN Security Council has authorised a Board of Peace and a stabilisation force for Gaza outside the traditional peacekeeping model. Discuss the implications of this arrangement for multilateralism and for India's West Asia policy. (250 words)"
+        },
+        {
+          "story": 3,
+          "papers": ["Prelims", "GS2"],
+          "topics": ["Effect of policies and politics of developed and developing countries on India's interests", "India and its neighbourhood- relations", "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests"],
+          "angle": "The link is indirect. Taiwan's local politics shapes Taipei's cross-Strait posture, which matters to India through semiconductor supply chains, Indo-Pacific stability and its ties with China. India has no formal diplomatic ties with Taiwan but has expanding trade, technology and investment links under its Act East policy.",
+          "static": "One-China policy v. One-China principle; India-Taiwan engagement (India Taipei Association, 1995); Taiwan Strait; semiconductor supply chains and India Semiconductor Mission.",
+          "facts": [
+            "India recognises the People's Republic of China and has no formal diplomatic relations with Taiwan.",
+            "The India Taipei Association (ITA) was set up in 1995; Taiwan's counterpart is the Taipei Economic and Cultural Center in New Delhi.",
+            "The Taiwan Strait connects the East China Sea and the South China Sea.",
+            "Taiwan's main parties are the Kuomintang (KMT), seen as favouring closer ties with Beijing, and the Democratic Progressive Party (DPP)."
+          ],
+          "mcq": {
+            "question": "The Taiwan Strait connects which of the following pairs of water bodies?",
+            "options": ["Yellow Sea and East China Sea", "East China Sea and South China Sea", "South China Sea and Philippine Sea", "Sea of Japan and East China Sea"],
+            "answer": 1,
+            "explain": "The Taiwan Strait lies between Taiwan and mainland China and links the East China Sea in the north with the South China Sea in the south. The Luzon Strait links the South China Sea and Philippine Sea."
+          },
+          "mains": "India has no formal diplomatic ties with Taiwan, yet engagement has deepened in recent years. Analyse the drivers of India-Taiwan relations and the constraints India faces. (150 words)"
+        },
+        {
+          "story": 4,
+          "papers": ["Prelims", "GS2"],
+          "topics": ["Effect of policies and politics of developed and developing countries on India's interests", "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests"],
+          "angle": "India has consistently urged dialogue and diplomacy and abstained on key UN votes, balancing its Russian defence and oil ties against its Western partnerships. Any ceasefire along current lines would ease pressure on energy, fertiliser and food prices and reduce India's diplomatic discomfort. Attacks on Ukraine's grid keep global energy markets volatile.",
+          "static": "Budapest Memorandum 1994; principle of non-recognition of territorial acquisition by force; India's strategic autonomy and the 'not an era of war' line; Black Sea grain issues.",
+          "facts": [
+            "Under the 1994 Budapest Memorandum, Ukraine gave up Soviet-era nuclear weapons in return for security assurances from the US, UK and Russia.",
+            "Russia annexed Crimea in 2014 and declared annexation of four more Ukrainian regions in 2022; the UN General Assembly rejected this.",
+            "PM Modi told Putin at the 2022 SCO Samarkand summit that 'today's era is not of war'.",
+            "A line of contact is a de facto military front; a ceasefire along it differs from legal recognition of borders."
+          ],
+          "mcq": {
+            "question": "The Budapest Memorandum on Security Assurances (1994), concerning Ukraine's accession to the NPT as a non-nuclear-weapon state, was signed by Ukraine and which of the following?",
+            "options": ["United Kingdom, United States and Russia", "France, China and Russia", "United States, Russia and Germany", "United Kingdom, France and Germany"],
+            "answer": 0,
+            "explain": "The Budapest Memorandum was signed by Ukraine, Russia, the UK and the US. France and China gave separate, similar assurances in individual statements."
+          },
+          "mains": "India has maintained a position of strategic autonomy on the Russia-Ukraine war. Evaluate how far this policy has served India's national interest, and discuss the implications of a ceasefire along existing lines. (250 words)"
+        },
+        {
+          "story": 5,
+          "papers": ["Prelims", "GS1"],
+          "topics": ["Indian culture - salient aspects of Art Forms, Literature and Architecture from ancient to modern times", "Important International institutions, agencies and fora, their structure, mandate"],
+          "angle": "India is among the most active users of the UNESCO ICH framework and hosted the Committee's session in New Delhi last year, so inscriptions are a soft-power asset and a prelims favourite. Each session shows how safeguarding and community participation work, and sets precedents for India's future nominations.",
+          "static": "UNESCO 2003 Convention for the Safeguarding of the Intangible Cultural Heritage; Representative List v. Urgent Safeguarding List; Sangeet Natak Akademi as India's nodal body; difference from World Heritage Convention 1972.",
+          "facts": [
+            "The Convention for the Safeguarding of the Intangible Cultural Heritage was adopted in 2003 and entered into force in 2006; India ratified it in 2005.",
+            "Yoga was inscribed on the Representative List in 2016, Durga Puja in Kolkata in 2021 and Garba of Gujarat in 2023.",
+            "The Intergovernmental Committee reviews nominations for the Representative List and Urgent Safeguarding List and the Register of Good Safeguarding Practices.",
+            "The World Heritage Convention (1972) covers tangible sites; the ICH Convention covers practices, expressions and knowledge."
+          ],
+          "mcq": {
+            "question": "Which one of the following Indian cultural elements was inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity in 2021?",
+            "options": ["Garba of Gujarat", "Yoga", "Durga Puja in Kolkata", "Kutiyattam"],
+            "answer": 2,
+            "explain": "Durga Puja in Kolkata was inscribed in December 2021. Kutiyattam was inscribed in 2008, Yoga in 2016 and Garba in 2023."
+          },
+          "mains": "Intangible cultural heritage is a living resource and a source of soft power. Discuss the challenges of safeguarding India's intangible heritage beyond UNESCO inscription. (150 words)"
+        },
+        {
+          "story": 6,
+          "papers": ["Prelims", "GS1", "GS3"],
+          "topics": ["Indian culture - salient aspects of Art Forms, Literature and Architecture from ancient to modern times", "Science and Technology- developments and their applications and effects in everyday life"],
+          "angle": "The link to India is indirect. The story shows how space-based remote sensing now finds buried sites without excavation, a method India's ASI and ISRO have used to trace palaeochannels and settlements in the Indus-Saraswati region. It is useful as a technology example for questions on heritage conservation.",
+          "static": "Archaeological Survey of India (1861); AMASR Act 1958; remote sensing and GIS in archaeology; Indus Valley sites such as Dholavira and Rakhigarhi.",
+          "facts": [
+            "Buto (Tell el-Fara'in) in the western Nile Delta was the ancient Egyptian cult centre of the cobra goddess Wadjet.",
+            "The Saite (26th) Dynasty, around 664-525 BCE, belongs to Egypt's Late Period.",
+            "The ASI was established in 1861 with Alexander Cunningham as its first Director-General; it works under the Ministry of Culture.",
+            "The AMASR Act 1958 treats a structure as an ancient monument if it is at least 100 years old."
+          ],
+          "mcq": {
+            "question": "Under the Ancient Monuments and Archaeological Sites and Remains Act, 1958, an 'ancient monument' is a structure or site that has existed for not less than:",
+            "options": ["50 years", "75 years", "100 years", "150 years"],
+            "answer": 2,
+            "explain": "The AMASR Act, 1958 defines an ancient monument as one of historical, archaeological or artistic interest in existence for not less than 100 years."
+          },
+          "mains": "Remote sensing and satellite imagery are changing how archaeological sites are discovered and protected. Discuss their potential for India's heritage management. (150 words)"
+        },
+        {
+          "story": 7,
+          "papers": ["Prelims", "GS1"],
+          "topics": ["Indian culture - salient aspects of Art Forms, Literature and Architecture from ancient to modern times"],
+          "angle": "The link to India is indirect. Alexandria and Carthage were Mediterranean hubs, and Alexandria was the western end of Indo-Roman trade via Red Sea ports, which connected to Muziris on the Malabar coast. The story is useful for ancient trade and cultural-contact questions.",
+          "static": "Indo-Roman trade; Periplus of the Erythraean Sea; Muziris papyrus; Pattanam excavations; Arikamedu; monsoon wind knowledge (Hippalus).",
+          "facts": [
+            "Alexander the Great founded Alexandria in 331 BCE; the Ptolemaic dynasty ruled Egypt from 305 BCE until Cleopatra VII's death in 30 BCE.",
+            "Carthage, a Phoenician colony in modern Tunisia, was destroyed by Rome in 146 BCE at the end of the Third Punic War.",
+            "The Muziris papyrus (2nd century CE) records a cargo shipped from Muziris in India to Alexandria.",
+            "The Periplus of the Erythraean Sea (1st century CE) is a Greek guide to Red Sea and Indian Ocean ports, including Indian ones."
+          ],
+          "mcq": {
+            "question": "Which one of the following ancient texts or documents provides direct evidence of maritime trade between the Indian coast and the Roman world?",
+            "options": ["Indica of Megasthenes", "Muziris papyrus", "Mudrarakshasa of Vishakhadatta", "Harshacharita of Banabhatta"],
+            "answer": 1,
+            "explain": "The Muziris papyrus records a shipment between Muziris and Alexandria. Indica describes Mauryan India, while Mudrarakshasa and Harshacharita are Indian literary works unrelated to Roman trade."
+          },
+          "mains": "Discuss the nature and significance of Indo-Roman trade in the first centuries CE, with reference to archaeological and literary evidence. (150 words)"
+        }
+      ],
+      "desk": [],
+      "notes": "No India desk items are published today. Coverage of 30 November to 1 December could not be confirmed against reliable sources, and unverified facts are worse than none for an aspirant. Check these directly: the MoSPI Q2 FY27 GDP release (mospi.gov.in), the RBI MPC meeting scheduled for early December (rbi.org.in), and the Winter Session of Parliament and any bills listed for it (prsindia.org, PIB)."
+    },
+    "fsot": {
+      "lenses": [
+        {
+          "story": 1,
+          "areas": ["U.S. Government, History, and Society", "Economics", "World History and Geography"],
+          "angle": "Washington's interests are freedom of navigation, oil-market stability and force protection. CENTCOM (with Fifth Fleet/NAVCENT in Bahrain) executes operations, while State and the NSC manage diplomacy through intermediaries such as Qatar. Sustained hostilities raise War Powers Resolution questions over notification and the 60-day clock, and a blockade also raises sanctions-enforcement and law-of-armed-conflict issues.",
+          "static": "Chokepoints and the legal regime of straits: transit passage under UNCLOS Part III (the US is not a party but treats it as customary law), plus the War Powers Resolution of 1973 and the energy-price effects of supply disruption.",
+          "facts": [
+            "The Strait of Hormuz links the Persian Gulf to the Gulf of Oman; Iran lies on its northern shore, Oman on its southern.",
+            "Roughly one-fifth of world oil consumption normally transits Hormuz, which makes it the most important oil chokepoint.",
+            "The War Powers Resolution (1973) requires the President to report to Congress within 48 hours of introducing forces into hostilities.",
+            "US Central Command, headquartered at MacDill Air Force Base in Florida, is the geographic combatant command responsible for the Middle East."
+          ],
+          "mcq": {
+            "question": "Under the War Powers Resolution of 1973, within what period must the President notify Congress after introducing US armed forces into hostilities?",
+            "options": ["24 hours", "48 hours", "7 days", "30 days"],
+            "answer": 1,
+            "explain": "Section 4(a)(1) requires a written report within 48 hours. The separate 60-day clock (plus a 30-day withdrawal period) then limits the deployment unless Congress authorizes it."
+          },
+          "essay": "Argue for or against the proposition that Congress should require a fresh authorization for continued US naval operations against Iran after nine months of conflict."
+        },
+        {
+          "story": 2,
+          "areas": ["U.S. Government, History, and Society", "World History and Geography"],
+          "angle": "The Board of Peace and the international stabilisation force stem from the US-brokered Gaza plan endorsed by the UN Security Council. Washington has a stake in the plan's credibility, Israeli security and regional normalisation. The State Department, NSC and the US Mission to the UN would lead any diplomacy to keep the mandate alive.",
+          "static": "UN Security Council procedure and authority: 15 members, five permanent members with a veto, nine affirmative votes needed, and the difference between Chapter VI and Chapter VII resolutions. Also revise the history of peacekeeping and transitional administrations.",
+          "facts": [
+            "The UN Security Council has 15 members: five permanent (US, UK, France, Russia, China) and ten elected for two-year terms.",
+            "A substantive Security Council resolution needs nine affirmative votes and no veto by a permanent member.",
+            "An abstention by a permanent member does not block a resolution.",
+            "Resolution 2803 (November 2025) endorsed the Gaza plan, a Board of Peace and a temporary international stabilisation force."
+          ],
+          "mcq": {
+            "question": "Which outcome allows a substantive UN Security Council resolution to be adopted?",
+            "options": ["Eight votes in favour and no vetoes", "Nine votes in favour, with one permanent member abstaining", "Ten votes in favour, with one permanent member voting against", "A simple majority of the General Assembly"],
+            "answer": 1,
+            "explain": "Adoption needs nine of 15 votes with no negative vote from a permanent member. A permanent-member abstention is not a veto."
+          },
+          "essay": "Argue for or against the US continuing to lead the Board of Peace if Israeli operations continue to undermine the Gaza ceasefire framework."
+        },
+        {
+          "story": 3,
+          "areas": ["U.S. Government, History, and Society", "World History and Geography"],
+          "angle": "US policy rests on the Taiwan Relations Act, the three US-PRC communiqués and the Six Assurances. It is implemented through the unofficial American Institute in Taiwan, with the State Department and Defense Department handling arms-sales policy. Local elections are not a change in cross-Strait status, but they signal domestic support for the DPP's and KMT's differing approaches to Beijing, and Washington typically stays neutral on the outcome.",
+          "static": "The US one-China policy (acknowledging, not endorsing, Beijing's position) and the Taiwan Relations Act of 1979, which provides for unofficial relations, defensive arms and US capacity to resist coercion.",
+          "facts": [
+            "The Taiwan Relations Act became US law in 1979, after Washington switched diplomatic recognition from Taipei to Beijing.",
+            "The Act commits the US to make available defensive arms to Taiwan.",
+            "The American Institute in Taiwan is the nonprofit that conducts US unofficial relations with Taiwan.",
+            "The Kuomintang (KMT) and the Democratic Progressive Party (DPP) are Taiwan's two largest parties."
+          ],
+          "mcq": {
+            "question": "Which US statute governs unofficial relations with Taiwan and provides for the sale of defensive arms?",
+            "options": ["Taiwan Relations Act of 1979", "Shanghai Communique of 1972", "Foreign Sovereign Immunities Act", "Taft-Hartley Act"],
+            "answer": 0,
+            "explain": "The Taiwan Relations Act (1979) is domestic law. The Shanghai Communique is a US-PRC diplomatic statement, not a statute."
+          },
+          "essay": "Argue for or against the US publicly commenting on Taiwan's local election results."
+        },
+        {
+          "story": 4,
+          "areas": ["World History and Geography", "U.S. Government, History, and Society"],
+          "angle": "Washington has backed Ukraine's territorial integrity and also pursued negotiations, with the White House, State and Treasury (sanctions) all involved. A ceasefire along the line of contact without recognition echoes the long-standing US non-recognition practice. Strikes on energy infrastructure bear on allied aid, sanctions and law-of-war questions.",
+          "static": "The Stimson Doctrine (1932) of non-recognition of territory taken by force, UN Charter Article 2(4) on the use of force, and the 1994 Budapest Memorandum security assurances.",
+          "facts": [
+            "Russia annexed Crimea in 2014 and claimed four more Ukrainian oblasts in September 2022; most states reject both claims.",
+            "The 1994 Budapest Memorandum gave Ukraine assurances from the US, UK and Russia when it gave up Soviet nuclear weapons.",
+            "UN Charter Article 2(4) prohibits the threat or use of force against a state's territorial integrity.",
+            "The Stimson Doctrine arose from Japan's 1931 seizure of Manchuria."
+          ],
+          "mcq": {
+            "question": "The Stimson Doctrine of 1932 held that the US would not recognise:",
+            "options": ["Governments that defaulted on war debts", "Territorial changes achieved by force", "Any state outside the League of Nations", "Colonial claims in Africa"],
+            "answer": 1,
+            "explain": "Secretary of State Henry Stimson declared non-recognition of territorial changes made by force, in response to Japan's seizure of Manchuria."
+          },
+          "essay": "Argue for or against the US supporting a ceasefire at the current line of contact without recognising Russian annexation."
+        },
+        {
+          "story": 5,
+          "areas": ["World History and Geography", "U.S. Government, History, and Society"],
+          "angle": "UNESCO listings are mainly a soft-power and cultural-diplomacy arena. The US announced in 2025 its withdrawal from UNESCO, effective at the end of 2026, which limits its influence in such bodies. The US is not a party to the 2003 ICH Convention, though State's cultural heritage programs engage on heritage protection through other channels.",
+          "static": "UNESCO's heritage framework: the 1972 World Heritage Convention (sites) versus the 2003 Convention for the Safeguarding of the Intangible Cultural Heritage, with its Representative List, Urgent Safeguarding List and Register of Good Practices.",
+          "facts": [
+            "The Convention for the Safeguarding of the Intangible Cultural Heritage was adopted in 2003 and entered into force in 2006.",
+            "The Representative List of the Intangible Cultural Heritage of Humanity is the main ICH list.",
+            "UNESCO was founded in 1945 and is headquartered in Paris.",
+            "The 1972 World Heritage Convention covers tangible sites, not intangible traditions."
+          ],
+          "mcq": {
+            "question": "Which UNESCO instrument created the Representative List of the Intangible Cultural Heritage of Humanity?",
+            "options": ["1972 World Heritage Convention", "1954 Hague Convention", "2003 Convention for the Safeguarding of the Intangible Cultural Heritage", "1970 Convention on illicit trafficking in cultural property"],
+            "answer": 2,
+            "explain": "The 2003 Convention established the ICH lists. The 1972 Convention covers World Heritage sites."
+          },
+          "essay": "Argue for or against the US staying out of UNESCO's cultural conventions."
+        },
+        {
+          "story": 6,
+          "areas": ["World History and Geography"],
+          "angle": "This is primarily a cultural-heritage story. The State Department's Bureau of Educational and Cultural Affairs runs the Ambassadors Fund for Cultural Preservation and the Cultural Heritage Center. Heritage cooperation with Egypt is a low-politics tool of public diplomacy.",
+          "static": "Ancient Egypt's chronology: the 26th (Saite) Dynasty, c. 664-525 BC, ruled the Delta from Sais before the Persian conquest. Buto (Per-Wadjet) was a major Delta religious centre.",
+          "facts": [
+            "The Nile Delta is a fertile, silt-built region where the Nile splits before reaching the Mediterranean.",
+            "Buto was the cult centre of the cobra goddess Wadjet, patron of Lower Egypt.",
+            "The 26th Dynasty ruled Egypt from about 664 BC to the Persian conquest in 525 BC.",
+            "Remote sensing, including satellite imagery, helps detect structures buried under Delta alluvium."
+          ],
+          "mcq": {
+            "question": "Which dynasty ruled Egypt around 600 BC, when a 2,600-year-old structure would have been built?",
+            "options": ["Twelfth Dynasty", "Eighteenth Dynasty", "Twenty-sixth (Saite) Dynasty", "Ptolemaic Dynasty"],
+            "answer": 2,
+            "explain": "About 600 BC falls within the 26th Dynasty (664-525 BC). The Ptolemies began in 305 BC."
+          },
+          "essay": "Argue for or against the US funding heritage preservation abroad as a diplomatic tool."
+        },
+        {
+          "story": 7,
+          "areas": ["World History and Geography"],
+          "angle": "Heritage finds in Egypt and Tunisia fit the US cultural-diplomacy toolkit, including the Ambassadors Fund for Cultural Preservation. The US implements the 1970 UNESCO Convention through the Convention on Cultural Property Implementation Act of 1983, and has import-restriction agreements with several states.",
+          "static": "The Ptolemaic dynasty (305-30 BC) and Rome's rise: Carthage was destroyed in 146 BC at the end of the Third Punic War, then refounded as a Roman colony.",
+          "facts": [
+            "Ptolemy I founded the Ptolemaic dynasty in 305 BC, and it ended with Cleopatra VII's death in 30 BC.",
+            "Alexander the Great founded Alexandria in 331 BC.",
+            "Rome destroyed Carthage in 146 BC at the end of the Third Punic War.",
+            "Carthage was traditionally founded by Phoenicians from Tyre."
+          ],
+          "mcq": {
+            "question": "Carthage was destroyed by Rome in 146 BC at the end of which conflict?",
+            "options": ["First Punic War", "Second Punic War", "Third Punic War", "Social War"],
+            "answer": 2,
+            "explain": "The Third Punic War (149-146 BC) ended with the destruction of Carthage. The Second ended at Zama in 202 BC."
+          },
+          "essay": "Argue for or against the State Department prioritising archaeology and heritage programs over other public diplomacy tools."
+        }
+      ],
+      "desk": [
+        {
+          "headline": "China and North Korea announce Kim Jong Un state visit to Beijing",
+          "category": "Foreign policy",
+          "areas": ["World History and Geography"],
+          "summary": "China and North Korea announced on Monday, 30 November 2026, that Kim Jong Un will visit China at the invitation of Xi Jinping. The visit is described as a state visit. Dates and agenda were not confirmed in the report available.",
+          "why": "Sino-North Korean relations bear on US Korean Peninsula policy and sanctions enforcement. Revise the Korean War armistice (1953), the 1961 China-DPRK treaty and the UN sanctions regime.",
+          "facts": [
+            "The visit was announced by both China and North Korea on Monday, 30 November 2026.",
+            "Xi Jinping extended the invitation to Kim Jong Un.",
+            "The Korean War ended in an armistice in 1953, not a peace treaty."
+          ],
+          "mcq": {
+            "question": "The 1953 agreement that halted fighting in the Korean War was a:",
+            "options": ["Peace treaty", "Armistice", "Mutual defense treaty", "Non-aggression pact"],
+            "answer": 1,
+            "explain": "The 1953 agreement was an armistice; no formal peace treaty has been signed."
+          },
+          "sources": [
+            {"name": "NPR (headline only; full page not available when checked)", "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit"}
+          ]
+        },
+        {
+          "headline": "G20 leaders' summit at Trump National Doral, Miami, set for 14-15 December",
+          "category": "Foreign policy",
+          "areas": ["World History and Geography", "Economics"],
+          "summary": "The US hosts the 21st G20 leaders' summit at Trump National Doral on 14-15 December 2026. A July 2026 report relayed by The Star said the US is working to make it a backdrop for a Trump-Xi meeting. Reporting says South Africa was not invited. Xi's attendance was not officially confirmed in the sources used.",
+          "why": "The G20 is a core multilateral economic forum, and candidates should know how it differs from the G7 and the UN. Revise the G20's 1999 founding and the US-China trade relationship.",
+          "facts": [
+            "Summit dates are 14-15 December 2026, at Trump National Doral Miami.",
+            "The US theme is 'Growth through Deregulation, Energy Abundance, and Innovation'.",
+            "Trump announced South Africa would not be invited.",
+            "Xi's attendance was not officially confirmed in the sources used."
+          ],
+          "mcq": {
+            "question": "In which year was the G20 forum of finance ministers and central bank governors founded, following the Asian financial crisis?",
+            "options": ["1975", "1989", "1999", "2008"],
+            "answer": 2,
+            "explain": "The G20 was founded in 1999 as a forum of finance ministers and central bank governors. Leaders' summits began in 2008."
+          },
+          "sources": [
+            {"name": "The Star (SCMP report)", "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/07/03/us-hollows-out-g20-agenda-casts-miami-summit-as-backdrop-for-trump-xi-meeting-sources"},
+            {"name": "CBS News", "url": "https://www.cbsnews.com/news/trump-g20-summit-2026-doral-resort-florida"}
+          ]
+        }
+      ],
+      "notes": "The Washington desk is short today. Coverage of 29 November to 1 December was thin, and items that could not be tied to a reliable source were left out, including a reported US advisory on China, Federal Reserve rate expectations for the December meeting and Supreme Court background. The Kim visit item rests on a headline and snippet, and the G20 item is recent context rather than news from the last 48 hours. Check the Fed calendar on federalreserve.gov and congress.gov for developments."
+    }
+  },
+  "counsel": {
+    "overview": "Today's stories share one pattern: agreements that exist on paper while the fighting continues underneath. The US-Iran war, Gaza's ceasefire and Ukraine's offer to freeze the line each depend on mediators who hold mandates but little power to enforce them. Mines in Hormuz and winter strikes on Ukraine's grid show how cheap weapons can hold economies hostage while diplomacy stalls. Taiwan's split election shows voters complicating the national script, much as Gaza's parties resist the Board of Peace's sequence. The Mediterranean finds and the UNESCO session in Xiamen remind us that history and heritage are still being uncovered, listed and used as soft power.",
+    "omens": [
+      {"title": "Mediators without muscle", "detail": "The Qatari channel on Iran (story 1), the Board of Peace in Gaza (story 2) and the idea of a freeze in Ukraine (story 4) all lean on go-betweens that cannot enforce terms. History's parallels, from the 1947 Palestine Mandate to the Korean armistice, say such arrangements last only with guarantees behind them."},
+      {"title": "Cheap weapons, costly chokepoints", "detail": "Mines in Hormuz (story 1) and strikes on Ukraine's power grid ahead of winter (story 4) both turn low-cost attacks into pressure on energy markets and civilians. Importers such as India feel the effect through fuel prices."},
+      {"title": "Local votes, national signals", "detail": "Taiwan's split result (story 3) is a reminder that local elections rarely follow the national script, a lesson that applies as the Xi-Trump meeting at the G20 approaches and cross-strait posture is read from the ballot."},
+      {"title": "Heritage as soft power and as unfinished business", "detail": "UNESCO's Xiamen session (story 5) shows culture used as diplomacy, while the Buto, Alexandria and Carthage finds (stories 6 and 7) show how much of the ancient past still lies under modern cities and Nile mud. Each find is a hypothesis until excavation and inscriptions confirm it."}
+    ],
+    "method": "Huginn searched today's news first. Muninn then flew one memory flight per story, in parallel, to find what led up to it, while the UPSC and FSOT researchers wrote exam lenses and desks. Odin's counsel combines both ravens' reports. The ravens use live web search, so check early figures against the linked sources."
+  }
+}
