@@ -1,0 +1,999 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T00:35:41.169Z",
+  "huginn": {
+    "date": "2026-12-02",
+    "overview": "The world is stuck in several unfinished wars and standoffs. The US-Iran confrontation around Hormuz, the Russian assault on Ukraine, a fragile Gaza ceasefire and an escalating US pressure campaign in the Caribbean all continue, and none looks close to settling. The mood is tense and attritional, with Washington's willingness to use force against weaker neighbours the main new fear.",
+    "stories": [
+      {
+        "headline": "Netanyahu reportedly asked Washington for approval to strike Iran and was refused",
+        "category": "geopolitics",
+        "region": "Middle East",
+        "summary": "The Associated Press, citing officials from two Middle Eastern countries, reports that Israeli PM Benjamin Netanyahu asked the Trump administration this week for permission to attack Iran and was rebuffed. CNN reports he also sought backing from rival Gadi Eisenkot, who said on Monday that unity-government talks with Netanyahu's bloc had collapsed. Both reports were relayed in Democracy Now's 1 December headlines; the original AP and CNN pieces were not checked, and the claims rest on unnamed officials.",
+        "analysis": "Iran has been at war with the US and Israel since 28 February 2026, and the US has blockaded Iranian ports since April. A US refusal would suggest Washington wants to contain the conflict, not widen it, even as it keeps the blockade in place. The Israeli angle is domestic as well as strategic. A coalition in trouble and a contest with Eisenkot give Netanyahu reasons to project strength. This is also a test of how far the US can restrain an ally whose security doctrine favours pre-emption.",
+        "watch": "Whether Israel acts unilaterally, or whether Iran's threats against the US economy over a restarted war turn into action.",
+        "sources": [
+          {
+            "name": "Democracy Now, Headlines for December 1, 2026",
+            "url": "https://www.democracynow.org/2026/12/1/headlines"
+          }
+        ]
+      },
+      {
+        "headline": "US blockade of Iran and the Strait of Hormuz enters its eighth month",
+        "category": "geopolitics",
+        "region": "Middle East / Gulf",
+        "summary": "The US began blockading Iranian ports in April after talks in Pakistan failed, eased the blockade in June and reimposed it in July. In September, CENTCOM said it had redirected more than 100 ships. Iran disputes that traffic flows freely and says it controls the strait. An Al Jazeera live blog from 19 November 2026 still carried the headline 'Saudi-led coalition strikes Yemen, ships on fire in Hormuz'.",
+        "analysis": "Hormuz carries a large share of the world's seaborne oil and LNG, so both sides can hurt third countries. Washington is betting that rotating warships can sustain pressure indefinitely, as Defense Secretary Hegseth has said. Tehran is betting that attacks on shipping and its own coordinated passages will wear down insurers and Gulf neighbours. Energy importers such as India, Japan and China bear the cost. The Gulf states are now being drawn into the fighting directly.",
+        "watch": "Any sign of renewed talks, or a new attack on Gulf shipping or infrastructure.",
+        "sources": [
+          {
+            "name": "Al Jazeera, Iran war live, 19 Nov 2026",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/11/19/iran-war-live-saudi-led-coalition-strikes-yemen-ships-on-fire-in-hormuz"
+          },
+          {
+            "name": "Al Jazeera, US military claims Hormuz remains open amid blockade",
+            "url": "https://aljazeera.com/news/2026/9/16/us-military-claims-strait-of-hormuz-remains-open-amid-ongoing-blockade"
+          }
+        ]
+      },
+      {
+        "headline": "Reports say the US has studied airstrikes on Cuba as the WHO attacks the fuel blockade",
+        "category": "geopolitics",
+        "region": "Caribbean / Latin America",
+        "summary": "Spain's ABC reports that the US military has studied airstrike plans backed by thousands of 101st Airborne troops. It also says the White House is weighing installing a 'Cuban Delcy', a reference to Venezuela's interim president Delcy Rodriguez. WHO chief Tedros Adhanom Ghebreyesus called for the US fuel blockade of Cuba to be lifted. Cuban President Miguel Diaz-Canel says more than 100,000 people are waiting for surgery, including over 20,000 children. All of this comes second-hand through Democracy Now, and the ABC report is unconfirmed.",
+        "analysis": "The pattern echoes the earlier Venezuela campaign, with economic strangulation followed by military options and a plan to place a compliant figure in power. It revives the Monroe Doctrine in a harsher form. The humanitarian argument is now being made by a UN agency, not only by Havana. Latin American governments, who generally dislike intervention, face pressure to respond.",
+        "watch": "Any official US confirmation or denial, and reactions from Mexico, Brazil and the UN.",
+        "sources": [
+          {
+            "name": "Democracy Now, Headlines for December 1, 2026",
+            "url": "https://www.democracynow.org/2026/12/1/headlines"
+          }
+        ]
+      },
+      {
+        "headline": "Russia hits Kyiv in rare daytime raid as Zaporizhzhia nuclear plant runs on diesel",
+        "category": "geopolitics",
+        "region": "Eastern Europe",
+        "summary": "A Russian daytime attack on Kyiv killed at least four people, and the Dnipro bridges were closed at rush hour. In Zaporizhzhia, a 14-year-old girl was pulled alive from rubble after an airstrike killed her mother. The Zaporizhzhia nuclear plant has relied on diesel generators since 25 November. The IAEA says this is at least the 28th loss of power to its cooling systems. Russia's nuclear chief proposed a local ceasefire so power lines can be repaired.",
+        "analysis": "Daytime strikes on the capital are meant to maximise civilian disruption and show that Ukrainian air defences are stretched. The nuclear plant is the sharpest risk, because repeated power losses wear down safety margins. Moscow's repair-ceasefire offer also serves its own aim of keeping control of the site. Peace diplomacy that began in late 2025 has not ended the fighting.",
+        "watch": "Whether a local ceasefire around Zaporizhzhia is agreed, and whether the IAEA reports another power loss.",
+        "sources": [
+          {
+            "name": "Democracy Now, Headlines for December 1, 2026",
+            "url": "https://www.democracynow.org/2026/12/1/headlines"
+          }
+        ]
+      },
+      {
+        "headline": "Israeli strikes continue in Gaza despite the ceasefire",
+        "category": "geopolitics",
+        "region": "Middle East",
+        "summary": "On 1 December an Israeli strike in al-Mawasi, an area Israel had declared a safe zone, killed one Palestinian and wounded two. An artillery strike on a home in Khan Younis killed a woman and her 3-year-old daughter, and a drone killed a 14-year-old in central Gaza. The strikes continue under the ceasefire that took effect in October 2025. Late July brought a US-announced Board of Peace deal on Hamas disarmament.",
+        "analysis": "The ceasefire has become a low-intensity war with a diplomatic label. The unresolved questions of disarmament, Israeli withdrawal and governance leave room for strikes that each side justifies as enforcement. Israeli coalition politics, with the conscription dispute and election manoeuvring, make restraint costly for Netanyahu. Reconstruction and any international force depend on the truce holding.",
+        "watch": "Progress or collapse of the Hamas disarmament arrangement under the Board of Peace.",
+        "sources": [
+          {
+            "name": "Democracy Now, Headlines for December 1, 2026",
+            "url": "https://www.democracynow.org/2026/12/1/headlines"
+          },
+          {
+            "name": "Al Jazeera, Gaza disarmament agreement (31 Jul 2026)",
+            "url": "https://aljazeera.com/news/2026/7/31/gaza-board-of-peace-announces-hamas-disarmament-agreement-what-we-know"
+          }
+        ]
+      },
+      {
+        "headline": "Pentagon boat strike in the Caribbean raises the reported toll to at least 246",
+        "category": "geopolitics",
+        "region": "Americas",
+        "summary": "US Southern Command released video of a strike it says killed six 'narco-terrorists', without evidence of drugs. Democracy Now reports that, if the Pentagon's own figures are accurate, the campaign has killed at least 246 people; this total was not independently confirmed. A UN human rights expert said last month that the strikes may amount to crimes against humanity.",
+        "analysis": "The campaign treats drug trafficking as armed conflict, which sidesteps ordinary law-enforcement and due-process rules. Allies and UN bodies dispute that legal theory. The strikes are also the military backdrop to US pressure on Venezuela and now Cuba. Congress and the courts have so far done little to check the programme.",
+        "watch": "Any UN or congressional action on the legality of the strikes.",
+        "sources": [
+          {
+            "name": "Democracy Now, Headlines for December 1, 2026",
+            "url": "https://www.democracynow.org/2026/12/1/headlines"
+          }
+        ]
+      },
+      {
+        "headline": "UNESCO's intangible heritage committee meets in Xiamen",
+        "category": "culture",
+        "region": "East Asia / Global",
+        "summary": "UNESCO's 21st session of the Intangible Cultural Heritage Committee opened in Xiamen, China, on 30 November and runs to 5 December, according to UNESCO's session page. Its agenda lists 59 nominations for the Representative List and 4 for Urgent Safeguarding. The 2025 session in New Delhi added 67 elements, bringing the Living Heritage lists to 849 practices across 157 countries. No 2026 decisions had been confirmed at the time of writing.",
+        "analysis": "Inscription brings prestige, tourism and funding, so governments lobby hard for it. The 2025 meeting in India showed how host countries use the process for soft power, and China will do the same. For UPSC and FSOT candidates the key distinction is between the Representative List and the Urgent Safeguarding List. The 2003 Convention protects living practice rather than monuments.",
+        "watch": "Which nominations are inscribed, and how many are on the Urgent Safeguarding list.",
+        "sources": [
+          {
+            "name": "UNESCO, 21st session of the Committee",
+            "url": "https://ich.unesco.org/en/21com"
+          },
+          {
+            "name": "EAFF, UNESCO adds 67 new elements (Dec 2025)",
+            "url": "https://www.eaff.eu/en/news/2025-12-16-unesco-adds-67-new-elements-to-the-intangible-cultural-heritage-lists"
+          }
+        ]
+      }
+    ],
+    "threads_to_watch": [
+      "US-Iran blockade and Hormuz shipping",
+      "Israeli pre-emption debate over Iran",
+      "US military options on Cuba",
+      "Zaporizhzhia nuclear plant power loss",
+      "Gaza ceasefire and Hamas disarmament",
+      "Legality of US Caribbean boat strikes",
+      "UNESCO intangible heritage session in Xiamen",
+      "Israeli coalition and Eisenkot talks"
+    ],
+    "notes": "News coverage dated 2 December was thin, so most of today's items rest on Democracy Now's 1 December headlines and could not be cross-checked against the original wires. Several are second-hand claims: the Spanish ABC report on Cuba and the AP and CNN reports on Netanyahu. No verified history or archaeology story dated today was found, so the brief carries none."
+  },
+  "muninn": {
+    "date": "2026-12-01",
+    "overview": "Almost every story today is a stalled arrangement that never reached a settlement. These include a ceasefire with Iran that became a blockade, a Gaza truce with continuing strikes, and a nuclear plant held together by diesel. Washington's reported restraint on Israel and its coercion of Cuba show a pattern of tightening pressure while avoiding open escalation, which history suggests lasts a long time and fails to resolve anything.",
+    "on_this_day": {
+      "year": "1823",
+      "event": "On 2 December 1823 President James Monroe told Congress in his annual message that the Americas were closed to new European colonisation, the principle later called the Monroe Doctrine.",
+      "why_it_matters": "It is the root of the US claim to a special sphere of influence in the Caribbean and Latin America, which echoes in the Cuba blockade and the boat strikes."
+    },
+    "memories": [
+      {
+        "story": 1,
+        "yesterday": "Reports citing Middle Eastern officials, relayed by AP and CNN, say Netanyahu sought Washington's backing for a strike on Iran and did not get it. Trump has called a similar earlier report 'fake news', and Israel's government has denied a confrontation. Washington has announced no new joint operation.",
+        "backstory": "Israel and the US went from the June 2025 strikes to the war that began on 28 February 2026. A ceasefire was announced on 8 April, but talks in Pakistan failed a few days later and the US began its blockade of Iranian ports on 13 April. In late October 2026 Business Today and others reported that Netanyahu wanted to hit Iran before Israel's election and that Trump withheld a green light. Netanyahu has said that in June 2025 he informed Trump rather than asking permission, so the question of who decides is a long-running friction.",
+        "precedent": "In 2009-2012 Israeli leaders repeatedly floated a unilateral strike on Iran's nuclear sites while Washington lobbied against it, and Netanyahu and Barak held back. The lesson is that Israeli threats are partly leverage on Washington, and US vetoes tend to work until Israel judges its own security margin is gone.",
+        "timeline": [
+          {
+            "date": "June 2025",
+            "event": "Israel strikes Iran; Netanyahu says he informed Trump rather than seeking approval"
+          },
+          {
+            "date": "2026-02-28",
+            "event": "US-Israeli war on Iran begins; Iran effectively takes control of Hormuz"
+          },
+          {
+            "date": "2026-04-08",
+            "event": "Ceasefire announced"
+          },
+          {
+            "date": "2026-04-13",
+            "event": "US blockade of Iranian ports begins after talks in Pakistan fail"
+          },
+          {
+            "date": "2026-10-27",
+            "event": "Reports say Trump refused Netanyahu a pre-election strike; Trump calls the report fake news"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Business Today on Netanyahu pre-election strike request",
+            "url": "https://www.businesstoday.in/world/story/netanyahu-wanted-to-attack-iran-before-elections-but-trump-did-not-give-the-green-light-report-563838-2026-10-27"
+          },
+          {
+            "name": "Al Jazeera on the Hormuz blockade",
+            "url": "https://www.aljazeera.com/news/2026/4/13/trumps-threat-to-blockade-hormuz-why-its-wars-latest-major-escalation"
+          }
+        ]
+      },
+      {
+        "story": 2,
+        "yesterday": "No single new event is confirmed in the last 72 hours. The blockade passed seven months and moved into its eighth, with Hormuz reported open to non-Iranian traffic while Iranian ports stay shut.",
+        "backstory": "After Iran seized practical control of the strait at the start of the war on 28 February, a ceasefire on 8 April collapsed into a diplomatic stalemate. Trump announced a blockade of ships entering or leaving Iranian ports, and CENTCOM began enforcing it on 13 April while saying neutral transit would not be impeded. In July Iran threatened to close all regional oil export routes in response. Since then the blockade has become a standing economic siege that outlasts the ceasefire.",
+        "precedent": "The Allied blockade of Germany in 1914-1919 and the 1962 Cuban 'quarantine' show that blockades are acts of war that grind down economies slowly and rarely force quick capitulation. The lesson is that they last far longer than planned and breed their own escalation risks at sea.",
+        "timeline": [
+          {
+            "date": "2026-02-28",
+            "event": "War begins; Iran takes control of Hormuz"
+          },
+          {
+            "date": "2026-04-08",
+            "event": "Ceasefire announced"
+          },
+          {
+            "date": "2026-04-12",
+            "event": "Pakistan talks end without a deal; Trump threatens blockade"
+          },
+          {
+            "date": "2026-04-13",
+            "event": "CENTCOM begins blockade of Iranian ports"
+          },
+          {
+            "date": "2026-07-15",
+            "event": "Iran threatens to block all regional oil export routes"
+          }
+        ],
+        "sources": [
+          {
+            "name": "PBS NewsHour on the blockade",
+            "url": "https://www.pbs.org/newshour/world/u-s-military-is-poised-to-blockade-iranian-ports-while-tehran-threatens-ports-in-the-mideast"
+          },
+          {
+            "name": "OPB on the July standoff",
+            "url": "https://www.opb.org/article/2026/07/15/the-u-s-iran-standoff-over-the-strait-of-hormuz-intensifies/"
+          }
+        ]
+      },
+      {
+        "story": 3,
+        "yesterday": "An unconfirmed ABC Spain report says the US has studied airstrikes on Cuba, and the WHO has criticised the fuel blockade. The strike report has no corroboration in other outlets.",
+        "backstory": "Trump announced a fuel blockade of Cuba on 29 January 2026, threatening tariffs on any country supplying the island with fuel. The UN system in Cuba launched a $94.1 million emergency appeal in March, and the health system has reportedly buckled, with Cuba's ministry citing a fall in childhood cancer survival from 85 to 65 percent. New US sanctions announced on 23 July were condemned by UN human rights experts. The pressure fits a decades-long US policy of economic coercion of Havana.",
+        "precedent": "The 1962 Cuban Missile Crisis is the closest parallel of the US using naval force around Cuba, but the 1961 Bay of Pigs shows that military pressure can entrench the government it targets. Both suggest that force against Cuba tends to harden the regime rather than topple it.",
+        "timeline": [
+          {
+            "date": "1962-10",
+            "event": "Cuban Missile Crisis and US naval quarantine"
+          },
+          {
+            "date": "2026-01-29",
+            "event": "Trump announces fuel blockade of Cuba"
+          },
+          {
+            "date": "2026-03",
+            "event": "UN launches $94.1m emergency appeal for Cuba"
+          },
+          {
+            "date": "2026-07-23",
+            "event": "New US sanctions, condemned by UN experts"
+          }
+        ],
+        "sources": [
+          {
+            "name": "UN News on Cuba",
+            "url": "https://news.un.org/en/story/2026/08/1168094"
+          },
+          {
+            "name": "Al Jazeera on Cuban healthcare",
+            "url": "https://www.aljazeera.com/news/longform/2026/7/30/to-play-god-cubas-healthcare-system-collapses-under-us-pressure"
+          },
+          {
+            "name": "ABC News on the blockade's impact on children",
+            "url": "https://abcnews.com/Health/wireStory/cuba-quantifies-impact-us-oil-blockade-childrens-health-133902295"
+          }
+        ]
+      },
+      {
+        "story": 4,
+        "yesterday": "Russia struck Kyiv in a rare daytime raid, and the IAEA reports that the Zaporizhzhia plant is again relying on diesel generators after losing off-site power, at least its 28th such loss. Details of the raid itself were not independently verified.",
+        "backstory": "Russia seized the Zaporizhzhia plant, Europe's largest, in March 2022. Its six reactors are shut down but still need cooling power, and the lines to the grid have been cut repeatedly by shelling and drone strikes, with each side blaming the other. In August 2026 the plant spent more than a week without external power, on a roughly 10-day diesel reserve, which was the 27th blackout. IAEA chief Rafael Grossi has repeatedly tried to broker local ceasefires so that repair crews can reach the lines.",
+        "precedent": "Fukushima in 2011 showed that a station blackout, meaning a loss of both grid and backup power, is the main path to reactor core damage even in shutdown reactors. The lesson is that diesel backup is a thin margin, not a safety net.",
+        "timeline": [
+          {
+            "date": "2022-03",
+            "event": "Russian forces seize Zaporizhzhia plant"
+          },
+          {
+            "date": "2023-03",
+            "event": "Plant loses power during large Russian missile attack, about 11 hours on diesel"
+          },
+          {
+            "date": "2025-12",
+            "event": "Plant runs on diesel for over an hour during a night attack"
+          },
+          {
+            "date": "2026-08",
+            "event": "Over a week without off-site power; 27th blackout, 10-day diesel supply"
+          },
+          {
+            "date": "2026-11-25",
+            "event": "Plant switches to diesel generators again; IAEA counts at least the 28th loss of power"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera on the August 2026 blackout",
+            "url": "https://aljazeera.com/news/2026/8/29/ukrainian-nuclear-power-plant-without-external-power-for-over-a-week"
+          },
+          {
+            "name": "UN News on 2023 outage",
+            "url": "https://news.un.org/en/story/2023/03/1134417"
+          },
+          {
+            "name": "Ukrainska Pravda on December 2025 outage",
+            "url": "https://www.pravda.com.ua/eng/news/2025/12/13/8011684"
+          }
+        ]
+      },
+      {
+        "story": 5,
+        "yesterday": "Israeli strikes in Gaza continued, as they have throughout the truce, while the Board of Peace disarmament framework remains unimplemented. No specific new development was confirmed for the last 72 hours.",
+        "backstory": "The ceasefire under Trump's 20-point plan took effect in October 2025, with Israeli forces holding positions behind a 'Yellow Line'. On 31 July 2026 Trump announced that the Board of Peace had reached a phased Hamas disarmament deal, with heavy weapons and tunnel decommissioning estimated at 200 to 350 days. By early August the Board of Peace said Israel would not withdraw from the Yellow Line until decommissioning was complete. Reporting then said Israeli attacks had killed about 1,250 people since the ceasefire, and Board of Peace envoy Nickolay Mladenov urged Netanyahu to halt the strikes.",
+        "precedent": "The 1993 Oslo process and the 2005 to 2006 aftermath of Israel's Gaza withdrawal show how phased deals stall when each side demands the other move first. The sequencing dispute over disarmament versus withdrawal is the classic version of that trap.",
+        "timeline": [
+          {
+            "date": "2025-10",
+            "event": "Gaza ceasefire takes effect"
+          },
+          {
+            "date": "2026-07-31",
+            "event": "Trump announces Hamas disarmament deal via Board of Peace"
+          },
+          {
+            "date": "2026-08-04",
+            "event": "Board of Peace says no Israeli withdrawal before disarmament"
+          },
+          {
+            "date": "2026-08",
+            "event": "Reports of about 1,250 killed since the ceasefire; Mladenov urges halt to strikes"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera on the disarmament agreement",
+            "url": "https://aljazeera.com/news/2026/7/31/gaza-board-of-peace-announces-hamas-disarmament-agreement-what-we-know"
+          },
+          {
+            "name": "Al Jazeera on no withdrawal before disarmament",
+            "url": "https://www.aljazeera.com/news/2026/8/4/board-of-peace-says-no-israeli-withdrawal-from-gaza-before-hamas-disarms"
+          },
+          {
+            "name": "NPR on the disarmament deal",
+            "url": "https://npr.org/2026/07/31/g-s1-136500/trump-hamas-gaza"
+          },
+          {
+            "name": "PBS on the envoy meeting Netanyahu",
+            "url": "https://pbs.org/newshour/world/board-of-peace-envoy-meets-with-netanyahu-on-gaza-disarmament-deal-urges-halt-to-strikes"
+          }
+        ]
+      },
+      {
+        "story": 6,
+        "yesterday": "The Pentagon announced another strike on a small vessel in the Caribbean, and Democracy Now reports the tally at at least 246 dead. That exact figure is not independently confirmed; the closest verified count found was at least 235 killed in 70 strikes.",
+        "backstory": "The campaign began in early September 2025 against boats the administration calls narco-terrorist vessels. The toll was about 64 by early November 2025 and at least 145 by February 2026. Strikes have spread from the Caribbean to the eastern Pacific, with occasional survivors. Legal critics argue that these are extrajudicial killings outside any recognised armed conflict, and the administration treats the cartels as combatants.",
+        "precedent": "The 1980s Reagan-era drug interdiction and the 1989 invasion of Panama used force against traffickers, but arrested rather than killed suspects. The lesson is that lethal strikes without trials set a legal precedent that other states can cite.",
+        "timeline": [
+          {
+            "date": "2025-09",
+            "event": "First US strikes on alleged drug boats"
+          },
+          {
+            "date": "2025-11",
+            "event": "Toll reaches about 64 to 70"
+          },
+          {
+            "date": "2026-02",
+            "event": "Toll at least 145 per AP"
+          },
+          {
+            "date": "2026-12-01",
+            "event": "Reported toll at least 246 (Democracy Now, citing Pentagon figures)"
+          }
+        ],
+        "sources": [
+          {
+            "name": "USNI News on the early-November 2025 strike",
+            "url": "https://news.usni.org/2025/11/03/3-killed-in-weekend-strike-on-suspected-narco-boat-in-the-caribbean"
+          },
+          {
+            "name": "ADN/AP on February 2026 strikes",
+            "url": "https://www.adn.com/nation-world/2026/02/17/strikes-on-3-more-alleged-drug-boats-kill-11-people-pentagon-says/"
+          }
+        ]
+      },
+      {
+        "story": 7,
+        "yesterday": "The 21st session of UNESCO's Intergovernmental Committee for the Safeguarding of the Intangible Cultural Heritage opened in Xiamen on 30 November and runs to 5 December.",
+        "backstory": "The committee, created under the 2003 Convention, decides which living traditions join the Representative List or the Urgent Safeguarding List. China hosts the session, which is chaired by Vice-Minister of Culture and Tourism Gao Zheng. The agenda holds 59 nominations for the Representative List and 4 for Urgent Safeguarding. China is one of the most-inscribed states, and the 20th session in New Delhi moved its Hezhen Yimakan storytelling from the urgent list to the Representative List.",
+        "precedent": "The 2003 Convention was itself a reaction to the 1972 World Heritage Convention's focus on monuments, and aimed to protect practices, not just buildings. Its lists show that heritage recognition is also soft power, as host states often use sessions for national showcases.",
+        "timeline": [
+          {
+            "date": "2003",
+            "event": "UNESCO adopts the Convention for the Safeguarding of the Intangible Cultural Heritage"
+          },
+          {
+            "date": "2025-12",
+            "event": "20th session in New Delhi; China later confirmed as 2026 host"
+          },
+          {
+            "date": "2026-11-30",
+            "event": "21st session opens in Xiamen"
+          },
+          {
+            "date": "2026-12-05",
+            "event": "Scheduled close of session"
+          }
+        ],
+        "sources": [
+          {
+            "name": "UNESCO 21COM page",
+            "url": "https://ich.unesco.org/en/21com"
+          },
+          {
+            "name": "UNESCO on China hosting the 21st session",
+            "url": "https://ich.unesco.org/en/news/china-to-host-the-21st-session-of-the-committee-in-2026-13578"
+          },
+          {
+            "name": "The Star on Xiamen hosting",
+            "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2025/12/14/xiamen-to-host-unesco-2026-meeting"
+          }
+        ]
+      }
+    ],
+    "notes": "Several recent items could not be independently confirmed: the 1 December AP and CNN report on Netanyahu (an October 2026 version of the story was found instead), the ABC Spain report on Cuba, the Kyiv raid details and the exact toll of 246. Historical precedents are drawn from general background knowledge rather than fetched pages."
+  },
+  "exam": {
+    "upsc": {
+      "lenses": [
+        {
+          "story": 1,
+          "papers": [
+            "GS2"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests"
+          ],
+          "angle": "A US refusal to green-light an Israeli strike on Iran signals Washington's wish to contain escalation, which directly matters to India's energy security, Chabahar interests and the 9 million-plus Indian diaspora in West Asia. India balances strategic ties with Israel (defence, tech, I2U2) against historic ties with Iran. Note the report rests on anonymous officials, so treat it as unconfirmed.",
+          "static": "India's West Asia policy (Link West), I2U2 grouping, India-Middle East-Europe Economic Corridor (IMEC), Chabahar Port",
+          "facts": [
+            "I2U2 comprises India, Israel, the UAE and the USA; it was launched in 2021 and first leaders' summit was held in 2022.",
+            "India has long followed a policy of de-hyphenation between Israel and Palestine, and separate engagement with Iran.",
+            "Chabahar port lies in Iran's Sistan-Baluchestan province on the Gulf of Oman; India developed its Shahid Beheshti terminal.",
+            "IMEC was announced at the G20 New Delhi Summit in September 2023."
+          ],
+          "mcq": {
+            "question": "Which one of the following groups of countries constitutes the I2U2 grouping?",
+            "options": [
+              "India, Iran, Uzbekistan, USA",
+              "India, Israel, UAE, USA",
+              "India, Israel, UK, USA",
+              "India, Italy, UAE, UK"
+            ],
+            "answer": 1,
+            "explain": "I2U2 stands for India, Israel, United Arab Emirates and United States; it focuses on food security, water, energy, transport, space and health."
+          },
+          "mains": "West Asian escalation involving Israel and Iran tests India's strategy of balancing multiple partners. Examine the implications for India's energy and diaspora interests and suggest a diplomatic response. (150 words)"
+        },
+        {
+          "story": 2,
+          "papers": [
+            "GS2",
+            "GS3",
+            "Prelims"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Infrastructure: Energy",
+            "Important International institutions, agencies and fora"
+          ],
+          "angle": "Hormuz carries roughly a fifth of world oil trade, and India imports over 80 percent of its crude oil needs, much of it from Gulf suppliers, so a prolonged blockade raises freight, insurance and fuel costs and threatens inflation and the current account. It also tests India's Strategic Petroleum Reserves and its push to diversify suppliers and routes. Indian-flag vessels and seafarers are also exposed.",
+          "static": "Strait of Hormuz geography, Strategic Petroleum Reserves (ISPRL), freedom of navigation under UNCLOS (transit passage), energy diversification",
+          "facts": [
+            "The Strait of Hormuz links the Persian Gulf with the Gulf of Oman and Arabian Sea; Iran lies to its north, Oman (Musandam) to its south.",
+            "Roughly one fifth of global oil consumption and a large share of LNG trade has typically passed through the strait.",
+            "UNCLOS Part III guarantees the right of transit passage through straits used for international navigation.",
+            "India's SPR caverns are at Visakhapatnam, Mangaluru and Padur, managed by Indian Strategic Petroleum Reserves Ltd."
+          ],
+          "mcq": {
+            "question": "The Strait of Hormuz connects which of the following water bodies?",
+            "options": [
+              "Red Sea and Gulf of Aden",
+              "Persian Gulf and Gulf of Oman",
+              "Arabian Sea and Bay of Bengal",
+              "Mediterranean Sea and Red Sea"
+            ],
+            "answer": 1,
+            "explain": "Hormuz lies between Iran and Oman and links the Persian Gulf to the Gulf of Oman. Bab-el-Mandeb links the Red Sea and Gulf of Aden."
+          },
+          "mains": "A prolonged blockade of the Strait of Hormuz is a major threat to India's energy security. Discuss the vulnerabilities and the measures India should adopt to build resilience. (250 words)"
+        },
+        {
+          "story": 3,
+          "papers": [
+            "GS2",
+            "Prelims"
+          ],
+          "topics": [
+            "Important International institutions, agencies and fora, their structure, mandate",
+            "Effect of policies and politics of developed and developing countries on India's interests"
+          ],
+          "angle": "The link to India is indirect. It matters as a test of unilateral sanctions versus multilateral norms, a theme in India's foreign policy, and India has consistently voted for UNGA resolutions against the US embargo on Cuba. WHO's call also highlights health impacts of coercive economic measures. The strike report is unconfirmed, so avoid treating it as fact.",
+          "static": "UNGA resolutions on the Cuba embargo, Helms-Burton Act 1996, WHO structure and regional offices, India's Non-Aligned heritage",
+          "facts": [
+            "The US embargo on Cuba dates from the early 1960s and was codified by the Helms-Burton Act of 1996.",
+            "The UN General Assembly has adopted a resolution against the embargo almost every year since 1992; India has supported it.",
+            "WHO is a UN specialised agency headquartered in Geneva; its constitution came into force on 7 April 1948.",
+            "WHO's South-East Asia Regional Office (SEARO) is headquartered in New Delhi."
+          ],
+          "mcq": {
+            "question": "Consider the following statements about the World Health Organization (WHO):\n1. It is a specialised agency of the United Nations.\n2. Its Regional Office for South-East Asia is headquartered in New Delhi.\nWhich of the statements given above is/are correct?",
+            "options": [
+              "1 only",
+              "2 only",
+              "Both 1 and 2",
+              "Neither 1 nor 2"
+            ],
+            "answer": 2,
+            "explain": "WHO is a UN specialised agency and SEARO is based in New Delhi, so both statements are correct."
+          },
+          "mains": "Unilateral economic sanctions and blockades raise questions of legality and humanitarian impact. Critically examine India's position on such measures with reference to the Cuba embargo. (150 words)"
+        },
+        {
+          "story": 4,
+          "papers": [
+            "GS2",
+            "GS3",
+            "Prelims"
+          ],
+          "topics": [
+            "Important International institutions, agencies and fora, their structure, mandate",
+            "Awareness in the fields of nuclear technology"
+          ],
+          "angle": "Repeated loss of off-site power at Europe's largest nuclear plant shows the safety risks of nuclear facilities in war zones, relevant to India's civil nuclear expansion and its stand on nuclear safety. India has called for dialogue and diplomacy on Ukraine while buying Russian oil and defence goods, so the war keeps shaping India's strategic balancing. Direct impact on India is limited.",
+          "static": "IAEA (statute, safeguards, Board of Governors), Convention on Nuclear Safety, India's nuclear liability law and 3-stage programme",
+          "facts": [
+            "The IAEA was established in 1957 and is headquartered in Vienna; it reports to the UN General Assembly and Security Council.",
+            "The IAEA is an autonomous organisation within the UN system, not formally a UN specialised agency.",
+            "Zaporizhzhia is Europe's largest nuclear power plant, with six VVER reactors, held by Russia since March 2022.",
+            "Nuclear plants need external power to run cooling systems even when reactors are shut down; diesel generators are the backup."
+          ],
+          "mcq": {
+            "question": "Which one of the following statements about the International Atomic Energy Agency (IAEA) is correct?",
+            "options": [
+              "It is a specialised agency of the United Nations.",
+              "It reports to the UN General Assembly and the UN Security Council.",
+              "Its headquarters is in Geneva.",
+              "It was established under the Treaty on the Non-Proliferation of Nuclear Weapons, 1968."
+            ],
+            "answer": 1,
+            "explain": "The IAEA, set up in 1957 and based in Vienna, is an autonomous body reporting to the UNGA and UNSC. It is not a specialised agency and predates the NPT."
+          },
+          "mains": "Military attacks near nuclear facilities in Ukraine have revived concerns on nuclear safety. Discuss the role of the IAEA and international law in addressing such risks. (150 words)"
+        },
+        {
+          "story": 5,
+          "papers": [
+            "GS2"
+          ],
+          "topics": [
+            "India and its neighbourhood- relations",
+            "Effect of policies and politics of developed and developing countries on India's interests"
+          ],
+          "angle": "India backs a negotiated two-state solution and has supplied humanitarian aid to Gaza, while also maintaining strong defence and technology ties with Israel. Continued violence after the ceasefire threatens stability of West Asia, shipping and the IMEC corridor. The Board of Peace arrangement is a new, US-led format whose standing in international law is still debated.",
+          "static": "Israel-Palestine conflict, two-state solution, India's Palestine policy, UNSC role, Oslo Accords",
+          "facts": [
+            "India recognised the State of Palestine in 1988 and was among the first non-Arab states to recognise the PLO in 1974.",
+            "India opened a Representative Office to Palestine in Gaza in 1996, later shifted to Ramallah.",
+            "India voted in favour of the UNGA ceasefire resolution on Gaza in December 2024.",
+            "The Oslo Accords of 1993 created the Palestinian Authority with limited self-rule."
+          ],
+          "mcq": {
+            "question": "India formally recognised the State of Palestine in which one of the following years?",
+            "options": [
+              "1947",
+              "1974",
+              "1988",
+              "1993"
+            ],
+            "answer": 2,
+            "explain": "India recognised the State of Palestine in 1988. In 1974 it recognised the PLO as the sole legitimate representative of the Palestinian people."
+          },
+          "mains": "Evaluate India's evolving policy towards the Israel-Palestine conflict. How does continued violence in Gaza affect India's strategic and economic interests? (250 words)"
+        },
+        {
+          "story": 6,
+          "papers": [
+            "GS2",
+            "GS3"
+          ],
+          "topics": [
+            "Important International institutions, agencies and fora, their structure, mandate",
+            "Role of External State and Non-State Actors in creating challenges to internal security"
+          ],
+          "angle": "The link to India is indirect. The case raises questions on use of force at sea, extrajudicial killing and universal human-rights norms, issues India raises in its own maritime and counter-narcotics policy. India is not an ICC member, so it follows such debates mainly through UN fora. Study it for law of the sea and international criminal law.",
+          "static": "UNCLOS (EEZ, high seas, flag-state jurisdiction), Rome Statute and ICC, UN Special Rapporteurs, India's non-membership of ICC",
+          "facts": [
+            "A coastal state's EEZ extends up to 200 nautical miles from baselines under UNCLOS.",
+            "On the high seas, ships are generally subject to the exclusive jurisdiction of their flag state.",
+            "The ICC sits in The Hague; the Rome Statute covers genocide, crimes against humanity, war crimes and aggression.",
+            "India has not signed or ratified the Rome Statute; the US also is not a party."
+          ],
+          "mcq": {
+            "question": "Consider the following statements about the International Criminal Court (ICC):\n1. Its seat is at The Hague.\n2. India is a State Party to the Rome Statute.\n3. It can try crimes against humanity.\nWhich of the statements given above are correct?",
+            "options": [
+              "1 and 2 only",
+              "2 and 3 only",
+              "1 and 3 only",
+              "1, 2 and 3"
+            ],
+            "answer": 2,
+            "explain": "The ICC sits at The Hague and prosecutes genocide, crimes against humanity, war crimes and aggression. India is not a party to the Rome Statute."
+          },
+          "mains": "Discuss the legal issues arising from the use of lethal military force against suspected drug vessels in international waters, with reference to UNCLOS and international human rights law. (150 words)"
+        },
+        {
+          "story": 7,
+          "papers": [
+            "GS1",
+            "Prelims"
+          ],
+          "topics": [
+            "Indian culture - salient aspects of Art Forms, Literature and Architecture from ancient to modern times",
+            "Important International institutions, agencies and fora"
+          ],
+          "angle": "India's living traditions regularly feature on UNESCO's ICH lists, so this is high-yield for Prelims and a soft-power theme for Mains. India hosted the committee in New Delhi in 2025, which raises interest in how it nominates elements. Know the difference between tangible World Heritage and the 2003 Intangible Heritage Convention.",
+          "static": "UNESCO 2003 Convention for Safeguarding of ICH, Representative List, Sangeet Natak Akademi as nodal body, India's inscribed elements",
+          "facts": [
+            "The UNESCO Convention for the Safeguarding of the Intangible Cultural Heritage was adopted in 2003; India ratified it in 2005.",
+            "Kumbh Mela was inscribed in 2017, Durga Puja in Kolkata in 2021 and Garba of Gujarat in 2023.",
+            "The World Heritage Convention of 1972 covers tangible cultural and natural sites, not living traditions.",
+            "Sangeet Natak Akademi is the Indian nodal agency for ICH nominations and documentation."
+          ],
+          "mcq": {
+            "question": "Which of the following are inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity?\n1. Kumbh Mela\n2. Durga Puja in Kolkata\n3. Garba of Gujarat\nSelect the correct answer using the code below.",
+            "options": [
+              "1 and 2 only",
+              "2 and 3 only",
+              "1 and 3 only",
+              "1, 2 and 3"
+            ],
+            "answer": 3,
+            "explain": "All three were inscribed: Kumbh Mela in 2017, Durga Puja in 2021 and Garba in 2023."
+          },
+          "mains": "Intangible cultural heritage is both a cultural treasure and an instrument of soft power. Discuss with examples from India and the challenges in safeguarding it. (150 words)"
+        }
+      ],
+      "desk": [],
+      "notes": "The India desk is empty today: five India-relevant items from the last 48 hours could not be verified against reliable sources, so none are published rather than risk wrong facts. Items to check directly: MoSPI's Q2 FY27 GDP release (due 30 November; reported figures vary), and the RBI MPC meeting (reportedly 2 to 4 December, outcome not yet out)."
+    },
+    "fsot": {
+      "lenses": [
+        {
+          "story": 1,
+          "areas": [
+            "U.S. Government, History, and Society",
+            "World History and Geography"
+          ],
+          "angle": "Washington's decision on whether to back or restrain an Israeli strike on Iran sits with the President as Commander in Chief, advised by the NSC, State (NEA Bureau) and DoD. Congress's lever is the 1973 War Powers Resolution, which covers US forces but not Israeli unilateral action. The reports rest on unnamed officials, so treat them as unconfirmed, and no official US position is reported.",
+          "static": "Presidential war powers, the War Powers Resolution, and the history of the Iran nuclear file (JCPOA, 2018 withdrawal, June 2025 strikes).",
+          "facts": [
+            "The War Powers Resolution (1973) requires notifying Congress within 48 hours of introducing US forces into hostilities.",
+            "The WPR requires withdrawal within 60 days, plus a possible 30-day extension, absent congressional authorization.",
+            "The US withdrew from the 2015 JCPOA in May 2018 under President Trump.",
+            "On 22 June 2025 the US struck Iran's Fordow, Natanz and Isfahan nuclear sites."
+          ],
+          "mcq": {
+            "question": "Under the War Powers Resolution of 1973, within how many hours must the President notify Congress after introducing US armed forces into hostilities?",
+            "options": [
+              "24 hours",
+              "48 hours",
+              "72 hours",
+              "96 hours"
+            ],
+            "answer": 1,
+            "explain": "Section 4(a)(1) requires a written report within 48 hours. The 60-day clock for withdrawal begins from that report."
+          },
+          "essay": "Should the US veto an ally's preventive strike on an adversary's nuclear program, or support it? Argue one side."
+        },
+        {
+          "story": 2,
+          "areas": [
+            "World History and Geography",
+            "Economics",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "A blockade of Iranian ports and the Hormuz approaches is executed by the Navy under US Central Command (CENTCOM), with Treasury (OFAC) sanctions and State diplomacy as parallel tools. US interests are freedom of navigation, oil price stability and constraining Iran. CENTCOM's reported figure of 100+ ships redirected is the stated operational result; the legal basis (a blockade is generally an act of war) invites congressional and international scrutiny.",
+          "static": "Strait of Hormuz geography and chokepoint economics; UNCLOS transit passage; naval blockade as an act of war.",
+          "facts": [
+            "The Strait of Hormuz links the Persian Gulf to the Gulf of Oman and is about 21 miles wide at its narrowest.",
+            "Roughly one-fifth of global oil consumption passes through Hormuz, according to the US Energy Information Administration.",
+            "UNCLOS grants ships and aircraft the right of transit passage through straits used for international navigation.",
+            "The US has signed but never ratified UNCLOS, yet treats most of its navigation provisions as customary law."
+          ],
+          "mcq": {
+            "question": "Under UNCLOS, which regime applies to passage through straits used for international navigation between one part of the high seas or EEZ and another?",
+            "options": [
+              "Innocent passage only",
+              "Transit passage",
+              "Archipelagic sea lanes passage",
+              "Right of hot pursuit"
+            ],
+            "answer": 1,
+            "explain": "Part III of UNCLOS establishes transit passage, which cannot be suspended by the coastal state. Innocent passage is the weaker regime in the territorial sea."
+          },
+          "essay": "Is a prolonged naval blockade an effective and lawful instrument of US coercion without a congressional vote? Argue for or against."
+        },
+        {
+          "story": 3,
+          "areas": [
+            "U.S. Government, History, and Society",
+            "World History and Geography"
+          ],
+          "angle": "The reported airstrike study is unconfirmed (a Spanish ABC report), so it should be treated cautiously. US policy toward Cuba is governed by the embargo codified in the 1996 Helms-Burton (LIBERTAD) Act, administered by Treasury's OFAC and Commerce's BIS, with State's Western Hemisphere Affairs bureau leading diplomacy. Any strike would raise War Powers and UN Charter Article 2(4) questions, and WHO calls for humanitarian relief add diplomatic pressure.",
+          "static": "US-Cuba relations from the Bay of Pigs to the embargo statutes; humanitarian exemptions in sanctions regimes.",
+          "facts": [
+            "The Helms-Burton Act of 1996 codified the Cuba embargo, so only Congress can fully lift it.",
+            "The Bay of Pigs invasion occurred in April 1961 and the Cuban Missile Crisis in October 1962.",
+            "The US has leased Guantanamo Bay from Cuba since 1903; Cuba disputes the lease's validity.",
+            "Tedros Adhanom Ghebreyesus has been WHO Director-General since 2017."
+          ],
+          "mcq": {
+            "question": "Which 1996 US law codified the Cuba embargo and limited the President's authority to lift it?",
+            "options": [
+              "Cuban Democracy Act",
+              "Helms-Burton Act",
+              "Platt Amendment",
+              "Trade Sanctions Reform Act"
+            ],
+            "answer": 1,
+            "explain": "The Cuban Liberty and Democratic Solidarity (LIBERTAD) Act, known as Helms-Burton, codified the embargo. The Cuban Democracy Act was 1992, and the Platt Amendment dates to 1901."
+          },
+          "essay": "Should the US use military force against Cuba, or rely on sanctions and diplomacy? Argue one side, addressing humanitarian costs."
+        },
+        {
+          "story": 4,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "The US backs Ukraine's sovereignty and supports IAEA efforts on nuclear safety, with State (Bureau of Arms Control and Nonproliferation), DOE/NNSA and the US Mission to the IAEA involved. Repeated loss of off-site power at Zaporizhzhia is a radiological risk and a nonproliferation and norms issue. Washington's stated position on the current strike is not reported here.",
+          "static": "Zaporizhzhia plant facts, the IAEA's role, and the 1994 Budapest Memorandum.",
+          "facts": [
+            "Zaporizhzhia is Europe's largest nuclear plant, with six VVER-1000 reactors, and has been Russian-occupied since March 2022.",
+            "The IAEA, headed by Rafael Grossi, is the UN-affiliated nuclear watchdog headquartered in Vienna.",
+            "In the 1994 Budapest Memorandum, Ukraine joined the NPT as a non-nuclear state in return for security assurances.",
+            "The US, UK and Russia signed the Budapest Memorandum; its assurances are political, not a binding defense guarantee."
+          ],
+          "mcq": {
+            "question": "In 1994, in exchange for security assurances from the US, UK and Russia, Ukraine acceded to which treaty as a non-nuclear-weapon state?",
+            "options": [
+              "Nuclear Non-Proliferation Treaty",
+              "Comprehensive Test Ban Treaty",
+              "Open Skies Treaty",
+              "Chemical Weapons Convention"
+            ],
+            "answer": 0,
+            "explain": "The Budapest Memorandum accompanied Ukraine's accession to the NPT and the removal of Soviet-era warheads. The other treaties were not its basis."
+          },
+          "essay": "Should nuclear power plants in war zones be protected by an international mechanism with enforcement powers? Argue for or against."
+        },
+        {
+          "story": 5,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "The US brokered the October 2025 ceasefire under the Trump plan and backs the Board of Peace framework. White House envoys, State and CENTCOM (which coordinates monitoring) are involved, with US interests in hostage return, regional stability and Israel's security. Continued strikes test the ceasefire's credibility, and the disarmament deal faces implementation hurdles.",
+          "static": "Arab-Israeli diplomacy from Camp David (1978) to Oslo (1993) and the Gaza ceasefire architecture.",
+          "facts": [
+            "The Camp David Accords of 1978 led to the 1979 Egypt-Israel peace treaty, the first between Israel and an Arab state.",
+            "The 1993 Oslo Accords created the Palestinian Authority as an interim self-governing body.",
+            "The Gaza ceasefire took effect in October 2025 under a US-backed plan.",
+            "Israel withdrew its settlers and troops from Gaza in 2005; Hamas took control in 2007."
+          ],
+          "mcq": {
+            "question": "Which body was created as an interim self-governing authority by the 1993 Oslo Accords?",
+            "options": [
+              "Palestine Liberation Organization",
+              "Palestinian Authority",
+              "Arab League",
+              "UNRWA"
+            ],
+            "answer": 1,
+            "explain": "Oslo I led to establishment of the Palestinian Authority. The PLO dates to 1964 and UNRWA to 1949."
+          },
+          "essay": "Is a phased ceasefire with armed-group disarmament a workable model for ending Gaza's conflict? Argue for or against."
+        },
+        {
+          "story": 6,
+          "areas": [
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "Lethal strikes on suspected drug boats shift counternarcotics from law enforcement (Coast Guard, DEA, DOJ under the Maritime Drug Law Enforcement Act) to a military framing under Article II and a claimed armed conflict with cartels. Congress's War Powers and oversight roles are at issue, along with Law of Armed Conflict and international human rights law. A UN expert's allegation is not a legal finding, and the US is not a party to the ICC.",
+          "static": "Law-enforcement versus armed-conflict paradigms, crimes against humanity under the Rome Statute, and US non-membership of the ICC.",
+          "facts": [
+            "The Rome Statute entered into force in 2002; the US signed in 2000 but withdrew its signature in 2002.",
+            "The Coast Guard is the lead US agency for maritime law enforcement and drug interdiction at sea.",
+            "The Maritime Drug Law Enforcement Act (1986) criminalizes drug trafficking aboard vessels subject to US jurisdiction.",
+            "UN special rapporteurs are independent experts and do not speak for the UN Secretary-General or Security Council."
+          ],
+          "mcq": {
+            "question": "Under the Rome Statute, crimes against humanity require acts committed as part of what?",
+            "options": [
+              "A widespread or systematic attack directed against a civilian population",
+              "Any killing outside an armed conflict",
+              "The use of prohibited weapons",
+              "An attack by a state's forces on foreign territory"
+            ],
+            "answer": 0,
+            "explain": "Article 7 defines crimes against humanity by this contextual element. The other options describe different or invented criteria."
+          },
+          "essay": "Should the US treat drug cartels as armed-conflict enemies rather than criminals? Argue for or against."
+        },
+        {
+          "story": 7,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "UNESCO's 2003 Convention for the Safeguarding of the Intangible Cultural Heritage is soft-power terrain where the US is not a party. State's Bureau of International Organization Affairs handles UNESCO policy, and the US has announced withdrawal from UNESCO effective 31 December 2026. Host-country politics (China) and cultural diplomacy shape how states use inscriptions.",
+          "static": "UNESCO heritage lists and conventions, and US withdrawals from and returns to UNESCO.",
+          "facts": [
+            "The 2003 Convention on Intangible Cultural Heritage entered into force in 2006.",
+            "Its main lists are the Representative List, the Urgent Safeguarding List and the Register of Good Practices.",
+            "The US left UNESCO in 1984 under President Reagan, rejoined in 2003, left in 2018 and rejoined in 2023.",
+            "The US announced in July 2025 it would withdraw again, effective 31 December 2026."
+          ],
+          "mcq": {
+            "question": "Under which US President did the United States first withdraw from UNESCO, in 1984?",
+            "options": [
+              "Jimmy Carter",
+              "Ronald Reagan",
+              "George H. W. Bush",
+              "Bill Clinton"
+            ],
+            "answer": 1,
+            "explain": "The Reagan administration left UNESCO effective 1984, citing politicization and mismanagement. George W. Bush rejoined in 2003."
+          },
+          "essay": "Does US withdrawal from UNESCO advance or harm American cultural and diplomatic interests? Argue one side."
+        }
+      ],
+      "desk": [
+        {
+          "headline": "Senate Democrats keep Chuck Schumer as leader over Chris Van Hollen",
+          "category": "Government",
+          "areas": [
+            "U.S. Government, History, and Society"
+          ],
+          "summary": "On December 1, 2026, Senate Democrats chose Chuck Schumer over Sen. Chris Van Hollen of Maryland in a closed-door secret ballot. NPR described it as the party's first contested Senate leadership election in more than three decades. The vote followed midterms in which, NPR reports, Democrats gained nine Senate seats, giving an incoming caucus of 56.",
+          "why": "The FSOT tests how Congress is organised, including party leadership, majorities and the filibuster. Revise the roles of majority and minority leader, caucus rules, and how the midterm cycle shifts committee control.",
+          "facts": [
+            "Senate Democrats voted December 1, 2026, by secret ballot, to retain Schumer as their leader.",
+            "Van Hollen, of Maryland, challenged Schumer for the post.",
+            "NPR reports Democrats gained nine Senate seats in the 2026 midterms.",
+            "NPR reports the incoming Democratic caucus will have 56 seats."
+          ],
+          "mcq": {
+            "question": "NPR reports Democrats gained nine Senate seats in the 2026 midterms, giving an incoming caucus of 56. How many seats did the caucus hold before the gain?",
+            "options": [
+              "45",
+              "46",
+              "47",
+              "48"
+            ],
+            "answer": 2,
+            "explain": "56 minus 9 equals 47."
+          },
+          "sources": [
+            {
+              "name": "NPR: Senate Democrats pick Chuck Schumer",
+              "url": "https://www.npr.org/2026/12/01/nx-s1-6058069/democrats-majority-leader-vote-chuck-schumer-chris-van-hollen"
+            },
+            {
+              "name": "NPR: Senate Democrats go with Schumer over Van Hollen",
+              "url": "https://www.npr.org/2026/12/01/nx-s1-6058295/senate-democrats-go-with-schumer-over-van-hollen-for-majority-leader"
+            }
+          ]
+        },
+        {
+          "headline": "Iran war funding fight raises risk of shutdown at December 11 deadline",
+          "category": "Foreign policy",
+          "areas": [
+            "U.S. Government, History, and Society",
+            "Mathematics and Statistics"
+          ],
+          "summary": "Government funding expires December 11, according to mid-November reporting. Some Senate Democrats, including Tim Kaine, want the next continuing resolution to cut off funding for the Iran war. Republicans hold 53 Senate seats and need Democratic votes to clear a filibuster.",
+          "why": "This tests Congress's power of the purse, the War Powers debate and the 60-vote cloture rule. Revise how continuing resolutions work and how appropriations can constrain military action.",
+          "facts": [
+            "Current federal funding runs out December 11, 2026, according to mid-November reporting.",
+            "Republicans hold 53 Senate seats; a stopgap bill is reported to need 60 votes.",
+            "Sen. Tim Kaine is reported to be drafting language to end the Iran war.",
+            "House Minority Leader Hakeem Jeffries floated a short-term extension into 2027."
+          ],
+          "mcq": {
+            "question": "Republicans hold 53 Senate seats and a stopgap funding bill needs 60 votes to end debate. At minimum, how many Democratic votes are needed if all Republicans vote yes?",
+            "options": [
+              "5",
+              "7",
+              "10",
+              "13"
+            ],
+            "answer": 1,
+            "explain": "60 minus 53 equals 7."
+          },
+          "sources": [
+            {
+              "name": "Roll Call: Democrats mulling Iran war funding cutoff strategy",
+              "url": "https://www.rollcall.com/2026/11/12/democrats-mulling-iran-war-funding-cutoff-strategy"
+            },
+            {
+              "name": "Newsweek: Democrats weigh shutdown over Iran war",
+              "url": "https://newsweek.com/democrats-weigh-shutdown-over-iran-war-but-some-warn-against-the-risk-12742468"
+            }
+          ]
+        },
+        {
+          "headline": "Congress presses Nvidia's Jensen Huang over China ties and chip export controls",
+          "category": "Economy",
+          "areas": [
+            "Economics",
+            "U.S. Government, History, and Society"
+          ],
+          "summary": "Nvidia CEO Jensen Huang faces a closed-door House interview and public Senate Banking Committee testimony this week. Lawmakers are asking about chip diversion through Singapore-based Megaspeed and about his China ties. On Monday Nvidia said it will hire a chief compliance officer and require customers to deploy software that tracks product location.",
+          "why": "This shows how export controls, congressional oversight and US-China technology competition meet in economic statecraft. Revise the Commerce Department's role in export controls and the policy trade-off between market access and security.",
+          "facts": [
+            "Huang is slated to testify before the Senate Banking Committee on Thursday, according to CFR.",
+            "Megaspeed is a Singapore-based cloud firm at the centre of a chip-smuggling controversy.",
+            "Nvidia said it will hire a chief compliance officer, per CFR's December 1 analysis."
+          ],
+          "mcq": {
+            "question": "Which congressional committee is slated to hear Jensen Huang's public testimony this week?",
+            "options": [
+              "Senate Foreign Relations",
+              "Senate Banking",
+              "House Ways and Means",
+              "Senate Judiciary"
+            ],
+            "answer": 1,
+            "explain": "CFR reports public testimony before the Senate Banking Committee on Thursday."
+          },
+          "sources": [
+            {
+              "name": "CFR: The Three Issues at the Heart of Congress's Jensen Huang Hearings",
+              "url": "https://www.cfr.org/articles/the-three-issues-at-the-heart-of-congresss-jensen-huang-hearings"
+            }
+          ]
+        },
+        {
+          "headline": "Fed prepares for December 8-9 FOMC meeting",
+          "category": "Economy",
+          "areas": [
+            "Economics",
+            "Mathematics and Statistics"
+          ],
+          "summary": "The Federal Reserve's FOMC meets December 8-9, 2026, with a press conference on December 9 and a Summary of Economic Projections, according to the Fed's official calendar. Commentary on the likely policy stance comes from secondary reports and is not confirmed.",
+          "why": "The FSOT economics section covers the dual mandate, the federal funds rate and inflation measures such as PCE. Revise how the FOMC sets policy and how to read percentage changes.",
+          "facts": [
+            "The FOMC meets Tuesday-Wednesday, December 8-9, 2026, per the Fed's calendar.",
+            "The December meeting includes a Summary of Economic Projections.",
+            "Minutes of the December meeting are scheduled for December 30, 2026.",
+            "The Fed's calendar shows a December 9 press conference at 2:00 p.m."
+          ],
+          "mcq": {
+            "question": "A price index rises from 200 to 210 over a year. What is the annual inflation rate?",
+            "options": [
+              "2%",
+              "5%",
+              "10%",
+              "21%"
+            ],
+            "answer": 1,
+            "explain": "(210-200)/200 = 5%."
+          },
+          "sources": [
+            {
+              "name": "Federal Reserve: December 2026 calendar",
+              "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+            },
+            {
+              "name": "Federal Reserve: FOMC calendars",
+              "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+            }
+          ]
+        }
+      ],
+      "notes": "The Washington desk has four items today. Coverage of State Department and world-affairs news dated within 48 hours was thin, so none is included. The Fed item is a meeting preview, and commentary on its policy stance is unconfirmed. An item on the House passing a bill to let Epstein survivors sue the Justice Department was dropped because its details could not be verified."
+    }
+  },
+  "counsel": {
+    "overview": "Today's stories share one pattern: arrangements that were meant to end conflicts have hardened into standing pressure. The Iran ceasefire became a blockade now in its eighth month, the Gaza truce coexists with daily strikes, and Zaporizhzhia's cooling depends on diesel after at least its 28th power loss. Washington appears in most of them as the actor choosing between restraint and escalation, reportedly refusing Netanyahu a strike on Iran while studying options on Cuba and continuing boat strikes in the Caribbean. Muninn's memories suggest that blockades and phased deals tend to last far longer than planned and to breed their own escalation risks. Several of today's claims are second-hand, so the stories are best read as threads to watch.",
+    "omens": [
+      {
+        "title": "Pressure without settlement",
+        "detail": "The Hormuz blockade (story 2), the Cuba fuel blockade (story 3) and the Gaza truce (story 5) are all coercive arrangements that outlast the diplomacy behind them."
+      },
+      {
+        "title": "Who restrains whom",
+        "detail": "The reported US refusal of an Israeli strike (story 1) contrasts with reported US military options on Cuba (story 3) and the Caribbean boat strikes (story 6), pointing to selective restraint."
+      },
+      {
+        "title": "Law and legitimacy under strain",
+        "detail": "The legality of blockades, boat strikes and attacks around a nuclear plant (stories 2, 4, 6) is being contested at the UN and the IAEA, with little enforcement."
+      },
+      {
+        "title": "Soft power amid hard conflict",
+        "detail": "UNESCO's Xiamen session (story 7) shows states competing for cultural prestige while the conflicts of stories 1 to 6 continue."
+      }
+    ],
+    "method": "Huginn searched today's news first. Muninn then flew one memory flight per story, in parallel, to find what led up to it, while the UPSC and FSOT researchers wrote exam lenses and desks. Odin's counsel combines both ravens' reports. The ravens use live web search, so check early figures against the linked sources."
+  }
+}
