@@ -1,0 +1,1148 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T00:36:18.000Z",
+  "huginn": {
+    "date": "2026-12-03",
+    "overview": "The world on 3 December 2026 is dominated by two wars that keep leaking outward: Russia's air campaign on Ukraine is now hitting NATO territory and diplomats' residences, and the US-Iran conflict has shifted into an economic siege with Russian technical help to Tehran reported. Alliances are being rearranged at the edges (Kim and Xi, Turkey, Azerbaijan, Israel's new government), while attacks on holy sites in the West Bank draw rare rebukes from Rome and Washington.",
+    "stories": [
+      {
+        "headline": "Russia hits Cherkasy bridge in massive daytime strike as war edges toward NATO",
+        "category": "geopolitics",
+        "region": "Eastern Europe",
+        "summary": "Zelenskyy confirmed a daytime Russian strike on a key bridge near Cherkasy, involving four ballistic missiles, 36 cruise missiles and up to 100 drones. A strike on a Kharkiv bus station killed at least six, and shrapnel hit the UK ambassador's residence in Kyiv. At a NATO meeting in Brussels, Marco Rubio warned the war could spill over, with 'almost unimaginable' dangers.",
+        "analysis": "Hitting river crossings in central Ukraine targets the logistics that link the front to the west bank of the Dnieper, so these are military-economic strikes, not only terror strikes on cities. The strike on a diplomatic residence and Rubio's remark that countries may shoot down threats in their airspace show how thin the line between Ukraine's war and a NATO-Russia confrontation has become. Washington is simultaneously pushing for a deal: envoy Jared Kushner says Russia wants to end the war, yet Moscow's behaviour on the ground points the other way. Expect Europe to read the pattern as pressure meant to extract concessions in negotiations.",
+        "watch": "Whether NATO states formally adopt shoot-down rules for missiles and drones entering their airspace.",
+        "sources": [
+          {
+            "name": "Just Security, Early Edition Dec 2, 2026",
+            "url": "https://www.justsecurity.org/166508/early-edition-december-2-2026/"
+          }
+        ]
+      },
+      {
+        "headline": "Washington says 'Economic Outcast' has halted Iran's oil trade as Russia is reported to aid its missile programme",
+        "category": "geopolitics",
+        "region": "Middle East",
+        "summary": "Treasury Secretary Scott Bessent said the campaign called 'Operation Economic Outcast' has halted Iran's oil trade, driven its currency to a record low and cut its money-transfer networks. Western officials say Russian engineers are helping Iran with intercontinental ballistic missile components, including engine technology. A US probe also found that an Iranian jet-powered Shahed drone evaded defences in the 1 March 2026 attack on Port Shuaiba, Kuwait, which killed six soldiers.",
+        "analysis": "After months of off-and-on talks over the Strait of Hormuz, the US appears to be relying on financial strangulation more than military force. If Russia is transferring ICBM-relevant technology, it ties the Iran and Ukraine wars into one strategic contest and gives Moscow leverage over Washington. The Kuwait finding shows how cheap, upgraded drones can defeat expensive air defences, a lesson that applies from the Gulf to Ukraine. Iran's economic collapse could either force concessions or harden the regime.",
+        "watch": "Trump's reported briefing on Russian help to Iran and whether it triggers new sanctions on Moscow.",
+        "sources": [
+          {
+            "name": "Just Security, Early Edition Dec 2, 2026",
+            "url": "https://www.justsecurity.org/166508/early-edition-december-2-2026/"
+          }
+        ]
+      },
+      {
+        "headline": "NATO, Poland and the UK probe the limits of response to Russian hybrid attacks",
+        "category": "geopolitics",
+        "region": "Europe",
+        "summary": "Foreign Minister Radek Sikorski said three Russian missiles recently hit Polish territory and urged NATO to find ways to destroy missiles and drones before they reach Europe. Mark Rutte said Russia understands NATO's red lines on hybrid attacks even though they are kept deliberately vague, including on Article 5. The UK plans 17 sanctions targeting Russia's answer to Starlink, the first such move by a NATO state. A suspicious package at RAF Molesworth also tested positive for a chemical, though US forces say it is contained.",
+        "analysis": "NATO's strategy of 'strategic ambiguity' on what triggers Article 5 is being tested by incidents that fall below open war. Poland, which borders Ukraine, wants active interception, while the alliance fears escalation. Sanctions on space and satellite communications show the war is widening into technology and infrastructure. Each incident makes the vague red line harder to hold without either reacting or looking weak.",
+        "watch": "Any NATO decision on pre-emptive interception of Russian missiles and drones over Ukraine or Poland.",
+        "sources": [
+          {
+            "name": "Just Security, Early Edition Dec 2, 2026",
+            "url": "https://www.justsecurity.org/166508/early-edition-december-2-2026/"
+          }
+        ]
+      },
+      {
+        "headline": "Eisenkot nears forming Israel's 38th government as IDF demolishes West Bank outposts",
+        "category": "geopolitics",
+        "region": "Middle East",
+        "summary": "PM-elect Gadi Eisenkot has reached coalition agreements and may be days from forming Israel's 38th government. The IDF demolished six Jewish settler outposts, arrested 13 settlers and seized six vehicles. Trump said Eisenkot's approach on Iran resembles Netanyahu's.",
+        "analysis": "A former army chief of staff taking power marks a break from the Netanyahu era in style and coalition makeup, though continuity on Iran is signalled. Moving against settler outposts shows the security establishment is willing to act on settler violence, which has grown and attracted outside criticism. The coalition's final shape will determine how far he can go on the West Bank, Gaza's fragile ceasefire and relations with Washington.",
+        "watch": "Which parties join the coalition and whether the outpost demolitions continue.",
+        "sources": [
+          {
+            "name": "Just Security, Early Edition Dec 2, 2026",
+            "url": "https://www.justsecurity.org/166508/early-edition-december-2-2026/"
+          }
+        ]
+      },
+      {
+        "headline": "Kim Jong Un and Xi Jinping pledge close ties, with no mention of denuclearisation",
+        "category": "geopolitics",
+        "region": "East Asia",
+        "summary": "Kim Jong Un made a state visit to China and met Xi Jinping. Kim said he would prioritise ties with China and did not mention denuclearising the Korean Peninsula, while Xi pledged 'firm support' for Kim's leadership. Xi had visited Pyongyang in June 2026, his first visit there in seven years.",
+        "analysis": "Beijing is again embracing Pyongyang openly, after a period when Kim leaned heavily toward Russia. Dropping denuclearisation from the language signals that China has effectively accepted North Korea's nuclear status, which weakens the international sanctions effort. For China it is a hedge against US pressure in the region; for South Korea and Japan it complicates deterrence planning. Separately, the Pentagon confirmed that China tested a space-based weapon system, adding to regional strain.",
+        "watch": "Any new Chinese economic aid or trade deals with North Korea, and how Seoul and Tokyo respond.",
+        "sources": [
+          {
+            "name": "SBS News, Today's Major News (Dec 2, 2026)",
+            "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008873978"
+          },
+          {
+            "name": "Just Security, Early Edition Dec 2, 2026",
+            "url": "https://www.justsecurity.org/166508/early-edition-december-2-2026/"
+          },
+          {
+            "name": "PBS NewsHour (Xi in Pyongyang, June 2026)",
+            "url": "https://pbs.org/newshour/world/xi-and-kim-express-hopes-for-greater-ties-between-china-and-north-korea"
+          }
+        ]
+      },
+      {
+        "headline": "Pope Leo XIV condemns settler attacks on two Catholic churches and a monastery in the West Bank",
+        "category": "culture",
+        "region": "Middle East",
+        "summary": "Pope Leo XIV called settler attacks on two Catholic churches and a monastery 'racist and anti-Christian.' US Ambassador Mike Huckabee, usually a strong Israel ally, called the attackers 'Israeli terrorists.' The IDF has since demolished six settler outposts.",
+        "analysis": "Christian holy places in the Holy Land are some of the oldest continuously used religious sites in the world, and attacks on them damage a shrinking Christian presence there. The unusually blunt language from both the Vatican and a Trump-appointed ambassador suggests the issue is being treated as a matter of law and order, not only of politics. It also raises the question of how heritage and religious sites are protected in contested territory.",
+        "watch": "Whether arrests of settlers lead to prosecutions and whether Eisenkot's government sets a firmer policy.",
+        "sources": [
+          {
+            "name": "Just Security, Early Edition Dec 2, 2026",
+            "url": "https://www.justsecurity.org/166508/early-edition-december-2-2026/"
+          }
+        ]
+      },
+      {
+        "headline": "UNESCO's intangible heritage committee sits for its 21st session",
+        "category": "history",
+        "region": "Global",
+        "summary": "UNESCO's 21st session of the Intangible Cultural Heritage Committee opened on 30 November 2026 in Xiamen, China, and is scheduled to close on 5 December. Candidate files include Japan's Shodo calligraphy, Eswatini's Marula Festival and Cameroon's Achu dish. The previous session was held in New Delhi in December 2025, where India's Diwali was among the inscriptions.",
+        "analysis": "Intangible heritage listings recognise living practices such as festivals, crafts and cooking, and increasingly serve as soft-power tools for governments. Each cycle is capped at sixty files, so competition is real, and inscriptions often bring tourism and national prestige. For UPSC, note the distinction from the World Heritage list, which covers physical sites, and India's growing role after hosting the previous session.",
+        "watch": "The final list of inscriptions at the close of the session on 5 December.",
+        "sources": [
+          {
+            "name": "UNESCO Intangible Cultural Heritage",
+            "url": "https://ich.unesco.org/en/events/00001"
+          },
+          {
+            "name": "UNESCO ICH: 21st session",
+            "url": "https://ich.unesco.org/en/events/00540"
+          }
+        ]
+      }
+    ],
+    "threads_to_watch": [
+      "NATO rules on shooting down missiles over Ukraine and Poland",
+      "Russian technology transfers to Iran",
+      "Economic Outcast and Iran's currency",
+      "Eisenkot coalition and the West Bank",
+      "China-North Korea alignment",
+      "Trump's Turkey S-400 and F-35 deal",
+      "Azerbaijan sanctions lifted, Armenia peace",
+      "UAE exits Sudan mediation group"
+    ],
+    "notes": "Today's coverage rests heavily on one daily digest (Just Security, 2 December 2026) and one Korean outlet (SBS), so most claims have a single source and should be checked against the linked pages. The Turkey S-400 and F-35 claim appears in the digest, but earlier reporting showed no approved sale, so it is a watch item rather than a story. The history slot is a scheduled event, not a new discovery. Coverage of Africa, Latin America and South Asia was thin today."
+  },
+  "muninn": {
+    "date": "2026-12-02",
+    "overview": "The recent past shows escalation on several fronts at once. Strikes on infrastructure are climbing in tempo, and Russian missiles are landing in NATO territory without a collective response. The US is trying to throttle Iran economically after a spring of open war. In Israel, a possible change of government is already shifting policy on settlers, while the China-North Korea relationship has dropped denuclearisation altogether.",
+    "on_this_day": {
+      "year": "1997",
+      "event": "The Ottawa Convention banning anti-personnel landmines was opened for signature in Ottawa on 3 December 1997.",
+      "why_it_matters": "It was a rare moment of arms control built on public conscience. It resonates today as frontline states in Europe weigh how far to go in answering Russia's escalation."
+    },
+    "memories": [
+      {
+        "story": 1,
+        "yesterday": "Mid-November brought a tit-for-tat over bridges. Ukraine struck the Kerch Bridge to Crimea on 17 November, and Russian missiles then hit major Kyiv bridges after Putin vowed a painful response. Russian missiles also came down in Poland on 20 November during a large strike on western Ukraine.",
+        "backstory": "Russia has gone after Ukraine's infrastructure since the autumn of 2022: power plants, rail and, increasingly, the bridges and roads that carry fuel and troops. Ukraine has done the same to Russian logistics, as its attacks on the Kerch Bridge in 2022, June 2025 and November 2026 show. The pattern is now escalating in tempo and in geography, with western and central Ukrainian cities like Cherkasy, which sits on a Dnipro crossing, drawing strikes. Each large salvo also tests NATO's air-defence line along the Polish border.",
+        "precedent": "The Russian campaign against Ukraine's Dnipro crossings echoes the Allied 'transportation plan' of 1944, which cut Seine and Loire bridges to isolate Normandy. It teaches that bridge-cutting hurts mobility and morale but rarely decides a war alone, and it invites reprisals in kind.",
+        "timeline": [
+          {
+            "date": "2022-10",
+            "event": "Truck bomb damages the Kerch Bridge; Russia answers with mass missile strikes on Ukrainian infrastructure"
+          },
+          {
+            "date": "2025-06-03",
+            "event": "Ukrainian operation targets the Kerch Bridge again (reported)"
+          },
+          {
+            "date": "2026-11-17",
+            "event": "Ukrainian drones and missiles strike the Kerch Bridge; footage appears to show a collapsed road span"
+          },
+          {
+            "date": "2026-11-20",
+            "event": "Russian strikes hit Kyiv's bridges after Putin's vow of revenge; three Russian Kh-101 missiles come down in Poland"
+          },
+          {
+            "date": "2026-12-03",
+            "event": "Massive daytime strike reported around Cherkasy"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Vatican News: Russia hits Kyiv bridges",
+            "url": "https://www.vaticannews.va/en/world/news/2026-11/russia-hits-kyiv-bridges-in-massive-overnight-attack.html"
+          },
+          {
+            "name": "CNN via KEYT: Ukraine strike collapses section of Kerch bridge",
+            "url": "https://keyt.com/news/national-world/cnn-world/2026/11/17/ukraine-strike-collapses-section-of-russias-prized-bridge-to-occupied-crimea/"
+          },
+          {
+            "name": "Gulf Today: three bridges in Kyiv",
+            "url": "https://www.gulftoday.ae/news/2026/11/20/three-killed-in-russian-missile-attack-on-three-bridges-in-kyiv"
+          }
+        ]
+      },
+      {
+        "story": 2,
+        "yesterday": "Treasury Secretary Bessent has been publicly claiming that his sanctions drive has left Iran with essentially nothing to sell, saying Iran loaded no crude onto tankers in September. The report of Russian help for Iran's missile programme has not yet been confirmed by a second source.",
+        "backstory": "The US and Iran fought a war in 2026. On 1 March an Iranian strike at Port Shuaiba in Kuwait killed six US soldiers, according to AP via Euronews. Iran then struck Gulf ports and energy sites through the spring, including Kuwait's Shuwaikh and Mubarak Al-Kabeer ports. On 24 August Bessent launched 'Operation Economic Outcast', a broad secondary-sanctions campaign aimed at Iran's trading partners, notably China, the main buyer of Iranian crude. Washington's earlier 'maximum pressure' sanctions were only partly enforced, which is why analysts doubt the zero-exports claim.",
+        "precedent": "The closest parallel is the 2012 EU and US oil embargo and banking sanctions on Iran, which cut exports by roughly half and forced talks that led to the 2015 nuclear deal. It shows that squeezing oil revenue can bring Tehran to the table, but only when buyers comply and a diplomatic exit is on offer.",
+        "timeline": [
+          {
+            "date": "2012",
+            "event": "EU and US oil embargo and SWIFT cut-off sharply reduce Iranian exports"
+          },
+          {
+            "date": "2026-03-01",
+            "event": "Iranian strike at Port Shuaiba, Kuwait, kills six US soldiers (AP via Euronews)"
+          },
+          {
+            "date": "2026-03-27",
+            "event": "Drones and missiles hit Kuwait's Shuwaikh and Mubarak Al-Kabeer ports"
+          },
+          {
+            "date": "2026-08-24",
+            "event": "Bessent launches Operation Economic Outcast, with secondary sanctions on Iran's trading partners"
+          },
+          {
+            "date": "2026-10",
+            "event": "Bessent says Iran loaded zero crude onto tankers in September"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera: US launches Operation Economic Outcast",
+            "url": "https://www.aljazeera.com/amp/news/2026/8/24/trump-administration-announces-global-economic-war-on-iran"
+          },
+          {
+            "name": "Axios: Bessent unveils sanctions",
+            "url": "https://axios.com/2026/08/24/bessent-dday-iran-secondary-sanctions"
+          },
+          {
+            "name": "Euronews: Iranian drone attack on Kuwait airport",
+            "url": "https://euronews.com/2026/06/03/iranian-drone-attack-causes-heavy-damage-to-kuwait-airport-as-us-and-iran-trade-strikes"
+          },
+          {
+            "name": "Arab News: Bessent says no Iranian crude to buy",
+            "url": "https://www.arabnews.pk/middle-east/treasury-secretary-bessent-insists-us-will-continue-squeezing-irans-economy-3007618"
+          }
+        ]
+      },
+      {
+        "story": 3,
+        "yesterday": "Poland spent the days after 20 November sorting out what fell on its territory. Prosecutors concluded that all three objects were Russian Kh-101 cruise missiles, after early reports of two missiles and a drone. Rutte visited Warsaw and pledged to defend every inch of Polish territory, while Sikorski promised Moscow Poland's strongest displeasure. Warsaw said it would summon the Russian ambassador only after investigations finished.",
+        "backstory": "Russian drones crossed into Poland in September 2025, and NATO jets were scrambled in response. Since then there have been sabotage, arson and airspace violations across Europe, and a Russian missile detonated in Poland in July 2026. Allies have been careful about the line between provocation and an Article 5 trigger. Whether the missiles entered Polish airspace on purpose is still unsettled: Tusk calls it deliberate, while Rutte says allies are still establishing intent. Ukraine has sanctioned developers of Rassvet, Russia's Starlink rival run by Bureau 1440.",
+        "precedent": "Turkey's shoot-down of a Russian Su-24 in November 2015 is the closest case of a NATO member clashing with Russia. NATO backed Ankara but deliberately did not escalate, which shows how allies absorb incidents below the Article 5 threshold.",
+        "timeline": [
+          {
+            "date": "2025-09",
+            "event": "Russian drones enter Polish airspace; NATO jets scramble and Poland invokes consultations"
+          },
+          {
+            "date": "2026-07-30",
+            "event": "NATO jets scramble as a Russian missile detonates in Poland (Al Jazeera)"
+          },
+          {
+            "date": "2026-11-20",
+            "event": "Three Russian Kh-101 cruise missiles fall in Poland during a strike on western Ukraine"
+          },
+          {
+            "date": "2026-11-21",
+            "event": "Rutte in Warsaw pledges to defend every inch of Polish territory"
+          },
+          {
+            "date": "2026-11-23",
+            "event": "Reporting notes Russian incursions into NATO territory are increasing"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Vatican News: Rutte pledges solidarity with Poland",
+            "url": "https://www.vaticannews.va/en/world/news/2026-11/nato-rutte-pledges-solidarity-with-poland-after-missile-incursio.html"
+          },
+          {
+            "name": "CP24: NATO chief pledges to defend Poland",
+            "url": "https://www.cp24.com/news/world/2026/11/21/nato-chief-pledges-to-defend-poland-after-russian-missile-incursion/"
+          },
+          {
+            "name": "WYPR: Russian incursions into NATO territory are increasing",
+            "url": "https://www.wypr.org/2026-11-23/russian-incursions-into-nato-territory-are-increasing"
+          },
+          {
+            "name": "Al Jazeera: NATO jets scramble as Russian missile detonates in Poland",
+            "url": "https://aljazeera.com/news/2026/7/30/nato-jets-scramble-as-russian-missile-detonates-in-poland"
+          },
+          {
+            "name": "Kyiv Independent: Ukraine sanctions Rassvet",
+            "url": "https://kyivindependent.com/ukraine-sanctions-companies-individuals-linked-to-russias-rassvet-satellite-system-shadow-fleet/"
+          }
+        ]
+      },
+      {
+        "story": 4,
+        "yesterday": "Netanyahu ordered illegal West Bank outposts removed around 12 November under US pressure, and Eisenkot, as prime minister-designate, condemned settler attacks as 'Jewish terrorism' around 22 November. The demolitions fit that political shift.",
+        "backstory": "Israel's election left neither bloc with a clean majority. President Herzog gave Eisenkot, the former IDF chief and leader of the Yashar party, the mandate on 7-8 November. Parties representing 67 MKs recommended him against 46 for Netanyahu, but the Arab-led parties' record 19 seats make a majority hard without their outside support, which Lieberman has rejected. He has 28 days, extendable by 14, and Netanyahu stays on as caretaker. Smotrich had declared a settlement 'revolution' in July 2026, so outpost removal marks a sharp reversal.",
+        "precedent": "The 2005 Gaza disengagement and the 2006 Amona clashes show that evacuating settlers takes force, wins little from the settler base and can split governing coalitions. Outpost removals are usually symbolic unless a government is willing to bear that cost.",
+        "timeline": [
+          {
+            "date": "2026-07-06",
+            "event": "Smotrich declares a 'revolution' in West Bank settlement expansion"
+          },
+          {
+            "date": "2026-11-08",
+            "event": "Israel's president taps Eisenkot to form a government (reported 7-8 November)"
+          },
+          {
+            "date": "2026-11-12",
+            "event": "Netanyahu orders settler outposts removed, sources say"
+          },
+          {
+            "date": "2026-11-22",
+            "event": "Eisenkot, as PM-designate, calls settler attacks 'Jewish terrorism'"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Euronews: Eisenkot to be tasked with forming government",
+            "url": "https://euronews.com/2026/11/08/netanyahu-rival-eisenkot-to-be-tasked-with-forming-new-government-following-israeli-electi"
+          },
+          {
+            "name": "The Week: Eisenkot gets first shot",
+            "url": "https://www.theweek.in/news/middle-east/2026/11/08/eisenkot-gets-first-shot-at-forming-government-but-61-seat-majority-remains-elusive.amp.html"
+          },
+          {
+            "name": "Saudi Gazette: Eisenkot condemns settler attacks",
+            "url": "https://saudigazette.com.sa/article/666438/world/israeli-pm-designate-eisenkot-condemns-settler-attacks-in-west-bank-as-jewish-terrorism"
+          },
+          {
+            "name": "Hawaii Tribune-Herald: Netanyahu orders outposts removed",
+            "url": "https://www.hawaiitribune-herald.com/?p=377070"
+          },
+          {
+            "name": "Al Jazeera: Smotrich declares revolution",
+            "url": "https://www.aljazeera.com/amp/news/2026/7/6/israels-smotrich-declares-revolution-in-west-bank-settlement-expansion"
+          }
+        ]
+      },
+      {
+        "story": 5,
+        "yesterday": "The most recent summit coverage available concerns Xi's June 2026 Pyongyang visit. A new exchange of pledges would extend the same line, with Beijing no longer pressing denuclearisation in public.",
+        "backstory": "Kim called ties with China his country's most important strategic undertaking at the June 2026 summit, Xi's first Pyongyang visit in seven years, and state media spoke of a 'far-reaching blueprint'. This reverses 2018, when Kim told Xi in Beijing that he was committed to denuclearisation. Since the Hanoi summit with Trump collapsed in 2019, Kim has enlarged his arsenal. In 2025 he stood with Xi and Putin at Beijing's military parade, which signalled a bloc of the three. Analysts see Beijing's silence on denuclearisation as a recognition that the goal is dead.",
+        "precedent": "China's 1961 mutual defence treaty with North Korea, the only formal Chinese alliance, was renewed repeatedly even as Beijing disliked Pyongyang's behaviour. It teaches that China prizes a buffer state over disarmament.",
+        "timeline": [
+          {
+            "date": "1961",
+            "event": "Sino-North Korean treaty of friendship and mutual assistance signed"
+          },
+          {
+            "date": "2018-03",
+            "event": "Kim tells Xi in Beijing he is committed to denuclearisation"
+          },
+          {
+            "date": "2019",
+            "event": "Trump-Kim diplomacy collapses"
+          },
+          {
+            "date": "2025-09",
+            "event": "Kim, Xi and Putin appear together at Beijing's military parade"
+          },
+          {
+            "date": "2026-06-09",
+            "event": "Xi visits Pyongyang; both pledge deeper ties"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera: Xi, Kim pledge to boost ties at Pyongyang summit",
+            "url": "https://www.aljazeera.com/amp/economy/2026/6/9/xi-kim-pledge-to-boost-ties-at-rare-pyongyang-summit"
+          },
+          {
+            "name": "Korea Times: N Korea, China vow new era of ties",
+            "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20260609/n-korea-china-vow-new-era-of-ties-in-kim-xi-summit-kcna"
+          },
+          {
+            "name": "GPB: China re-centers North Korea ties, nuclear silence",
+            "url": "https://www.gpb.org/news/2026/06/10/china-re-centers-north-korea-ties-nuclear-silence-reshapes-balance"
+          },
+          {
+            "name": "Yahoo: Xi and Kim pledge deeper ties after Putin show of unity",
+            "url": "https://www.yahoo.com/news/articles/xi-meets-kim-day-unprecedented-103658360.html"
+          }
+        ]
+      },
+      {
+        "story": 6,
+        "yesterday": "The wider context in recent days is Eisenkot's condemnation of 'Jewish terrorism' in late November and Netanyahu's order to remove outposts. The Pope's own statement on the two churches and monastery is not yet covered in the earlier reporting gathered here.",
+        "backstory": "In July 2025 settlers set fire near the Church of St George in Taybeh, a Christian village near Ramallah. Ambassador Huckabee, an evangelical and a strong supporter of Israel, called it an act of terror and demanded punishment, which was unusual for him. Pope Leo XIV, elected in May 2025, has repeatedly called for an end to Gaza fighting and for a two-state solution. In August 2026 he renewed his appeal at the Angelus for an end to violence against Palestinian civilians in the West Bank, without naming specific attacks. Church leaders in Jerusalem have warned about pressure on Christians, with their numbers in the Holy Land already low.",
+        "precedent": "The 1990s-2000s pressure on Bethlehem's and Jerusalem's Christian communities, and the 2012 'price tag' vandalism of churches and mosques by settler extremists, show that attacks on Christian sites are a recurring part of settler violence. They tend to draw Western religious and political attention that other incidents do not.",
+        "timeline": [
+          {
+            "date": "2025-05",
+            "event": "Leo XIV elected pope"
+          },
+          {
+            "date": "2025-07",
+            "event": "Settler arson attack near church in Taybeh; Huckabee calls it an act of terror"
+          },
+          {
+            "date": "2026-08-16",
+            "event": "Leo renews appeal at the Angelus for an end to West Bank violence (reported 17 August)"
+          },
+          {
+            "date": "2026-10-22",
+            "event": "Pope again calls for an end to West Bank violence against Palestinians (reported)"
+          }
+        ],
+        "sources": [
+          {
+            "name": "America Magazine: Pope Leo on West Bank violence",
+            "url": "https://www.americamagazine.org/news/2026/08/17/pope-leo-israel-west-bank-violence/"
+          },
+          {
+            "name": "NCR: Pope calls for end to West Bank violence",
+            "url": "https://www.ncronline.org/vatican/vatican-news/pope-leo-calls-end-west-bank-violence-pursuit-two-state-solution"
+          },
+          {
+            "name": "Catholic Review: Huckabee demands Israel punish settlers",
+            "url": "https://catholicreview.org/huckabee-demands-israel-punish-settlers-for-act-of-terror-on-west-bank-church/"
+          },
+          {
+            "name": "The National: Church attacks tear at Israel's relations with Christians",
+            "url": "https://www.thenationalnews.com/news/mena/2025/07/22/palestine-church-attacks-tear-at-israels-relations-with-christians"
+          }
+        ]
+      },
+      {
+        "story": 7,
+        "yesterday": "The committee opened on 30 November in Xiamen, China, and runs to 5 December, so today falls in its closing days. Inscription decisions on the nominated elements are made in these sessions.",
+        "backstory": "The 2003 UNESCO Convention for the Safeguarding of the Intangible Cultural Heritage created the Representative List to recognise living traditions such as practices, foods and festivals. The 2026 cycle includes Japan's Shodo (calligraphy), Eswatini's Marula Festival and Cameroon's Achu, a culinary tradition. China has hosted the committee before and uses it to showcase its own heritage. Inscriptions are often a matter of national prestige and sometimes spark disputes between neighbours.",
+        "precedent": "The 2013 inscription of washoku, Japanese cuisine, and the run of overlapping Korean and Chinese listings, such as kimchi-making in 2013 and China's solar terms in 2016, show that heritage listings serve as soft power as well as preservation.",
+        "timeline": [
+          {
+            "date": "2003",
+            "event": "UNESCO adopts the Convention for the Safeguarding of the Intangible Cultural Heritage"
+          },
+          {
+            "date": "2008",
+            "event": "Representative List established"
+          },
+          {
+            "date": "2025-12-12",
+            "event": "UNESCO announces China will host the 21st session in November 2026"
+          },
+          {
+            "date": "2026-11-30",
+            "event": "21st session opens in Xiamen, China"
+          },
+          {
+            "date": "2026-12-05",
+            "event": "Scheduled close of the session"
+          }
+        ],
+        "sources": [
+          {
+            "name": "UNESCO ICH: 21st session",
+            "url": "https://ich.unesco.org/en/events/00540"
+          },
+          {
+            "name": "UNESCO ICH: China to host the 21st session",
+            "url": "https://ich.unesco.org/en/news/china-to-host-the-21st-session-of-the-committee-in-2026-13578"
+          },
+          {
+            "name": "UNESCO ICH: 21COM",
+            "url": "https://ich.unesco.org/en/21com"
+          }
+        ]
+      }
+    ],
+    "notes": "Several of today's headline details, including the Cherkasy strike counts, Rubio's NATO remarks, Russian help for Iran's missiles, the UK's 17 sanctions and the RAF Molesworth package, rest on a single daily digest and were not independently confirmed in the memory flights. The Kim-Xi item is backed here only by sources from the June 2026 summit, and the Pope's statement and Huckabee's 'Israeli terrorists' remark were not found in earlier reporting. The 1997 Ottawa Convention date and the historical precedents (1944, 2005, 2012, 2015 and 1961) come from general knowledge, not live search. The Eisenkot mandate date varies between 7 and 8 November across sources."
+  },
+  "exam": {
+    "upsc": {
+      "lenses": [
+        {
+          "story": 1,
+          "papers": [
+            "GS2"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Important International institutions, agencies and fora, their structure, mandate"
+          ],
+          "angle": "India has avoided condemning Russia by name and keeps buying Russian oil and defence equipment, so escalation toward NATO raises pressure on its strategic autonomy. A wider war would hit energy prices, fertiliser supply chains, shipping insurance and the safety of Indians in the region. The link is indirect but real.",
+          "static": "North Atlantic Treaty (Washington Treaty, 1949): Article 4 (consultation) and Article 5 (collective defence); India's non-alignment and strategic autonomy; Budapest Memorandum 1994.",
+          "facts": [
+            "NATO was founded by the Washington Treaty in April 1949; Sweden became its 32nd member in March 2024.",
+            "Article 5 treats an armed attack on one ally as an attack on all; each ally decides what action it takes.",
+            "Article 5 has been invoked only once, after the 11 September 2001 attacks on the USA.",
+            "India is not a NATO member and has abstained on several UN votes on the Ukraine war."
+          ],
+          "mcq": {
+            "question": "Consider the following statements about the North Atlantic Treaty:\n1. Article 5 obliges every member to respond to an armed attack on another member with military force.\n2. Article 4 provides for consultations when a member's territorial integrity, political independence or security is threatened.\n3. Article 5 has been invoked once in NATO's history.\nWhich of the statements given above are correct?",
+            "options": [
+              "1 and 2 only",
+              "2 and 3 only",
+              "1 and 3 only",
+              "1, 2 and 3"
+            ],
+            "answer": 1,
+            "explain": "Article 5 requires each ally to take 'such action as it deems necessary', which need not be military force, so statement 1 is wrong. Statements 2 and 3 are correct (Article 5 was invoked in 2001)."
+          },
+          "mains": "The Russia-Ukraine war is edging toward direct confrontation with NATO. Examine how further escalation could affect India's strategic autonomy and its economic and energy security. (150 words)"
+        },
+        {
+          "story": 2,
+          "papers": [
+            "GS2",
+            "GS3"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Indian diaspora and India's relations with its neighbourhood and extended neighbourhood",
+            "Energy security"
+          ],
+          "angle": "US pressure on Iran's oil trade directly affects India: India stopped Iranian crude imports in 2019 after US waivers ended, and Chabahar port and the INSTC depend on workable ties with Tehran. Attacks on Gulf infrastructure such as Kuwait's Shuaiba port threaten the oil supply and the Indian diaspora that India relies on for remittances. Reports of Russia helping Iran's missiles also complicate India's ties with both Moscow and Washington.",
+          "static": "Secondary sanctions, India's Iran policy, Chabahar port and the International North-South Transport Corridor (INSTC), Strait of Hormuz.",
+          "facts": [
+            "India stopped importing Iranian crude in 2019 when the US ended sanction waivers for Iran's oil buyers.",
+            "Chabahar port lies in Sistan and Baluchestan province, Iran, on the Gulf of Oman, outside the Strait of Hormuz.",
+            "The INSTC (2000 agreement among India, Iran and Russia) links the Indian Ocean to the Caspian Sea and Russia.",
+            "The Strait of Hormuz links the Persian Gulf with the Gulf of Oman and carries a large share of world oil trade."
+          ],
+          "mcq": {
+            "question": "With reference to Chabahar port, consider the following statements:\n1. It is located on the Gulf of Oman coast of Iran.\n2. It lies in Iran's Sistan and Baluchestan province.\n3. It is located on the Caspian Sea coast.\nWhich of the statements given above are correct?",
+            "options": [
+              "1 only",
+              "1 and 2 only",
+              "2 and 3 only",
+              "1, 2 and 3"
+            ],
+            "answer": 1,
+            "explain": "Chabahar is on the Gulf of Oman in Sistan and Baluchestan province. The Caspian coast is in northern Iran, so statement 3 is wrong."
+          },
+          "mains": "Analyse how US sanctions on Iran and instability in the Gulf constrain India's energy security and connectivity ambitions such as Chabahar and the INSTC. Suggest a way forward. (250 words)"
+        },
+        {
+          "story": 3,
+          "papers": [
+            "GS2",
+            "GS3"
+          ],
+          "topics": [
+            "Important International institutions, agencies and fora, their structure, mandate",
+            "Challenges to internal security through communication networks, role of media and social networking sites, basics of cyber security"
+          ],
+          "angle": "The debate over how to respond below Article 5 (drones, sabotage, cyber attacks, missile strays) is a model for India's own grey-zone problems on the LoC and LAC. India has no treaty ally, so it must build deterrence through its own capability. The UK sanction on a Russian satellite-internet firm also shows that space and communications have become a front in hybrid conflict.",
+          "static": "Hybrid and grey-zone warfare; NATO Articles 4 and 5; sanctions as a foreign policy tool; space and cyber as warfighting domains; Cyber Security policy of India.",
+          "facts": [
+            "Poland joined NATO in 1999 and shares borders with Ukraine, Belarus and Russia's Kaliningrad exclave.",
+            "Article 4 lets any ally request consultations; Poland has used it, for example after drone incursions in September 2025.",
+            "Hybrid warfare combines military and non-military means such as cyber attacks, sabotage, disinformation and economic coercion.",
+            "The Washington Treaty limits Article 5 geographically to the territory of members in Europe and North America, and certain islands and vessels."
+          ],
+          "mcq": {
+            "question": "Under the North Atlantic Treaty, a member state that feels its security is threatened, but has not suffered an armed attack, can request collective discussion under which Article?",
+            "options": [
+              "Article 1",
+              "Article 4",
+              "Article 5",
+              "Article 6"
+            ],
+            "answer": 1,
+            "explain": "Article 4 provides for consultations whenever, in the opinion of any party, its territorial integrity, political independence or security is threatened. Article 5 covers armed attack."
+          },
+          "mains": "What is hybrid warfare? Discuss why responding to it is difficult for alliances and what lessons India can draw for its own internal and border security. (150 words)"
+        },
+        {
+          "story": 4,
+          "papers": [
+            "GS2"
+          ],
+          "topics": [
+            "India and its neighbourhood relations; bilateral, regional and global groupings and agreements involving India",
+            "Effect of policies and politics of developed and developing countries on India's interests"
+          ],
+          "angle": "India's ties with Israel (defence, agriculture, technology, a possible FTA) have survived changes of government in Jerusalem, but India also backs a two-state solution. A new coalition's West Bank policy, settlement activity and Gaza stance will shape how India balances ties with Israel and the Arab world, where India has large energy and diaspora interests. Linked to the IMEC corridor too.",
+          "static": "India-Israel relations (full diplomatic ties 1992; strategic partnership 2017); India's two-state position; Knesset structure; IMEC corridor.",
+          "facts": [
+            "India recognised Israel in 1950 but established full diplomatic relations only in January 1992.",
+            "The Knesset has 120 members; a government needs the confidence of at least 61.",
+            "India recognised the State of Palestine in 1988 and voted for its UN observer state status in 2012.",
+            "India's Prime Minister visited Israel in July 2017, the first such visit, and ties were upgraded to a strategic partnership."
+          ],
+          "mcq": {
+            "question": "India established full diplomatic relations with Israel in which year?",
+            "options": [
+              "1950",
+              "1988",
+              "1992",
+              "2017"
+            ],
+            "answer": 2,
+            "explain": "India recognised Israel in 1950 but opened embassies and established full diplomatic relations in 1992. 1988 is when India recognised Palestine; 2017 saw the strategic partnership."
+          },
+          "mains": "India's policy toward Israel has moved from hesitancy to de-hyphenation with Palestine. Discuss the drivers of this shift and the challenges of balancing ties with Israel and West Asia. (250 words)"
+        },
+        {
+          "story": 5,
+          "papers": [
+            "GS2"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "India and its neighbourhood relations"
+          ],
+          "angle": "A China-North Korea embrace that drops denuclearisation weakens the non-proliferation order and the nuclear-risk environment in Asia that India shares. It also shows China, Russia and North Korea aligning against the US, which has implications for Indo-Pacific security and for India's own China balancing. India has limited direct stakes, but it has long worried about Pakistan-North Korea nuclear and missile links.",
+          "static": "Six-Party Talks (2003-2009); NPT and North Korea's 2003 withdrawal announcement; 1961 Sino-DPRK treaty; UNSC sanctions on DPRK; Indo-Pacific.",
+          "facts": [
+            "China and North Korea signed a Treaty of Friendship, Cooperation and Mutual Assistance in July 1961.",
+            "The Six-Party Talks, hosted in Beijing from 2003, included China, the USA, Russia, Japan and the two Koreas.",
+            "North Korea announced its withdrawal from the NPT in 2003 and has since conducted six nuclear tests.",
+            "China is North Korea's largest trading partner by a wide margin."
+          ],
+          "mcq": {
+            "question": "Which of the following was NOT a participant in the Six-Party Talks on North Korea's nuclear programme?",
+            "options": [
+              "Japan",
+              "Russia",
+              "South Korea",
+              "India"
+            ],
+            "answer": 3,
+            "explain": "The talks included North Korea, South Korea, the USA, China, Russia and Japan. India was not a participant."
+          },
+          "mains": "China's backing for North Korea undermines the non-proliferation regime. Examine the implications for the security of East Asia and for India's interests. (150 words)"
+        },
+        {
+          "story": 6,
+          "papers": [
+            "GS2",
+            "GS1"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Salient features of Indian Society, Diversity of India (secularism and minority rights)"
+          ],
+          "angle": "The link to India is indirect. The Vatican's moral voice shapes global opinion on the West Bank and on religious freedom, and India, home to a large Christian community, has its own debates on minority protection. For India the story is a useful comparison between protection of religious sites and Constitutional guarantees under Articles 25-28.",
+          "static": "Holy See and Vatican City (observer at the UN); West Bank Areas A, B, C under the Oslo II Accord (1995); Articles 25-28 on freedom of religion; Places of Worship Act 1991.",
+          "facts": [
+            "Pope Leo XIV, born Robert Prevost, was elected in May 2025 as the first pope from the USA.",
+            "The Holy See is a permanent observer state at the United Nations, not a full member.",
+            "Oslo II (1995) divided the West Bank into Areas A, B and C; Area C is under full Israeli control.",
+            "Article 25 guarantees freedom of conscience and the right to profess, practise and propagate religion, subject to public order, morality and health."
+          ],
+          "mcq": {
+            "question": "Which Article of the Constitution of India guarantees freedom of conscience and the right to freely profess, practise and propagate religion?",
+            "options": [
+              "Article 19",
+              "Article 25",
+              "Article 29",
+              "Article 32"
+            ],
+            "answer": 1,
+            "explain": "Article 25 guarantees freedom of conscience and free profession, practice and propagation of religion. Article 29 protects minority interests in language, script and culture."
+          },
+          "mains": "Protection of places of worship and religious minorities is a test of secularism. Discuss with reference to the Indian Constitution and contemporary global conflicts. (150 words)"
+        },
+        {
+          "story": 7,
+          "papers": [
+            "Prelims",
+            "GS1"
+          ],
+          "topics": [
+            "Indian culture: salient aspects of Art Forms, Literature and Architecture from ancient to modern times",
+            "Important International institutions, agencies and fora, their structure, mandate"
+          ],
+          "angle": "India has used UNESCO listings to promote soft power; the 20th session met in New Delhi in December 2025 and inscribed Diwali on the Representative List. Prelims regularly asks which Indian elements are on which UNESCO list and what the 2003 Convention does. Expect questions on Kumbh Mela, Durga Puja, Garba and Yoga.",
+          "static": "UNESCO 2003 Convention for the Safeguarding of the Intangible Cultural Heritage; its three lists; difference from the 1972 World Heritage Convention; India's inscribed elements.",
+          "facts": [
+            "The 2003 Convention entered into force in 2006; India ratified it in 2005.",
+            "Its lists are the Representative List, the Urgent Safeguarding List and the Register of Good Safeguarding Practices.",
+            "Indian elements on the Representative List include Yoga (2016), Kumbh Mela (2017), Durga Puja (2021), Garba (2023) and Diwali (2025).",
+            "The 20th session of the Intergovernmental Committee was held at the Red Fort, New Delhi, in December 2025."
+          ],
+          "mcq": {
+            "question": "Which one of the following is NOT a list or register under UNESCO's 2003 Convention for the Safeguarding of the Intangible Cultural Heritage?",
+            "options": [
+              "Representative List of the Intangible Cultural Heritage of Humanity",
+              "List of Intangible Cultural Heritage in Need of Urgent Safeguarding",
+              "Register of Good Safeguarding Practices",
+              "List of World Heritage in Danger"
+            ],
+            "answer": 3,
+            "explain": "The List of World Heritage in Danger belongs to the 1972 World Heritage Convention, which covers tangible sites. The other three are under the 2003 Convention."
+          },
+          "mains": "Discuss the significance of UNESCO's intangible heritage recognition for India's cultural diplomacy and for the communities that practise these traditions. (150 words)"
+        }
+      ],
+      "desk": [
+        {
+          "headline": "Lok Sabha passes Constitution (132nd Amendment) Bill, 2026 on delimitation and women's reservation; Rajya Sabha debate under way",
+          "category": "polity",
+          "papers": [
+            "Prelims",
+            "GS2"
+          ],
+          "summary": "On 2 December 2026 the Lok Sabha passed the Constitution (132nd Amendment) Bill, 2026 along with the Delimitation (Second) Bill, 2026 and a Union Territories Laws (Amendment) Bill, with 10 votes more than the two-thirds mark of 353. The Cabinet had cleared the package on 27 November 2026. The Rajya Sabha took the bills up on 2 December with debate scheduled for the following two days; its outcome was not yet reported.",
+          "why": "Delimitation, the freeze on states' seat shares and women's reservation are recurring themes for GS2 (Parliament, federalism, constitutional amendments). Revise Article 368, Articles 81, 82 and 170, the 42nd, 84th and 106th Amendments and the Delimitation Commission.",
+          "facts": [
+            "Cabinet cleared the bills on 27 November 2026 (ThePrint live blog).",
+            "Lok Sabha passage came with 10 votes above the two-thirds threshold of 353 (ThePrint).",
+            "Provides a uniform 50% rise in Lok Sabha seats across states (ThePrint).",
+            "States' relative representation is to be frozen for 25 years (ThePrint).",
+            "Law Minister Meghwal said one-third of seats would be reserved for women for 15 years, extendable by Parliament."
+          ],
+          "mcq": {
+            "question": "A constitutional amendment bill that changes the representation of States in Parliament must be passed in each House by a special majority and, in addition, requires:",
+            "options": [
+              "Ratification by the legislatures of at least half of the States",
+              "Ratification by two-thirds of the State legislatures",
+              "Approval in a national referendum",
+              "Assent of the President only, with no further step"
+            ],
+            "answer": 0,
+            "explain": "Under Article 368(2), amendments touching federal matters, including the representation of States in Parliament, need ratification by the legislatures of at least half of the States before Presidential assent."
+          },
+          "sources": [
+            {
+              "name": "ThePrint, Delimitation Bill 2026 live updates",
+              "url": "https://theprint.in/politics/rajya-sabha-delimitation-bill-2026-live-updates/3115232/"
+            },
+            {
+              "name": "Insights on India, UPSC Current Affairs 2 December 2026 (secondary, vote count cross-check)",
+              "url": "https://www.insightsonindia.com/2026/12/02/upsc-current-affairs-2-december-2026/"
+            }
+          ]
+        },
+        {
+          "headline": "PM-DHARA: Rs 1.86 lakh crore Green Energy Corridor Phase-III with 50 GWh battery storage (older item, approved 30 September 2026)",
+          "category": "environment",
+          "papers": [
+            "Prelims",
+            "GS3"
+          ],
+          "summary": "The Union Cabinet approved the PM-DHARA scheme, which is Green Energy Corridor Phase-III, with a total outlay of Rs 1,86,405 crore. It aims to evacuate 135 GW of renewable energy through intra-state transmission and to deploy 50 GWh of battery energy storage systems by FY 2032-33. Check the component-wise split against the official release, as reports differ.",
+          "why": "Renewable evacuation, grid storage and the 500 GW non-fossil target are staple GS3 energy topics. Revise India's NDCs, the National Green Hydrogen Mission and the Green Energy Corridor Phase I and II.",
+          "facts": [
+            "Total outlay is Rs 1,86,405 crore.",
+            "Target is evacuation of 135 GW of renewable energy.",
+            "Target is 50 GWh of battery energy storage by FY 2032-33.",
+            "Cabinet approval was on 30 September 2026 (per Swarajya).",
+            "The original Green Energy Corridor was approved in 2015."
+          ],
+          "mcq": {
+            "question": "Under the PM-DHARA scheme (Green Energy Corridor Phase-III), what battery energy storage capacity is targeted by FY 2032-33?",
+            "options": [
+              "25 GWh",
+              "50 GWh",
+              "75 GWh",
+              "100 GWh"
+            ],
+            "answer": 1,
+            "explain": "The Cabinet-approved scheme targets 50 GWh of battery energy storage alongside evacuation of 135 GW of renewable energy."
+          },
+          "sources": [
+            {
+              "name": "Swarajya",
+              "url": "https://swarajyamag.com/infrastructure/india-clears-rs-186-lakh-crore-green-energy-corridor-iii-to-evacuate-135-gw-renewables-deploy-50-gwh-battery-energy-storage-systems"
+            },
+            {
+              "name": "ThePrint, PM-DHARA explainer",
+              "url": "https://theprint.in/feature/pm-dhara-scheme-renewable-energy-transmission/3058148/"
+            },
+            {
+              "name": "PM India, Cabinet decision",
+              "url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-green-energy-corridor-phase-iii-scheme-for-development-of-intra-state-transmission-system-with-battery-energy-storage-systems/?comment=disable"
+            }
+          ]
+        }
+      ],
+      "notes": "Today's India desk has two items instead of five: only the Lok Sabha delimitation vote falls inside the last 48 hours, and the PM-DHARA item is an older scheme included to fill the slot. Coverage from The Hindu, Indian Express, PIB, MEA and RBI for 1-3 December was thin, so unverified items were left out. The Rajya Sabha outcome on the amendment was not yet known, so check it before relying on the item. The RBI policy decision due 2-4 December was not reported, so no rate is quoted."
+    },
+    "fsot": {
+      "lenses": [
+        {
+          "story": 1,
+          "areas": [
+            "U.S. Government, History, and Society",
+            "World History and Geography"
+          ],
+          "angle": "Washington's interests are deterring spillover onto NATO territory, sustaining Ukraine's air defence and managing escalation with a nuclear-armed Russia. The State Department (Secretary Rubio, Bureau of European and Eurasian Affairs) and the Defense Department coordinate with allies. Congress controls Ukraine-related appropriations, and the 1949 North Atlantic Treaty commitments are Senate-ratified. Rubio's reported warning of spillover signals the US wants allies to prepare.",
+          "static": "NATO collective defence (Article 5) versus consultation (Article 4), and the post-Cold War security bargain over Ukraine (1994 Budapest Memorandum).",
+          "facts": [
+            "The North Atlantic Treaty was signed in Washington on 4 April 1949 and created NATO.",
+            "Article 5 has been invoked once, on 12 September 2001, after the 11 September attacks on the United States.",
+            "Under the 1994 Budapest Memorandum, Ukraine gave up Soviet-era nuclear weapons in return for security assurances from Russia, the US and UK.",
+            "Marco Rubio became US Secretary of State in January 2025."
+          ],
+          "mcq": {
+            "question": "On which occasion has NATO formally invoked Article 5, its collective defence clause?",
+            "options": [
+              "After the 1999 Kosovo air campaign began",
+              "After the 11 September 2001 attacks on the United States",
+              "After Russia's 2014 annexation of Crimea",
+              "After Russia's full-scale invasion of Ukraine in 2022"
+            ],
+            "answer": 1,
+            "explain": "NATO invoked Article 5 for the first and only time on 12 September 2001. Later crises, including 2014 and 2022, led to Article 4 consultations and force posture changes, not Article 5."
+          },
+          "essay": "Should the United States support a no-fly zone or air-defence umbrella over western Ukraine to reduce the risk of strikes near NATO borders? Argue for or against."
+        },
+        {
+          "story": 2,
+          "areas": [
+            "Economics",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "The Treasury Department, led by Secretary Bessent, uses sanctions to cut Iran's oil revenue, the core of the US pressure campaign. OFAC designates networks, and the President's authority comes mainly from IEEPA and Iran-specific statutes. Reports of Russian help with Iran's missile programme add a non-proliferation dimension for State and Treasury.",
+          "static": "Economic statecraft: primary versus secondary sanctions, OFAC's role, IEEPA, and how oil export revenue sustains a state budget.",
+          "facts": [
+            "The Office of Foreign Assets Control (OFAC) in the Treasury Department administers and enforces most US economic sanctions programmes.",
+            "The International Emergency Economic Powers Act (IEEPA) of 1977 lets the President regulate commerce after declaring a national emergency.",
+            "Roughly a fifth of global oil consumption normally passes through the Strait of Hormuz.",
+            "Secondary sanctions threaten penalties on third-country firms that deal with a sanctioned target."
+          ],
+          "mcq": {
+            "question": "Which US agency primarily administers and enforces economic and trade sanctions programmes such as those on Iranian oil?",
+            "options": [
+              "Bureau of Industry and Security, Commerce Department",
+              "Office of Foreign Assets Control, Treasury Department",
+              "Federal Reserve Board",
+              "Office of the US Trade Representative"
+            ],
+            "answer": 1,
+            "explain": "OFAC, within Treasury, administers and enforces most sanctions programmes. BIS handles export controls, and USTR handles trade negotiations and trade remedies."
+          },
+          "essay": "Are secondary sanctions an effective and sustainable tool for halting Iran's oil exports, or do they cost the US too much with partners? Argue for or against."
+        },
+        {
+          "story": 3,
+          "areas": [
+            "U.S. Government, History, and Society",
+            "World History and Geography"
+          ],
+          "angle": "The US interest is keeping Russian hybrid pressure (sabotage, drones, missiles, cyber) below the threshold that forces a direct NATO-Russia war, while holding alliance credibility. State, Defense and the US NATO mission press Europeans to carry more of the burden, in line with the 2025 Hague spending pledge. Washington's position on whether Article 5 applies to hybrid attacks is the central ambiguity.",
+          "static": "Article 4 versus Article 5, 'hybrid warfare' and the attribution problem, and NATO's 2025 Hague commitment to 5 percent of GDP on defence and security.",
+          "facts": [
+            "Article 5 commits each ally to take 'such action as it deems necessary', which may include armed force, rather than mandating a military response.",
+            "Article 4 provides for consultations when an ally's territorial integrity, political independence or security is threatened.",
+            "Poland joined NATO in 1999 and Mark Rutte became NATO Secretary General in October 2024.",
+            "At the 2025 Hague summit allies pledged 5 percent of GDP on defence-related spending by 2035."
+          ],
+          "mcq": {
+            "question": "What does Article 5 of the North Atlantic Treaty require an ally to do when another ally is attacked?",
+            "options": [
+              "Automatically send ground troops to the attacked ally",
+              "Take such action as it deems necessary, including possibly armed force",
+              "Seek a UN Security Council resolution before acting",
+              "Suspend the attacked member pending an investigation"
+            ],
+            "answer": 1,
+            "explain": "Article 5 leaves each ally to choose the action it deems necessary, which may include armed force. It does not require an automatic military response."
+          },
+          "essay": "Should NATO declare that a sustained Russian hybrid campaign against an ally can trigger Article 5? Argue for or against."
+        },
+        {
+          "story": 4,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "The US wants a stable Israeli government that can manage Gaza, Lebanon and Iran policy and the question of Palestinian governance. The State Department and the White House weigh West Bank outpost demolitions against US positions on settlements and violence. Congress and the Executive have long backed Israel's security, including the 2016 ten-year Memorandum of Understanding on aid.",
+          "static": "Israel's parliamentary system: 120-seat Knesset, 61-seat majority, presidential mandate to form a government, and the Oslo-era division of the West Bank into Areas A, B and C.",
+          "facts": [
+            "The Knesset has 120 members, and a government needs the confidence of at least 61 to take office.",
+            "The Israeli President tasks a Knesset member with forming a government, initially for 28 days, extendable by up to 14.",
+            "The 1995 Oslo II Accord divided the West Bank into Areas A, B and C.",
+            "Area C, under full Israeli civil and security control, covers roughly 60 percent of the West Bank."
+          ],
+          "mcq": {
+            "question": "How many Knesset votes does an Israeli government need to win the confidence of parliament and take office?",
+            "options": [
+              "51",
+              "61",
+              "67",
+              "80"
+            ],
+            "answer": 1,
+            "explain": "The Knesset has 120 seats, so a majority of 61 is required for the government's confidence vote."
+          },
+          "essay": "Should the United States condition any part of its assistance to Israel on action against settler violence in the West Bank? Argue for or against."
+        },
+        {
+          "story": 5,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "Dropping denuclearisation from the leaders' language suggests China is accepting North Korea's nuclear status, weakening the US goal of 'complete denuclearisation' and UN sanctions enforcement. State's East Asia bureau, Treasury and the Indo-Pacific allies (Japan, South Korea) are the main stakeholders. Relevant tools include UN Security Council sanctions and US secondary sanctions authorities.",
+          "static": "China-DPRK relations (1961 treaty, trade dependence), the Six-Party Talks, UN sanctions on North Korea since 2006, and the DPRK's NPT withdrawal.",
+          "facts": [
+            "China and North Korea signed a Treaty of Friendship, Cooperation and Mutual Assistance in 1961, and it remains in force.",
+            "Six-Party Talks on North Korea's nuclear programme were hosted by China in Beijing from 2003.",
+            "North Korea announced withdrawal from the Nuclear Non-Proliferation Treaty in 2003 and first tested a nuclear device in 2006.",
+            "UN Security Council Resolution 1718 (2006) imposed the first UN sanctions on North Korea after its nuclear test."
+          ],
+          "mcq": {
+            "question": "Which country hosted the Six-Party Talks on North Korea's nuclear programme that began in 2003?",
+            "options": [
+              "South Korea",
+              "Japan",
+              "China",
+              "Russia"
+            ],
+            "answer": 2,
+            "explain": "The talks, involving the two Koreas, the US, China, Japan and Russia, were hosted in Beijing."
+          },
+          "essay": "Should the United States accept arms-control talks with North Korea that do not demand denuclearisation as a precondition? Argue for or against."
+        },
+        {
+          "story": 6,
+          "areas": [
+            "U.S. Government, History, and Society",
+            "World History and Geography"
+          ],
+          "angle": "Washington's interest lies in protecting religious freedom and Christian communities, which matter to US domestic politics, while preserving its alliance with Israel. Ambassador Huckabee's reported language reflects a more direct US line on settler violence. The State Department's Office of International Religious Freedom reports annually under the International Religious Freedom Act of 1998.",
+          "static": "The Holy See as a sovereign subject of international law, Vatican City's status under the 1929 Lateran Treaty, and US-Holy See relations.",
+          "facts": [
+            "Pope Leo XIV was elected on 8 May 2025 and is the first pope born in the United States.",
+            "Vatican City State's sovereignty was established by the 1929 Lateran Treaty between the Holy See and Italy.",
+            "The US and the Holy See established full diplomatic relations in 1984.",
+            "The International Religious Freedom Act of 1998 created the State Department's Office of International Religious Freedom."
+          ],
+          "mcq": {
+            "question": "Which 1929 agreement established the sovereign Vatican City State?",
+            "options": [
+              "Treaty of Versailles",
+              "Lateran Treaty",
+              "Concordat of Worms",
+              "Peace of Westphalia"
+            ],
+            "answer": 1,
+            "explain": "The Lateran Treaty, signed between the Holy See and the Kingdom of Italy in 1929, recognised Vatican City as a sovereign state."
+          },
+          "essay": "Should US officials publicly name and condemn settler attackers, or is quiet diplomacy with Israel more effective? Argue for or against."
+        },
+        {
+          "story": 7,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "UNESCO is a soft-power arena where the US has repeatedly left and rejoined; it announced in 2025 a further withdrawal due to take effect at the end of 2026, citing the organisation's agenda and Middle East politics. The State Department's Bureau of International Organization Affairs handles US engagement, and Congress controls assessed contributions. The meeting shows how cultural heritage listings can become diplomatic contests.",
+          "static": "UNESCO (founded 1945, Paris), the 2003 Convention for the Safeguarding of the Intangible Cultural Heritage, and the history of US withdrawals and returns.",
+          "facts": [
+            "UNESCO was founded in 1945 and is headquartered in Paris.",
+            "The Convention for the Safeguarding of the Intangible Cultural Heritage was adopted in 2003 and entered into force in 2006.",
+            "The US left UNESCO in 1984, rejoined in 2003, withdrew again in 2018 and rejoined in July 2023.",
+            "In July 2025 the US announced another withdrawal, effective 31 December 2026."
+          ],
+          "mcq": {
+            "question": "Where is UNESCO headquartered?",
+            "options": [
+              "Geneva",
+              "Vienna",
+              "Paris",
+              "New York"
+            ],
+            "answer": 2,
+            "explain": "UNESCO's headquarters is in Paris, whereas Geneva, Vienna and New York host other UN bodies."
+          },
+          "essay": "Should the United States remain a member of UNESCO despite disagreements over its politics? Argue for or against."
+        }
+      ],
+      "desk": [
+        {
+          "headline": "Trump says he will lift 1992 sanctions on Azerbaijan and approve F-35 sale to Turkey",
+          "category": "Foreign policy",
+          "areas": [
+            "U.S. Government, History, and Society",
+            "World History and Geography"
+          ],
+          "summary": "At a White House meeting with Azerbaijan's President Ilham Aliyev on Dec. 1, Trump said he would permanently lift sanctions that Congress imposed on Azerbaijan in 1992, tied to efforts to end its conflict with Armenia. He also said Turkey agreed to give up Russia's S-400 air defense system and would receive F-35 jets.",
+          "why": "The FSOT tests how Congress and the president share power over sanctions and arms transfers, and the Caucasus and Turkey-NATO-Russia relationships are regional geography staples. Revise the 1992 Freedom Support Act restrictions on Azerbaijan (Section 907) and CAATSA sanctions on Turkey's S-400 purchase.",
+          "facts": [
+            "Trump said he would permanently lift sanctions on Azerbaijan that Congress imposed in 1992.",
+            "The sanctions relief is tied to efforts to end the Azerbaijan-Armenia conflict.",
+            "Trump said Turkey agreed to give up Russia's S-400 system and receive F-35 jets.",
+            "The announcement came during Trump's meeting with Azerbaijan's President Ilham Aliyev at the White House."
+          ],
+          "mcq": {
+            "question": "Turkey's purchase of the Russian S-400 system exposed it to sanctions under which US statute?",
+            "options": [
+              "Countering America's Adversaries Through Sanctions Act (CAATSA)",
+              "Smoot-Hawley Tariff Act",
+              "Foreign Corrupt Practices Act",
+              "Neutrality Act of 1794"
+            ],
+            "answer": 0,
+            "explain": "CAATSA (2017) mandates sanctions on significant transactions with Russia's defense sector, and the US applied it to Turkey over the S-400. The other statutes concern tariffs, bribery and neutrality."
+          },
+          "sources": [
+            {
+              "name": "Just Security, Early Edition Dec. 2, 2026 (citing NYT, The Hill)",
+              "url": "https://www.justsecurity.org/166508/early-edition-december-2-2026/"
+            }
+          ]
+        },
+        {
+          "headline": "House passes permitting overhaul 249-176 and Epstein Files Transparency Act II 419-4",
+          "category": "Government",
+          "areas": [
+            "U.S. Government, History, and Society",
+            "Mathematics and Statistics"
+          ],
+          "summary": "The House passed a bill to speed approval of large projects and limit lawsuits against them by 249-176, over strong opposition from environmental groups. It also passed the Epstein Files Transparency Act II 419-4, proposed by Rep. Thomas Massie, to give victims and state prosecutors new tools to force release of remaining files. Separately, Trump withdrew Elliot Gaiser's judicial nomination after Sen. John Cornyn objected and nominated Stephen Fahey for a Dallas-based district seat.",
+          "why": "Expect questions on how a bill moves through Congress, simple-majority House votes, and the Senate's advice-and-consent role in judicial appointments. Revise the blue slip and senatorial courtesy for district court nominees, and NEPA, the statute behind permitting disputes.",
+          "facts": [
+            "The House passed the permitting overhaul bill 249-176.",
+            "The House passed Epstein Files Transparency Act II 419-4.",
+            "Trump withdrew Elliot Gaiser's judicial nomination after Sen. John Cornyn objected.",
+            "Schumer defeated Sen. Chris Van Hollen 38-12 in a closed-door vote for Senate majority leader."
+          ],
+          "mcq": {
+            "question": "The House passed a permitting bill 249-176. To the nearest tenth, what percentage of the votes cast were in favor?",
+            "options": [
+              "52.4%",
+              "58.6%",
+              "62.1%",
+              "71.3%"
+            ],
+            "answer": 1,
+            "explain": "Total votes are 249 + 176 = 425. 249 / 425 = 0.586, or about 58.6%."
+          },
+          "sources": [
+            {
+              "name": "Just Security, Early Edition Dec. 2, 2026 (citing NYT, Axios, AP)",
+              "url": "https://www.justsecurity.org/166508/early-edition-december-2-2026/"
+            }
+          ]
+        },
+        {
+          "headline": "Iran war: Treasury says 'Operation Economic Outcast' halted Iran's oil trade as Hormuz stays closed",
+          "category": "World",
+          "areas": [
+            "World History and Geography",
+            "Economics"
+          ],
+          "summary": "Treasury Secretary Scott Bessent said the US campaign 'Operation Economic Outcast' has halted Iran's oil trade, pushed its currency to an all-time low and cut off its money-transfer networks. Iran closed the Strait of Hormuz after Israel and the US attacked in late February. Iran says it will not reopen the strait to normal shipping unless Washington meets its demands, including lifting its naval blockade of Iranian ports.",
+          "why": "Chokepoints, sanctions as a tool of statecraft and currency effects of economic isolation are all testable in the geography and economics areas. Revise the geography of the Persian Gulf and Strait of Hormuz, and how sanctions and blockades affect exchange rates and trade.",
+          "facts": [
+            "Bessent said Iran's oil trade has been halted and its currency is at an all-time low.",
+            "Iran closed the Strait of Hormuz after Israel and the US attacked in late February.",
+            "A March 1, 2026 drone attack on Port Shuaiba, Kuwait killed six US soldiers.",
+            "Iran says it will not reopen Hormuz unless the US lifts its naval blockade of Iranian ports."
+          ],
+          "mcq": {
+            "question": "Which waterway did Iran close after the late-February attacks by Israel and the US?",
+            "options": [
+              "Strait of Malacca",
+              "Bab el-Mandeb",
+              "Strait of Hormuz",
+              "Suez Canal"
+            ],
+            "answer": 2,
+            "explain": "The Strait of Hormuz links the Persian Gulf to the Gulf of Oman and is a key oil chokepoint. Malacca is in Southeast Asia, Bab el-Mandeb is at the Red Sea's southern end, and Suez is in Egypt."
+          },
+          "sources": [
+            {
+              "name": "Just Security, Early Edition Dec. 2, 2026 (citing Reuters, Washington Post)",
+              "url": "https://www.justsecurity.org/166508/early-edition-december-2-2026/"
+            },
+            {
+              "name": "Times of Israel live blog, Dec. 2, 2026",
+              "url": "https://www.timesofisrael.com/liveblog-december-02-2026/"
+            }
+          ]
+        },
+        {
+          "headline": "Warren Buffett dies at 96, Berkshire Hathaway says",
+          "category": "Economy",
+          "areas": [
+            "Economics",
+            "U.S. Government, History, and Society"
+          ],
+          "summary": "Berkshire Hathaway announced that Warren Buffett has died at the age of 96. Buffett built the company into one of the largest US conglomerates and was among the best-known investors in American history.",
+          "why": "Candidates should recognize major figures in US economic history and basic concepts of value investing, equity markets and corporate ownership. Revise what a holding company is and how stock markets allocate capital.",
+          "facts": [
+            "Berkshire Hathaway announced Warren Buffett's death at age 96.",
+            "The news was reported on Dec. 2, 2026 by the BBC and others."
+          ],
+          "mcq": {
+            "question": "Warren Buffett, who died at 96, led which company?",
+            "options": [
+              "Berkshire Hathaway",
+              "Goldman Sachs",
+              "Vanguard Group",
+              "BlackRock"
+            ],
+            "answer": 0,
+            "explain": "Buffett led Berkshire Hathaway, which announced his death. The other firms are not associated with his leadership."
+          },
+          "sources": [
+            {
+              "name": "Just Security, Early Edition Dec. 2, 2026 (citing BBC)",
+              "url": "https://www.justsecurity.org/166508/early-edition-december-2-2026/"
+            },
+            {
+              "name": "Times of Israel live blog, Dec. 2, 2026",
+              "url": "https://www.timesofisrael.com/liveblog-december-02-2026/"
+            }
+          ]
+        },
+        {
+          "headline": "Administration unveils proposed school meal standards and draft definition of ultra-processed food",
+          "category": "Society",
+          "areas": [
+            "U.S. Government, History, and Society"
+          ],
+          "summary": "HHS and USDA proposed new nutrition standards for the national school meals program and a draft research definition of ultra-processed foods on Wednesday, Dec. 2. Details of the standards were not available beyond the headline.",
+          "why": "Public health and nutrition regulation illustrate how executive agencies make policy through proposed rules and public comment. Revise the notice-and-comment process under the Administrative Procedure Act and the National School Lunch Program.",
+          "facts": [
+            "The proposed standards cover the national school meals program.",
+            "The administration also released a draft research definition of ultra-processed foods.",
+            "The announcement was made by HHS and USDA on Dec. 2, 2026."
+          ],
+          "mcq": {
+            "question": "Which federal law governs the notice-and-comment process agencies use to propose rules such as new school meal standards?",
+            "options": [
+              "Administrative Procedure Act",
+              "Pendleton Civil Service Act",
+              "Hatch Act",
+              "Sherman Antitrust Act"
+            ],
+            "answer": 0,
+            "explain": "The Administrative Procedure Act (1946) sets rulemaking procedures, including public notice and comment. The others concern civil service, political activity and antitrust."
+          },
+          "sources": [
+            {
+              "name": "ABC7 Chicago, Trump administration to announce school meals guidelines",
+              "url": "https://abc7chicago.com/story/trump-administration-announce-school-meals-guidelines-definition-ultra-processed-food/20111308/"
+            }
+          ]
+        }
+      ],
+      "notes": "Most of today's Washington items come from one daily digest (Just Security, 2 December 2026) that aggregates AP, Reuters, NYT and others, rather than from primary sources such as state.gov or congress.gov. The school-meals item rests on a headline and search snippet, so verify the details, and the Buffett item has little detail beyond the announcement. No Fed or BLS releases were found for early December; the next FOMC meeting is expected on 9-10 December."
+    }
+  },
+  "counsel": {
+    "overview": "Today's stories share one pattern: pressure is moving from the battlefield into logistics, money and alliances, and the lines meant to contain it are blurring. Russia's strikes on Ukraine's bridges and its missiles landing in Poland (stories 1 and 3) test NATO's deliberately vague Article 5 threshold. The US campaign against Iran's oil trade, with Russian help to Tehran reported (story 2), links the Iran and Ukraine wars into one contest. In Israel and the West Bank, a possible new government and outpost demolitions (stories 4 and 6) show an old policy being reversed under outside pressure, while Beijing's embrace of Pyongyang without denuclearisation (story 5) shows a norm quietly lapsing. UNESCO's session (story 7) is a reminder that states also compete for prestige while these conflicts continue, and several of today's claims rest on a single digest, so treat them as threads to watch.",
+    "omens": [
+      {
+        "title": "The vague red line",
+        "detail": "Russian missiles in Poland and strikes near NATO borders (stories 1 and 3) are testing how far allies will go below Article 5, with Rubio, Rutte and Sikorski each pointing to interception as the open question."
+      },
+      {
+        "title": "Money as a weapon",
+        "detail": "Washington's economic siege of Iran (story 2) and the UK's reported sanctions on Russia's Starlink rival (story 3) show sanctions becoming the main tool of pressure, with Muninn noting that such squeezes work only when buyers comply and a diplomatic exit exists."
+      },
+      {
+        "title": "Norms lapsing quietly",
+        "detail": "China and North Korea dropping denuclearisation from their language (story 5) and Russian help to Iran's missile programme (story 2) both point to non-proliferation goals being set aside."
+      },
+      {
+        "title": "Holy sites and settler violence",
+        "detail": "The Pope's rebuke, Huckabee's blunt words and the demolition of outposts under Eisenkot's emerging government (stories 4 and 6) suggest settler violence is being treated as a law-and-order problem, though prosecutions are the test."
+      }
+    ],
+    "method": "Huginn searched today's news first. Muninn then flew one memory flight per story, in parallel, to find what led up to it, while the UPSC and FSOT researchers wrote exam lenses and desks. Odin's counsel combines both ravens' reports. The ravens use live web search, so check early figures against the linked sources."
+  }
+}
