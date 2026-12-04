@@ -1,0 +1,523 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T09:00:00+05:30",
+  "huginn": {
+    "date": "2026-12-04",
+    "overview": "The world is in a war-weary, escalatory mood. The Iran war has spread to shipping around the Strait of Hormuz, Russia is hitting Ukrainian cities harder as US-backed diplomacy stalls, and Gaza's fragile truce is under strain. Alongside this, climate records are being broken and cultural diplomacy carries on, with UNESCO meeting in China.",
+    "stories": [
+      {
+        "headline": "Tankers hit by sea mines and drones as fighting flares around the Strait of Hormuz",
+        "category": "geopolitics",
+        "region": "Middle East / Persian Gulf",
+        "summary": "Iran's Revolutionary Guard Navy says another oil tanker exploded after hitting an Iranian sea mine while leaving Hormuz by what it calls an 'unauthorized southern route'. The IRGC says the ship was under US military aircraft protection. The New York Times reports Iranian drones and missiles have struck at least 15 commercial ships leaving under US protection, and Iran's security council head Mohsen Rezaei said Tehran has a list of US economic targets, including AI data centers.",
+        "analysis": "Hormuz carries a large share of the world's seaborne oil, so mining and strikes on escorted convoys turn a regional war into a global energy and insurance problem. Iran is using cheap asymmetric tools (mines, drones) against costly US naval escorts, and naming civilian economic targets signals horizontal escalation. The US is answering with financial pressure: Treasury moved against the UAE branches of Pakistan's United Bank Limited over alleged sanctions evasion. Washington has also reportedly been cool toward an Iranian offer to end the war without a nuclear deal.",
+        "watch": "Whether the US escort scheme holds, and whether Iran follows through on its threats against non-military US economic targets.",
+        "sources": [
+          {"name": "Just Security, Early Edition Dec 3, 2026", "url": "https://www.justsecurity.org/166729/early-edition-december-3-2026/"},
+          {"name": "Democracy Now, Headlines Dec 3, 2026", "url": "https://www.democracynow.org/2026/12/3/headlines"}
+        ]
+      },
+      {
+        "headline": "Russian strikes hit Kyiv shopping centre and damage German embassy; Berlin to send IRIS-T missiles",
+        "category": "geopolitics",
+        "region": "Eastern Europe",
+        "summary": "A Russian drone strike on a Kyiv shopping centre killed at least four people and damaged the front of the German embassy. Germany summoned Russia's ambassador, and Defence Minister Boris Pistorius warned of possible escalation. Russian strikes killed at least 24 people across Ukraine in a day, including National Opera of Ukraine bassist Oleksandr Melnyk. Zelenskyy says 60 Patriot interceptors are awaiting US approval.",
+        "analysis": "Hitting a NATO member's embassy compound, even if collateral, tests Western red lines and pushes Berlin toward deeper involvement. US-backed talks that resumed in November, the first since February, have not narrowed the core gap over territory. Secretary of State Rubio reportedly told NATO counterparts on Dec 3 that Russia has not been serious about a settlement. Air defence, rather than diplomacy, is the immediate lever, and the Patriot approval delay shows how US supply decisions shape the battlefield.",
+        "watch": "Whether Washington releases the Patriot interceptors and whether Germany's IRIS-T deliveries arrive quickly.",
+        "sources": [
+          {"name": "Just Security, Early Edition Dec 3, 2026", "url": "https://www.justsecurity.org/166729/early-edition-december-3-2026/"},
+          {"name": "Democracy Now, Headlines Dec 3, 2026", "url": "https://www.democracynow.org/2026/12/3/headlines"}
+        ]
+      },
+      {
+        "headline": "Israel's opposition regroups as Eisenkot's bid to unseat Netanyahu revives",
+        "category": "geopolitics",
+        "region": "Middle East / Israel",
+        "summary": "Six allied lawmakers have broken with Naftali Bennett, who had rejected a minority government that relies on Israel's main Arab factions. They will negotiate directly with Gadi Eisenkot, who is back on track to challenge Benjamin Netanyahu. Just Security calls Eisenkot 'Prime Minister-elect'. That label comes from a single secondary summary, so treat the status of the coalition talks as unconfirmed.",
+        "analysis": "Israeli coalition arithmetic is the real story. Whether a government can lean on Arab parties, long a taboo in Israeli politics, decides if Netanyahu's opponents can govern at all. The split with Bennett shows the anti-Netanyahu camp is divided between ideological purity and the practical need for votes. It also plays out against a stalled Gaza ceasefire, where Israel has said it will bring in troops from Morocco and Uganda to disarm Hamas.",
+        "watch": "Whether Eisenkot secures a formal coalition agreement and what he concedes to the Arab factions.",
+        "sources": [
+          {"name": "Just Security, Early Edition Dec 3, 2026", "url": "https://www.justsecurity.org/166729/early-edition-december-3-2026/"},
+          {"name": "Democracy Now, Headlines Dec 3, 2026", "url": "https://www.democracynow.org/2026/12/3/headlines"}
+        ]
+      },
+      {
+        "headline": "Denmark and France to sign nuclear deterrence declaration; Syria made eligible for US military aid",
+        "category": "geopolitics",
+        "region": "Europe / Middle East",
+        "summary": "Denmark and France plan to sign a declaration of intent to cooperate on nuclear deterrence. Separately, President Trump determined that Syria is eligible to receive US military assistance, without saying what form it will take. Canada's foreign minister Anita Anand told allies that 'fatigue is not an option' on Ukraine.",
+        "analysis": "France has long offered its nuclear umbrella only in vague terms. A bilateral deal with Denmark signals European states hedging against doubts about US reliability and a more aggressive Russia. The Syria move continues the reversal of its pariah status, but arms eligibility raises questions about vetting and regional balance, particularly for Israel and Turkey.",
+        "watch": "Whether other European states, such as Poland, Baltic states or Nordic neighbours, seek similar French arrangements.",
+        "sources": [
+          {"name": "Just Security, Early Edition Dec 3, 2026", "url": "https://www.justsecurity.org/166729/early-edition-december-3-2026/"}
+        ]
+      },
+      {
+        "headline": "Climate and humanitarian shocks: November breaches 2°C, Nepal floods, Mauritania boat disaster",
+        "category": "geopolitics",
+        "region": "Global / South Asia / West Africa",
+        "summary": "Global average temperature in November rose more than 2°C above preindustrial levels, the first monthly average above that threshold. The WMO confirmed the current El Niño is the strongest since records began in the 1950s. Nepal confirmed nearly 4,000 missing flood victims as dead, taking the toll to 5,366. At least 224 people died when an overloaded boat from Senegal capsized off Mauritania while heading for Spain's Canary Islands.",
+        "analysis": "A single month above 2°C is not a breach of the Paris Agreement target, which is measured over decades, but it shows how El Niño is stacking on long-term warming. Disasters of this scale hit poorer states hardest and feed migration pressure, as the Atlantic route to the Canaries shows. These events sharpen the climate-finance and loss-and-damage disputes between the Global North and South.",
+        "watch": "Whether the El Niño pushes 2026 or 2027 to a new annual temperature record, and how that shapes climate-finance talks.",
+        "sources": [
+          {"name": "Democracy Now, Headlines Dec 3, 2026", "url": "https://www.democracynow.org/2026/12/3/headlines"},
+          {"name": "Just Security, Early Edition Dec 3, 2026", "url": "https://www.justsecurity.org/166729/early-edition-december-3-2026/"}
+        ]
+      },
+      {
+        "headline": "UNESCO intangible heritage committee meets in Xiamen; Chinese cuisine inscribed",
+        "category": "culture",
+        "region": "East Asia",
+        "summary": "The 21st session of UNESCO's Intergovernmental Committee for the Safeguarding of the Intangible Cultural Heritage is running in Xiamen, China, from November 30 to December 5, 2026. It is reviewing 64 nominations from 82 countries. On December 1 it added Chinese cuisine to the Representative List, bringing China's total to 46 elements, according to The Standard and Global Times. The full list of decisions is not yet available.",
+        "analysis": "Intangible heritage covers living practices such as food, music, ritual and craft, and inscription is a form of soft power as well as cultural protection. China is hosting and winning a high-profile listing, much as India did when Diwali was inscribed at the 2025 session in New Delhi. Food nominations often raise debates over national ownership of shared culinary traditions across borders.",
+        "watch": "The final inscriptions announced on December 5, and any contested multi-country or neighbour-claimed nominations.",
+        "sources": [
+          {"name": "People's Daily Online, explainer on Xiamen session", "url": "https://en.people.cn/n3/2026/1201/c90000-20524678.html"},
+          {"name": "UNESCO Intangible Cultural Heritage", "url": "https://ich.unesco.org/en/news/china-to-host-the-21st-session-of-the-committee-in-2026-13578"}
+        ]
+      },
+      {
+        "headline": "Nagasaki's 'Burnt Mary' bust endures as a witness to the 1945 bombing amid a new arms race",
+        "category": "history",
+        "region": "East Asia / Global",
+        "summary": "Democracy Now highlights the bust of 'Burnt Mary', a statue from a Nagasaki church destroyed in the 1945 atomic bombing, as a lasting witness to nuclear devastation. The Archbishop of Santa Fe, New Mexico, near the birthplace of the bomb, backs the global treaty banning nuclear weapons. Both come as a new arms race is under way.",
+        "analysis": "The Urakami Cathedral in Nagasaki was the largest Catholic church in East Asia, and the bombing on 9 August 1945 destroyed it and killed many worshippers. Such relics anchor the moral case behind the 2017 Treaty on the Prohibition of Nuclear Weapons, which the nuclear-armed states and most of their allies have refused to join. The pairing with a Santa Fe archbishop shows the disarmament argument being made from within the Catholic Church, including in the US itself.",
+        "watch": "Any move by European states, such as the Denmark-France deterrence deal, that cuts against disarmament messaging.",
+        "sources": [
+          {"name": "Democracy Now, Headlines Dec 3, 2026", "url": "https://www.democracynow.org/2026/12/3/headlines"}
+        ]
+      }
+    ],
+    "threads_to_watch": [
+      "Strait of Hormuz shipping and US escorts",
+      "Patriot interceptors for Ukraine",
+      "Eisenkot coalition talks in Israel",
+      "UNESCO ICH final inscriptions Dec 5",
+      "Gaza stabilisation force and winter conditions",
+      "US government funding deadline Dec 11",
+      "El Niño and 2°C temperature records",
+      "European nuclear deterrence arrangements"
+    ],
+    "notes": "Coverage dated 4 December was thin, so most stories rest on 3 December roundups (Just Security, Democracy Now) and an explainer on the UNESCO session; they are still developing. Three of the geopolitics stories lean on the same two roundups, and the 'Prime Minister-elect' wording for Eisenkot is unverified. Reuters, AP, BBC, Al Jazeera, DW and France 24 were not directly reached, so Asia-Pacific, Africa and Latin America are under-covered. The history item is a commemorative piece rather than a news event."
+  },
+  "muninn": {
+    "date": "2026-12-03",
+    "overview": "Several of today's stories echo older patterns. Hormuz repeats the 1980s Tanker War, in which cheap weapons were used against escorted shipping. Strikes on Kyiv show how Russian pressure on civilians and diplomatic sites has strengthened European air-defence support since 2022. In Israel and Europe, coalition arithmetic and doubts about the US security guarantee are shaping politics.",
+    "on_this_day": {
+      "year": "1945",
+      "event": "On 4 December 1945 the US Senate voted overwhelmingly to join the United Nations, ending American isolationism after the war.",
+      "why_it_matters": "It came four months after Hiroshima and Nagasaki, when institutions were being built to contain nuclear danger, an effort that today's arms race and the TPNW debate test."
+    },
+    "memories": [
+      {
+        "story": 1,
+        "yesterday": "Around 1 December the IRGC claimed that two and then three tankers had struck sea mines near the Omani coast. Analysts and CENTCOM disputed this, suggesting drones or missiles were responsible, and CENTCOM said main shipping lanes were mine-free. On 29 November US forces struck an Iranian uncrewed surface vessel that was reportedly laying mines.",
+        "backstory": "Through autumn 2026 Iran's IRGC has used drones, unmanned boats and mine claims to squeeze Gulf shipping, and Al Jazeera reported Hormuz oil traffic down about 40 percent by 24 November. Washington responded with escorts and strikes on the mine-laying craft. It has also pursued financial pressure such as the Treasury action against the UAE branches of Pakistan's UBL. The strait carries roughly a fifth of the world's oil, so Tehran can raise the price of confrontation without closing it outright. The ambiguity over mine versus drone lets each side shape the story of who is escalating.",
+        "precedent": "The 1984-88 Tanker War, when the US reflagged and escorted Kuwaiti tankers (Operation Earnest Will) and the USS Samuel B. Roberts hit an Iranian mine in April 1988, prompting the American strikes of Operation Praying Mantis. It shows that cheap mines and small boats can impose costs on a stronger navy, and that escorts can themselves become the targets that draw escalation.",
+        "timeline": [
+          {"date": "1984-1988", "event": "Tanker War in the Gulf; US escorts Kuwaiti tankers from 1987"},
+          {"date": "1988-04-14/18", "event": "USS Samuel B. Roberts hits a mine; US launches Operation Praying Mantis"},
+          {"date": "2026-11-24", "event": "Al Jazeera reports Hormuz oil traffic down about 40 percent amid tanker attacks"},
+          {"date": "2026-11-29", "event": "CENTCOM says it struck an Iranian uncrewed vessel laying mines"},
+          {"date": "2026-12-01", "event": "IRGC claims tankers hit mines; US and analysts dispute the cause"}
+        ],
+        "sources": [
+          {"name": "Al Jazeera: Hormuz oil traffic down 40 percent", "url": "https://aljazeera.com/news/2026/11/24/hormuz-oil-traffic-is-down-40-percent-are-irans-tanker-attacks-working"},
+          {"name": "Seatrade Maritime: US forces strike Iranian uncrewed vessel laying mines", "url": "https://www.seatrade-maritime.com/security/us-forces-strike-iranian-uncrewed-vessel-laying-mines-in-hormuz"},
+          {"name": "IBTimes: Iran reports more tanker blasts as experts question cause", "url": "https://www.ibtimes.co.uk/iran-claims-tankers-hit-sea-mines-near-hormuz-1836039"}
+        ]
+      },
+      {
+        "story": 2,
+        "yesterday": "Russian missiles and drones hit a Kyiv shopping centre and damaged the German embassy, with 24 people reported killed across Ukraine. Berlin responded by announcing more IRIS-T missiles. About 60 Patriot interceptors are said to be awaiting US approval.",
+        "backstory": "Since Russia's October 2022 campaign against Ukrainian cities, Germany has become Kyiv's leading European air-defence supplier through IRIS-T systems and missiles. Patriot interceptors remain scarce and depend on Washington's approval. Talks resumed in November, the first since February, but strikes on civilian targets continue alongside them. Each strike on diplomatic premises tests Berlin's commitments directly.",
+        "precedent": "On 10 October 2022 a Russian strike on Kyiv damaged a German consular building, and Berlin accelerated delivery of its first IRIS-T SLM system. Then as now, damage to a European diplomatic site hardened support rather than deterring it, and air defence became the central issue of the war.",
+        "timeline": [
+          {"date": "2022-10-10", "event": "Russian strike on Kyiv damages German consulate; Germany speeds IRIS-T delivery"},
+          {"date": "2024-12-20", "event": "Missile strike on Kyiv damages six foreign embassies"},
+          {"date": "2026-02", "event": "Last talks before the pause"},
+          {"date": "2026-11", "event": "Talks resume, the first since February"},
+          {"date": "2026-12-03", "event": "Kyiv shopping centre strike; German embassy damaged; Berlin to send IRIS-T missiles"}
+        ],
+        "sources": [
+          {"name": "Euronews: German consulate hit in Kyiv, 2022", "url": "https://www.euronews.com/2022/10/11/ukraine-crisis-germany-consulate"},
+          {"name": "Irish Times: six embassies damaged, Dec 2024", "url": "https://irishtimes.com/world/europe/2024/12/20/russia-ukraine-war-latest"},
+          {"name": "Kyiv Independent: Germany sends new IRIS-T system", "url": "https://kyivindependent.com/germany-sends-new-iris-t-system-to-ukraine-as-kyiv-braces-for-next-russian-mass-attack/"}
+        ]
+      },
+      {
+        "story": 3,
+        "yesterday": "Six lawmakers have broken with Bennett's camp and are negotiating with Eisenkot, reviving his bid to lead the anti-Netanyahu bloc. Any future majority would still depend on Arab-party support.",
+        "backstory": "Eisenkot, a former army chief and war-cabinet member, left Gantz's party and founded Yashar!. Through 2026 he pressed the opposition to coordinate and floated a mega-slate with Lapid and Bennett. Bennett and Lapid formed a joint list, and Eisenkot publicly accused Bennett and Liberman of 'old politics' that hurt the bloc. The arithmetic of 61 seats, and whether Arab parties can be counted, is again the key question.",
+        "precedent": "The 2021 Bennett-Lapid coalition ended Netanyahu's 12 years in office by combining right, centre, left and the Arab party Ra'am. It shows such a coalition is possible, but its ideological breadth made it fragile and it collapsed within a year.",
+        "timeline": [
+          {"date": "2021-06", "event": "Bennett-Lapid 'change' government, with Ra'am, replaces Netanyahu"},
+          {"date": "2022-06", "event": "Coalition collapses; Knesset dissolves"},
+          {"date": "2026 (mid)", "event": "Eisenkot proposes a merger with Lapid and Bennett; Bennett and Lapid form a joint list"},
+          {"date": "2026 (mid)", "event": "Eisenkot accuses Bennett and Liberman of 'old politics'"},
+          {"date": "2026-12", "event": "Six lawmakers reported breaking with Bennett to negotiate with Eisenkot"}
+        ],
+        "sources": [
+          {"name": "Times of Israel: Netanyahu rivals boost coordination", "url": "https://www.timesofisrael.com/netanyahu-rivals-increase-coordination-in-effort-to-optimize-bloc-ahead-of-next-election/"},
+          {"name": "Times of Israel: Eisenkot proposes merger with Lapid, Bennett", "url": "https://www.timesofisrael.com/report-eisenkot-proposes-merger-with-lapid-bennett-for-mega-slate-ahead-of-next-election/"}
+        ]
+      },
+      {
+        "story": 4,
+        "yesterday": "Denmark and France are set to sign a nuclear deterrence declaration, and Syria has been made eligible for US military aid. Both come as Europe questions how far the US security guarantee reaches.",
+        "backstory": "Since Macron's 2020 offer of a strategic dialogue on France's deterrent, European states have debated a European role for it. Russia's 2022 invasion and doubts about American reliability gave the debate urgency, and Denmark, already worried about its security, is turning to Paris. Washington's move on Syria extends a post-Assad reorientation in which Damascus is courted away from Moscow and Tehran.",
+        "precedent": "De Gaulle's 1960s force de frappe was built on doubt that the US would risk New York for Paris, and France left NATO's integrated command in 1966. The lesson is that nuclear guarantees are ultimately about credibility, and doubt about one patron drives allies toward alternatives.",
+        "timeline": [
+          {"date": "1960-02", "event": "France's first nuclear test"},
+          {"date": "1966", "event": "France leaves NATO's integrated command"},
+          {"date": "2020-02", "event": "Macron offers Europeans a strategic dialogue on the deterrent"},
+          {"date": "2022-02", "event": "Russia's full-scale invasion of Ukraine"},
+          {"date": "2026-12", "event": "Denmark and France to sign a deterrence declaration"}
+        ],
+        "sources": []
+      },
+      {
+        "story": 5,
+        "yesterday": "Monthly climate data showed November exceeding 2°C above pre-industrial levels, and the WMO called this the strongest El Niño on record. Nepal's flood toll was put at 5,366, and 224 people died when a boat capsized off Mauritania.",
+        "backstory": "Global temperatures hit record highs in 2023-24 as El Niño added to long-term warming. A new strong El Niño is now layered on a warmer baseline, raising heat, flood and drought extremes. Disasters in poor and migration-prone regions, such as Nepal and the West African Atlantic route, compound each other. Monthly breaches of 2°C do not mean the Paris Agreement's long-term goals are lost, but they show the margin shrinking.",
+        "precedent": "The 1997-98 El Niño, then the strongest on record, brought floods, fires and famine across several continents and helped make the climate issue concrete. It showed that natural cycles, when added to warming, hit the most vulnerable first.",
+        "timeline": [
+          {"date": "1997-1998", "event": "Then-record El Niño causes global disasters"},
+          {"date": "2015-12", "event": "Paris Agreement adopted"},
+          {"date": "2023-2024", "event": "Record global temperatures"},
+          {"date": "2026-11", "event": "Monthly temperature exceeds 2°C"}
+        ],
+        "sources": []
+      },
+      {
+        "story": 6,
+        "yesterday": "On 1 December, at its 21st session in Xiamen, UNESCO's intangible heritage committee inscribed 'Chinese cuisine' on the Representative List. China's total rises to 46, the most of any country.",
+        "backstory": "The 2003 Convention for the Safeguarding of the Intangible Cultural Heritage lets states nominate living traditions. China ratified it in 2004 and its first inscriptions came in 2009. Recent additions include tea-processing techniques in 2022 and the Spring Festival in 2024. Hosting the session in China for the first time pairs this win with an act of cultural diplomacy.",
+        "precedent": "France's gastronomic meal was inscribed in 2010 and Japan's washoku in 2013. Both turned national food culture into an element of soft power, and China's broader 'cuisine' listing follows the same path on a much larger scale.",
+        "timeline": [
+          {"date": "2003", "event": "UNESCO adopts the Intangible Heritage Convention"},
+          {"date": "2010", "event": "French gastronomic meal inscribed"},
+          {"date": "2022", "event": "Chinese tea-processing techniques inscribed"},
+          {"date": "2024", "event": "Spring Festival inscribed"},
+          {"date": "2026-12-01", "event": "Chinese cuisine inscribed at Xiamen; China's total reaches 46"}
+        ],
+        "sources": [
+          {"name": "People's Daily, 1 Dec 2026", "url": "https://en.people.cn/n3/2026/1201/c90000-20524947.html"},
+          {"name": "China Daily HK", "url": "https://www.chinadailyhk.com/article/643522"},
+          {"name": "UNESCO: 21st session of the Committee", "url": "https://ich.unesco.org/en/events/21st-session-of-the-intergovernmental-committee-01054"}
+        ]
+      },
+      {
+        "story": 7,
+        "yesterday": "The Nagasaki 'Burnt Mary' bust is being highlighted as a witness to the 1945 bombing. The renewed attention comes amid a new arms race, and the Archbishop of Santa Fe has backed the Treaty on the Prohibition of Nuclear Weapons.",
+        "backstory": "The head of a statue of Mary was charred when the bomb destroyed Urakami Cathedral, and it became a relic of the Catholic community that suffered at the hypocentre. The TPNW entered into force in January 2021 without the nuclear powers, and the 2024 Nobel Peace Prize went to Nihon Hidankyo, the survivors' organisation. Santa Fe's archbishop, near Los Alamos, has spoken out on disarmament. As treaties lapse and arsenals grow, the testimony of survivors and their objects carries added weight.",
+        "precedent": "The Hiroshima A-Bomb Dome and the 1950s Stockholm Appeal turned physical remains and petitions into a moral argument against the bomb. Such witnesses rarely change policy quickly but they shape the taboo against use.",
+        "timeline": [
+          {"date": "1945-08-09", "event": "Nagasaki bombed; Urakami Cathedral destroyed"},
+          {"date": "2017-07", "event": "TPNW adopted"},
+          {"date": "2021-01-22", "event": "TPNW enters into force"},
+          {"date": "2024-12", "event": "Nihon Hidankyo receives Nobel Peace Prize"}
+        ],
+        "sources": []
+      }
+    ],
+    "notes": "Background for stories 1, 2, 3 and 6 was checked against linked sources; for stories 4, 5 and 7 the background and precedents are general historical context without linked sources. For story 2 the precedents come from 2022 and 2024 events, and the 2026 figures are as reported by Huginn. Mine claims in story 1 are disputed."
+  },
+  "exam": {
+    "upsc": {
+      "lenses": [
+        {
+          "story": 1,
+          "papers": ["GS2", "GS3"],
+          "topics": ["Effect of policies and politics of developed and developing countries on India's interests", "Infrastructure: Energy"],
+          "angle": "India imports roughly 85% of its crude oil, and a large share of its crude and LNG comes from the Gulf through Hormuz. Mines, drone strikes and a rise in war-risk insurance would push up import costs, the current account deficit and inflation. They would also put Indian seafarers and Indian-flagged vessels at risk, and the Indian Navy would have to respond.",
+          "static": "Strait of Hormuz as a chokepoint; UNCLOS transit passage; India's energy security and crude diversification; Operation Sankalp",
+          "facts": [
+            "The Strait of Hormuz lies between Iran and Oman and links the Persian Gulf with the Gulf of Oman.",
+            "Roughly one-fifth of world oil consumption transits Hormuz, according to the US EIA.",
+            "UNCLOS (1982) gives ships a right of transit passage through straits used for international navigation; Iran signed but has not ratified it.",
+            "Operation Sankalp (2019) is the Indian Navy's maritime security deployment in the Gulf of Oman and the Persian Gulf."
+          ],
+          "mcq": {
+            "question": "Consider the following statements about the Strait of Hormuz:\n1. It connects the Persian Gulf with the Gulf of Oman.\n2. Iran and Oman are the littoral states whose waters form the strait.\n3. UNCLOS provides for the regime of transit passage in straits used for international navigation.\nWhich of the statements given above are correct?",
+            "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
+            "answer": 3,
+            "explain": "All three are correct. Hormuz joins the Persian Gulf and the Gulf of Oman, its two shores belong to Iran and Oman, and UNCLOS Part III sets out transit passage."
+          },
+          "mains": "The security of Gulf sea lanes is central to India's energy security. Examine how a prolonged disruption around the Strait of Hormuz would affect the Indian economy, and suggest a multi-pronged response. (150 words)"
+        },
+        {
+          "story": 2,
+          "papers": ["GS2"],
+          "topics": ["Effect of policies and politics of developed and developing countries on India's interests", "Important International institutions, agencies and fora, their structure, mandate"],
+          "angle": "India has abstained on UN resolutions on Ukraine and calls for dialogue and diplomacy. It also buys Russian oil and defence equipment while building ties with the West. An attack that damages a Western embassy tests that balancing act. The link to India is mostly indirect, through strategic autonomy, defence supplies and energy prices.",
+          "static": "Vienna Convention on Diplomatic Relations 1961; India's strategic autonomy; air-defence systems (IRIS-T, Patriot)",
+          "facts": [
+            "The Vienna Convention on Diplomatic Relations (1961) makes mission premises inviolable and obliges the receiving state to protect them (Article 22).",
+            "A receiving state may declare a diplomat persona non grata at any time without explaining its decision (Article 9).",
+            "IRIS-T SLM is a German-made medium-range surface-to-air missile system built by Diehl Defence.",
+            "Patriot is a US-made air-defence system; the PAC-3 interceptor is made by Lockheed Martin."
+          ],
+          "mcq": {
+            "question": "With reference to the Vienna Convention on Diplomatic Relations, 1961, consider the following statements:\n1. The premises of a diplomatic mission are inviolable, and the receiving state has a special duty to protect them.\n2. The receiving state may declare a diplomatic agent persona non grata without giving reasons.\n3. A diplomatic agent may be arrested by the receiving state if accused of a grave crime.\nWhich of the statements given above are correct?",
+            "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
+            "answer": 0,
+            "explain": "Articles 22 and 9 support statements 1 and 2. Article 29 makes a diplomatic agent inviolable and not liable to any form of arrest or detention, so statement 3 is wrong."
+          },
+          "mains": "Critically examine India's position on the Russia-Ukraine war. How far has strategic autonomy served India's interests, and what are its limits? (250 words)"
+        },
+        {
+          "story": 3,
+          "papers": ["GS2"],
+          "topics": ["India and its neighbourhood relations", "Comparison of the Indian constitutional scheme with that of other countries"],
+          "angle": "This is Israeli domestic politics, so the link to India is indirect. India-Israel ties, formal since 1992 and a strategic partnership since 2017, cover defence, agriculture and technology and have so far survived changes of government in Israel. For an aspirant the main value is comparative, because coalition-building under proportional representation differs sharply from India's first-past-the-post system.",
+          "static": "Knesset and the Israeli electoral system; Basic Laws; India-Israel relations since 1992; coalition politics vs Westminster model",
+          "facts": [
+            "The Knesset is Israel's unicameral parliament with 120 seats; a government needs the confidence of 61 members.",
+            "Knesset members are elected by nationwide proportional representation using closed party lists, with a minimum vote threshold.",
+            "Israel has no single codified constitution; a series of Basic Laws serves as its constitutional framework.",
+            "India and Israel established full diplomatic relations in January 1992."
+          ],
+          "mcq": {
+            "question": "Consider the following statements about the political system of Israel:\n1. The Knesset is a unicameral legislature of 120 members.\n2. Members of the Knesset are elected from single-member constituencies by the first-past-the-post system.\n3. Israel does not have a single codified constitution and relies on Basic Laws.\nWhich of the statements given above are correct?",
+            "options": ["1 and 2 only", "1 and 3 only", "2 and 3 only", "3 only"],
+            "answer": 1,
+            "explain": "The Knesset has 120 members and Israel relies on Basic Laws. Seats are filled by nationwide proportional representation, not first-past-the-post, so statement 2 is wrong."
+          },
+          "mains": "Compare coalition politics under proportional representation, as in Israel, with the Indian experience of coalition governments. What lessons does each offer for government stability? (150 words)"
+        },
+        {
+          "story": 4,
+          "papers": ["GS2"],
+          "topics": ["Effect of policies and politics of developed and developing countries on India's interests", "Important International institutions, agencies and fora, their structure, mandate"],
+          "angle": "A European nuclear-deterrence arrangement shows that US security guarantees are being questioned and that nuclear weapons remain central to European security. India's link is indirect. It reinforces India's own argument that the NPT regime is discriminatory, and it matters for India's partnership with France, a close defence and nuclear partner. The Syria item has no direct Indian angle beyond West Asia stability.",
+          "static": "NPT 1968 and its definition of nuclear-weapon states; India's nuclear doctrine (credible minimum deterrence, no first use); NATO extended deterrence; India-France strategic partnership",
+          "facts": [
+            "The NPT defines a nuclear-weapon state as one that manufactured and exploded a nuclear device before 1 January 1967.",
+            "The five NPT nuclear-weapon states are the US, Russia, UK, France and China.",
+            "France and China acceded to the NPT in 1992.",
+            "India has never signed the NPT and follows a no-first-use policy under its 2003 doctrine."
+          ],
+          "mcq": {
+            "question": "Consider the following statements about the Treaty on the Non-Proliferation of Nuclear Weapons (NPT):\n1. It recognises as nuclear-weapon states only those that tested a nuclear device before 1 January 1967.\n2. India is a party to the NPT as a non-nuclear-weapon state.\n3. France became a party to the NPT in 1992.\nWhich of the statements given above are correct?",
+            "options": ["1 only", "1 and 3 only", "2 and 3 only", "1, 2 and 3"],
+            "answer": 1,
+            "explain": "Statements 1 and 3 are correct. India has never joined the NPT, so statement 2 is wrong."
+          },
+          "mains": "Discuss the role of nuclear deterrence in the changing security architecture of Europe. What are the implications for India's own nuclear doctrine and its position on global non-proliferation? (250 words)"
+        },
+        {
+          "story": 5,
+          "papers": ["GS1", "GS3"],
+          "topics": ["Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc.", "Conservation, environmental pollution and degradation, environmental impact assessment"],
+          "angle": "A strong El Niño usually weakens the Indian summer monsoon, raising the risk of deficient rainfall, lower kharif output and food inflation. The India link is direct and covers both climate and agriculture. Nepal's floods matter because Himalayan rivers such as the Koshi and Gandak flow into Bihar and Uttar Pradesh. The record figures are as reported in the news and should be checked against WMO before quoting them.",
+          "static": "ENSO (El Niño, La Niña) and Walker circulation; Paris Agreement and the 1.5°C target; WMO; Indian monsoon teleconnections",
+          "facts": [
+            "The Paris Agreement (2015) aims to hold warming well below 2°C above preindustrial levels and pursue efforts to limit it to 1.5°C.",
+            "El Niño is the abnormal warming of sea surface in the central and eastern equatorial Pacific.",
+            "El Niño years are often linked to a weaker Indian monsoon, but the link is not certain and the Indian Ocean Dipole can offset it.",
+            "The WMO is a specialised agency of the UN, headquartered in Geneva."
+          ],
+          "mcq": {
+            "question": "Consider the following statements about El Niño:\n1. It involves warmer-than-normal sea surface temperatures in the central and eastern equatorial Pacific.\n2. It is associated with a weakening of the Walker circulation.\n3. It always causes drought in India.\nWhich of the statements given above are correct?",
+            "options": ["1 only", "2 only", "1 and 2 only", "1, 2 and 3"],
+            "answer": 2,
+            "explain": "Statements 1 and 2 describe El Niño correctly. It is associated with weaker monsoon rainfall but does not always cause drought, because factors like the Indian Ocean Dipole matter, so statement 3 is wrong."
+          },
+          "mains": "Explain the mechanism by which El Niño affects the Indian monsoon. How can India reduce its agricultural and economic vulnerability in El Niño years? (250 words)"
+        },
+        {
+          "story": 6,
+          "papers": ["Prelims", "GS1"],
+          "topics": ["Indian culture - salient aspects of Art Forms, Literature and Architecture from ancient to modern times", "Important International institutions, agencies and fora, their structure, mandate"],
+          "angle": "India has many elements on UNESCO's intangible heritage lists, so inscriptions are routine Prelims material and also an instrument of cultural diplomacy. China's inscription of its cuisine shows how states use these lists for soft power. The link to India is indirect and mainly a useful comparison.",
+          "static": "UNESCO 2003 Convention for the Safeguarding of the Intangible Cultural Heritage; its lists; Indian elements such as Kumbh Mela, Yoga, Durga Puja, Garba; difference from the 1972 World Heritage Convention",
+          "facts": [
+            "The UNESCO Convention for the Safeguarding of the Intangible Cultural Heritage was adopted in 2003 and entered into force in 2006.",
+            "India ratified the 2003 Convention in 2005.",
+            "Its lists are the Representative List, the Urgent Safeguarding List and the Register of Good Safeguarding Practices.",
+            "Kumbh Mela (2017), Durga Puja in Kolkata (2021) and Garba of Gujarat (2023) are on the Representative List."
+          ],
+          "mcq": {
+            "question": "Which one of the following is inscribed on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity?",
+            "options": ["Kumbh Mela", "Konark Sun Temple", "Sundarbans National Park", "Ajanta Caves"],
+            "answer": 0,
+            "explain": "Kumbh Mela was inscribed in 2017. The other three are World Heritage Sites, which fall under the 1972 Convention."
+          },
+          "mains": "Distinguish between tangible and intangible cultural heritage. How do international recognitions such as UNESCO listings help in preserving and promoting India's living traditions? (150 words)"
+        },
+        {
+          "story": 7,
+          "papers": ["GS2"],
+          "topics": ["Important International institutions, agencies and fora, their structure, mandate", "Effect of policies and politics of developed and developing countries on India's interests"],
+          "angle": "India has not signed the Treaty on the Prohibition of Nuclear Weapons (TPNW). It did not take part in the negotiations and calls the treaty inconsistent with customary international law and a step outside the existing disarmament forums. The Nagasaki story still feeds the global moral argument on disarmament that India has historically supported, while keeping its own deterrent. The link to India is indirect.",
+          "static": "TPNW 2017; NPT vs TPNW; Hiroshima and Nagasaki; India's no-first-use doctrine and its call for time-bound global disarmament",
+          "facts": [
+            "Hiroshima was bombed on 6 August 1945 and Nagasaki on 9 August 1945.",
+            "The TPNW was adopted at a UN conference on 7 July 2017.",
+            "The TPNW entered into force on 22 January 2021.",
+            "No nuclear-armed state, including India, has joined the TPNW."
+          ],
+          "mcq": {
+            "question": "Consider the following statements about the Treaty on the Prohibition of Nuclear Weapons (TPNW):\n1. It was adopted at a United Nations conference in 2017.\n2. It entered into force in 2021.\n3. India is a signatory to it.\nWhich of the statements given above are correct?",
+            "options": ["2 only", "1 and 3 only", "1 and 2 only", "1, 2 and 3"],
+            "answer": 2,
+            "explain": "The TPNW was adopted in July 2017 and entered into force in January 2021. India has not signed it, so statement 3 is wrong."
+          },
+          "mains": "India supports global nuclear disarmament but has not joined the TPNW. Examine the reasons for its position and evaluate whether it is consistent with India's stated disarmament goals. (150 words)"
+        }
+      ],
+      "desk": [],
+      "notes": "The India desk could not be compiled for 4 December: no news item from the last 48 hours could be verified from a reliable dated source, so none is shown rather than risk unverified facts. Worth checking directly: the RBI Monetary Policy Statement (decision due 4 December), the UNESCO intangible heritage session in Xiamen and any Winter Session of Parliament business."
+    },
+    "fsot": {
+      "lenses": [
+        {
+          "story": 1,
+          "areas": ["World History and Geography", "U.S. Government, History, and Society", "Economics"],
+          "angle": "The US interest is freedom of navigation and energy-price stability. The Navy's Fifth Fleet (NAVCENT, Bahrain) escorts shipping, and Treasury's OFAC sanctions financial facilitators, using IEEPA authorities. State's Bureaus of Near Eastern Affairs and Economic and Business Affairs work with Gulf partners and shippers, and Washington frames Iranian attacks as threats to global commerce. Check the reported specifics against primary sources.",
+          "static": "Chokepoints and the law of the sea: UNCLOS 'transit passage' through international straits, and how financial sanctions (OFAC/IEEPA) are used as coercive economic tools.",
+          "facts": [
+            "The Strait of Hormuz is about 21 nautical miles wide at its narrowest, bordered by Iran and Oman.",
+            "Roughly one-fifth of global oil consumption normally passes through Hormuz, per US Energy Information Administration estimates.",
+            "UNCLOS Part III guarantees 'transit passage' through straits used for international navigation; the US is not a party but treats this as customary law.",
+            "The US Navy's Fifth Fleet is headquartered in Bahrain and covers the Persian Gulf, Red Sea and Arabian Sea."
+          ],
+          "mcq": {
+            "question": "Which US Navy numbered fleet is headquartered in Bahrain and operates in the Persian Gulf region?",
+            "options": ["Second Fleet", "Fifth Fleet", "Sixth Fleet", "Seventh Fleet"],
+            "answer": 1,
+            "explain": "The Fifth Fleet, paired with US Naval Forces Central Command, is based in Manama, Bahrain. The Sixth covers Europe and Africa, the Seventh the western Pacific."
+          },
+          "essay": "Should the US escort commercial tankers through Hormuz, or prioritize diplomacy and sanctions? Argue one side."
+        },
+        {
+          "story": 2,
+          "areas": ["U.S. Government, History, and Society", "World History and Geography"],
+          "angle": "Washington's role is as arms supplier and ally coordinator. Patriot interceptor sales and transfers run through State's Bureau of Political-Military Affairs under the Arms Export Control Act, with Congressional notification, and DoD manages stocks and delivery priorities. Allies such as Germany increasingly fund and supply Ukraine, including via NATO's PURL mechanism, so the debate is over burden-sharing and US stockpile readiness.",
+          "static": "Diplomatic law and Foreign Military Sales: the 1961 Vienna Convention on Diplomatic Relations (inviolability of mission premises) and the AECA process for transferring US-origin arms.",
+          "facts": [
+            "Article 22 of the 1961 Vienna Convention makes diplomatic mission premises inviolable and obliges the host state to protect them.",
+            "IRIS-T SLM is a German short- to medium-range air-defence system made by Diehl Defence.",
+            "Patriot is a US-origin system made by RTX (Raytheon); PAC-3 MSE interceptors are made by Lockheed Martin.",
+            "Under the Arms Export Control Act, major arms sales above set thresholds require notification to Congress."
+          ],
+          "mcq": {
+            "question": "Which principle of the 1961 Vienna Convention on Diplomatic Relations is expressed in Article 22?",
+            "options": ["Inviolability of the premises of a diplomatic mission", "Immunity of consuls from all civil suits", "Obligation to expel diplomats on request of any third state", "Mandatory host-state taxation of embassy staff"],
+            "answer": 0,
+            "explain": "Article 22 declares mission premises inviolable and requires the receiving state to protect them. The other options are not provisions of the Convention."
+          },
+          "essay": "Should the US approve more Patriot interceptors for Ukraine even if it draws down its own stockpile? Argue for or against."
+        },
+        {
+          "story": 3,
+          "areas": ["World History and Geography", "U.S. Government, History, and Society"],
+          "angle": "Washington treats Israeli coalition politics as an internal matter but cares about continuity on Gaza, Iran and normalization. The US-Israel 2016 MOU provides $38 billion in military aid for FY2019-2028, administered by State and DoD, and Congress has its own say. Any change of government would be watched by the NSC and State's Near Eastern Affairs bureau. Coalition status is unconfirmed, so treat details cautiously.",
+          "static": "Israel's parliamentary system: a 120-seat Knesset elected by nationwide proportional representation, coalitions needing 61 seats, and the prime minister chosen by coalition-building rather than direct election.",
+          "facts": [
+            "The Knesset has 120 members, so a governing majority needs 61 seats.",
+            "Israel uses a single nationwide closed-list proportional system with an electoral threshold of 3.25 percent.",
+            "Gadi Eisenkot served as IDF Chief of Staff from 2015 to 2019.",
+            "The 2016 US-Israel MOU commits $38 billion in military assistance over FY2019-2028."
+          ],
+          "mcq": {
+            "question": "Which best describes how Israel elects its parliament?",
+            "options": ["Single-member districts with first-past-the-post voting", "Nationwide closed-list proportional representation", "Direct presidential election with a separate legislature", "Two-round runoff in regional constituencies"],
+            "answer": 1,
+            "explain": "Israel elects 120 Knesset members from national party lists by proportional representation, with a minimum threshold. The prime minister depends on a Knesset majority."
+          },
+          "essay": "Should the US publicly signal a preference about Israeli coalition outcomes, or stay strictly neutral? Argue your position."
+        },
+        {
+          "story": 4,
+          "areas": ["World History and Geography", "U.S. Government, History, and Society"],
+          "angle": "A Franco-Danish declaration shows Europeans seeking deterrence options beyond the US umbrella, a theme for State's Bureau of European and Eurasian Affairs, the Bureau of Arms Control, Deterrence and Stability, and DoD. A presidential eligibility determination for Syria would sit under the Arms Export Control Act framework, so the issues are congressional oversight, counterterrorism and regional stability. Details are as reported and should be checked.",
+          "static": "Nuclear order: the NPT recognizes five nuclear-weapon states, France's deterrent is independent of NATO command, and presidential eligibility determinations gate foreign arms transfers.",
+          "facts": [
+            "The NPT defines nuclear-weapon states as those that tested before 1 January 1967: US, Russia, UK, France and China.",
+            "France left NATO's integrated military command in 1966 and rejoined it in 2009, but keeps an independent nuclear force.",
+            "Denmark is a NATO member and a non-nuclear-weapon state under the NPT.",
+            "The Arms Export Control Act governs US arms sales and requires the President to find recipients eligible."
+          ],
+          "mcq": {
+            "question": "Which country is a recognized nuclear-weapon state under the Nuclear Non-Proliferation Treaty?",
+            "options": ["India", "Israel", "France", "Pakistan"],
+            "answer": 2,
+            "explain": "The NPT recognizes only the five states that tested before 1967, including France. India, Pakistan and Israel are not parties as nuclear-weapon states."
+          },
+          "essay": "Is a European-led nuclear deterrent a complement to or a replacement for the US extended deterrent? Argue one side."
+        },
+        {
+          "story": 5,
+          "areas": ["World History and Geography", "Mathematics and Statistics", "Economics"],
+          "angle": "US interest lies in disaster response, food and supply-chain stability, and climate diplomacy. Humanitarian aid is now managed mainly by State after USAID was wound down in 2025, with NOAA supplying ENSO forecasts. Washington's stance on climate treaties has shifted toward skepticism under this administration, so expect questions on multilateral burden-sharing. Figures are as reported.",
+          "static": "ENSO and climate baselines: El Nino is the warm phase of the Pacific ENSO cycle, and temperature anomalies are measured against a preindustrial baseline, tied to the Paris Agreement goals.",
+          "facts": [
+            "El Nino is a periodic warming of sea surface temperatures in the central and eastern tropical Pacific.",
+            "The Paris Agreement aims to hold warming well below 2C and pursue 1.5C above preindustrial levels.",
+            "The World Meteorological Organization is a UN specialized agency headquartered in Geneva.",
+            "Mauritania lies on Africa's Atlantic coast; Nepal sits in the Himalaya between India and China."
+          ],
+          "mcq": {
+            "question": "El Nino is characterized by which condition?",
+            "options": ["Cooler-than-average sea surface temperatures in the eastern tropical Pacific", "Warmer-than-average sea surface temperatures in the central and eastern tropical Pacific", "Warming of the Atlantic that suppresses hurricanes only", "A permanent shift in the Indian monsoon"],
+            "answer": 1,
+            "explain": "El Nino is the warm phase of ENSO, with above-average Pacific sea surface temperatures. The cool phase is La Nina."
+          },
+          "essay": "Should the US fund climate-disaster relief abroad even while stepping back from multilateral climate agreements? Argue either side."
+        },
+        {
+          "story": 6,
+          "areas": ["World History and Geography", "U.S. Government, History, and Society"],
+          "angle": "This is a soft-power story. The US has had an on-off relationship with UNESCO: it withdrew in 2018, rejoined in 2023, and announced another withdrawal in July 2025, effective end of 2026. State's Bureau of International Organization Affairs leads, while a Chinese-hosted session highlights competition over cultural and norm-setting influence in UN bodies.",
+          "static": "UNESCO and heritage regimes: the 2003 Intangible Heritage Convention, the 1972 World Heritage Convention, and US withdrawal and re-entry history.",
+          "facts": [
+            "The Convention for the Safeguarding of the Intangible Cultural Heritage was adopted in 2003 and entered into force in 2006.",
+            "UNESCO is headquartered in Paris and was founded in 1945.",
+            "The US withdrew from UNESCO effective 2018, rejoined in July 2023, and announced a further withdrawal in July 2025.",
+            "The 1972 World Heritage Convention covers natural and cultural sites; the intangible list covers living traditions."
+          ],
+          "mcq": {
+            "question": "Which UNESCO list recognizes living traditions such as cuisines, festivals and crafts?",
+            "options": ["World Heritage List", "Representative List of the Intangible Cultural Heritage of Humanity", "Memory of the World Register", "Man and the Biosphere reserve network"],
+            "answer": 1,
+            "explain": "The 2003 Convention's Representative List covers living cultural practices. The World Heritage List covers sites, and Memory of the World covers documentary heritage."
+          },
+          "essay": "Should the US remain a UNESCO member despite disagreements, or leave? Argue for or against."
+        },
+        {
+          "story": 7,
+          "areas": ["World History and Geography", "U.S. Government, History, and Society"],
+          "angle": "Washington opposes the Treaty on the Prohibition of Nuclear Weapons, arguing it ignores security conditions and undermines the NPT. State's Bureau of Arms Control, Deterrence and Stability handles policy while DOE's NNSA manages the stockpile. The story shows civil-society and faith-based pressure, relevant to Santa Fe's proximity to Los Alamos, a Manhattan Project site.",
+          "static": "Nuclear history and arms control: the 1945 bombings of Hiroshima and Nagasaki, the NPT (1968) and the TPNW (2017) as competing frameworks.",
+          "facts": [
+            "The US dropped the plutonium implosion bomb 'Fat Man' on Nagasaki on 9 August 1945, three days after Hiroshima.",
+            "The TPNW was adopted in 2017 and entered into force on 22 January 2021.",
+            "No nuclear-armed state and no NATO member has joined the TPNW.",
+            "Los Alamos, New Mexico, near Santa Fe, was the Manhattan Project's weapons laboratory."
+          ],
+          "mcq": {
+            "question": "What was the name of the atomic bomb dropped on Nagasaki on 9 August 1945?",
+            "options": ["Little Boy", "Fat Man", "Trinity", "Castle Bravo"],
+            "answer": 1,
+            "explain": "Fat Man was the plutonium implosion bomb used on Nagasaki. Little Boy hit Hiroshima, Trinity was the 1945 test, and Castle Bravo a 1954 test."
+          },
+          "essay": "Should the US join or at least engage with the nuclear weapons ban treaty? Argue for or against."
+        }
+      ],
+      "desk": [],
+      "notes": "The Washington desk could not be compiled for 4 December: no US government, policy or economy item from the last 48 hours could be verified from a primary or wire source, so none is shown rather than risk unverified facts. Worth checking directly: the November 2026 Employment Situation report from the BLS (scheduled for 4 December, 8:30 a.m. ET) and State Department remarks."
+    }
+  },
+  "counsel": {
+    "overview": "Today's stories share one pattern: cheap, deniable or asymmetric force is being used against costlier, more visible defences, and allies are asking how far a protector will go. Mines and drones in the Strait of Hormuz echo the 1980s Tanker War, while Russian strikes on Kyiv, one of which damaged the German embassy, recall the 2022 strike on the German consulate that pushed Berlin to speed up IRIS-T deliveries. The same doubt about guarantees is behind the Denmark-France deterrence declaration, and in Israel the opposition's fight over coalition arithmetic echoes the fragile 2021 Bennett-Lapid government. Climate shocks, with November above 2°C and the strongest El Niño on record, add a slower pressure that hits poorer states first. Culture and memory, from UNESCO's Xiamen session to the Burnt Mary bust, show how states and communities turn heritage into soft power or moral argument.",
+    "omens": [
+      {"title": "Cheap weapons, costly defences", "detail": "Hormuz mines and drones (story 1) and Russian strikes on Kyiv (story 2) both impose costs on stronger defenders, as the Tanker War and the 2022 Kyiv strikes did; the open question in each is whether escorts and air defence can be supplied fast enough."},
+      {"title": "Doubts about the protector", "detail": "Zelenskyy's 60 Patriot interceptors waiting on US approval (story 2) and Denmark's turn to France's deterrent (story 4) both show allies hedging against dependence on a single guarantor."},
+      {"title": "Nuclear memory meets nuclear hedging", "detail": "The Burnt Mary bust and the TPNW debate (story 7) arrive just as Europe deepens nuclear deterrence cooperation (story 4), the tension the 1945 UN vote on today's date was meant to ease."},
+      {"title": "Slow shocks beneath fast wars", "detail": "A record El Niño, Nepal's flood toll and the Mauritania boat disaster (story 5) add to the energy and security strain from Hormuz (story 1), with the poorest regions carrying the heaviest burden."}
+    ],
+    "method": "Huginn searched today's news first. Muninn then flew one memory flight per story, in parallel, to find what led up to it, while the UPSC and FSOT researchers wrote exam lenses and desks. Odin's counsel combines both ravens' reports. The ravens use live web search, so check early figures against the linked sources."
+  }
+}
