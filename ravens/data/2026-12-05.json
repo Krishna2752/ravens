@@ -1,0 +1,1106 @@
+{
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05T00:34:43.876208Z",
+ "huginn": {
+  "date": "2026-12-05",
+  "overview": "The world is in a long, grinding standoff mood. The US-Iran war has no ceasefire and the Strait of Hormuz is still shut, Ukraine peace talks are stuck on the question of who sits at the table, and China and Japan are circling each other at sea. Away from the fighting, UNESCO's cultural-heritage committee and a hopeful excavation in Alexandria show the quieter business of memory continuing.",
+  "stories": [
+   {
+    "headline": "Hormuz stays closed as Trump says he no longer seeks an Iran deal",
+    "category": "geopolitics",
+    "region": "Middle East / Persian Gulf",
+    "summary": "Reports from 1-4 December say talks between Washington and Tehran are stalled and the Strait of Hormuz remains closed. Iran's security chief says the strait stays shut until seven Iranian conditions are met, and Tehran calls them non-negotiable. Iran's Revolutionary Guard says two more tankers have hit sea mines, and US Central Command says its blockade has redirected 163 vessels.",
+    "analysis": "The war began on 28 February with US-Israeli strikes that killed Iran's supreme leader. A fragile April ceasefire was extended, but reporting says no ceasefire has held since it collapsed in July. Both sides now treat the strait as leverage. Iran holds the chokepoint, and the US holds the blockade and frozen Iranian funds. Oil importers such as India, Japan and Europe bear the cost. For exams, this is a live case of chokepoint geopolitics and of coercive bargaining in which neither side wants to appear to concede first.",
+    "watch": "Watch whether Israel resumes strikes on Iran once it has a new government, and whether the G20 summit in Miami on 14-16 December produces any mediation.",
+    "sources": [
+     {
+      "name": "Arms Control Association",
+      "url": "https://www.armscontrol.org/act/2026-12/news/trump-casts-doubt-iran-talks"
+     },
+     {
+      "name": "Political.org",
+      "url": "https://political.org/2026/12/04/iran-says-hormuz-reopening-terms-are-non-negotiable-as-trump-says-new-israeli-strikes-would-make-sense/"
+     },
+     {
+      "name": "CBS News live updates",
+      "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
+     }
+    ]
+   },
+   {
+    "headline": "UK, EU and NATO press Russia to set a date for Ukraine talks as a fake-transcript row sours Europe-Russia ties",
+    "category": "geopolitics",
+    "region": "Europe / Russia / Ukraine",
+    "summary": "On 4 December the UK, EU and NATO called on Russia to engage meaningfully and without delay in Ukraine peace talks. European, Ukrainian and US officials met to align positions, and US envoy Jared Kushner took part but did not join the call. The Kremlin says it is hard to imagine negotiating with Europeans after a dispute over a purported UK-France phone call transcript, which London says is fake.",
+    "analysis": "A US-sponsored round ended in November without a breakthrough. Russia is pushing its long-standing demands: a neutral Ukraine, legal guarantees against NATO expansion, and a wider Russia-NATO security arrangement. Moscow also wants to bargain with Washington and shut Europeans out. Europe is trying to avoid being a bystander to a deal that decides its own security. Reports say Secretary of State Rubio told NATO diplomats Russia is not serious, which shows the US is not fully aligned with the Kremlin either.",
+    "watch": "Watch whether Moscow names a date and format for the next round, and whether Europeans are allowed to attend.",
+    "sources": [
+     {
+      "name": "RTE",
+      "url": "https://www.rte.ie/news/world/2026/1204/1601776-ukraine-russia-talks/"
+     },
+     {
+      "name": "ABC News (Australia)",
+      "url": "https://www.abc.net.au/news/2026-12-05/urgency-to-end-ukraine-war-grows/107463552"
+     },
+     {
+      "name": "Kyiv Independent",
+      "url": "https://kyivindependent.com/officials-from-europe-ukraine-us-meet-to-align-positions-ahead-of-peace-talks-with-russia/"
+     }
+    ]
+   },
+   {
+    "headline": "Chinese warships enter the Sea of Japan as Beijing warns Tokyo over the South China Sea",
+    "category": "geopolitics",
+    "region": "East Asia",
+    "summary": "Japan's Joint Staff reported three Chinese warships, including a Type 055 destroyer, passing through the Tsushima Strait into the Sea of Japan. The same day Beijing told Tokyo to stop interfering in South China Sea disputes, after Japan announced it would supply the Philippines with coastal surveillance radars and drones. One outlet also reports Chinese air patrols in the East China Sea, but this has only a single source.",
+    "analysis": "The crisis dates to Prime Minister Sanae Takaichi's November 2025 remarks on Taiwan, and Beijing has kept up a pressure campaign since. Japan's support for the Philippines links the two theatres, the East China Sea and the South China Sea. That fits a wider pattern in which US allies knit together their own security networks. Asia Times analysis suggests Beijing would likely end the crisis if Takaichi retracted her remarks, but a retraction at home is politically costly for her.",
+    "watch": "Watch for further Chinese naval or air activity near Japan and for any Japan-Philippines defence deal.",
+    "sources": [
+     {
+      "name": "Yahoo News",
+      "url": "https://www.yahoo.com/news/world/articles/china-moves-three-warships-near-144913266.html"
+     },
+     {
+      "name": "Asia Times",
+      "url": "https://asiatimes.com/2026/11/how-the-china-japan-crisis-might-end/"
+     }
+    ]
+   },
+   {
+    "headline": "Israel remains under a caretaker Netanyahu after an inconclusive October election",
+    "category": "geopolitics",
+    "region": "Middle East / Israel",
+    "summary": "Israel's October election left Netanyahu's bloc at about 53 seats, short of the 61 needed, against about 48 for Gadi Eisenkot's bloc. Turnout was 77.7 percent, the highest in nearly 30 years. No new government had been confirmed in the latest reports, so Netanyahu remains caretaker prime minister.",
+    "analysis": "Both blocs are short of a majority, so Arab parties and haredi parties are the kingmakers. Netanyahu is calling for a right-wing or unity government, and the opposition may need outside support from Arab lawmakers. The deadlock matters beyond Israel. Trump has said new Israeli strikes on Iran would 'make sense' once a new government is in place, which ties Israeli coalition-building to the Iran war.",
+    "watch": "Watch whether a coalition is formed or the country heads to another election next year.",
+    "sources": [
+     {
+      "name": "Korea Times",
+      "url": "https://www.koreatimes.co.kr/world/20261029/netanyahu-set-to-remain-caretaker-after-inconclusive-israeli-election"
+     },
+     {
+      "name": "Jerusalem Post",
+      "url": "https://jpost.com/israel-election-2026/2026-11-07/live-updates-914108"
+     }
+    ]
+   },
+   {
+    "headline": "Drone strikes and displacement deepen in Sudan and eastern Congo",
+    "category": "geopolitics",
+    "region": "Africa",
+    "summary": "UN OCHA briefings describe a drone strike on a humanitarian guesthouse in Nyala, South Darfur, which damaged the premises but left UN and CARE staff unharmed. A suspected drone strike on a displacement site in Blue Nile State may have killed 40 civilians, and Sudan's roughly $2.9 billion response plan is only just over half funded. In the DR Congo, fighting in South Kivu has displaced more than 320,000 people in a week, and an Ebola outbreak adds to the strain. The exact dates of these OCHA briefings are unclear.",
+    "analysis": "Both wars have outlasted the attention of the major powers. Cheap drones let armed groups strike at distance and make aid work more dangerous. Funding shortfalls deepen the crisis, and Western donors are focused on Ukraine and the Gulf. For UPSC and FSOT purposes, these are cases of state fragmentation and of external patrons feeding conflicts in resource-rich regions.",
+    "watch": "Watch for attacks on aid workers and any new funding pledges for Sudan.",
+    "sources": [
+     {
+      "name": "UN OCHA",
+      "url": "https://www.unocha.org/news/todays-top-news-sudan-south-sudan-occupied-palestinian-territory-democratic-republic-congo"
+     },
+     {
+      "name": "UN OCHA",
+      "url": "https://www.unocha.org/news/todays-top-news-democratic-republic-congo-sudan-occupied-palestinian-territory"
+     }
+    ]
+   },
+   {
+    "headline": "UNESCO's Xiamen session adds about 60 elements to the intangible heritage lists",
+    "category": "culture",
+    "region": "China / Global",
+    "summary": "The 21st session of UNESCO's Intangible Cultural Heritage committee ran in Xiamen, China, from 30 November to 5 December. Reports say it added 60 elements, including Chinese cuisine, Japan's Shodo calligraphy, Greece's Cycladic cheesemaking, Hungarian pottery, Barbados' road tennis and Tanzania's Singeli music. India's extension of the multinational Henna inscription was also announced. Counts differ slightly between sources, and some were published before the session closed.",
+    "analysis": "Inscription is a form of soft power. States use it to put their traditions on the global record, and the large number of multinational nominations shows cultures that cross borders can be shared rather than fought over. Hosting the session lets China showcase its own heritage diplomacy. For India, the Henna listing adds to its tally of intangible elements and is a standard current-affairs item.",
+    "watch": "Watch the final UNESCO tally and any disputes between states over whose tradition an element is.",
+    "sources": [
+     {
+      "name": "UNESCO",
+      "url": "https://www.unesco.org/en/articles/henna-now-indias-17th-element-unescos-representative-list-intangible-cultural-heritage-humanity"
+     },
+     {
+      "name": "UNESCO",
+      "url": "https://www.unesco.org/en/articles/unesco-intangible-cultural-heritage-64-practices-be-examined-countries-join-forces-safeguard-living"
+     },
+     {
+      "name": "Wisevoter",
+      "url": "https://wisevoter.com/world/2026/12/04/unesco-adds-60-intangible-heritage-elements"
+     }
+    ]
+   },
+   {
+    "headline": "Greek dig in Alexandria finds foundations that may link to a Ptolemaic royal tomb",
+    "category": "history",
+    "region": "Egypt / Mediterranean",
+    "summary": "Late-November reports say Greek archaeologists in the Shallalat Gardens of Alexandria's royal quarter found limestone foundations of a large building. Egypt's Ministry of Tourism and Antiquities said a link to a Ptolemaic royal tomb is only a preliminary hypothesis. The mission is led by Calliope Limneos-Papakosta, and no inscription or burial has identified the building as Alexander's tomb.",
+    "analysis": "Alexander died in 323 BCE and his body was taken to Egypt, where the Ptolemies built a tomb in Alexandria that ancient visitors, including Caesar and Augustus, reportedly saw. Its location has been lost since late antiquity. Past claims, such as the 2021 Siwa announcement, have not held up. The find is better read as a clue to the layout of the Ptolemaic royal quarter than as a discovery of the tomb itself.",
+    "watch": "Watch for inscriptions or a burial chamber that would confirm what the building was.",
+    "sources": [
+     {
+      "name": "Greek Reporter",
+      "url": "https://greekreporter.com/2026/11/24/greek-archaeologist-royal-tomb-alexandria/"
+     },
+     {
+      "name": "Greek City Times",
+      "url": "https://greekcitytimes.com/2026/11/25/greek-discovery-raises-hopes-for-alexander-the-greats-tomb/"
+     }
+    ]
+   }
+  ],
+  "threads_to_watch": [
+   "Hormuz closure and the US blockade",
+   "Israeli coalition talks and new strikes on Iran",
+   "Date and format of the next Ukraine round",
+   "Europe's seat at the table with Russia",
+   "China-Japan naval and air friction",
+   "G20 Miami summit, 14-16 December",
+   "Sudan drone war and aid funding",
+   "Alexandria Ptolemaic quarter excavation"
+  ],
+  "notes": "Several of today's stories are developing situations with older or undated reports, so check exact dates against the linked sources. Only the Ukraine, UNESCO and Hormuz items clearly carry 1-5 December dates. Some outlets cited (Political.org, Wisevoter, Yahoo reposts, Greek City Times) are secondary or aggregators. Coverage of Latin America, South Asia, the Sahel, Europe's domestic politics and the Arctic was thin today, and no wire-agency or BBC pages were retrieved directly."
+ },
+ "muninn": {
+  "date": "2026-12-04",
+  "overview": "Most of today's stories are slow-burning standoffs whose roots go back months: the Hormuz deadlock, Israel's hung Knesset, Sino-Japanese friction since Takaichi's Nov 2025 remarks, and drone-driven wars in Sudan and Congo. In each, an earlier deal or promise failed (the June Iran memorandum, the Russia talks) and the sides now fight over narrative as well as territory. The two culture stories show slower processes, in which institutions and archaeology keep going.",
+  "on_this_day": {
+   "year": 1952,
+   "event": "The Great Smog of London began on 5 December 1952 and killed thousands over the following days.",
+   "why_it_matters": "It shows how a slow-building crisis can be underestimated until the toll is clear, much as with displacement in Sudan and Congo."
+  },
+  "memories": [
+   {
+    "story": 1,
+    "yesterday": "Trump has publicly shut the door on resuming talks, with the White House saying no negotiations are active or scheduled and the US blockade 'remains in full force'. Tehran says shipping through Hormuz will not normalise until the blockade and sanctions go and frozen assets are released, and the IRGC demands a return to the June memorandum terms. Each side wants the other to move first.",
+    "backstory": "The US-Iran war began on 28 Feb 2026, and Hormuz shipping was choked off. A ceasefire in April did not settle the strait. Trump rejected an Iranian offer to reopen Hormuz first and postpone nuclear talks, and kept the blockade until a nuclear deal. A Pakistan-brokered June memorandum announced a deal to end the war and lift the blockade. Critics, including the NYT, said its vague wording seemed to give Iran a formal role over the strait, and it unravelled. Its 60-day window ended without a settlement and Trump declined to extend it. Hostilities and blockade resumed by July, and in August he was calling the talks Iran's 'last chance'. The sticking point is control of the strait: Iran wants a 'controlled maritime zone' with tolls, and Washington refuses.",
+    "precedent": "The 1980s 'Tanker War' in the Gulf and Operation Earnest Will, when the US reflagged and escorted Kuwaiti tankers, show that the strait can be kept open by force without any political settlement. The 1973 oil embargo shows how a chokepoint squeeze can outlast the war that caused it.",
+    "timeline": [
+     {
+      "date": "2026-02-28",
+      "event": "US-Iran war begins and Hormuz traffic collapses"
+     },
+     {
+      "date": "2026-04-29",
+      "event": "Trump rejects Iran's reopen-first offer and says the blockade stays until a nuclear deal"
+     },
+     {
+      "date": "2026-06-14",
+      "event": "US and Iran announce a deal to end the war and lift the blockade"
+     },
+     {
+      "date": "2026-07",
+      "event": "Framework unravels over language on control of the strait and fighting resumes"
+     },
+     {
+      "date": "2026-08-03",
+      "event": "Trump calls talks Iran's 'last chance'"
+     },
+     {
+      "date": "2026-12-05",
+      "event": "Trump says he no longer seeks a deal and Hormuz stays closed"
+     }
+    ],
+    "sources": [
+     {
+      "name": "Gulf News: Trump shuts the door on Iran deal",
+      "url": "https://gulfnews.com/world/mena/trump-shuts-the-door-on-iran-deal-hormuz-diplomacy-hits-a-wall-1.500654976"
+     },
+     {
+      "name": "Axios: Trump rejects Iran's offer, blockade stays",
+      "url": "https://axios.com/2026/04/29/trump-iran-nuclear-deal-blockade"
+     },
+     {
+      "name": "CS Monitor: US and Iran reach deal to end war",
+      "url": "https://www.csmonitor.com/World/2026/0614/US-and-Iran-reach-deal-to-end-war-stop-naval-blockade?icid=rss"
+     },
+     {
+      "name": "Al Jazeera: Trump says talks are Iran's last chance",
+      "url": "https://www.aljazeera.com/news/2026/8/3/trump-blasts-duplicitous-iran-after-tehran-denies-it-is-in-talks-with-the-us"
+     }
+    ]
+   },
+   {
+    "story": 2,
+    "yesterday": "On 4 Dec the UK, EU and NATO pressed Moscow to name a date for Ukraine talks while a row over a disputed transcript soured Europe-Russia relations. Coverage of the row itself was thin, so its details remain unconfirmed.",
+    "backstory": "Disputed transcripts have shadowed this diplomacy since Nov 2025. Bloomberg published a Witkoff-Ushakov call in which the US envoy coached the Kremlin on pitching to Trump. Kremlin figures such as Dmitriev called the leak fake and 'hybrid warfare', and Putin suggested it might be fake. In Dec 2025 Spiegel reported a leaked call among European leaders voicing distrust of Washington, which Kyiv called disinformation. In July 2026 Dmitriev revived a claim that Boris Johnson sabotaged the 2022 peace talks for money, which Euronews fact-checked as misleading. The pattern is a contest over who controls the narrative of the negotiations.",
+    "precedent": "The 1884 Ems Dispatch, edited by Bismarck to provoke France, shows how a doctored text can shape diplomacy. It teaches that disputes over a record are often really disputes over who is blamed for the lack of talks.",
+    "timeline": [
+     {
+      "date": "2025-11-26",
+      "event": "Bloomberg publishes the Witkoff-Ushakov call transcript; the Kremlin calls it a hybrid-war leak"
+     },
+     {
+      "date": "2025-12",
+      "event": "Spiegel reports a leaked call among European leaders about the US; Kyiv calls it disinformation"
+     },
+     {
+      "date": "2026-07-21",
+      "event": "Dmitriev revives the claim that Johnson sabotaged 2022 talks; Euronews fact-checks it"
+     },
+     {
+      "date": "2026-12-04",
+      "event": "UK, EU and NATO urge Russia to set a date for talks amid a fake-transcript row"
+     }
+    ],
+    "sources": [
+     {
+      "name": "NBC News: Kremlin leaked call, Witkoff",
+      "url": "https://www.nbcnews.com/world/russia/kremlin-leaked-call-witkoff-russia-peace-talks-ukraine-trump-deal-rcna246016"
+     },
+     {
+      "name": "Euronews fact check on Johnson claim",
+      "url": "https://www.euronews.com/2026/07/24/fact-check-claims-resurface-that-ex-uk-pm-boris-johnson-sabotaged-ukraine-peace-deal-for-b"
+     },
+     {
+      "name": "NV: Leaked transcript, EU fears",
+      "url": "https://english.nv.ua/nation/eu-leaders-warn-zelenskyy-u-s-may-cede-territory-without-guarantees-spiegel-reports-50565918.html"
+     }
+    ]
+   },
+   {
+    "story": 3,
+    "yesterday": "Chinese warships have moved into the Sea of Japan, and Beijing has warned Tokyo over the South China Sea. Reporting on the specific 3-5 Dec movements was limited to the sources linked on the story.",
+    "backstory": "The rupture dates to 7 Nov 2025, when PM Sanae Takaichi told the Diet that a Chinese attack on Taiwan could be a survival-threatening situation prompting a Japanese military response. Beijing demanded a retraction and summoned Japan's ambassador. It also issued a travel advisory against Japan and sent coast guard ships into waters around the Senkakus. A Type 055 destroyer and two other PLA ships passed south of Japan, and Kyodo, citing Reuters, counted over 100 Chinese naval and coast guard vessels in East Asian waters. Takaichi has refused to retract. Japan's supply of radars and drones to the Philippines is now cited by Beijing as a South China Sea grievance.",
+    "precedent": "The 2010 Senkaku trawler crisis, when China curbed rare-earth exports to Japan, and the 2012 nationalisation row show Beijing's habit of sustained economic and naval coercion. They also show that such pressure rarely produces a formal Japanese retraction.",
+    "timeline": [
+     {
+      "date": "2010-09",
+      "event": "Senkaku trawler collision and Chinese pressure on Japan"
+     },
+     {
+      "date": "2025-11-07",
+      "event": "Takaichi's Taiwan remarks in the Diet"
+     },
+     {
+      "date": "2025-11-16",
+      "event": "Chinese coast guard ships sail through Senkaku waters"
+     },
+     {
+      "date": "2025-11",
+      "event": "PLA warships including a Type 055 pass south of Japan"
+     },
+     {
+      "date": "2026-12",
+      "event": "Chinese warships enter the Sea of Japan"
+     }
+    ],
+    "sources": [
+     {
+      "name": "SCMP: 3 PLA warships sailed past Japan",
+      "url": "https://www.scmp.com/news/china/military/article/3332845/3-pla-warships-sailed-past-japan-amid-row-over-sanae-takaichis-taiwan-comments"
+     },
+     {
+      "name": "Al Jazeera: coast guard vessels at Senkakus",
+      "url": "https://www.aljazeera.com/news/2025/11/16/chinese-coast-guard-vessels-sail-through-japan-administered-senkaku-islands"
+     },
+     {
+      "name": "NBC News: coast guard ships sail through islands",
+      "url": "https://www.nbcnews.com/world/china/chinese-coast-guard-ships-sail-japan-administered-islands-tensions-ris-rcna244170"
+     }
+    ]
+   },
+   {
+    "story": 4,
+    "yesterday": "No new decisive step is confirmed for the last 72 hours. Netanyahu continues as caretaker PM while the president and party leaders weigh who can assemble 61 seats.",
+    "backstory": "The Knesset dissolved on 17 July 2026 and Israel voted on 27 Oct. Counts showed Netanyahu's bloc on about 53 seats against about 48 for Gadi Eisenkot's camp, and Arab parties on about 19. Netanyahu was helped by unexpectedly strong backing among Jewish voters, but neither side reached 61. Eisenkot has no path without Arab-party support that many Jewish leaders reject. Caretaker governments retain formal powers, including on security, which matters during the Iran war.",
+    "precedent": "The 2019-2021 election cycle, with four inconclusive votes in two years, is the closest parallel. It shows that a deadlocked Israeli bloc system can leave a caretaker in power for a long time.",
+    "timeline": [
+     {
+      "date": "2026-07-17",
+      "event": "Knesset dissolves and an October election is set"
+     },
+     {
+      "date": "2026-10-27",
+      "event": "Election held, with the highest turnout in nearly 30 years"
+     },
+     {
+      "date": "2026-10-29",
+      "event": "Vote count completes with no majority for either bloc"
+     },
+     {
+      "date": "2026-12-05",
+      "event": "Netanyahu still caretaker"
+     }
+    ],
+    "sources": [
+     {
+      "name": "Al Jazeera: no overall majority",
+      "url": "https://www.aljazeera.com/news/2026/10/29/israel-election-result-shows-no-overall-majority-as-vote-count-complete"
+     },
+     {
+      "name": "Al-Monitor: Netanyahu set to remain caretaker",
+      "url": "https://www.al-monitor.com/originals/2026/10/netanyahu-set-remain-caretaker-after-inconclusive-israeli-election"
+     },
+     {
+      "name": "Al Jazeera: Israel headed for October election",
+      "url": "https://aljazeera.com/news/2026/7/17/israel-headed-for-october-election-as-parliament-dissolved"
+     }
+    ]
+   },
+   {
+    "story": 5,
+    "yesterday": "UN briefings describe continued drone strikes in Sudan, including on a guesthouse in Nyala and in the Blue Nile region, and displacement of about 320,000 in South Kivu, eastern Congo. These specific figures come from UN briefings whose exact dates are unclear.",
+    "backstory": "Sudan's war between the army (SAF) and the RSF began in April 2023. Nyala, the capital of South Darfur, is RSF-held and the army has struck it repeatedly since late 2025. In late Oct 2026 strikes on Nyala killed dozens, and a market strike was reported to have killed more than 100 (the casualty counts differ by source), as drone use escalated on both sides. In Congo, the AFC/M23 rebels hold much of the Kivus. Both Kinshasa and M23 have escalated their use of drones, and a July 2026 drone attack in Fizi, South Kivu, killed at least 18. Both wars are increasingly fought with cheap drones that hit civilians far from the front.",
+    "precedent": "The 1990s wars in Sierra Leone and eastern Zaire (later the Congo wars) show how a regional proxy conflict can displace millions while the world looks away. Cheap drones are a new tool in the same pattern.",
+    "timeline": [
+     {
+      "date": "2023-04",
+      "event": "War breaks out between the Sudanese army and the RSF"
+     },
+     {
+      "date": "2025-12-26",
+      "event": "RSF says the army struck Nyala"
+     },
+     {
+      "date": "2026-07",
+      "event": "Drone attack in Fizi, South Kivu, kills at least 18"
+     },
+     {
+      "date": "2026-10-26",
+      "event": "Strikes on Nyala kill dozens (MSF: at least 36)"
+     },
+     {
+      "date": "2026-10-27",
+      "event": "Further strikes reported in Nyala and Khartoum power outages"
+     }
+    ],
+    "sources": [
+     {
+      "name": "Al Jazeera: strikes on Darfur market",
+      "url": "https://aljazeera.com/news/2026/10/29/strikes-on-darfur-market-in-sudan-kill-more-than-100-rights-group-says"
+     },
+     {
+      "name": "MSF: Nyala strike",
+      "url": "https://www.msf.org/people-killed-and-150-injured-sudanese-armed-forces-strike-nyala"
+     },
+     {
+      "name": "ISS Africa: drones and M23",
+      "url": "https://issafrica.org/iss-today/have-drones-given-m23-a-regular-army-s-reach-in-eastern-drc"
+     }
+    ]
+   },
+   {
+    "story": 6,
+    "yesterday": "The 21st session of UNESCO's Intergovernmental Committee for Intangible Cultural Heritage closed its Xiamen meeting, the first China has hosted. It was reviewing 64 nominations from 82 countries; the figure of about 60 inscriptions comes from press reports.",
+    "backstory": "The 2003 Convention for the Safeguarding of the Intangible Cultural Heritage created the lists, and the committee meets annually. China already has more elements than almost any country, and it has brought its own culinary traditions to this session. The India henna extension is a multinational nomination, part of the growing practice of joint nominations for shared heritage.",
+    "precedent": "The 2010 inscription of French gastronomy and the 2013 'washoku' listing show how food traditions became a form of cultural diplomacy. They also show that national bids are often as much about identity as about safeguarding.",
+    "timeline": [
+     {
+      "date": "2003-10",
+      "event": "UNESCO adopts the Intangible Heritage Convention"
+     },
+     {
+      "date": "2026-11-30",
+      "event": "21st committee session opens in Xiamen"
+     },
+     {
+      "date": "2026-12-05",
+      "event": "Session closes"
+     }
+    ],
+    "sources": [
+     {
+      "name": "People's Daily: conference opens",
+      "url": "https://en.people.cn/n3/2026/1130/c90000-20524383.html"
+     },
+     {
+      "name": "People's Daily: explainer",
+      "url": "https://en.people.cn/n3/2026/1201/c90000-20524678.html"
+     },
+     {
+      "name": "UNESCO ICH",
+      "url": "https://ich.unesco.org/en/21com"
+     }
+    ]
+   },
+   {
+    "story": 7,
+    "yesterday": "Around 24 Nov, Greek and Egyptian outlets reported large limestone foundations at the Shallalat Gardens site in Alexandria's Royal Quarter. A scientific committee proposed a link to the tomb of Ptolemy IV Philopator, as a preliminary hypothesis only.",
+    "backstory": "The Hellenic Institute for the Research of the Alexandrian Civilization has worked at the site for about two decades. Earlier seasons found an early Hellenistic statue of Alexander the Great and Ptolemaic foundations about 10 metres down. The new find includes perimeter walls and an underground tunnel running north. Strabo describes the Sema, the royal enclosure that held Alexander's tomb and those of the Ptolemies. The search for Alexander's tomb has been a famous failure for centuries, so claims are treated cautiously.",
+    "precedent": "The 1977 discovery of the royal tomb at Vergina, which Manolis Andronikos linked to Philip II, shows that a royal tomb can be identified with strong evidence, though it took years of debate. It also shows that early identifications are often revised.",
+    "timeline": [
+     {
+      "date": "c.331 BC",
+      "event": "Alexandria founded by Alexander the Great"
+     },
+     {
+      "date": "221-204 BC",
+      "event": "Reign of Ptolemy IV Philopator"
+     },
+     {
+      "date": "2026-11-24",
+      "event": "Greek mission's find at Shallalat Gardens is reported"
+     }
+    ],
+    "sources": [
+     {
+      "name": "Ahram Online: massive limestone foundations",
+      "url": "https://english.ahram.org.eg/News/583264.aspx"
+     },
+     {
+      "name": "Greek Reporter",
+      "url": "https://greekreporter.com/2026/11/24/greek-archaeologist-royal-tomb-alexandria/"
+     },
+     {
+      "name": "Archaeology Magazine",
+      "url": "https://archaeologymag.com/2026/11/large-foundations-in-alexandria-ptolemaic-tomb/"
+     }
+    ]
+   }
+  ],
+  "notes": "Some details behind today's stories could not be confirmed from the sources found: the 4 December fake-transcript row, the Sea of Japan transits, the Nyala guesthouse and Blue Nile strikes, the 320,000 South Kivu figure, the henna extension and the roughly 60 inscriptions. Much of the background comes from earlier reporting, with dates taken from the cited articles. The 'on this day' item comes from general knowledge."
+ },
+ "exam": {
+  "upsc": {
+   "lenses": [
+    {
+     "story": 1,
+     "papers": [
+      "GS2",
+      "GS3"
+     ],
+     "topics": [
+      "Effect of policies and politics of developed and developing countries on India's interests",
+      "Indian diaspora",
+      "Infrastructure: Energy"
+     ],
+     "angle": "India imports over 80% of its crude and a large share of its LNG (notably from Qatar), and most of it moves through or near Hormuz, so closure hits prices, inflation and the current account directly. Roughly 9 million Indians live in Gulf states, which raises evacuation and remittance risks. India has to balance ties with the US, Iran and the Gulf Arabs.",
+     "static": "UNCLOS Part III (transit passage, Art. 38), energy security, Strategic Petroleum Reserves, Indian Navy's Operation Sankalp (Gulf of Oman, 2019), Chabahar port.",
+     "facts": [
+      "The Strait of Hormuz links the Persian Gulf with the Gulf of Oman; Iran lies on its northern shore, Oman on its southern.",
+      "At its narrowest the strait is about 33 km (21 nautical miles) wide.",
+      "Roughly one-fifth of world oil consumption normally passes through Hormuz.",
+      "Iran signed UNCLOS in 1982 but has not ratified it; the US is not a party either."
+     ],
+     "mcq": {
+      "question": "Consider the following statements about the Strait of Hormuz:\n1. It connects the Persian Gulf with the Gulf of Oman.\n2. Under UNCLOS, ships and aircraft enjoy the right of transit passage through straits used for international navigation.\n3. Iran has ratified UNCLOS.\nWhich of the statements given above are correct?",
+      "options": [
+       "1 only",
+       "1 and 2 only",
+       "2 and 3 only",
+       "1, 2 and 3"
+      ],
+      "answer": 1,
+      "explain": "Statements 1 and 2 are correct. Iran signed UNCLOS in 1982 but never ratified it, so statement 3 is wrong."
+     },
+     "mains": "A prolonged closure of the Strait of Hormuz exposes the limits of India's energy-security strategy. Examine the vulnerabilities and suggest a medium-term response. (250 words)"
+    },
+    {
+     "story": 2,
+     "papers": [
+      "GS2"
+     ],
+     "topics": [
+      "Effect of policies and politics of developed and developing countries on India's interests",
+      "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests"
+     ],
+     "angle": "The link is indirect. India has not condemned Russia, has abstained on UN votes and has called for dialogue and diplomacy. Any real talks would ease pressure on energy, fertiliser and food prices and on India's balancing between Russia and the West. A Europe-Russia rupture also tests India's defence and oil ties with Moscow and its trade deal with the EU.",
+     "static": "NATO and the 1949 Washington Treaty (Art. 5), Budapest Memorandum 1994, India's strategic autonomy and non-alignment, UNGA abstentions on Ukraine.",
+     "facts": [
+      "NATO was founded by the North Atlantic (Washington) Treaty in 1949; Article 5 treats an attack on one member as an attack on all.",
+      "Under the 1994 Budapest Memorandum Ukraine gave up Soviet-era nuclear weapons in return for security assurances from Russia, the UK and the US.",
+      "India abstained on most UN votes on Ukraine and has urged talks and diplomacy.",
+      "Ukraine is not a NATO member; it applied for membership in 2022."
+     ],
+     "mcq": {
+      "question": "Under the 1994 Budapest Memorandum on Security Assurances, Ukraine acceded to the NPT as a non-nuclear-weapon state. Which three states gave it security assurances in the Memorandum?",
+      "options": [
+       "Germany, France and Poland",
+       "France, Germany and the United Kingdom",
+       "Russia, the United Kingdom and the United States",
+       "NATO, the European Union and Russia"
+      ],
+      "answer": 2,
+      "explain": "The Memorandum was signed by Ukraine, Russia, the UK and the US. The last three gave assurances respecting Ukraine's sovereignty and borders."
+     },
+     "mains": "India's 'strategic autonomy' has been tested by the Russia-Ukraine war. Critically evaluate India's stance and its costs and benefits. (250 words)"
+    },
+    {
+     "story": 3,
+     "papers": [
+      "GS2"
+     ],
+     "topics": [
+      "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests",
+      "Effect of policies and politics of developed and developing countries on India's interests"
+     ],
+     "angle": "About half of India's trade moves through the South China Sea and Malacca routes, and India backs freedom of navigation and the 2016 arbitral award. India-Philippines defence ties are growing, with BrahMos missile exports. Japan arming the Philippines shows Indo-Pacific security networks tightening, which supports India's Act East policy and Quad-adjacent thinking, though India avoids formal alliances.",
+     "static": "UNCLOS and the 2016 South China Sea Arbitration (Philippines v. China), nine-dash line, Japan-Philippines Reciprocal Access Agreement, Act East Policy, Quad.",
+     "facts": [
+      "The 2016 arbitral tribunal under UNCLOS Annex VII, administered by the Permanent Court of Arbitration, held China's nine-dash-line historic claims had no legal basis.",
+      "China rejected the 2016 award and did not participate in the proceedings.",
+      "The Japan-Philippines Reciprocal Access Agreement was signed in July 2024 and eases deployment of forces on each other's soil.",
+      "India exported BrahMos supersonic cruise missiles to the Philippines under a deal signed in 2022."
+     ],
+     "mcq": {
+      "question": "With reference to the 2016 South China Sea arbitration, consider the following statements:\n1. The tribunal was constituted under Annex VII of UNCLOS.\n2. It held that China had no legal basis to claim historic rights over waters within the nine-dash line.\n3. China participated in the proceedings and accepted the award.\nWhich of the statements given above are correct?",
+      "options": [
+       "1 only",
+       "3 only",
+       "1 and 2 only",
+       "1, 2 and 3"
+      ],
+      "answer": 2,
+      "explain": "The case, brought by the Philippines, was heard under Annex VII with the PCA as registry, and the tribunal rejected the historic-rights claim. China boycotted it and rejects the award."
+     },
+     "mains": "How do growing Japan-Philippines defence links reshape the Indo-Pacific balance, and what options does India have in the South China Sea? (150 words)"
+    },
+    {
+     "story": 4,
+     "papers": [
+      "GS2"
+     ],
+     "topics": [
+      "Comparison of the Indian constitutional scheme with that of other countries",
+      "Parliament and State Legislatures - structure, functioning, conduct of business"
+     ],
+     "angle": "India has no direct stake. The story is useful for comparative politics: Israel's pure proportional system produces hung Knessets, while India's first-past-the-post system usually yields clearer majorities. It also lets you contrast caretaker conventions, floor tests and anti-defection rules in India with Israel's coalition bargaining. Israel is also a key defence and technology partner of India.",
+     "static": "Israel's unicameral Knesset and Basic Laws, list-PR versus FPTP, caretaker government conventions in India (Art. 75, 164), Tenth Schedule.",
+     "facts": [
+      "The Knesset has 120 seats, so 61 are needed for a majority.",
+      "Israel elects the Knesset by closed-list proportional representation, with the whole country as one constituency.",
+      "Israel has no single written constitution; it relies on Basic Laws.",
+      "Israel's Knesset is unicameral, whereas India's Parliament is bicameral."
+     ],
+     "mcq": {
+      "question": "Which one of the following correctly describes the legislature of Israel?",
+      "options": [
+       "A bicameral parliament with an elected upper house",
+       "A unicameral Knesset of 120 members elected by nationwide party-list proportional representation",
+       "A unicameral Knesset elected from single-member constituencies by first-past-the-post",
+       "A 435-member house elected by the single transferable vote"
+      ],
+      "answer": 1,
+      "explain": "The Knesset is a unicameral body of 120 members elected from national party lists. It has no single-member constituencies."
+     },
+     "mains": "Compare the electoral systems of India and Israel. Does proportional representation suit India's parliamentary democracy? (150 words)"
+    },
+    {
+     "story": 5,
+     "papers": [
+      "GS2"
+     ],
+     "topics": [
+      "Important International institutions, agencies and fora, their structure, mandate",
+      "Effect of policies and politics of developed and developing countries on India's interests"
+     ],
+     "angle": "The link is indirect but real. India is among the largest troop contributors to UN peacekeeping, including in Congo, and it evacuated its citizens from Sudan in 2023 under Operation Kaveri. Instability in Africa affects India's Africa outreach, mineral supply chains (Congo's cobalt) and its claim to be the Global South's voice. Drone warfare there shows how cheap technology is spreading to non-state actors.",
+     "static": "UN peacekeeping (MONUSCO), responsibility to protect, Operation Kaveri, India-Africa Forum Summit, internally displaced persons versus refugees.",
+     "facts": [
+      "Sudan's war between the army (SAF) and the Rapid Support Forces began in April 2023.",
+      "India's Operation Kaveri (2023) evacuated Indian nationals from Sudan via Port Sudan and Jeddah.",
+      "MONUSCO is the UN stabilisation mission in the Democratic Republic of the Congo.",
+      "India is among the top troop contributors in UN peacekeeping history, with over 2.5 lakh personnel deployed."
+     ],
+     "mcq": {
+      "question": "Operation Kaveri, launched by India in 2023, was an operation to evacuate Indian nationals from which country?",
+      "options": [
+       "Sudan",
+       "Ukraine",
+       "Afghanistan",
+       "Israel"
+      ],
+      "answer": 0,
+      "explain": "Operation Kaveri evacuated Indians from conflict-hit Sudan in 2023. Ukraine was Operation Ganga, and Israel was Operation Ajay."
+     },
+     "mains": "What role can India play in conflict resolution and humanitarian response in Africa, given the crises in Sudan and eastern Congo? (150 words)"
+    },
+    {
+     "story": 6,
+     "papers": [
+      "Prelims",
+      "GS1"
+     ],
+     "topics": [
+      "Indian culture - salient aspects of art forms, literature and architecture from ancient to modern times",
+      "Preservation of intangible cultural heritage"
+     ],
+     "angle": "An extension of India's henna (mehndi) element brings India's tally to 17. This is useful for Prelims on UNESCO lists, and it raises the soft-power and cultural-diplomacy angle. Multi-country nominations show shared heritage across South Asia and West Asia. For Mains, it ties into the safeguarding of living traditions and the livelihoods of artisans and practitioners.",
+     "static": "UNESCO 2003 Convention for the Safeguarding of the Intangible Cultural Heritage, Representative List versus Urgent Safeguarding List, Sangeet Natak Akademi, difference from the 1972 World Heritage Convention.",
+     "facts": [
+      "The UNESCO Convention for the Safeguarding of the Intangible Cultural Heritage was adopted in 2003 and entered into force in 2006.",
+      "The Convention's lists include the Representative List and the List of Intangible Cultural Heritage in Need of Urgent Safeguarding.",
+      "Durga Puja in Kolkata was inscribed on the Representative List in 2021.",
+      "Yoga was inscribed on the Representative List in 2016."
+     ],
+     "mcq": {
+      "question": "Which one of the following is inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity?",
+      "options": [
+       "Ajanta Caves",
+       "Sun Temple, Konark",
+       "Durga Puja in Kolkata",
+       "Khajuraho Group of Monuments"
+      ],
+      "answer": 2,
+      "explain": "Durga Puja in Kolkata was inscribed in 2021 under the 2003 Convention. The other three are monuments listed as World Heritage Sites under the 1972 Convention."
+     },
+     "mains": "Distinguish tangible from intangible cultural heritage. How can India safeguard living traditions beyond UNESCO inscription? (150 words)"
+    },
+    {
+     "story": 7,
+     "papers": [
+      "Prelims",
+      "GS1"
+     ],
+     "topics": [
+      "Indian culture - salient aspects of art forms, literature and architecture from ancient to modern times",
+      "Ancient history: Mauryan and Hellenistic contacts (world history link)"
+     ],
+     "angle": "The link to India is indirect and the find is only a preliminary hypothesis. It is useful as a prompt to revise India's ties with the Hellenistic world: Ashoka's Rock Edict XIII names Ptolemy II of Egypt. Alexandria was also a hub of the Indian Ocean trade that carried Indian pepper, cotton and spices to the Mediterranean.",
+     "static": "Ashoka's Rock Edict XIII and Hellenistic kings, Indo-Greeks, Indo-Roman trade via Red Sea ports, Rosetta Stone and decipherment.",
+     "facts": [
+      "The Ptolemaic dynasty ruled Egypt from 305 BCE until Cleopatra VII's death in 30 BCE.",
+      "Alexandria was founded by Alexander the Great in 331 BCE.",
+      "Ashoka's Rock Edict XIII refers to Hellenistic kings including Antiochus II, Ptolemy II (Turamaya) and Antigonos.",
+      "The Rosetta Stone, from 196 BCE under Ptolemy V, helped Champollion decipher hieroglyphs."
+     ],
+     "mcq": {
+      "question": "Ashoka's Rock Edict XIII mentions several Hellenistic rulers. Which of the following rulers of Egypt is mentioned in it?",
+      "options": [
+       "Ptolemy I Soter",
+       "Ptolemy II Philadelphus",
+       "Cleopatra VII",
+       "Seleucus I Nicator"
+      ],
+      "answer": 1,
+      "explain": "The edict names Turamaya, identified as Ptolemy II Philadelphus of Egypt. Seleucus I ruled the Seleucid empire, not Egypt, and Cleopatra VII lived long after Ashoka."
+     },
+     "mains": "Discuss the nature of India's contacts with the Hellenistic and Roman worlds in the ancient period, citing epigraphic and archaeological evidence. (250 words)"
+    }
+   ],
+   "desk": [
+    {
+     "headline": "RBI MPC raises repo rate by 50 bps to 6.00%, keeps 'calibrated tightening' stance",
+     "category": "economy",
+     "papers": [
+      "Prelims",
+      "GS3"
+     ],
+     "summary": "On 4 December 2026 the Monetary Policy Committee under Governor Sanjay Malhotra raised the policy repo rate by 50 basis points to 6%, a larger move than the 25 bps most economists expected. The stance stayed at 'calibrated tightening'. This followed a 25 bps hike at the October 2026 review.",
+     "why": "Monetary policy, inflation targeting and the transmission of rate changes are recurring themes in Prelims and in GS3 (Indian economy). Revise the MPC's composition and mandate under the RBI Act 1934 (Sec 45ZB), the Liquidity Adjustment Facility corridor, and the 4% (+/-2%) CPI target.",
+     "facts": [
+      "The RBI raised the repo rate by 50 basis points to 6% on 4 December 2026.",
+      "The stance was kept at 'calibrated tightening'.",
+      "The previous (October 2026) review had raised the repo rate by 25 basis points."
+     ],
+     "mcq": {
+      "question": "Following the RBI Monetary Policy Committee decision of 4 December 2026, what is the policy repo rate?",
+      "options": [
+       "5.50%",
+       "5.75%",
+       "6.00%",
+       "6.25%"
+      ],
+      "answer": 2,
+      "explain": "The MPC raised the repo rate by 50 bps to 6.00% on 4 December 2026, after a 25 bps hike in October 2026."
+     },
+     "sources": [
+      {
+       "name": "Forbes India: RBI MPC highlights, repo rate hiked 50 bps to 6%",
+       "url": "https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352"
+      },
+      {
+       "name": "Upstox: RBI MPC December Meeting 2026 Highlights",
+       "url": "https://upstox.com/news/market-news/economy/rbi-mpc-meeting-live-updates-governor-sanjay-malhotra-speech-address-highlights-repo-rate-december-4-2026/liveblog-204453/"
+      },
+      {
+       "name": "Zeebiz: RBI MPC Dec 2026 review",
+       "url": "https://www.zeebiz.com/economy-infra/live-updates-rbi-mpc-dec-2026-review-rate-hike-or-hold-sanjay-malhotra-speech-highlights-home-loan-emi-takeaways-inflation-cpi-gdp-growth-406418"
+      }
+     ]
+    }
+   ],
+   "notes": "Only one India desk item (the RBI policy decision) could be verified today, so the desk is short. It rests on live-blog reports rather than an RBI press release, and the other categories (polity, environment and science, international relations, culture) had no confirmed items. Check The Hindu, PIB or PRS for more."
+  },
+  "fsot": {
+   "lenses": [
+    {
+     "story": 1,
+     "areas": [
+      "World History and Geography",
+      "Economics",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "Freedom of navigation and energy-price stability are core US interests, so the Navy (Fifth Fleet, Bahrain), State (NEA, PM bureaus), Treasury (OFAC sanctions) and the NSC all engage. Presidential commander-in-chief authority and the War Powers Resolution (60-day clock) frame any use of force, and Congress can legislate sanctions.",
+     "static": "Chokepoints and the law of the sea: UNCLOS transit passage, and how supply disruption feeds into oil prices and inflation.",
+     "facts": [
+      "The Strait of Hormuz links the Persian Gulf to the Gulf of Oman, with Iran to the north and Oman to the south.",
+      "Roughly one-fifth of world oil consumption normally passes through the strait.",
+      "UNCLOS Part III gives ships and aircraft the right of transit passage through straits used for international navigation.",
+      "The US has not ratified UNCLOS but generally treats its navigation provisions as customary international law."
+     ],
+     "mcq": {
+      "question": "Under the UN Convention on the Law of the Sea, which regime applies to foreign ships traversing a strait used for international navigation, such as Hormuz?",
+      "options": [
+       "Innocent passage, which coastal states may suspend at will",
+       "Transit passage, which coastal states may not suspend",
+       "Archipelagic sea lanes passage",
+       "Passage only with prior coastal-state consent"
+      ],
+      "answer": 1,
+      "explain": "UNCLOS Article 38 grants transit passage through international straits, and Article 44 bars states bordering the strait from suspending it."
+     },
+     "essay": "Should the US use naval force to reopen a closed international strait, or give priority to diplomacy and sanctions relief?"
+    },
+    {
+     "story": 2,
+     "areas": [
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "The US interest is a durable end to the war on terms that preserve European security and the credibility of NATO, working through State (Bureau of European and Eurasian Affairs), the US mission to NATO and Treasury sanctions policy. Congress shapes the response through appropriations and sanctions statutes.",
+     "static": "NATO structure and Article 5, how sanctions are coordinated across Washington and Europe, and the treaty power (Senate two-thirds advice and consent).",
+     "facts": [
+      "NATO was founded by the North Atlantic Treaty, signed in Washington on 4 April 1949.",
+      "Article 5 of the treaty treats an armed attack on one member as an attack on all.",
+      "Article 5 has been invoked once, after the 11 September 2001 attacks on the US.",
+      "In the 1994 Budapest Memorandum, Ukraine gave up Soviet-era nuclear weapons in return for security assurances from Russia, the US and the UK."
+     ],
+     "mcq": {
+      "question": "When has NATO's Article 5 collective-defense clause been formally invoked?",
+      "options": [
+       "During the 1962 Cuban Missile Crisis",
+       "After the 11 September 2001 attacks on the United States",
+       "Following Russia's 2014 annexation of Crimea",
+       "During the 1999 Kosovo air campaign"
+      ],
+      "answer": 1,
+      "explain": "NATO invoked Article 5 on 12 September 2001, the only time in its history."
+     },
+     "essay": "Should the US make continued support for Ukraine conditional on Kyiv entering talks with Russia on a fixed timetable?"
+    },
+    {
+     "story": 3,
+     "areas": [
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "The US treaty alliances with Japan and the Philippines make this a test of deterrence and freedom of navigation, handled by the Indo-Pacific Command, State (EAP) and Defense. Japan arming Manila fits the Washington-backed 'networked allies' approach. The US takes no position on sovereignty claims but stands by the 2016 arbitral ruling.",
+     "static": "The US hub-and-spoke alliance system in Asia, plus the nine-dash line and the 2016 South China Sea arbitration.",
+     "facts": [
+      "The US-Japan Security Treaty was signed in 1960 and Article 5 covers territories under Japan's administration.",
+      "The US-Philippines Mutual Defense Treaty was signed in 1951.",
+      "In July 2016 an UNCLOS Annex VII tribunal rejected China's historic-rights claims within the nine-dash line.",
+      "China did not participate in the arbitration and rejects the ruling."
+     ],
+     "mcq": {
+      "question": "What did the 2016 arbitral tribunal in Philippines v. China decide?",
+      "options": [
+       "It awarded Scarborough Shoal to the Philippines as sovereign territory",
+       "China's historic-rights claims within the nine-dash line had no legal basis under UNCLOS",
+       "It found that the US had the right to patrol the South China Sea",
+       "It dismissed the case for lack of jurisdiction"
+      ],
+      "answer": 1,
+      "explain": "The tribunal held that China's claim to historic rights within the nine-dash line was incompatible with UNCLOS. It did not rule on sovereignty over land features."
+     },
+     "essay": "Should the US encourage allies such as Japan to take a larger security role in Southeast Asia, even at the risk of escalation with China?"
+    },
+    {
+     "story": 4,
+     "areas": [
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "A caretaker government limits major decisions, but US cooperation continues through State (NEA), Defense and Congress. The key piece of continuity is the 2016 MOU providing $38 billion in military aid over FY2019-2028, subject to appropriations and arms-export law (AECA, Leahy Law). Washington typically avoids commenting on coalition-building.",
+     "static": "Parliamentary systems: proportional representation, coalition formation and caretaker governments, compared with the US presidential system.",
+     "facts": [
+      "The Knesset has 120 seats, so a governing majority needs 61.",
+      "Israel elects the Knesset by closed-list proportional representation in a single nationwide district.",
+      "Israel's president, not the prime minister, assigns the task of forming a government.",
+      "The 2016 US-Israel MOU provides $38 billion in military aid for FY2019-2028."
+     ],
+     "mcq": {
+      "question": "How is Israel's Knesset elected?",
+      "options": [
+       "Single-member districts with first-past-the-post voting",
+       "Closed-list proportional representation in one nationwide district",
+       "A mixed system of regional lists and runoff votes",
+       "Indirect election by regional councils"
+      ],
+      "answer": 1,
+      "explain": "Israel uses a nationwide closed-list proportional system with an electoral threshold. That is why no party wins a majority and coalitions are needed."
+     },
+     "essay": "Does a prolonged political stalemate in a key ally weaken or merely complicate US security cooperation with it?"
+    },
+    {
+     "story": 5,
+     "areas": [
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "US interests include humanitarian response, atrocity prevention, regional stability and minerals access in Congo. Relevant actors are State (Africa, PRM, Democracy, Human Rights and Labor bureaus) and Treasury sanctions. Legal tools include Global Magnitsky and Congo-specific sanctions authorities.",
+     "static": "Humanitarian law and refugee protection: the 1951 Refugee Convention, non-refoulement, IDPs versus refugees, and the R2P concept.",
+     "facts": [
+      "Sudan's war between the army and the Rapid Support Forces began in April 2023.",
+      "In January 2025 the US determined that the RSF and allied militias had committed genocide in Darfur.",
+      "The 1951 Refugee Convention defines a refugee as someone outside their country with a well-founded fear of persecution.",
+      "Internally displaced people have not crossed an international border, so they fall outside the Refugee Convention definition."
+     ],
+     "mcq": {
+      "question": "Which principle bars a state from returning a refugee to a territory where their life or freedom would be threatened?",
+      "options": [
+       "Non-refoulement",
+       "Subsidiarity",
+       "Extradition",
+       "Humanitarian intervention"
+      ],
+      "answer": 0,
+      "explain": "Non-refoulement is the cornerstone of the 1951 Refugee Convention (Article 33) and is widely regarded as customary international law."
+     },
+     "essay": "Should the US prioritize humanitarian funding or targeted sanctions as its main tool in African conflicts?"
+    },
+    {
+     "story": 6,
+     "areas": [
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "UNESCO listings are soft power and cultural diplomacy, but the US is leaving the organization. The administration announced in July 2025 that it would withdraw effective 31 December 2026, so Washington has no seat in the process. State's IO bureau manages such memberships, and Congress controls assessed contributions.",
+     "static": "UNESCO's three-part mandate (education, science, culture), the 2003 Intangible Heritage Convention versus the 1972 World Heritage Convention, and the history of US membership.",
+     "facts": [
+      "UNESCO's 2003 Convention for the Safeguarding of the Intangible Cultural Heritage entered into force in 2006.",
+      "The US withdrew from UNESCO in 1984, rejoined in 2003, left again in 2018 and rejoined in 2023.",
+      "The US announced a further withdrawal in July 2025, effective 31 December 2026.",
+      "The US is not a party to the 2003 Intangible Heritage Convention."
+     ],
+     "mcq": {
+      "question": "Which US president withdrew the United States from UNESCO in 1984?",
+      "options": [
+       "Jimmy Carter",
+       "Ronald Reagan",
+       "George W. Bush",
+       "Bill Clinton"
+      ],
+      "answer": 1,
+      "explain": "The Reagan administration left UNESCO at the end of 1984 over mismanagement and politicization. George W. Bush rejoined in 2003."
+     },
+     "essay": "Is the US better served by staying in UNESCO and shaping its agenda or by leaving it?"
+    },
+    {
+     "story": 7,
+     "areas": [
+      "World History and Geography"
+     ],
+     "angle": "The discovery is a preliminary hypothesis with no direct US policy consequence, but it touches cultural diplomacy. The US helps protect heritage through the Ambassadors Fund for Cultural Preservation and bilateral import restrictions under the Cultural Property Implementation Act (1983), which implements the 1970 UNESCO Convention.",
+     "static": "The Hellenistic world: Alexander's conquests, the Ptolemaic dynasty and Alexandria as a centre of learning.",
+     "facts": [
+      "Alexander the Great founded Alexandria in Egypt in 331 BCE.",
+      "Ptolemy I took control of Egypt after Alexander's death in 323 BCE and founded the Ptolemaic dynasty.",
+      "The Ptolemaic dynasty ended with Cleopatra VII's defeat and death in 30 BCE, after which Egypt became a Roman province.",
+      "The location of Alexander's tomb remains unknown, and claims about it are disputed."
+     ],
+     "mcq": {
+      "question": "Which event ended Ptolemaic rule in Egypt?",
+      "options": [
+       "Roman conquest after Octavian defeated Antony and Cleopatra",
+       "Arab conquest in 641 CE",
+       "Persian reconquest under Cambyses",
+       "Alexander's death in 323 BCE"
+      ],
+      "answer": 0,
+      "explain": "Octavian's victory over Antony and Cleopatra (Actium 31 BCE, Alexandria 30 BCE) ended the dynasty and made Egypt a Roman province."
+     },
+     "essay": "Should the US use cultural-heritage cooperation as a tool of diplomacy with countries where relations are otherwise strained?"
+    }
+   ],
+   "desk": [
+    {
+     "headline": "November jobs report: payrolls dip by 6,000, unemployment at 4.0%",
+     "category": "Economy",
+     "areas": [
+      "Economics",
+      "Mathematics and Statistics"
+     ],
+     "summary": "BLS reported on Dec 4, 2026 that total nonfarm payroll employment changed little in November, down 6,000. The unemployment rate was 4.0 percent. Health care (+17,000) and manufacturing (+13,000) added jobs, while transportation and warehousing (-13,000), retail (-6,000) and financial activities (-5,000) lost them.",
+     "why": "FSOT economics and statistics questions often test labor-market indicators and how to read data releases. Revise the unemployment rate definition, the difference between the establishment survey (payrolls) and household survey (unemployment rate), and how labor data feeds Federal Reserve policy.",
+     "facts": [
+      "BLS released the November 2026 Employment Situation on Friday, December 4, 2026.",
+      "Nonfarm payrolls fell 6,000 in November, which BLS describes as essentially unchanged.",
+      "The unemployment rate was 4.0 percent in November.",
+      "Health care added 17,000 jobs; transportation and warehousing lost 13,000."
+     ],
+     "mcq": {
+      "question": "In November 2026, health care added 17,000 jobs and manufacturing added 13,000. What share of their 30,000 combined gain was health care, to the nearest percent?",
+      "options": [
+       "43%",
+       "57%",
+       "67%",
+       "77%"
+      ],
+      "answer": 1,
+      "explain": "17,000 / 30,000 = 0.567, or about 57%."
+     },
+     "sources": [
+      {
+       "name": "BLS Employment Situation Summary",
+       "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+      }
+     ]
+    },
+    {
+     "headline": "Supreme Court hears challenge to AR-15-style rifle bans",
+     "category": "Government",
+     "areas": [
+      "U.S. Government, History, and Society"
+     ],
+     "summary": "On Dec 2, 2026 the Supreme Court heard argument on whether bans on AR-15s and similar semiautomatic rifles are constitutional, in a case from Cook County, Illinois. SCOTUSblog's analysis says the court appears divided. A decision is expected by the end of the term.",
+     "why": "The Second Amendment and judicial review are core U.S. government topics. Revise District of Columbia v. Heller (2008), New York State Rifle & Pistol Association v. Bruen (2022), and how the Court uses history and tradition to test gun laws.",
+     "facts": [
+      "The Supreme Court heard the AR-15 ban case on Wednesday, December 2, 2026.",
+      "The question presented is whether bans on AR-15s and similar semiautomatic rifles are constitutional.",
+      "SCOTUSblog's analysis says the justices appear divided on the bans."
+     ],
+     "mcq": {
+      "question": "Which constitutional provision is at the center of the AR-15 ban case argued December 2, 2026?",
+      "options": [
+       "First Amendment",
+       "Second Amendment",
+       "Fourth Amendment",
+       "Tenth Amendment"
+      ],
+      "answer": 1,
+      "explain": "The case asks whether rifle bans violate the right to keep and bear arms, protected by the Second Amendment."
+     },
+     "sources": [
+      {
+       "name": "SCOTUSblog, The December sitting so far",
+       "url": "https://www.scotusblog.com/2026/12/the-december-sitting-so-far/"
+      }
+     ]
+    },
+    {
+     "headline": "Congress faces December 11 funding deadline as NDAA remains unfinished",
+     "category": "Government",
+     "areas": [
+      "U.S. Government, History, and Society",
+      "Economics"
+     ],
+     "summary": "Reporting from Dec 3-5, 2026 says federal agencies are funded only through December 11, and no FY2027 spending bill has become law. Lawmakers are weighing attaching the FY2027 NDAA to a stopgap measure. House Appropriations Chair Tom Cole said shutdown chances are higher than he would like.",
+     "why": "Appropriations and the congressional power of the purse are staple FSOT civics topics. Revise Article I, Section 9 (no money drawn from the Treasury except by appropriation), the role of continuing resolutions, and the difference between authorization (NDAA) and appropriation.",
+     "facts": [
+      "A stopgap law reportedly funds agencies through December 11, 2026.",
+      "A funding gap would begin December 12 if Congress does not act.",
+      "The FY2027 NDAA text was still being finalized in early December.",
+      "Lawmakers are weighing attaching the NDAA to the stopgap."
+     ],
+     "mcq": {
+      "question": "Which constitutional provision requires that money be drawn from the Treasury only through appropriations made by law?",
+      "options": [
+       "Article I, Section 9",
+       "Article II, Section 2",
+       "Article III, Section 1",
+       "Amendment XXII"
+      ],
+      "answer": 0,
+      "explain": "Article I, Section 9, Clause 7 states that no money shall be drawn from the Treasury but in consequence of appropriations made by law."
+     },
+     "sources": [
+      {
+       "name": "Holland & Knight, Beyond the Midterms: Congress Faces Converging Year-End Deadlines",
+       "url": "https://www.hklaw.com/en/insights/publications/2026/10/beyond-the-midterms-congress-faces-converging-year-end-deadlines"
+      },
+      {
+       "name": "The Hill, Plan to combine NDAA, stopgap spending bill raises shutdown stakes",
+       "url": "https://thehill.com/homenews/senate/6255190-lawmakersconsiderndaacrcombo/"
+      }
+     ]
+    },
+    {
+     "headline": "Europe and NATO say they are ready for Russia talks; Rubio doubts Moscow's seriousness",
+     "category": "World",
+     "areas": [
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "summary": "A joint statement from the EU, several European states, Ukraine and NATO said they are prepared for peace talks with Russia and want envoy-level talks to begin soon. Participants met virtually with US envoys Witkoff and Kushner. Press reports say Secretary Rubio told NATO colleagues in a closed-door session that he doubted Putin's intentions.",
+     "why": "Questions on NATO, the transatlantic alliance and the Russia-Ukraine war are common in FSOT world affairs sections. Revise NATO's Article 5, the alliance's membership, and the diplomatic history of post-Soviet Europe.",
+     "facts": [
+      "Participants met virtually with US envoys Witkoff and Kushner.",
+      "Foreign Policy reported on Dec 4, 2026 that Russia cited a likely fabricated phone call to argue against a European role in talks.",
+      "The Rubio account of NATO doubts about Putin comes from press reports citing officials, not an official transcript."
+     ],
+     "mcq": {
+      "question": "Which NATO treaty article states that an armed attack against one member is considered an attack against all?",
+      "options": [
+       "Article 1",
+       "Article 3",
+       "Article 5",
+       "Article 9"
+      ],
+      "answer": 2,
+      "explain": "Article 5 of the North Atlantic Treaty is the collective defense clause."
+     },
+     "sources": [
+      {
+       "name": "Foreign Policy, Russia Cites Fake Phone Call to Nix European Role in Ukraine Peace Talks",
+       "url": "https://foreignpolicy.com/2026/12/04/burnham-macron-fake-phone-call-ukraine-russia-peace-talks/"
+      },
+      {
+       "name": "Just Security, Early Edition: December 4, 2026",
+       "url": "https://www.justsecurity.org/166927/early-edition-december-4-2026/"
+      },
+      {
+       "name": "GSM Global News, joint statement on peace talks",
+       "url": "https://gsmglobalnews.com/article/d20261204-e5statement1.html"
+      }
+     ]
+    },
+    {
+     "headline": "Top Rubio aide Dan Holler to leave State Department amid senior turnover",
+     "category": "Foreign policy",
+     "areas": [
+      "U.S. Government, History, and Society"
+     ],
+     "summary": "Dan Holler, counselor to Secretary of State Marco Rubio, announced he will resign, staying until a successor is found, likely in January. Coverage counts him as the seventh high-level State Department departure since mid-October. Rubio also serves as national security advisor.",
+     "why": "FSOT candidates should understand how the State Department is organized and the Secretary's role. Revise the Secretary of State's place in the line of succession, the role of the National Security Advisor, and the Senate's advice and consent over nominees.",
+     "facts": [
+      "Reports dated December 4, 2026 say Dan Holler will leave his post as counselor.",
+      "He is described as the seventh senior official to depart since mid-October.",
+      "Rubio serves as both secretary of state and national security advisor."
+     ],
+     "mcq": {
+      "question": "Under the Constitution, which body provides advice and consent on presidential nominations for ambassadors?",
+      "options": [
+       "House of Representatives",
+       "Senate",
+       "Supreme Court",
+       "Electoral College"
+      ],
+      "answer": 1,
+      "explain": "Article II, Section 2 gives the Senate the power to advise and consent on ambassadors and other officers."
+     },
+     "sources": [
+      {
+       "name": "AP via KSAT, Top Rubio aide becomes the latest senior official to leave US State Department",
+       "url": "https://www.ksat.com/news/politics/2026/12/04/top-rubio-aide-becomes-the-latest-senior-official-to-leave-us-state-department/"
+      },
+      {
+       "name": "Fox News, Rubio's longtime adviser to exit",
+       "url": "https://www.foxnews.com/politics/rubios-longtime-trusted-adviser-exit-top-role-state-department-report"
+      }
+     ]
+    }
+   ],
+   "notes": "The jobs report and Supreme Court items come from primary or specialist sources. The funding-deadline, Europe-NATO and State Department items rely on secondary or aggregator reports, so confirm the December 11 deadline on congress.gov. The Supreme Court case caption was inconsistent in sources, so it is described only by its subject. The Holler item has modest exam weight."
+  }
+ },
+ "counsel": {
+  "overview": "Today's stories share one pattern: stalemates in which an earlier deal or truce has failed and each side waits for the other to move. Hormuz stays shut after the June memorandum unravelled, Ukraine talks stall over who sits at the table and a disputed transcript, and Israel is held in caretaker limbo after an inconclusive vote. China and Japan trade naval signals months after the Takaichi remarks, while drones spread the cost of war in Sudan and Congo. Against this, UNESCO's Xiamen session and the Alexandria dig show institutions and scholarship carrying on, though both rest on provisional or still-counted results.",
+  "omens": [
+   {
+    "title": "Chokepoints and coalitions are the new leverage",
+    "detail": "Stories 1, 3 and 4 link: Iran's hold on Hormuz, Japan's arming of the Philippines in reply to China, and Israel's coalition deadlock (which Trump has tied to possible new strikes on Iran) all show that positioning matters more than a deal right now."
+   },
+   {
+    "title": "Who sits at the table is the real fight",
+    "detail": "Stories 2 and 1 link: Europe is pressing to join Ukraine talks while Moscow wants to deal with Washington alone, and in the Gulf each side wants the other to concede first. Disputes over records, such as the fake-transcript row, are disputes over blame."
+   },
+   {
+    "title": "Cheap drones carry wars far beyond the front",
+    "detail": "Story 5, with echoes in story 1's mined tankers, shows low-cost weapons endangering civilians and aid workers while funding falls short."
+   },
+   {
+    "title": "Heritage is also diplomacy, and claims need caution",
+    "detail": "Stories 6 and 7: UNESCO inscriptions are soft power with disputed counts, and the Alexandria foundations are only a preliminary hypothesis."
+   }
+  ],
+  "method": "Huginn searched today's news first. Muninn then flew one memory flight per story, in parallel, to find what led up to it, while the UPSC and FSOT researchers wrote exam lenses and desks. Odin's counsel combines both ravens' reports. The ravens use live web search, so check early figures against the linked sources."
+ }
+}
