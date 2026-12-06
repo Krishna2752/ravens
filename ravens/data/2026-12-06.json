@@ -1,0 +1,1186 @@
+{
+ "date": "2026-12-06",
+ "generated_at": "2026-12-06T00:35:32Z",
+ "huginn": {
+  "date": "2026-12-06",
+  "overview": "Winter is closing in on two grinding wars. Russia is hammering Ukraine's grid and bridges while US-led peace efforts stall, and the US-Iran war and the fight over the Strait of Hormuz drag on without an exit. Gaza's ceasefire is formally intact but hollow, and a new Pakistan-Turkey-Saudi defence pact shows regional powers hedging away from the US security umbrella. Culture and deep history offer some relief, with UNESCO's heritage committee meeting in China and a large 8,500-year-old settlement announced in Egypt.",
+  "stories": [
+   {
+    "headline": "Russian missile and drone barrage kills at least 12 across Ukraine, damages Kaniv dam",
+    "category": "geopolitics",
+    "region": "Eastern Europe",
+    "summary": "Russian attacks from the evening of 4 December into 5 December killed at least 12 people. Zelenskyy said Russia fired 25 cruise missiles, all shot down, and 123 long-range drones, most neutralised. Ballistic missiles, for which Ukraine lacks interceptors, hit Kyiv and Kaniv. The Kaniv dam, which carries the town's only road across the Dnipro, was structurally damaged, and an earlier strike had already destroyed a central section of a rail and road bridge in Cherkasy.",
+    "analysis": "Russia is using the approach of winter to go after Ukraine's energy network and river crossings, which hurt civilians and military logistics together. Ballistic missiles are the weak point because only Patriot-class systems can stop them, which is why Zelenskyy keeps asking for Patriots. Nearly five years in, US-led peace efforts are deadlocked, so Moscow has little incentive to slow down. Rubio warned on 2-3 December of spillover risk as missiles and drones land in Poland and other neighbours, which puts NATO's eastern flank in play.",
+    "watch": "Whether Western partners announce new Patriot deliveries, and whether further stray missiles or drones land on NATO territory.",
+    "sources": [
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv"
+     }
+    ]
+   },
+   {
+    "headline": "Doha Forum: leaders voice frustration as US-Iran war and Hormuz standoff drag on",
+    "category": "geopolitics",
+    "region": "Middle East",
+    "summary": "At the Doha Forum on 5 December, Qatar's Prime Minister Mohammed bin Abdulrahman Al Thani said mediation faces 'a lot of challenges' and sometimes hits stalemate. Iran's Foreign Minister Abbas Araghchi said Iran's proposal, based on the June memorandum, still stands and that any next step depends on Washington. The war began on 28 February 2026 with US and Israeli attacks on Iran. A June deal brokered by Qatar and Pakistan collapsed within weeks, and the two sides now trade strikes less often while competing for control of the Strait of Hormuz. Reports said Qatari and UAE officials met US Vice President JD Vance to try to revive talks.",
+    "analysis": "The conflict has become a contest over a chokepoint rather than a front line. Iran uses Hormuz as leverage, and Washington's naval blockade is its counter. Gulf states, who bear the economic cost, have become the main mediators, with Qatar and Pakistan the brokers of the failed June deal. Mojtaba Khamenei is now supreme leader, and Araghchi says he has not yet met him, which suggests decision-making at the top is opaque. The UK's foreign intelligence chief, Blaise Metreweli, said only a diplomatic settlement can restore freedom of navigation and stop an Iranian bomb.",
+    "watch": "Whether the Vance meeting with Qatari and UAE officials produces a resumed US-Iran channel based on the June memorandum.",
+    "sources": [
+     {
+      "name": "AP via KSAT",
+      "url": "https://ksat.com/news/world/2026/12/05/leaders-at-doha-forum-voice-frustration-as-us-iran-war-and-gaza-strikes-drag-on"
+     }
+    ]
+   },
+   {
+    "headline": "Gaza ceasefire holds on paper as Israel keeps strikes and disarmament plan stalls",
+    "category": "geopolitics",
+    "region": "Middle East",
+    "summary": "The Israel-Hamas ceasefire has officially held for over a year, but Israel still occupies much of Gaza and carries out regular strikes. A US-backed roadmap for Hamas disarmament, which also provides for Israeli withdrawal, awaits Israel's approval. Israel says it will withdraw only after Hamas disarms and denies blocking aid. About 1.4 million displaced Palestinians live in harsh conditions, and Drop Site News reported that heavy rains flooded more than 20,000 tents on 2 December. UN Secretary-General Guterres, who is leaving office, condemned 'collective punishment' of Palestinians, and Jordan's Ayman Safadi accused Israel of violating the ceasefire.",
+    "analysis": "Each side has made the other's move a precondition, so the roadmap is stuck. Israel wants disarmament first and Hamas wants withdrawal first. In the meantime the humanitarian situation worsens with the winter weather. Gaza has also slipped down the agenda behind the Iran war, and Arab mediators are linking the two. Drop Site is an advocacy outlet, so its flooding details should be read with that in mind. The AP report is the more neutral source on the political situation.",
+    "watch": "Whether Israel's government approves the disarmament and withdrawal roadmap, and whether winter flooding forces a new aid push.",
+    "sources": [
+     {
+      "name": "AP via KSAT",
+      "url": "https://ksat.com/news/world/2026/12/05/leaders-at-doha-forum-voice-frustration-as-us-iran-war-and-gaza-strikes-drag-on"
+     },
+     {
+      "name": "Drop Site News, 3 December 2026",
+      "url": "https://www.dropsitenews.com/p/congress-epstein-fuel-shortage-gaza-ansarallah-syria-saudi-arabia"
+     }
+    ]
+   },
+   {
+    "headline": "Pakistan, Turkey and Saudi Arabia's Mecca defence pact gains urgency from Iran war",
+    "category": "geopolitics",
+    "region": "Middle East / South Asia",
+    "summary": "Pakistan, Turkey and Saudi Arabia signed the Mecca Joint Defense Agreement in August, under which an attack on one member counts as an attack on all three. Turkish Foreign Minister Hakan Fidan told the Doha Forum that the pact predates the war but gained urgency from it. Araghchi said regional neighbours agree that the US-centred security arrangement has failed. Iran and Saudi Arabia remain tense, especially as fighting with the Iran-backed Houthis has escalated.",
+    "analysis": "This is a mutual-defence pact among three large Muslim-majority powers that is not led by Washington. It suggests middle powers are building their own security architecture because they doubt the US can keep the Gulf safe or end the war. For Pakistan, a nuclear-armed state, it deepens ties with the Gulf. For Turkey, it extends its reach into the Gulf. Its practical teeth are untested, and it is not clear how it would work if Iran struck Saudi Arabia. Outlets use slightly different names for the agreement.",
+    "watch": "Whether the pact is invoked or exercised in practice, especially over Houthi attacks on Saudi Arabia.",
+    "sources": [
+     {
+      "name": "AP via KSAT",
+      "url": "https://ksat.com/news/world/2026/12/05/leaders-at-doha-forum-voice-frustration-as-us-iran-war-and-gaza-strikes-drag-on"
+     },
+     {
+      "name": "Al Jazeera, what's in the agreement",
+      "url": "https://www.aljazeera.com/news/2026/8/7/turkiye-saudi-arabi-pakistan-sign-joint-defence-agreement-whats-in-it"
+     }
+    ]
+   },
+   {
+    "headline": "Rubio warns of spillover as Russian missiles and drones land in neighbouring states",
+    "category": "geopolitics",
+    "region": "Europe / NATO",
+    "summary": "At the NATO foreign ministers' meeting in Brussels on 2-3 December, US Secretary of State Marco Rubio warned of growing spillover risk from the Russia-Ukraine war, citing missiles and drones landing in Poland and other neighbouring countries. He said it would not be controversial if Poland shot down Russian missiles over Ukraine, though it would need to coordinate with Kyiv, and NATO Secretary General Rutte said there was no consensus on that.",
+    "analysis": "Stray ordnance on NATO soil tests Article 4 and Article 5 thresholds without a clear act of aggression. Poland, the main transit hub for aid to Ukraine, bears the most direct risk. Rubio's warning shows Washington is aware that the war's edges are getting harder to contain, even as its own peace push stalls.",
+    "watch": "Any NATO consultation request from Poland or the Baltic states after another incursion.",
+    "sources": [
+     {
+      "name": "Al Jazeera, Rubio warns of spillover",
+      "url": "https://aljazeera.com/news/2026/12/2/rubio-warns-of-growing-russia-ukraine-war-spillover-threats"
+     },
+     {
+      "name": "Euronews, Poland shoot-down remark",
+      "url": "https://www.euronews.com/2026/12/02/rubio-says-not-controversial-if-poland-wants-to-shoot-down-russian-missiles-over-ukraine"
+     }
+    ]
+   },
+   {
+    "headline": "UNESCO's intangible heritage committee meets in Xiamen, China, with 64 nominations",
+    "category": "culture",
+    "region": "East Asia",
+    "summary": "The 21st session of UNESCO's Intergovernmental Committee for the Safeguarding of the Intangible Cultural Heritage ran in Xiamen, China, from 30 November to 5 December. It examined 64 nominations from 82 countries, 59 for the Representative List and four for the Urgent Safeguarding List. Chinese cuisine was among the nominations. Early reports indicate some inscriptions, including the pilgrimage to the Black Christ of Esquipulas, nominated by Guatemala and Panama, but a full list of outcomes was not yet available.",
+    "analysis": "Intangible heritage covers living practices such as rituals, crafts, music and food rather than monuments. The lists are also a form of soft power, as states compete to have their traditions recognised. China already has 45 elements inscribed, and hosting the session adds to its cultural diplomacy. Shared nominations like the Esquipulas pilgrimage show the lists can also reward cooperation between neighbours. India hosted the 20th session in New Delhi in 2025.",
+    "watch": "UNESCO's published final list of inscriptions, and whether Chinese cuisine was approved.",
+    "sources": [
+     {
+      "name": "UNESCO ICH, 21st session",
+      "url": "https://ich.unesco.org/en/21com"
+     },
+     {
+      "name": "People's Daily explainer",
+      "url": "https://en.people.cn/n3/2026/1201/c90000-20524678.html"
+     }
+    ]
+   },
+   {
+    "headline": "8,500-year-old settlement found on the Rajih Plateau in Egypt's Western Desert",
+    "category": "history",
+    "region": "North Africa",
+    "summary": "Egypt's Ministry of Tourism and Antiquities announced on 29 November a prehistoric settlement tentatively dated to about 8,500 years ago, found by an Egyptian-Italian mission on the Rajih Plateau in the Farafra Oasis. The team recorded about 200 features, including stone structures, hearths and piles of stone tools. Hisham El-Leithy of the Supreme Council of Antiquities said its size and spatial organisation point to repeated and sustained occupation.",
+    "analysis": "The Sahara was much wetter in the early to mid Holocene (the 'Green Sahara'), and people there moved between mobile herding and more settled life. A large site with organised structures supports the view that settled communities in the Western Desert predate the Nile Valley's pharaonic state. The dating is tentative and still needs to be confirmed.",
+    "watch": "Radiocarbon dates and climate studies from the mission, to be carried out with the Dakhla Oasis Antiquities Inspectorate.",
+    "sources": [
+     {
+      "name": "Archaeology magazine",
+      "url": "https://archaeology.org/?p=63305"
+     },
+     {
+      "name": "Gulf News",
+      "url": "https://gulfnews.com/world/mena/8500-year-old-settlement-discovered-in-egypts-western-desert-1.500765060"
+     },
+     {
+      "name": "Greek Reporter",
+      "url": "https://greekreporter.com/2026/12/01/large-prehistoric-settlement-egyptian-sahara/"
+     }
+    ]
+   }
+  ],
+  "threads_to_watch": [
+   "Vance-Qatar-UAE push to revive US-Iran talks",
+   "Strait of Hormuz and US naval blockade",
+   "Ukraine energy grid and Patriot deliveries",
+   "Russian ordnance landing in Poland and NATO",
+   "Gaza disarmament and withdrawal roadmap",
+   "Mecca defence pact (Pakistan, Turkey, Saudi Arabia)",
+   "UNESCO intangible heritage inscriptions from Xiamen",
+   "Houthi-Saudi escalation"
+  ],
+  "notes": "Search coverage was thin and often mixed with older material, so only items tied to a December 2026 date were used. Stories 1, 2 and 4 rest largely on single articles (Al Jazeera and AP), and details such as the casualty count, the Kaniv dam damage and the Vance meeting were not independently confirmed. The Egypt discovery was announced on 29 November, so it is a still-developing story. Sudan, the Indo-Pacific, Latin America and Africa were not covered. Drop Site News is an advocacy outlet."
+ },
+ "muninn": {
+  "date": "2026-12-05",
+  "overview": "Several of today's stories fit one pattern. Russia keeps escalating against Ukraine's infrastructure and NATO's edge, the Iran and Gaza truces are paused rather than settled, and regional powers hedge with their own defence pacts. In each case the first deal covered the fighting but left the structural question open, whether over Hormuz, Hamas's weapons or NATO's response threshold. The two heritage stories are a reminder that the long past is being rediscovered and also used for soft power.",
+  "on_this_day": {
+   "year": 1917,
+   "event": "Finland's parliament declared independence from Russia on 6 December 1917, as the Russian Empire collapsed.",
+   "why_it_matters": "Soviet Russia recognised Finland weeks later. A small neighbour of a larger power then defended its independence, notably in the 1939-40 Winter War, which echoes Ukraine and Poland's position today."
+  },
+  "memories": [
+   {
+    "story": 1,
+    "yesterday": "On 1 December Russian missiles, reportedly launched from Tu-160 bombers, hit the bridge carrying the Cherkasy dam crossing over the Dnipro. It is the only permanent Dnipro crossing near the city. Traffic was halted and diverted via Kaniv and Svitlovodsk. Kyiv was hit the same day, with 5 killed and more than 60 injured. The 4-5 December barrage then reached the Kaniv dam, which lies on that detour route.",
+    "backstory": "Russia has targeted Ukrainian hydropower and dams since the Kakhovka dam breach in June 2023 and the destruction of the Dniprohes and Trypilska power stations in 2024. Strikes on the Kaniv hydro plant and its dam road were reported in October 2025 and March 2026. Russia also hit the Pechenihy reservoir dam in Kharkiv oblast in December 2025 and April 2026. Moscow's strategy is to degrade power, water and logistics through the winter, which blurs the line between energy targets and crossings the army needs.",
+    "precedent": "The June 2023 destruction of the Kakhovka dam showed that a dam strike can flood towns downstream and cut off water supplies, with effects far beyond the battlefield. It also showed that the damage is hard to attribute and hard to deter, so each new dam hit raises the stakes of a Kaniv failure for Kyiv, which lies downstream on the same river.",
+    "timeline": [
+     {
+      "date": "June 2023",
+      "event": "Kakhovka dam destroyed, flooding the lower Dnipro"
+     },
+     {
+      "date": "October 2025",
+      "event": "Attack on Cherkasy oblast blocks traffic on the Kaniv hydro dam road"
+     },
+     {
+      "date": "December 2025",
+      "event": "Russia strikes the Pechenihy dam in Kharkiv oblast, with flood warnings"
+     },
+     {
+      "date": "1 December 2026",
+      "event": "Missile damages the Cherkasy Dnipro dam bridge"
+     },
+     {
+      "date": "4-5 December 2026",
+      "event": "Massive combined barrage damages the Kaniv dam, with at least 12 reported killed"
+     }
+    ],
+    "sources": [
+     {
+      "name": "Meduza on Kyiv and Cherkasy strikes, 1 Dec 2026",
+      "url": "https://meduza.io/en/feature/2026/12/01/russian-strikes-kill-5-injure-more-than-60-in-kyiv-and-damage-a-dnipro-bridge-in-cherkasy"
+     },
+     {
+      "name": "Militarnyi, missile strikes bridge in Cherkasy",
+      "url": "https://militarnyi.com/en/news/russian-missile-strikes-bridge-in-cherkasy/"
+     },
+     {
+      "name": "Kyiv Independent, Kaniv and Dniester HPPs targeted",
+      "url": "https://www.kyivindependent.com/zelensky-russia-targets-kaniv-dniester-hydroelectric-power-plants-overnight"
+     },
+     {
+      "name": "Pravda, Pechenihy dam aftermath, April 2026",
+      "url": "https://www.pravda.com.ua/eng/news/2026/04/14/8030115/"
+     }
+    ]
+   },
+   {
+    "story": 2,
+    "yesterday": "The 24th Doha Forum opened on 5 December under the theme 'Redefining Global Trust', with panels on the Iran war and regional security. About 6,750 participants from 126 countries were expected. Qatar, which was itself struck by Iranian missiles and drones, has been telling the world the economic damage is still growing.",
+    "backstory": "The US-Israel war on Iran began on 28 February 2026, and Iran's closure of the Strait of Hormuz became its main strategic lever. Pakistan took the lead as mediator in April, with Vance involved, and Qatar later played a supporting role, sending a team to Tehran in May. In July, indirect technical talks in Doha focused on Hormuz shipping and a lasting ceasefire. Qatar's deputy prime minister warned in October that energy shockwaves had yet to peak and rejected Hormuz transit fees. The details of the June memorandum's collapse were not independently confirmed.",
+    "precedent": "The 1980-88 Iran-Iraq 'Tanker War' shows how a maritime chokepoint standoff can outlast the diplomacy around it. It ended only when the US reflagged and escorted shipping and Iran's costs became unbearable. The lesson is that mediators' memoranda fail when neither side's leverage over the strait has been removed.",
+    "timeline": [
+     {
+      "date": "28 February 2026",
+      "event": "US-Israel war on Iran begins"
+     },
+     {
+      "date": "April 2026",
+      "event": "Pakistan-hosted ceasefire talks with Vance, with Hormuz the central issue"
+     },
+     {
+      "date": "June 2026",
+      "event": "Qatar-Pakistan memorandum reported, later collapsed (not independently verified)"
+     },
+     {
+      "date": "1-2 July 2026",
+      "event": "US and Iran hold separate meetings in Qatar and agree to keep talking"
+     },
+     {
+      "date": "19 October 2026",
+      "event": "Qatar warns energy shockwaves have not peaked"
+     },
+     {
+      "date": "5-6 December 2026",
+      "event": "Doha Forum convenes amid the stalemate"
+     }
+    ],
+    "sources": [
+     {
+      "name": "Doha Forum preview (Qatar Tribune)",
+      "url": "https://www.qatar-tribune.com/article/267682/front/24th-doha-forum-to-convene-world-leaders-on-december-5-6"
+     },
+     {
+      "name": "Al Jazeera, Qatar warns energy shockwaves",
+      "url": "https://www.aljazeera.com/news/2026/10/19/qatar-warns-global-energy-shockwaves-from-iran-war-have-yet-to-peak"
+     },
+     {
+      "name": "NPR, US and Iran talks in Qatar",
+      "url": "https://www.npr.org/2026/07/02/nx-s1-5878887/us-iran-meetings-qatar"
+     },
+     {
+      "name": "Fortune, Vance and Pakistan talks",
+      "url": "https://fortune.com/2026/04/11/jd-vance-us-iran-ceasefire-talks-pakistan-trump-clearing-out-strait-of-hormuz"
+     }
+    ]
+   },
+   {
+    "story": 3,
+    "yesterday": "There was no single trigger in the last 72 hours. Israeli strikes continue under the truce, and winter rain is flooding the tents where displaced Palestinians live. The disarmament roadmap remains stuck.",
+    "backstory": "The US-brokered ceasefire took effect on 10 October 2025 under Trump's plan, which envisaged a Board of Peace and an international force. Phase two stalled over sequencing. Israel demands complete disarmament within a defined period, while Hamas wants it tied to Israeli withdrawal and opening of the Rafah crossing. Board of Peace envoy Nickolay Mladenov said in May 2026 that the deadlock had paralysed reconstruction. In July Trump announced a disarmament deal, but a year after the truce reports said progress had stalled. More than 500 Palestinians had been killed since the ceasefire, no international force had deployed, and Gulf donors withheld aid pending disarmament.",
+    "precedent": "The Oslo-era interim agreements of the 1990s left the hardest issues for later, and the process was eroded by violations and mistrust before they were ever addressed. Gaza's phase-one truce followed the same pattern. It halts the large-scale war but leaves the core question, who holds weapons and who governs, unresolved.",
+    "timeline": [
+     {
+      "date": "10 October 2025",
+      "event": "Ceasefire takes effect"
+     },
+     {
+      "date": "4 May 2026",
+      "event": "Israel threatens to resume war to force disarmament"
+     },
+     {
+      "date": "13 May 2026",
+      "event": "Envoy Mladenov says the ceasefire hinges on Hamas disarmament"
+     },
+     {
+      "date": "July 2026",
+      "event": "Trump announces a Hamas disarmament deal, presented as a breakthrough"
+     },
+     {
+      "date": "10 October 2026",
+      "event": "First anniversary, with reconstruction nearly absent and strikes continuing"
+     }
+    ],
+    "sources": [
+     {
+      "name": "AP via ADN, a year later progress has stalled",
+      "url": "https://www.adn.com/nation-world/2026/10/10/a-us-brokered-ceasefire-was-supposed-to-end-the-war-in-gaza-a-year-later-progress-has-stalled/"
+     },
+     {
+      "name": "PBS, Mladenov says ceasefire hinges on disarmament",
+      "url": "https://www.pbs.org/newshour/world/board-of-peace-envoy-mladenov-says-ceasefire-hinges-on-hamas-disarmament"
+     },
+     {
+      "name": "Al Jazeera, Israel threatens war resumption",
+      "url": "https://www.aljazeera.com/news/2026/5/4/israel-threatens-gaza-war-resumption-to-force-disarmament-as-truce-frays"
+     },
+     {
+      "name": "Foreign Policy, Trump's Gaza impasse",
+      "url": "https://foreignpolicy.com/2026/05/05/trump-gaza-peace-plan-hamas-disarmament-stalled/"
+     }
+    ]
+   },
+   {
+    "story": 4,
+    "yesterday": "There was no specific trigger in the last 72 hours. The pact has gained attention as the Iran war and the Hormuz standoff drag on into December. Turkey's defence ministry has said the three will hold joint land, naval and air exercises.",
+    "backstory": "Saudi Arabia and Pakistan signed a mutual defence agreement in September 2025. Turkey, Saudi Arabia and Pakistan then signed the trilateral Mecca agreement on 7 August 2026, signed by Mohammed bin Salman, Erdogan and Shehbaz Sharif. Its core clause treats an attack on one as an attack on all. Riyadh says it is not a military axis, and Pakistan calls it purely defensive and open to others. Turkey has floated Egypt as a possible future member. It reflects Gulf doubts about relying only on the US after Iranian strikes on Gulf states. Al Jazeera calls it the 'Joint Deterrence Agreement', so the exact name varies by outlet.",
+    "precedent": "The 1955 Baghdad Pact, linking Turkey, Iraq, Iran, Pakistan and Britain, was a regional security grouping that never developed a real joint command. It collapsed after Iraq's 1958 revolution. It teaches that such pacts last only if the members' threat perceptions truly align.",
+    "timeline": [
+     {
+      "date": "September 2025",
+      "event": "Saudi-Pakistan mutual defence agreement"
+     },
+     {
+      "date": "28 February 2026",
+      "event": "Iran war begins"
+     },
+     {
+      "date": "7 August 2026",
+      "event": "Mecca agreement signed by Saudi Arabia, Turkey and Pakistan"
+     },
+     {
+      "date": "August 2026",
+      "event": "Turkey announces joint exercises and possible expansion, with Egypt a candidate"
+     }
+    ],
+    "sources": [
+     {
+      "name": "Al Jazeera, what's in the agreement",
+      "url": "https://www.aljazeera.com/news/2026/8/7/turkiye-saudi-arabi-pakistan-sign-joint-defence-agreement-whats-in-it"
+     },
+     {
+      "name": "PBS/AP, Pakistan says pact is purely defensive",
+      "url": "https://pbs.org/newshour/world/pakistan-says-new-defense-pact-with-saudi-arabia-and-turkey-is-purely-defensive-and-open-to-others"
+     },
+     {
+      "name": "Newsweek, NATO-style pact and the Iran war",
+      "url": "https://www.newsweek.com/saudi-arabia-turkey-pakistan-nato-style-pact-iran-war-12298253"
+     },
+     {
+      "name": "JPost, exercises and expansion",
+      "url": "https://www.jpost.com/middle-east/article-905411"
+     }
+    ]
+   },
+   {
+    "story": 5,
+    "yesterday": "On 2-3 December, at the NATO foreign ministers' meeting in Brussels, Rubio called missiles and drones encroaching on NATO territory 'very, very concerning'. He warned of 'almost unimaginable' dangers if the war widened. He said it would not be controversial if Poland shot down Russian missiles over Ukraine, though it would need to coordinate with Kyiv. Rutte said there was no consensus on that.",
+    "backstory": "Russian drones entered Polish airspace in September 2025, prompting NATO air-defence reinforcement. On 20 November 2026 three Russian missiles struck Poland while European troops were exercising for a possible postwar mission in Ukraine. Warsaw then asked allies to consider intercepting missiles over Ukrainian airspace. Allies are split, with some wary of unintended consequences. The pattern is Russian pressure that stays below the threshold of an Article 5 response.",
+    "precedent": "The November 2022 missile strike at Przewodow, Poland, which killed two people, was first feared to be Russian, then judged a stray Ukrainian air-defence missile. NATO chose de-escalation. It shows the alliance's habit of deciding 'accident or intent' before responding, which today's repeated incidents are testing.",
+    "timeline": [
+     {
+      "date": "15 November 2022",
+      "event": "Missile kills two at Przewodow, Poland; NATO does not invoke Article 5"
+     },
+     {
+      "date": "September 2025",
+      "event": "Russian drones enter Polish airspace"
+     },
+     {
+      "date": "20 November 2026",
+      "event": "Three Russian missiles strike Poland"
+     },
+     {
+      "date": "2-3 December 2026",
+      "event": "Rubio warns of spillover at NATO ministerial; no consensus on shoot-downs"
+     }
+    ],
+    "sources": [
+     {
+      "name": "Al Jazeera, Rubio warns of spillover",
+      "url": "https://aljazeera.com/news/2026/12/2/rubio-warns-of-growing-russia-ukraine-war-spillover-threats"
+     },
+     {
+      "name": "Euronews, Poland shoot-down remark",
+      "url": "https://www.euronews.com/2026/12/02/rubio-says-not-controversial-if-poland-wants-to-shoot-down-russian-missiles-over-ukraine"
+     },
+     {
+      "name": "Al Jazeera, how NATO could be drawn in",
+      "url": "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in"
+     }
+    ]
+   },
+   {
+    "story": 6,
+    "yesterday": "The 21st session of UNESCO's Intergovernmental Committee for the Safeguarding of the Intangible Cultural Heritage closed on 5 December in Xiamen. Xi Jinping sent a congratulatory letter, and Director-General Khaled El-Enany addressed the opening. Final inscription decisions had not been confirmed in the sources available.",
+    "backstory": "China was announced as host in late 2025, making it the first time the annual committee meets there. China is the most-inscribed country on the lists, with items such as Chinese calligraphy, the Spring Festival and Hezhen Yimakan storytelling. The committee examined 64 nominations from 82 countries, including Chinese cuisine, which was reported to be up for the Representative List. The 20th session in New Delhi in 2025 moved Hezhen Yimakan from the urgent-safeguarding list. Hosting lets Beijing show cultural soft power at a time when the US has distanced itself from UNESCO.",
+    "precedent": "India hosting the 2025 session in Delhi shows that hosts use heritage diplomacy to build influence. UNESCO's cultural lists reward states that invest in the process, as the 1972 World Heritage system also did.",
+    "timeline": [
+     {
+      "date": "2003",
+      "event": "UNESCO adopts the Convention for the Safeguarding of the Intangible Cultural Heritage"
+     },
+     {
+      "date": "December 2025",
+      "event": "China confirmed to host the 21st session in Xiamen"
+     },
+     {
+      "date": "17 September 2026",
+      "event": "Information and exchange meeting before the session"
+     },
+     {
+      "date": "30 November 2026",
+      "event": "Session opens in Xiamen"
+     },
+     {
+      "date": "5 December 2026",
+      "event": "Session ends"
+     }
+    ],
+    "sources": [
+     {
+      "name": "UNESCO, 21st session page",
+      "url": "https://ich.unesco.org/en/21com"
+     },
+     {
+      "name": "People's Daily explainer",
+      "url": "https://en.people.cn/n3/2026/1201/c90000-20524678.html"
+     },
+     {
+      "name": "The Star, Xiamen to host",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2025/12/14/xiamen-to-host-unesco-2026-meeting"
+     },
+     {
+      "name": "UNESCO, China to host the 21st session",
+      "url": "https://ich.unesco.org/en/news/china-to-host-the-21st-session-of-the-committee-in-2026-13578"
+     }
+    ]
+   },
+   {
+    "story": 7,
+    "yesterday": "On 29 November the Ministry of Tourism and Antiquities announced the Rajih Plateau find in Farafra Oasis, made by an Egyptian-Italian mission led by Giulio Lucarini. It is described as one of the largest prehistoric residential sites in the Western Desert. The team recorded about 200 features, including stone structures, hearths and tools.",
+    "backstory": "During the 'Green Sahara' of the middle Holocene, monsoon rains made the Western Desert habitable, and herders and hunter-gatherers lived around playa lakes. The mission began fieldwork on the Rajih Plateau in 2023 in an area that had not been archaeologically investigated. Drying of the Sahara from about 5,000 BCE pushed populations toward the Nile Valley, an important input to early Egyptian civilisation. The 8,500-year date is provisional and rests on comparison with other oasis sites, not direct dating.",
+    "precedent": "Nabta Playa in southern Egypt, with its stone circles and early cattle herders, showed that complex societies existed in the Sahara long before pharaonic Egypt. The Rajih site similarly suggests that the desert was a settled homeland that fed into Egypt's later story.",
+    "timeline": [
+     {
+      "date": "c. 6500 BCE",
+      "event": "Approximate date of the Rajih settlement, by comparison with other sites"
+     },
+     {
+      "date": "c. 5000 BCE",
+      "event": "Sahara aridification accelerates, pushing people toward the Nile"
+     },
+     {
+      "date": "2023",
+      "event": "Egyptian-Italian mission begins work on the Rajih Plateau"
+     },
+     {
+      "date": "29 November 2026",
+      "event": "Ministry announces the discovery"
+     }
+    ],
+    "sources": [
+     {
+      "name": "Gulf News",
+      "url": "https://gulfnews.com/world/mena/8500-year-old-settlement-discovered-in-egypts-western-desert-1.500765060"
+     },
+     {
+      "name": "Archaeology Magazine",
+      "url": "https://archaeologymag.com/2026/11/8500-year-old-settlement-in-egypts-western-desert/"
+     },
+     {
+      "name": "Greek Reporter",
+      "url": "https://greekreporter.com/2026/12/01/large-prehistoric-settlement-egyptian-sahara/"
+     }
+    ]
+   }
+  ],
+  "notes": "Confirmed by search: Rubio's warnings, the 20 November strike on Poland, the 1 December Cherkasy bridge hit, the Mecca pact of 7 August, the Doha Forum dates, the UNESCO session dates and 64 nominations, and the Farafra announcement. Not independently confirmed: the details of the 4-5 December barrage, the collapse of the June memorandum, Vance's meetings with Qatari and UAE officials, Gaza winter flooding, and the final UNESCO decisions. The Przewodow, Nabta Playa and Baghdad Pact precedents come from background knowledge. Rubio's remarks are dated 2 December by most outlets and 3 December by AP."
+ },
+ "exam": {
+  "upsc": {
+   "lenses": [
+    {
+     "story": 1,
+     "papers": [
+      "GS2",
+      "GS3"
+     ],
+     "topics": [
+      "Effect of policies and politics of developed and developing countries on India's interests",
+      "Infrastructure: Energy",
+      "Important International institutions, agencies and fora - their structure, mandate"
+     ],
+     "angle": "India has avoided condemning Russia by name and buys Russian crude, so every strike on civilians and energy assets sharpens the strategic-autonomy debate. Attacks on dams and power plants also show the vulnerability of critical infrastructure, a live concern for India's own hydropower and grid security. Global energy and grain price effects reach India only indirectly.",
+     "static": "International humanitarian law: Geneva Conventions 1949 and Additional Protocol I (1977), Art 56 on works and installations containing dangerous forces (dams, dykes, nuclear stations); India is not a party to AP I.",
+     "facts": [
+      "Kaniv Hydroelectric Plant sits on the Dnipro (Dnieper) river, part of a cascade of large hydro stations.",
+      "Kakhovka dam on the Dnipro was breached on 6 June 2023, flooding large areas downstream.",
+      "Additional Protocol I, Article 56, gives dams, dykes and nuclear generating stations special protection from attack, with narrow exceptions.",
+      "India has not ratified Additional Protocols I and II to the Geneva Conventions."
+     ],
+     "mcq": {
+      "question": "Consider the following statements:\n1. Article 56 of Additional Protocol I (1977) to the Geneva Conventions gives special protection to dams, dykes and nuclear electrical generating stations.\n2. India is a State Party to Additional Protocol I.\nWhich of the statements given above is/are correct?",
+      "options": [
+       "1 only",
+       "2 only",
+       "Both 1 and 2",
+       "Neither 1 nor 2"
+      ],
+      "answer": 0,
+      "explain": "Article 56 of AP I does protect works containing dangerous forces. India has not ratified AP I, so statement 2 is wrong."
+     },
+     "mains": "Attacks on energy and water infrastructure are increasingly a feature of modern conflicts. Examine the adequacy of international humanitarian law in protecting such infrastructure and discuss how India should balance its strategic autonomy with its stated respect for international law. (250 words)"
+    },
+    {
+     "story": 2,
+     "papers": [
+      "GS2",
+      "GS3"
+     ],
+     "topics": [
+      "Effect of policies and politics of developed and developing countries on India's interests",
+      "Indian diaspora",
+      "Infrastructure: Energy"
+     ],
+     "angle": "India imports over four-fifths of its crude oil and a large share of its LNG, with Qatar a key LNG supplier, and much of this passes through Hormuz. About 9 million Indians live in the Gulf, so a prolonged war puts energy security, remittances and evacuation planning at stake. India's ties with Iran (Chabahar), the Gulf states, Israel and the US make neutrality hard to sustain.",
+     "static": "Strait of Hormuz and UNCLOS 1982 transit passage (Part III); India's 'Link West' policy; Chabahar port; JCPOA 2015 background.",
+     "facts": [
+      "The Strait of Hormuz links the Persian Gulf with the Gulf of Oman and the Arabian Sea.",
+      "Roughly one-fifth of global oil consumption and a large share of world LNG trade normally moves through Hormuz.",
+      "UNCLOS 1982 guarantees transit passage through straits used for international navigation, and coastal states cannot suspend it.",
+      "Iran signed UNCLOS but has not ratified it; the United States is not a party."
+     ],
+     "mcq": {
+      "question": "Consider the following statements about the Strait of Hormuz:\n1. It connects the Persian Gulf with the Gulf of Oman.\n2. Under UNCLOS 1982, ships enjoy the right of transit passage through straits used for international navigation.\n3. A coastal state may suspend transit passage through such a strait at its discretion.\nWhich of the statements given above are correct?",
+      "options": [
+       "1 only",
+       "1 and 2 only",
+       "2 and 3 only",
+       "1, 2 and 3"
+      ],
+      "answer": 1,
+      "explain": "Statements 1 and 2 are correct. Transit passage cannot be suspended by the coastal state, unlike innocent passage in the territorial sea, so 3 is wrong."
+     },
+     "mains": "Prolonged conflict in the Persian Gulf threatens India's energy security, diaspora and connectivity projects. Critically analyse India's options for protecting these interests while maintaining ties with all parties. (250 words)"
+    },
+    {
+     "story": 3,
+     "papers": [
+      "GS2"
+     ],
+     "topics": [
+      "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests",
+      "Important International institutions, agencies and fora - their structure, mandate"
+     ],
+     "angle": "India backs a negotiated two-state solution and has historically supported Palestinian statehood while building close defence and technology ties with Israel. A stalled ceasefire affects India's balancing in West Asia, its humanitarian-aid diplomacy and the IMEC connectivity vision. The link to Indian domestic interests is indirect.",
+     "static": "Geneva Convention IV (1949), Art 33 prohibiting collective penalties; two-state solution; UN Secretary-General's role; India's recognition of Palestine (1988).",
+     "facts": [
+      "Article 33 of the Fourth Geneva Convention prohibits collective penalties against protected persons, along with pillage and reprisals.",
+      "India recognised the State of Palestine in 1988.",
+      "India voted against the 1947 UN partition plan (UNGA Resolution 181).",
+      "The UN Secretary-General can bring matters threatening peace to the Security Council under Article 99 of the Charter."
+     ],
+     "mcq": {
+      "question": "The prohibition of collective penalties against protected civilians in occupied territory is laid down in which of the following?",
+      "options": [
+       "First Geneva Convention (wounded and sick in the field)",
+       "Second Geneva Convention (wounded, sick and shipwrecked at sea)",
+       "Third Geneva Convention (prisoners of war)",
+       "Fourth Geneva Convention (protection of civilians)"
+      ],
+      "answer": 3,
+      "explain": "Article 33 of the Fourth Geneva Convention of 1949 prohibits collective penalties and reprisals against protected persons."
+     },
+     "mains": "India supports a two-state solution but also maintains strategic ties with Israel. Discuss how India's West Asia policy has evolved and assess its approach to the Gaza conflict. (250 words)"
+    },
+    {
+     "story": 4,
+     "papers": [
+      "GS2"
+     ],
+     "topics": [
+      "Effect of policies and politics of developed and developing countries on India's interests",
+      "India and its neighbourhood - relations"
+     ],
+     "angle": "A defence pact binding Pakistan to Saudi Arabia and Turkey, both with close economic or diplomatic ties to India, complicates India's security calculus and its Gulf outreach. It could add diplomatic cover and financing for Pakistan. Details of the pact are as reported and should be read cautiously.",
+     "static": "UN Charter Article 51 (collective self-defence); NATO Article 5 as a model; India's Gulf and Turkey ties; Saudi-Pakistan Strategic Mutual Defence Agreement of September 2025.",
+     "facts": [
+      "Saudi Arabia and Pakistan signed a Strategic Mutual Defence Agreement in Riyadh in September 2025.",
+      "Article 51 of the UN Charter preserves the inherent right of individual or collective self-defence against armed attack.",
+      "Turkey is a NATO member and has long backed Pakistan on Kashmir in international forums.",
+      "India has strong Gulf ties, with Saudi Arabia a major crude supplier and a strategic partner."
+     ],
+     "mcq": {
+      "question": "Which Article of the UN Charter recognises the inherent right of individual or collective self-defence if an armed attack occurs, until the Security Council acts?",
+      "options": [
+       "Article 2(4)",
+       "Article 42",
+       "Article 51",
+       "Article 99"
+      ],
+      "answer": 2,
+      "explain": "Article 51 preserves self-defence rights until the Security Council takes necessary measures. Article 2(4) bans the use of force, 42 authorises force by the Council, and 99 concerns the Secretary-General."
+     },
+     "mains": "Emerging defence arrangements among Pakistan, Saudi Arabia and Turkey could reshape West Asian and South Asian security. Evaluate their implications for India and suggest a diplomatic response. (250 words)"
+    },
+    {
+     "story": 5,
+     "papers": [
+      "GS2"
+     ],
+     "topics": [
+      "Important International institutions, agencies and fora - their structure, mandate",
+      "Effect of policies and politics of developed and developing countries on India's interests"
+     ],
+     "angle": "Spillover onto NATO territory tests the alliance's Article 4 and 5 thresholds and raises the risk of a wider Europe war, which would hit global energy, grain and fertiliser prices. India is not directly involved, but it faces pressure from Western partners over its Russia ties, while relying on both sides for defence and trade. The link is indirect.",
+     "static": "North Atlantic Treaty (1949): Article 4 (consultation), Article 5 (collective defence); NATO enlargement; India's non-alignment/strategic autonomy.",
+     "facts": [
+      "Article 5 of the North Atlantic Treaty treats an armed attack on one member as an attack on all; it has been invoked once, after 9/11.",
+      "Article 4 allows any member to request consultations when its territorial integrity, political independence or security is threatened.",
+      "Poland joined NATO in 1999 and invoked Article 4 in September 2025 after Russian drones entered its airspace.",
+      "NATO has 32 members, after Finland (2023) and Sweden (2024) joined."
+     ],
+     "mcq": {
+      "question": "Which Article of the North Atlantic Treaty provides for consultation among members when the territorial integrity, political independence or security of any of them is threatened?",
+      "options": [
+       "Article 3",
+       "Article 4",
+       "Article 5",
+       "Article 6"
+      ],
+      "answer": 1,
+      "explain": "Article 4 provides for consultation. Article 5 is the collective defence clause, and Article 6 defines the area covered by Article 5."
+     },
+     "mains": "Spillover of the Russia-Ukraine war into NATO states raises escalation risks. Discuss the implications for global order and for India's policy of strategic autonomy. (250 words)"
+    },
+    {
+     "story": 6,
+     "papers": [
+      "Prelims",
+      "GS1"
+     ],
+     "topics": [
+      "Indian culture - salient aspects of art forms, literature and architecture from ancient to modern times",
+      "Important International institutions, agencies and fora - their structure, mandate"
+     ],
+     "angle": "India has used UNESCO's intangible heritage lists as a soft-power tool, with Kumbh Mela, Durga Puja, Garba and Deepavali among its inscriptions. The committee's annual session shapes which Indian nominations are cleared and sets norms for safeguarding living traditions. Hosting in China is of limited direct relevance, apart from regional heritage diplomacy.",
+     "static": "UNESCO Convention for the Safeguarding of the Intangible Cultural Heritage (2003): Representative List, Urgent Safeguarding List, Register of Good Safeguarding Practices; India ratified it in 2005.",
+     "facts": [
+      "The 2003 Convention maintains the Representative List, the Urgent Safeguarding List and the Register of Good Safeguarding Practices.",
+      "India ratified the 2003 Convention in 2005.",
+      "Kumbh Mela was inscribed on the Representative List in 2017, and Durga Puja in Kolkata in 2021.",
+      "Garba of Gujarat was inscribed in 2023 and Deepavali in 2025."
+     ],
+     "mcq": {
+      "question": "Consider the following statements:\n1. The Representative List and the Urgent Safeguarding List are maintained under the 2003 UNESCO Convention for the Safeguarding of the Intangible Cultural Heritage.\n2. Kumbh Mela has been inscribed on the Representative List of the Intangible Cultural Heritage of Humanity.\n3. The World Heritage List of natural sites is maintained under the 2003 Convention.\nWhich of the statements given above are correct?",
+      "options": [
+       "1 only",
+       "1 and 2 only",
+       "2 and 3 only",
+       "1, 2 and 3"
+      ],
+      "answer": 1,
+      "explain": "Statements 1 and 2 are correct. The World Heritage List arises from the 1972 World Heritage Convention, not the 2003 Convention."
+     },
+     "mains": "Intangible cultural heritage is both a living tradition and an instrument of soft power. Discuss the significance of UNESCO's intangible heritage framework for India and the challenges in safeguarding such heritage. (150 words)"
+    },
+    {
+     "story": 7,
+     "papers": [
+      "Prelims",
+      "GS1"
+     ],
+     "topics": [
+      "History of India and Indian National Movement (Prelims): Neolithic cultures",
+      "Indian culture - salient aspects of art forms, literature and architecture from ancient to modern times"
+     ],
+     "angle": "The link to India is indirect and comparative: Egypt's Western Desert findings belong to the Neolithic and the African Humid Period, a useful parallel for South Asian sites like Mehrgarh and Burzahom. For aspirants it is a prompt to revise Neolithic features and the role of climate change in early settlement.",
+     "static": "Neolithic Revolution; Indian Neolithic sites (Mehrgarh, Burzahom, Chirand, Koldihwa); African Humid Period (Green Sahara).",
+     "facts": [
+      "Mehrgarh in Balochistan, dated from about 7000 BCE, shows the earliest known farming and herding in South Asia.",
+      "Burzahom in Kashmir is known for Neolithic pit dwellings and burials with domesticated dogs.",
+      "The Neolithic Revolution marks the shift from hunting-gathering to farming, domestication and settled life.",
+      "The Sahara was far wetter during the African Humid Period, roughly 14,500 to 5,000 years ago."
+     ],
+     "mcq": {
+      "question": "Which one of the following Neolithic sites in India is known for pit dwellings?",
+      "options": [
+       "Burzahom",
+       "Lothal",
+       "Kalibangan",
+       "Dholavira"
+      ],
+      "answer": 0,
+      "explain": "Burzahom in Kashmir is known for Neolithic pit dwellings. Lothal, Kalibangan and Dholavira are Harappan (Bronze Age) sites."
+     },
+     "mains": "The Neolithic Revolution transformed human societies. Discuss its main features with reference to Neolithic sites in the Indian subcontinent. (150 words)"
+    }
+   ],
+   "desk": [
+    {
+     "headline": "Supreme Court: RBI rules must make banks compensate digital-arrest fraud victims where due diligence fails",
+     "category": "polity",
+     "papers": [
+      "Prelims",
+      "GS2",
+      "GS3"
+     ],
+     "summary": "A bench led by CJI Surya Kant, with Justices Joymalya Bagchi and V. Mohana, held in a suo motu case on 'digital arrest' scams that RBI's proposed regulations should require financial institutions to compensate victims. Compensation must be at least the amount lost wherever the fraud results from the institution's failure of due diligence. The ruling was among the November 2026 Supreme Court developments summarised on 5 December.",
+     "why": "Judicial directions to a regulator, consumer protection in digital banking and cyber-fraud are recurring GS2/GS3 themes. Revise the powers and role of the RBI, Article 142, and the IT Act 2000 provisions on cybercrime.",
+     "facts": [
+      "Bench: CJI Surya Kant with Justices Joymalya Bagchi and V. Mohana.",
+      "Compensation must be at least the amount lost where due diligence fails.",
+      "Safeguards highlighted: suspend suspicious transactions, alert the nearest police station, physically verify such transactions.",
+      "One report (Verdictum) says the rules are to be operationalised by 31 December 2026."
+     ],
+     "mcq": {
+      "question": "In the Supreme Court's November 2026 digital arrest ruling, what should RBI's regulations require of financial institutions whose due diligence fails?",
+      "options": [
+       "No liability, since the victim authorised the transfer",
+       "Compensation of at least the amount lost by the victim",
+       "Compensation capped at Rs 1 lakh per victim",
+       "Compensation only after a criminal conviction"
+      ],
+      "answer": 1,
+      "explain": "The bench said RBI rules should require institutions to compensate victims at least the amount lost where fraud results from a failure of due diligence."
+     },
+     "sources": [
+      {
+       "name": "SCC Online: Supreme Court November 2026 rulings",
+       "url": "https://www.scconline.com/blog/post/2026/12/05/supreme-court-november-2026-top-rulings-developments/"
+      },
+      {
+       "name": "Verdictum",
+       "url": "https://www.verdictum.in/amp/supreme-court/rbi-rules-must-banks-compensate-victims-not-less-amount-lost-due-diligence-fails-1624758"
+      }
+     ]
+    },
+    {
+     "headline": "Supreme Court permits certified green crackers in Delhi-NCR for two days in November",
+     "category": "environment",
+     "papers": [
+      "Prelims",
+      "GS2",
+      "GS3"
+     ],
+     "summary": "In Arjun Gopal v. Union of India, a bench of Justices M.M. Sundresh and Prasanna B. Varale allowed temporary manufacture, sale and bursting of certified green crackers in Delhi-NCR on 7 and 8 Nov 2026, subject to conditions. A summary headline reports the ban was restored from 9 Nov. The Court held that Article 25(1) is subject to public order and health, and that Article 21 includes the right to a healthy, pollution-free environment.",
+     "why": "This ties together the right to a clean environment, the limits on religious freedom and air-pollution policy, which suit GS2 and GS3 and Prelims. Revise Articles 21, 25 and 48A, the NGT, and the Air Act 1981.",
+     "facts": [
+      "Bench: Justices M.M. Sundresh and Prasanna B. Varale.",
+      "Certified green crackers were allowed on 7 and 8 Nov 2026 in Delhi-NCR, with conditions.",
+      "Article 21 includes the right to a healthy, pollution-free environment.",
+      "Article 25(1) freedom of religion is subject to public order, health and other Part III provisions."
+     ],
+     "mcq": {
+      "question": "The Supreme Court's 2026 green crackers order reiterated that the right to a pollution-free environment is part of which Article?",
+      "options": [
+       "Article 19(1)(g)",
+       "Article 21",
+       "Article 25(1)",
+       "Article 32"
+      ],
+      "answer": 1,
+      "explain": "The Court read the right to a healthy, pollution-free environment into the right to life under Article 21."
+     },
+     "sources": [
+      {
+       "name": "SCC Online: Supreme Court November 2026 rulings",
+       "url": "https://www.scconline.com/blog/post/2026/12/05/supreme-court-november-2026-top-rulings-developments/"
+      }
+     ]
+    },
+    {
+     "headline": "Fourth Japan-India 2+2 Foreign and Defence Ministerial Meeting held",
+     "category": "international",
+     "papers": [
+      "Prelims",
+      "GS2"
+     ],
+     "summary": "Foreign and defence ministers of India and Japan held the fourth 2+2 dialogue and issued a joint statement dated 19 Nov 2026. It reaffirmed a free and open Indo-Pacific and peaceful dispute resolution. It also welcomed recent naval and maritime security steps and new AI cooperation.",
+     "why": "India-Japan ties and the Indo-Pacific are standard GS2 topics. Revise the Quad, the Special Strategic and Global Partnership, and the 2+2 mechanisms India holds with other countries.",
+     "facts": [
+      "The meeting was the fourth Japan-India 2+2 Foreign and Defence Ministerial Meeting.",
+      "The joint statement is dated 19 Nov 2026.",
+      "A 2+2 brings together the foreign and defence ministers of both countries."
+     ],
+     "mcq": {
+      "question": "Which ministers take part in the India-Japan '2+2' dialogue?",
+      "options": [
+       "Finance and commerce ministers",
+       "Foreign and defence ministers",
+       "Home and defence ministers",
+       "Prime ministers and foreign ministers"
+      ],
+      "answer": 1,
+      "explain": "A 2+2 is a ministerial format of the foreign and defence ministers of both countries."
+     },
+     "sources": [
+      {
+       "name": "Japan MoD: Fourth Japan-India 2+2",
+       "url": "https://www.mod.go.jp/en/article/2026/11/d9c0d66ca2caa24209a22a32c43f1e28f85d53ad.html"
+      }
+     ]
+    }
+   ],
+   "notes": "Coverage was thin this morning: the India desk has three items instead of five, and all three are from November rather than the last 48 hours. The RBI Monetary Policy Committee met on 2-4 December 2026, but its outcome could not be confirmed, so no repo-rate figure is given; check RBI press releases before relying on any figure. No verified economy, culture or Parliament item was found. The digital-arrest compliance deadline and the green-crackers ban restoration each rest on a single source."
+  },
+  "fsot": {
+   "lenses": [
+    {
+     "story": 1,
+     "areas": [
+      "U.S. Government, History, and Society",
+      "World History and Geography"
+     ],
+     "angle": "Washington's interests are deterring Russian escalation, sustaining Ukrainian air defense and managing alliance burden-sharing. State's Bureau of Political-Military Affairs and the Defense Department (via DSCA) run arms transfers under the Arms Export Control Act, while Congress controls appropriations. Zelenskyy's Patriot request tests how much the US supplies directly versus through allied-funded purchases such as NATO's PURL mechanism.",
+     "static": "Ukraine's security history: the 1994 Budapest Memorandum, the 2014 annexation of Crimea, the 2022 full-scale invasion, and the legal tools for US arms transfers (Foreign Military Sales, Presidential Drawdown Authority, PURL).",
+     "facts": [
+      "Ukraine gave up the Soviet nuclear arsenal on its soil under the 1994 Budapest Memorandum, which gave security assurances.",
+      "Kaniv Hydroelectric Plant sits on the Dnipro river, part of a cascade of dams that includes Kyiv and Kremenchuk.",
+      "Patriot is a US-made (Raytheon/Lockheed Martin) surface-to-air system able to intercept ballistic missiles, which cheaper air defenses often cannot.",
+      "Under the Arms Export Control Act, Congress must be notified of major Foreign Military Sales above set dollar thresholds."
+     ],
+     "mcq": {
+      "question": "Which 1994 agreement gave Ukraine security assurances, signed by the US, UK and Russia, when it gave up Soviet-era nuclear weapons?",
+      "options": [
+       "Budapest Memorandum",
+       "Helsinki Final Act",
+       "Minsk II agreement",
+       "NATO-Russia Founding Act"
+      ],
+      "answer": 0,
+      "explain": "The Budapest Memorandum (December 1994) accompanied Ukraine's accession to the NPT as a non-nuclear-weapon state. The Helsinki Act (1975) and Minsk II (2015) are different instruments."
+     },
+     "essay": "Should the US prioritize supplying Patriot interceptors to Ukraine even if this reduces stocks available for US forces and Middle East partners? Argue for or against."
+    },
+    {
+     "story": 2,
+     "areas": [
+      "U.S. Government, History, and Society",
+      "World History and Geography",
+      "Economics"
+     ],
+     "angle": "The US has core interests in freedom of navigation, energy-market stability and protecting forces and partners in the Gulf. Key actors are the Defense Department (CENTCOM, Fifth Fleet in Bahrain), State (which uses Qatari mediation channels, since Qatar hosts Al Udeid Air Base) and Congress, which can invoke the War Powers Resolution over a prolonged conflict. Washington's own stated terms should be taken from official statements, as the reports here give mainly Iranian and Qatari positions.",
+     "static": "War Powers Resolution of 1973 (48-hour report, 60-day clock plus 30 days to withdraw); the Strait of Hormuz as an energy chokepoint; the history of the JCPOA (2015) and US withdrawal (2018); Qatar's mediator role.",
+     "facts": [
+      "The Strait of Hormuz links the Persian Gulf to the Gulf of Oman and is about 21 nautical miles wide at its narrowest.",
+      "Roughly a fifth of global oil consumption normally transits Hormuz, so disruption raises world oil prices.",
+      "The War Powers Resolution (1973) requires a presidential report within 48 hours of introducing forces into hostilities.",
+      "The US withdrew from the JCPOA in May 2018; Qatar hosts Al Udeid Air Base, the largest US base in the region."
+     ],
+     "mcq": {
+      "question": "The Strait of Hormuz directly connects the Persian Gulf with which body of water?",
+      "options": [
+       "Gulf of Oman",
+       "Red Sea",
+       "Gulf of Aden",
+       "Gulf of Aqaba"
+      ],
+      "answer": 0,
+      "explain": "Hormuz lies between Iran and Oman's Musandam peninsula and opens from the Persian Gulf into the Gulf of Oman, then the Arabian Sea."
+     },
+     "essay": "Should Congress force a vote under the War Powers Resolution to authorize or end US military operations against Iran? Argue for or against."
+    },
+    {
+     "story": 3,
+     "areas": [
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "Washington brokered the October 2025 ceasefire framework and has a stake in its durability, Israeli security, hostage and reconstruction issues, and regional normalization. State, the NSC and the Defense Department (CENTCOM) are the main actors, while Congress shapes aid conditions such as the Leahy laws. Humanitarian criticism from UN leaders adds pressure on US messaging and its UN diplomacy.",
+     "static": "International humanitarian law: the Fourth Geneva Convention (1949) protects civilians, and Article 33 bans collective punishment. Also the UN Secretary-General's role and the Security Council veto.",
+     "facts": [
+      "The Fourth Geneva Convention (1949) protects civilians in occupied territory; Article 33 prohibits collective punishment.",
+      "António Guterres has been UN Secretary-General since 2017; his second term ends 31 December 2026.",
+      "The US holds a permanent Security Council seat with veto power, which it has used repeatedly on Gaza resolutions.",
+      "Leahy laws bar US security assistance to foreign units credibly implicated in gross human rights violations."
+     ],
+     "mcq": {
+      "question": "Article 33, which prohibits collective punishment, appears in which treaty?",
+      "options": [
+       "Fourth Geneva Convention (1949)",
+       "Third Geneva Convention (1949)",
+       "First Geneva Convention (1949)",
+       "Genocide Convention (1948)"
+      ],
+      "answer": 0,
+      "explain": "Article 33 of the Fourth Geneva Convention bars penalties on protected persons for acts they did not personally commit. The Third Convention covers prisoners of war."
+     },
+     "essay": "Should the US make continued military aid to Israel conditional on compliance with ceasefire terms and humanitarian access? Argue for or against."
+    },
+    {
+     "story": 4,
+     "areas": [
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "A pact linking nuclear-armed Pakistan, NATO member Turkey and Saudi Arabia (a major US security partner) complicates US alliance management and arms-sales planning. State's Political-Military and regional bureaus and the Defense Department weigh arms transfers, nonproliferation and basing. Congress's CAATSA sanctions on Turkey over S-400 purchases remain a relevant precedent. Details of the agreement come from press reports.",
+     "static": "Alliance types (collective defense vs bilateral pacts), the NPT regime, Pakistan's 1998 nuclear tests, Turkey's 1952 NATO accession, and CAATSA Section 231.",
+     "facts": [
+      "Pakistan conducted nuclear tests in May 1998 and has never joined the Nuclear Non-Proliferation Treaty.",
+      "Turkey joined NATO in 1952, together with Greece.",
+      "The US sanctioned Turkey's defense procurement agency in December 2020 under CAATSA over its S-400 purchase.",
+      "Saudi Arabia is a longstanding recipient of US arms sales."
+     ],
+     "mcq": {
+      "question": "Which statement about Pakistan's nuclear status is accurate?",
+      "options": [
+       "It is an NPT party recognized as a nuclear-weapon state",
+       "It is an NPT party classed as a non-nuclear-weapon state",
+       "It tested weapons in 1998 and is not an NPT party",
+       "It withdrew from the NPT in 2003"
+      ],
+      "answer": 2,
+      "explain": "Pakistan tested in May 1998 and never joined the NPT. The NPT recognizes only five nuclear-weapon states; North Korea announced withdrawal in 2003."
+     },
+     "essay": "Should the US welcome new regional defense pacts among Middle Eastern and Muslim-majority states as burden-sharing, or treat them as a challenge to US leadership? Argue for or against."
+    },
+    {
+     "story": 5,
+     "areas": [
+      "U.S. Government, History, and Society",
+      "World History and Geography"
+     ],
+     "angle": "The US interest is to deter spillover onto NATO territory without being drawn into direct war with Russia. Secretary Rubio's warning sits within State's alliance diplomacy and the Defense Department's NATO force posture. The key legal tools are Washington Treaty Articles 4 and 5, with Senate treaty obligations under the Constitution's advice-and-consent clause.",
+     "static": "NATO's Washington Treaty (1949): Article 4 consultations, Article 5 collective defense (each ally takes 'such action as it deems necessary'), and Poland's 1999 accession.",
+     "facts": [
+      "Poland joined NATO in 1999, together with Hungary and the Czech Republic.",
+      "Article 5 has been invoked once, after the 11 September 2001 attacks on the US.",
+      "Article 4 lets any ally request consultations when its territorial integrity, political independence or security is threatened.",
+      "Article 5 does not mandate military force; each ally decides what action it deems necessary."
+     ],
+     "mcq": {
+      "question": "Which article of the North Atlantic Treaty provides for consultations when an ally's territorial integrity, political independence or security is threatened?",
+      "options": [
+       "Article 3",
+       "Article 4",
+       "Article 5",
+       "Article 6"
+      ],
+      "answer": 1,
+      "explain": "Article 4 is the consultation clause. Article 5 is collective defense; Article 6 defines the covered geographic area."
+     },
+     "essay": "Should the US and NATO shoot down Russian missiles and drones over Ukraine before they threaten allied territory? Argue for or against."
+    },
+    {
+     "story": 6,
+     "areas": [
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "US interest here is mainly cultural diplomacy and multilateral standing, not security. The State Department manages UNESCO relations, and the US has repeatedly left and rejoined the organization (withdrawing in 1984 and 2018, rejoining in 2003 and 2023). The US announced a further withdrawal in July 2025, due to take effect at the end of 2026, which makes this session a reminder of what US absence means, including China's growing influence in UN cultural bodies.",
+     "static": "UNESCO's 2003 Convention for the Safeguarding of the Intangible Cultural Heritage, which created the Representative List; compare the 1972 World Heritage Convention, which covers tangible sites.",
+     "facts": [
+      "UNESCO is headquartered in Paris and was founded in 1945.",
+      "The Convention for the Safeguarding of the Intangible Cultural Heritage was adopted in 2003 and entered into force in 2006.",
+      "Xiamen is a coastal city in Fujian province, southeastern China."
+     ],
+     "mcq": {
+      "question": "Which UNESCO instrument established the Representative List of the Intangible Cultural Heritage of Humanity?",
+      "options": [
+       "1972 World Heritage Convention",
+       "2003 Convention for the Safeguarding of the Intangible Cultural Heritage",
+       "1954 Hague Convention",
+       "1970 Convention on illicit trafficking of cultural property"
+      ],
+      "answer": 1,
+      "explain": "The 2003 Convention created the Representative List. The 1972 Convention covers tangible cultural and natural sites; the 1954 and 1970 treaties cover armed conflict and trafficking."
+     },
+     "essay": "Should the US remain a member of UNESCO despite disagreements over politics and bias? Argue for or against."
+    },
+    {
+     "story": 7,
+     "areas": [
+      "World History and Geography",
+      "Mathematics and Statistics"
+     ],
+     "angle": "The US interest is modest but real: cultural heritage diplomacy and combating antiquities trafficking. The State Department's Ambassadors Fund for Cultural Preservation supports heritage projects abroad, and the Cultural Property Implementation Act (1983) allows import restrictions under bilateral agreements, including one with Egypt.",
+     "static": "Neolithic Sahara and the African Humid Period, which ended around 5,000 years ago and pushed populations toward the Nile; radiocarbon dating and half-life (about 5,730 years).",
+     "facts": [
+      "Farafra is an oasis in Egypt's Western Desert, within the New Valley Governorate.",
+      "Egypt's pharaonic unification is dated to about 3100 BCE, so an 8,500-year-old site long predates dynastic Egypt.",
+      "Carbon-14 has a half-life of about 5,730 years, usable for dating organic material to roughly 50,000 years.",
+      "The Sahara was far wetter during the African Humid Period, roughly 14,500 to 5,000 years ago."
+     ],
+     "mcq": {
+      "question": "Carbon-14 has a half-life of about 5,730 years. Roughly what fraction of the original carbon-14 remains in organic material 8,500 years old?",
+      "options": [
+       "About 12%",
+       "About 25%",
+       "About 36%",
+       "About 50%"
+      ],
+      "answer": 2,
+      "explain": "Remaining fraction is 2^(-8500/5730), or 2^(-1.48), about 0.36. 50% would be 5,730 years and 25% would be 11,460 years."
+     },
+     "essay": "Should the US expand funding for overseas archaeological and heritage preservation as a tool of public diplomacy? Argue for or against."
+    }
+   ],
+   "desk": [
+    {
+     "headline": "US economy unexpectedly loses 6,000 jobs in November as inflation runs at 3.8% and the Fed weighs a rate hike",
+     "category": "Economy",
+     "areas": [
+      "Economics",
+      "Mathematics and Statistics"
+     ],
+     "summary": "The November jobs report (released Dec 4, 2026) showed a net loss of 6,000 jobs against an expected gain of about 86,000, with 78,000 jobs revised away from September and October. Unemployment fell from 4.1% to 4.0%, and wages rose 3% year over year. The PCE price index rose at a 3.8% annual rate in October, and markets priced a 91.5% chance of a quarter-point Fed hike at the next meeting.",
+     "why": "The FSOT economics section tests the Fed's dual mandate, inflation measures and how monetary policy responds to a weak labor market combined with high inflation. Revise the PCE vs CPI price indexes, real vs nominal wages, and how the unemployment rate can fall while payrolls shrink (changes in labor-force participation).",
+     "facts": [
+      "The economy lost 6,000 jobs in November 2026, after adding 165,000 in October.",
+      "The unemployment rate fell from 4.1% to 4.0% in November.",
+      "Average hourly earnings rose 3% year over year, below the 3.8% October PCE inflation rate.",
+      "CME FedWatch priced a 91.5% chance of a quarter-point Fed rate hike at the next meeting."
+     ],
+     "mcq": {
+      "question": "Average hourly earnings rose 3% year over year while PCE inflation was 3.8%. Which is the best approximation of the change in real wages?",
+      "options": [
+       "About +0.8%",
+       "About -0.8%",
+       "About +6.8%",
+       "About 0%"
+      ],
+      "answer": 1,
+      "explain": "Real wage growth is approximately nominal wage growth minus inflation: 3.0% - 3.8% = -0.8%, so purchasing power fell."
+     },
+     "sources": [
+      {
+       "name": "ABC7 News, Jobs report: US unexpectedly lost jobs in November (Dec 4, 2026)",
+       "url": "https://abc7news.com/story/jobs-report-provide-snapshot-hiring-fed-weighs-interest-rate-hike/20113244/"
+      },
+      {
+       "name": "Morningstar, November Jobs Report preview",
+       "url": "https://www.morningstar.com/economy/november-jobs-report-expected-show-slower-steady-hiring"
+      }
+     ]
+    },
+    {
+     "headline": "Rubio at NATO foreign ministers' meeting presses burden-sharing and warns of Ukraine war spillover",
+     "category": "Foreign policy",
+     "areas": [
+      "U.S. Government, History, and Society",
+      "World History and Geography"
+     ],
+     "summary": "Secretary of State Marco Rubio travelled to Brussels on Dec 2, 2026 for the NATO Foreign Ministers Meeting, with the State Department saying he would focus on burden-sharing and expanding the transatlantic defense industrial base. He also met NATO Secretary General Mark Rutte. At the opening session he warned that the only thing worse than the current war is one that spreads into other countries.",
+     "why": "NATO and US-Europe burden-sharing are recurring FSOT topics, as is the dual role of the Secretary of State and National Security Advisor. Revise Article 5 of the North Atlantic Treaty, the NATO defense-spending targets, and how the State Department differs from the Pentagon in alliance diplomacy.",
+     "facts": [
+      "Rubio attended the NATO Foreign Ministers Meeting in Brussels on December 2, 2026.",
+      "The State Department said his focus was burden-sharing and the transatlantic defense industrial base.",
+      "Rubio currently holds both Secretary of State and National Security Advisor posts.",
+      "Rubio said Washington believes the Ukraine war should end through a negotiated settlement."
+     ],
+     "mcq": {
+      "question": "Which treaty provision commits NATO members to treat an armed attack on one member as an attack on all?",
+      "options": [
+       "Article 2",
+       "Article 5",
+       "Article 10",
+       "Article 13"
+      ],
+      "answer": 1,
+      "explain": "Article 5 of the 1949 North Atlantic Treaty is the collective-defense clause."
+     },
+     "sources": [
+      {
+       "name": "State Department, Secretary Rubio's Travel to Belgium, December 2, 2026",
+       "url": "https://www.state.gov/secretary-travel/secretary-rubios-travel-to-belgium-december-2-2026/"
+      },
+      {
+       "name": "Al Jazeera, Rubio warns of growing Russia-Ukraine war spillover threats",
+       "url": "https://aljazeera.com/news/2026/12/2/rubio-warns-of-growing-russia-ukraine-war-spillover-threats"
+      },
+      {
+       "name": "State Department, Secretary Rubio remarks to the press",
+       "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-remarks-to-the-press-25"
+      }
+     ]
+    },
+    {
+     "headline": "Rubio reaffirms unchanged US policy on Guyana-Venezuela Essequibo boundary in call with President Ali",
+     "category": "World",
+     "areas": [
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "summary": "On Dec 4, 2026 Secretary Rubio spoke with Guyanese President Irfaan Ali to reaffirm cooperation on economic and security priorities. According to the State Department readout, he said US policy on the Essequibo boundary with Venezuela is unchanged.",
+     "why": "Territorial disputes and Latin American geography are common World History and Geography topics. Revise the Essequibo dispute (Guyana administers the region, Venezuela claims it) and how the State Department uses readouts of leader calls to signal policy continuity.",
+     "facts": [
+      "Rubio spoke with Guyanese President Irfaan Ali on December 4, 2026.",
+      "The State Department said US policy on the Essequibo boundary is unchanged.",
+      "The Essequibo region is the subject of a boundary dispute between Guyana and Venezuela."
+     ],
+     "mcq": {
+      "question": "Which two countries dispute sovereignty over the Essequibo region?",
+      "options": [
+       "Guyana and Venezuela",
+       "Suriname and Brazil",
+       "Colombia and Venezuela",
+       "Guyana and Suriname"
+      ],
+      "answer": 0,
+      "explain": "Guyana administers Essequibo and Venezuela claims it; the State Department readout refers to the boundary with Venezuela."
+     },
+     "sources": [
+      {
+       "name": "State Department, Secretary Rubio's Call with Guyanese President Ali",
+       "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-guyanese-president-ali-2/"
+      }
+     ]
+    },
+    {
+     "headline": "Second Epstein transparency bill clears Congress after unanimous Senate vote and goes to Trump",
+     "category": "Government",
+     "areas": [
+      "U.S. Government, History, and Society"
+     ],
+     "summary": "The House passed the Epstein Files Transparency Act II 419-4 and the Senate approved it unanimously on Dec 2, 2026. The bill would allow legal action against the Justice Department for mishandling or withholding Epstein-related documents. The DOJ called it deeply flawed, and the White House has not said whether Trump will sign it.",
+     "why": "The FSOT tests the lawmaking process and the president's options: sign, veto, or let a bill become law without signature. Revise Article I, Section 7 of the Constitution, including the 10-day rule (Sundays excepted) and the pocket veto.",
+     "facts": [
+      "The House passed the bill 419-4; the Senate passed it by unanimous consent.",
+      "The first Epstein law passed the House 427-1 in November 2025 and was signed by Trump.",
+      "The DOJ called the new bill deeply flawed.",
+      "Under Article I, Section 7, the president has 10 days (Sundays excepted) to act on a bill; if he does nothing while Congress is in session, it becomes law."
+     ],
+     "mcq": {
+      "question": "Under Article I, Section 7, what happens if the President neither signs nor vetoes a bill within 10 days (Sundays excepted) while Congress remains in session?",
+      "options": [
+       "The bill dies automatically",
+       "The bill becomes law without signature",
+       "The bill returns to the Senate for a new vote",
+       "The Supreme Court must review it"
+      ],
+      "answer": 1,
+      "explain": "If Congress is in session, an unsigned bill becomes law after 10 days; if Congress adjourns and prevents its return, it is a pocket veto."
+     },
+     "sources": [
+      {
+       "name": "NPR, Second Epstein transparency bill heads to Trump after a unanimous Senate vote",
+       "url": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress"
+      },
+      {
+       "name": "NPR, Bill to force the release of more files related to Jeffrey Epstein goes to Trump",
+       "url": "https://www.npr.org/2026/12/03/nx-s1-6062451/bill-to-force-the-release-of-more-files-related-to-jeffrey-epstein-goes-to-trump"
+      }
+     ]
+    },
+    {
+     "headline": "Congress sends sweeping permitting reform bill (BAAJA) to Trump's desk",
+     "category": "Government",
+     "areas": [
+      "U.S. Government, History, and Society",
+      "Economics"
+     ],
+     "summary": "On Dec 1, 2026 the House passed the Bipartisan American Affordability and Jobs Act 249-176, after the Senate cleared it in November. The bill is a sweeping permitting reform that has split environmental groups, who oppose it, from energy and tech industry groups, who support it. It now goes to President Trump for signature.",
+     "why": "Permitting reform touches the National Environmental Policy Act (NEPA), the regulatory process and congressional bicameralism. Revise how a bill must pass both chambers in identical form, and the vote-share arithmetic of a simple majority.",
+     "facts": [
+      "The House passed the bill 249-176 on Tuesday, Dec 1, 2026.",
+      "The Senate cleared the bill in November 2026.",
+      "Environmental groups oppose it; energy and tech industry groups support it."
+     ],
+     "mcq": {
+      "question": "The House voted 249-176 on the bill. What share of those voting supported it, to the nearest percent?",
+      "options": [
+       "49%",
+       "54%",
+       "59%",
+       "64%"
+      ],
+      "answer": 2,
+      "explain": "249 + 176 = 425 votes; 249/425 = 58.6%, which rounds to 59%."
+     },
+     "sources": [
+      {
+       "name": "NPR, House sends sweeping permitting bill that's split environmentalists to Trump's desk",
+       "url": "https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja"
+      }
+     ]
+    }
+   ],
+   "notes": "The Washington desk drew mostly on search summaries of NPR, State Department and Al Jazeera pages rather than full-page reads, so check details against the linked sources. The jobs and inflation figures come from a single outlet (ABC7). No Supreme Court or society item met the 48-hour window with solid sourcing."
+  }
+ },
+ "counsel": {
+  "overview": "Today's stories share one pattern: wars and truces that have stalled with the structural question still open. Russia's winter barrage on Ukraine's dams and bridges runs alongside spillover into Poland, the Iran war is a standoff over the Strait of Hormuz after the June memorandum collapsed, and Gaza's ceasefire holds only on paper while the disarmament roadmap is stuck. Regional powers are responding by hedging, as the Pakistan-Turkey-Saudi Mecca pact shows. The heritage stories, UNESCO's Xiamen session and the Rajih Plateau settlement, show how the long past is both rediscovered and used for soft power.",
+  "omens": [
+   {
+    "title": "Winter targets the infrastructure that wars depend on",
+    "detail": "Stories 1 and 5 link: Russia's strikes on the Kaniv dam and Cherkasy bridge, and missiles and drones landing in Poland, push the war's edges toward NATO's threshold, which Rubio flagged in Brussels."
+   },
+   {
+    "title": "Truces that paused fighting but not the dispute",
+    "detail": "Stories 2 and 3 link: the June memorandum over Hormuz and Gaza's disarmament roadmap both stall on who moves first, and Muninn's precedents (the Tanker War and the Oslo interim deals) show the same pattern."
+   },
+   {
+    "title": "Middle powers build their own security nets",
+    "detail": "Stories 2, 4 and 5 connect: the Mecca pact grew out of Gulf doubts about the US umbrella, while NATO members wrestle with whether to intercept missiles over Ukraine."
+   },
+   {
+    "title": "Heritage as memory and soft power",
+    "detail": "Stories 6 and 7 connect: China hosts UNESCO's intangible heritage committee while an Egyptian-Italian team dates a Saharan settlement to about 8,500 years, a reminder that the past is contested and still being found."
+   }
+  ],
+  "method": "Huginn searched today's news first. Muninn then flew one memory flight per story, in parallel, to find what led up to it, while the UPSC and FSOT researchers wrote exam lenses and desks. Odin's counsel combines both ravens' reports. The ravens use live web search, so check early figures against the linked sources."
+ }
+}
