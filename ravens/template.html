@@ -6,6 +6,7 @@
 <title>Huginn & Muninn</title>
 <meta name="description" content="A daily report from Odin's two ravens: Huginn brings back today's news, Muninn remembers what led to it.">
 <meta name="theme-color" content="#0b0f14">
+<link rel="alternate" type="application/rss+xml" title="Huginn &amp; Muninn" href="__BASE__feed.xml">
 <link rel="manifest" href="__BASE__manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="__BASE__icon-192.png">
 <link rel="apple-touch-icon" href="__BASE__apple-touch-icon.png">
@@ -356,7 +357,7 @@ ${tl}
 document.getElementById('threads').innerHTML=(H.threads_to_watch||[]).map(w=>`<span>${esc(w)}</span>`).join('');
 
 const arch=(D.archive||[]).slice(0,30).map(d=>`<a href="${esc(BASE)}archive/${esc(d)}.html"${d===D.date?' aria-current="page"':''}>${esc(fmt(d,{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}))}</a>`).join('');
-document.getElementById('foot').innerHTML=`<p>${esc(C.method||'')}</p>${H.notes?`<p><b>Huginn's caveats:</b> ${esc(H.notes)}</p>`:''}${M.notes?`<p><b>Muninn's caveats:</b> ${esc(M.notes)}</p>`:''}${arch?`<h3>Earlier reports</h3><nav class="arch">${BASE?`<a href="${esc(BASE)}index.html">Latest</a>`:''}${arch}</nav>`:''}`;
+document.getElementById('foot').innerHTML=`<p>${esc(C.method||'')}</p>${H.notes?`<p><b>Huginn's caveats:</b> ${esc(H.notes)}</p>`:''}${M.notes?`<p><b>Muninn's caveats:</b> ${esc(M.notes)}</p>`:''}${arch?`<h3>Earlier reports</h3><nav class="arch">${BASE?`<a href="${esc(BASE)}index.html">Latest</a>`:''}${arch}</nav>`:''}<p><a href="${esc(BASE)}feed.xml">RSS feed</a> (full text of the last 30 reports) · <a href="${esc(BASE)}feed-all.xml">every report</a></p>`;
 
 /* exam modes */
 const DESK={upsc:{title:'India desk',sub:'India-centric news from the last 48 hours for Prelims and GS Mains, with the syllabus link to revise.'},fsot:{title:'Washington desk',sub:'US government, policy and society news from the last 48 hours, mapped to the FSOT Job Knowledge areas.'}};

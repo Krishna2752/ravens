@@ -2,11 +2,13 @@
 //   node ravens/build.mjs
 // site/index.html            -> latest report
 // site/archive/<date>.html   -> every report
+// site/feed.xml              -> RSS of the last 30 reports; site/feed-all.xml -> every report
 // site/review.html           -> Muninn's weekly review (practice questions from the last 7 reports)
 // site/manifest, sw.js, icons -> the installable app shell
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { buildFeed } from "./feed.mjs";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, "..");
@@ -57,6 +59,12 @@ export function buildSite(outDir = path.join(root, "site")) {
   const questions = week.flatMap((d) => questionsOf(readData(d), d));
   const review = fs.readFileSync(path.join(here, "review.html"), "utf8");
   fs.writeFileSync(path.join(outDir, "review.html"), review.replace("__DATA__", () => toJson({ dates: week, questions })));
+
+  // RSS: the full text of each report. SITE_URL overrides the address (feeds need absolute links).
+  const site = (process.env.SITE_URL || "https://krishna2752.github.io/ravens/").replace(/\/?$/, "/");
+  const all = dates.map((date) => ({ date, data: readData(date) }));
+  fs.writeFileSync(path.join(outDir, "feed.xml"), buildFeed(all.slice(0, 30), site));
+  fs.writeFileSync(path.join(outDir, "feed-all.xml"), buildFeed(all, site));
 
   // App shell.
   for (const f of fs.readdirSync(path.join(here, "static"))) fs.copyFileSync(path.join(here, "static", f), path.join(outDir, f));
