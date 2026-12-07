@@ -1,0 +1,1195 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T00:35:11+00:00",
+  "huginn": {
+    "date": "2026-12-07",
+    "overview": "The Middle East dominates today: Israel may be moving toward the end of Netanyahu's long rule, a Gaza strike has reportedly killed Hamas's military chief, Houthi drones are reaching into Riyadh, and the US-Iran confrontation is still unresolved. In Washington, a post-midterm realignment is taking shape. Culture and history coverage is thin today.",
+    "stories": [
+      {
+        "headline": "Eisenkot says he has formed an Israeli government, which could end Netanyahu's near-19-year rule",
+        "category": "geopolitics",
+        "region": "Middle East / Israel",
+        "summary": "Gadi Eisenkot, a former army chief, has told President Herzog he has formed a government after the 27 October election. A confidence vote is expected within days. Reports describe it as a minority coalition that may need outside backing, possibly from Arab-led parties.",
+        "analysis": "The October result left both blocs short of a clear majority. Eisenkot's bloc won roughly 48 seats against about 53 for Netanyahu's allies, with Arab parties holding about 19 of the 120 seats. Reports differ on the numbers. Under Israeli basic law, if the vote fails, the president can hand the mandate to another MP or declare no government possible, which would reopen the door to Netanyahu. A win would end the tenure of the country's longest-serving prime minister. It would also test whether a government can rest on tacit Arab-party support, which is politically fraught after 7 October and the Gaza war.",
+        "watch": "The date and arithmetic of the Knesset confidence vote, and whether Ra'am, the Joint List or UTJ back or abstain.",
+        "sources": [
+          {
+            "name": "The Standard (HK), Morning Recap 7 Dec 2026",
+            "url": "https://www.thestandard.com.hk/news/article/350624/Morning-Recap-December-7-2026"
+          },
+          {
+            "name": "SBS News Korea, Top Stories 7 Dec 2026",
+            "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008880193"
+          },
+          {
+            "name": "Ynet News",
+            "url": "https://www.ynetnews.com/article/rkok8lxkxl"
+          }
+        ]
+      },
+      {
+        "headline": "Israel says it killed Hamas armed-wing chief Nafez Sbeih in Gaza City strike",
+        "category": "geopolitics",
+        "region": "Middle East / Gaza",
+        "summary": "Israel's military said an overnight strike on Gaza City killed Nafez Sbeih, whom it describes as head of Hamas's armed wing. Hamas said three of its other commanders also died. Details are still emerging and rest on few sources.",
+        "analysis": "The strike comes while Israeli coalition politics are unsettled and a ceasefire framework in Gaza is under strain. Decapitation strikes on Hamas's military leadership have long been Israel's tool for pressure. They tend to harden Hamas's stance and complicate mediation by Egypt and Qatar. The timing, days before a possible change of government, may also shape how a successor cabinet approaches Gaza.",
+        "watch": "Hamas retaliation or ceasefire collapse, and how Egyptian and Qatari mediators and Washington respond.",
+        "sources": [
+          {
+            "name": "The Standard (HK), Morning Recap 7 Dec 2026",
+            "url": "https://www.thestandard.com.hk/news/article/350624/Morning-Recap-December-7-2026"
+          },
+          {
+            "name": "JFeed",
+            "url": "https://www.jfeed.com/latest-news/israeli-strike-eliminates-senior-hamas-official-in-gaza-city-48717"
+          }
+        ]
+      },
+      {
+        "headline": "Houthi drone strikes a Riyadh high-rise in a rare hit on the Saudi capital's core",
+        "category": "geopolitics",
+        "region": "Arabian Peninsula",
+        "summary": "A Reuters witness reported a drone hit a tower in Riyadh on Sunday in an attack attributed to the Houthis. The Saudi-led coalition reported no initial injuries. Other outlets describe similar strikes on towers in the King Abdullah Financial District, with differing casualty accounts.",
+        "analysis": "Al-Monitor frames the attacks as the first to hit the heart of the Saudi capital in the Houthi war. This is a sharp escalation from the largely quiet understandings between Riyadh and the Houthis since the 2022 truce. It also sits inside the wider US-Iran confrontation, since the Houthis are part of Tehran's regional network. Strikes on financial and Aramco-linked buildings threaten Saudi Arabia's investor-friendly Vision 2030 image.",
+        "watch": "Whether Saudi Arabia retaliates in Yemen or turns to Omani or Iranian back-channels.",
+        "sources": [
+          {
+            "name": "The Standard (HK), Morning Recap 7 Dec 2026",
+            "url": "https://www.thestandard.com.hk/news/article/350624/Morning-Recap-December-7-2026"
+          },
+          {
+            "name": "Al-Monitor",
+            "url": "https://www.al-monitor.com/originals/2026/12/attack-hits-heart-saudi-capital-first-time-houthi-war"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://aljazeera.com/news/2026/11/24/saudi-led-coalition-condemns-terrorist-attack-on-tower-in-riyadh"
+          }
+        ]
+      },
+      {
+        "headline": "US-Iran standoff continues: strikes, Hormuz mines and a ceasefire 'on life support'",
+        "category": "geopolitics",
+        "region": "Persian Gulf / Iran",
+        "summary": "Recent NBC and CBS coverage describes US strikes on Iran after the deaths of three US service members. Trump has said the ceasefire is on 'massive life support'. Iran is accused of trying to mine the Strait of Hormuz, and an AP report dated 4 December says Iran is courting its neighbours to get relief from the US blockade and sanctions.",
+        "analysis": "Britannica dates the original ceasefire to 7-8 April 2026, and it says Trump declared it over in July after attacks on ships. Iran then suspended its commitments under the memorandum of understanding. The pattern is coercion by blockade and limited strikes, set against Iranian leverage over Hormuz. The CIA assessment that Iran's oil revenue could run out by year-end suggests the economic squeeze may shape Tehran's decisions. Iran's outreach to Gulf states would weaken US efforts to isolate it.",
+        "watch": "Any renewed Pakistan- or Gulf-mediated talks, and tanker incidents in Hormuz.",
+        "sources": [
+          {
+            "name": "Britannica, 2026 Iran war",
+            "url": "https://www.britannica.com/event/2026-Iran-war"
+          },
+          {
+            "name": "NBC News, Iran war coverage",
+            "url": "https://www.nbcnews.com/world/iran-war"
+          },
+          {
+            "name": "CBS News live updates",
+            "url": "https://www.cbsnews.com/live-updates/us-iran-war-trump-ceasefire-talks-strait-of-hormuz/"
+          }
+        ]
+      },
+      {
+        "headline": "Schumer reported to retire in 2028 as Democrats prepare to take Congress; Nvidia-China scrutiny grows",
+        "category": "geopolitics",
+        "region": "United States",
+        "summary": "Senate Democratic leader Chuck Schumer is reported to have said he will not seek reelection in 2028. Democrats take control of Congress on 3 January after last month's midterms. Lawmakers from both parties say Congress should look harder at Nvidia's China business and Commerce Secretary Lutnick's oversight of export controls. Trump is also pressing the Fed for a large rate cut before its final decision of the year this week.",
+        "analysis": "A Democratic Congress will bring oversight hearings and subpoena power to a White House that has governed largely through executive action on tariffs and foreign policy. The bipartisan unease over chip exports shows that technology controls on China are a rare area of cross-party agreement. The pressure on the Fed adds to concerns about central-bank independence. Schumer's departure would open a leadership succession fight inside the party.",
+        "watch": "The Fed's decision this week and who emerges as Democratic Senate leader.",
+        "sources": [
+          {
+            "name": "The Standard (HK), Morning Recap 7 Dec 2026",
+            "url": "https://www.thestandard.com.hk/news/article/350624/Morning-Recap-December-7-2026"
+          },
+          {
+            "name": "SBS News Korea, Top Stories 7 Dec 2026",
+            "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008880193"
+          },
+          {
+            "name": "Political Wire, 17 Nov 2026",
+            "url": "https://politicalwire.com/2026/11/17/schumers-2028-decision-looms-over-leadership-bid/"
+          }
+        ]
+      },
+      {
+        "headline": "India Biennale '26: Modi to formally inaugurate second edition in New Delhi",
+        "category": "culture",
+        "region": "South Asia / India",
+        "summary": "Prime Minister Narendra Modi is scheduled to formally inaugurate the India Biennale '26 in New Delhi today. The public opening was on 4 December at Purana Qila. The edition is themed 'Tat Tvam Asi' and runs to 21 March 2027 across more than 20 heritage sites.",
+        "analysis": "State-backed international art events are a form of cultural diplomacy and soft power, and they show how India wants to present contemporary art alongside heritage sites such as Purana Qila and Humayun's Tomb. For UPSC purposes, this ties to the role of the Ministry of Culture and the Lalit Kala Akademi, and to how India shapes its cultural image abroad.",
+        "watch": "Participating countries and any heritage-related announcements at the inauguration.",
+        "sources": [
+          {
+            "name": "DD India: PM to inaugurate on Dec 7",
+            "url": "https://ddindia.co.in/2026/12/india-biennale-kicks-off-tomorrow-pm-to-formally-inaugurate-mega-show-on-dec-7/"
+          },
+          {
+            "name": "Newsonair: India Biennale 2026",
+            "url": "https://newsonair.gov.in/india-biennale-2026-creates-opportunities-for-emerging-talent-and-international-cultural-exchange/"
+          }
+        ]
+      },
+      {
+        "headline": "Submerged prehistoric wooden foundation found off Croatia's Adriatic coast",
+        "category": "history",
+        "region": "Europe / Adriatic",
+        "summary": "University of Zadar archaeologists reported on 2-3 December a wooden foundation about 150 m long, lying roughly 5 m deep off Pakoštane, Croatia. Radiocarbon dating is under way. Archaeology magazine's early-December listings also mention a Roman-era statue in southwestern Turkey and a prehistoric settlement in Egypt's Western Desert, which are headline-level reports.",
+        "analysis": "Underwater finds show how much prehistoric coastal settlement was shaped by sea-level change: Adriatic waters have risen by tens of metres since the last Ice Age, which preserves coastal sites below the surface. The structure may have supported a stone building, a bridge or an embankment. It follows earlier Zadar-team discoveries such as a 7,000-year-old road off Korčula.",
+        "watch": "Radiocarbon dating and peer-reviewed publication of the Pakoštane site.",
+        "sources": [
+          {
+            "name": "Archaeology: Prehistoric wood foundation off Croatia",
+            "url": "https://archaeology.org/news/2026/12/03/prehistoric-wood-foundation-found-off-croatian-coast/"
+          },
+          {
+            "name": "Greek Reporter",
+            "url": "https://greekreporter.com/2026/12/03/prehistoric-structure-adriatic-sea/"
+          }
+        ]
+      }
+    ],
+    "threads_to_watch": [
+      "Israeli Knesset confidence vote on Eisenkot government",
+      "Hamas response after Sbeih killing",
+      "Houthi strikes on Riyadh",
+      "US-Iran ceasefire and Hormuz mining",
+      "US Fed rate decision and Trump pressure",
+      "Democratic takeover of Congress on 3 January",
+      "Nvidia China export-control scrutiny",
+      "Zhuhai airshow (China aerospace, 30th anniversary)"
+    ],
+    "notes": "Most items rest on one or two secondary sources, mainly morning news recaps, because few wire-service pages dated 7 December were reachable. The Riyadh tower attack is reported inconsistently: different outlets name different towers, dates and casualty counts, so treat details as unconfirmed. The US-Iran material mixes dates from April to December and its current status is unverified. Coverage of Ukraine, Africa, Latin America and East Asia was too thin to include."
+  },
+  "muninn": {
+    "date": "2026-12-06",
+    "overview": "Several of today's stories continue patterns that began earlier. Israel's targeted killings, Houthi strikes on Saudi Arabia and the Hormuz standoff all trace back to the 2023 Gaza war and the 2026 US-Iran war, and none of these conflicts has produced a lasting settlement. Netanyahu's possible fall and Schumer's reported exit show leaders who have held office for a long time facing pressure to leave.",
+    "on_this_day": {
+      "year": 1941,
+      "event": "Japan attacked Pearl Harbor on 7 December, bringing the US into the Second World War.",
+      "why_it_matters": "It is a reminder that a surprise strike can widen a regional conflict into a global one, which is the fear around the Iran-Gulf escalation."
+    },
+    "memories": [
+      {
+        "story": 1,
+        "yesterday": "Eisenkot has told Herzog he has assembled a coalition, setting up a Knesset confidence vote within days. He had been working against the 28-day mandate deadline, with Netanyahu staying on as caretaker prime minister.",
+        "backstory": "Israel voted on 27 October 2026 and the result was split. Likud and its right-wing and ultra-Orthodox allies won about 53 seats, Eisenkot's four-party opposition bloc about 48, and Arab parties 19. President Herzog gave Eisenkot the mandate after 67 MKs recommended him, against 46 for Netanyahu. Eisenkot, a former army chief of staff and war cabinet member, had ruled out a unity government under Netanyahu. Reports said he might rely on outside support from Arab-led parties. Netanyahu has been in power almost continuously since 2009.",
+        "precedent": "The 2021 Bennett-Lapid 'change government' ended Netanyahu's 12-year run with a 61-60 vote and a coalition of ideological opposites. It lasted only a year, so a government held together mainly by opposition to one man is fragile.",
+        "timeline": [
+          {
+            "date": "2009-03",
+            "event": "Netanyahu returns as prime minister"
+          },
+          {
+            "date": "2021-06",
+            "event": "Bennett-Lapid coalition ousts Netanyahu by a one-seat margin"
+          },
+          {
+            "date": "2022-12",
+            "event": "Netanyahu returns at the head of a right-wing and religious coalition"
+          },
+          {
+            "date": "2026-10-27",
+            "event": "Israeli election leaves the Knesset split"
+          },
+          {
+            "date": "2026-11",
+            "event": "Herzog tasks Eisenkot with forming a government"
+          },
+          {
+            "date": "2026-12",
+            "event": "Eisenkot announces he has formed a government; confidence vote pending"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Al-Monitor: Eisenkot given tough task",
+            "url": "https://www.al-monitor.com/originals/2026/11/eisenkot-given-tough-task-forming-israeli-government-over-netanyahu"
+          },
+          {
+            "name": "Saudi Gazette: Herzog tasks Eisenkot",
+            "url": "https://saudigazette.com.sa/article/666075/world/israeli-president-tasks-netanyahu-rival-eisenkot-with-forming-new-government"
+          }
+        ]
+      },
+      {
+        "story": 2,
+        "yesterday": "A strike on a vehicle in Gaza City reportedly killed Nafez Sbeih, described in one report as head of the oversight and inspection body of Hamas's military wing. Israel calls him armed-wing chief.",
+        "backstory": "Israel has killed a succession of Hamas military leaders since the October 2023 attacks. Reports say it killed the group's new military chief, Mohammed Odeh, in Gaza City in late May 2026. It killed commander Izz al-Din al-Beik in Gaza on 29 September 2026. Each killing has been followed by Hamas naming a successor, and the strikes have continued despite ceasefire arrangements.",
+        "precedent": "Israel killed Hamas founder Sheikh Yassin in 2004 and his successor Rantisi weeks later, and Hamas survived and later won the 2006 elections. Decapitation strikes often disrupt an organization without ending it.",
+        "timeline": [
+          {
+            "date": "2004-03",
+            "event": "Israel kills Hamas founder Ahmed Yassin"
+          },
+          {
+            "date": "2023-10-07",
+            "event": "Hamas attack on Israel begins the Gaza war"
+          },
+          {
+            "date": "2026-05-27",
+            "event": "Hamas confirms its military chief was killed in Gaza City"
+          },
+          {
+            "date": "2026-09-29",
+            "event": "Izz al-Din al-Beik killed in a Gaza strike"
+          },
+          {
+            "date": "2026-12",
+            "event": "Sbeih reported killed in Gaza City"
+          }
+        ],
+        "sources": [
+          {
+            "name": "JFeed",
+            "url": "https://www.jfeed.com/latest-news/israeli-strike-eliminates-senior-hamas-official-in-gaza-city-48717"
+          },
+          {
+            "name": "Al Jazeera: al-Beik killed",
+            "url": "https://www.aljazeera.com/news/2026/9/29/israeli-forces-kill-hamas-commander-izz-al-din-al-beik-in-gaza-attack"
+          },
+          {
+            "name": "Al Jazeera: military wing chief, May 2026",
+            "url": "https://www.aljazeera.com/news/2026/5/27/israel-claims-head-of-hamas-military-wing-killed-in-gaza-strike"
+          }
+        ]
+      },
+      {
+        "story": 3,
+        "yesterday": "A Houthi drone hit a high-rise in Riyadh, reportedly the third strike on the capital's financial district in recent weeks. A 3 December strike damaged the Taawanyah Tower in central Riyadh.",
+        "backstory": "The Houthis fought a Saudi-led coalition from 2015 until a truce in 2022. They have kept up long-range strikes on Saudi targets, including a missile attempt on Riyadh in September 2026. The latest escalation has hit oil sites, airports and skyscrapers. On 24 November a drone attack on a tower in the King Abdullah Financial District wounded 11 people. Saudi Arabia says Iran backs the Houthis, and the wider US-Iran confrontation has pulled Gulf states back into the conflict.",
+        "precedent": "In September 2019 drones and missiles hit Saudi Aramco's Abqaiq and Khurais facilities, which showed that cheap weapons could expose a heavily armed state. The strikes did not force a policy change, but they made Riyadh seek de-escalation with Iran in 2023.",
+        "timeline": [
+          {
+            "date": "2015-03",
+            "event": "Saudi-led coalition intervenes in Yemen"
+          },
+          {
+            "date": "2019-09",
+            "event": "Abqaiq-Khurais attack on Saudi oil facilities"
+          },
+          {
+            "date": "2022-04",
+            "event": "UN-brokered truce in Yemen"
+          },
+          {
+            "date": "2026-09-20",
+            "event": "Saudi Arabia says the Houthis tried to attack Riyadh"
+          },
+          {
+            "date": "2026-11-24",
+            "event": "Drone hits a KAFD tower, 11 injured"
+          },
+          {
+            "date": "2026-12-03",
+            "event": "Taawanyah Tower damaged in central Riyadh"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera: 11 injured in Riyadh tower attack",
+            "url": "https://aljazeera.com/news/2026/11/24/saudi-led-coalition-condemns-terrorist-attack-on-tower-in-riyadh"
+          },
+          {
+            "name": "Al-Monitor: attack hits heart of Saudi capital",
+            "url": "https://www.al-monitor.com/originals/2026/12/attack-hits-heart-saudi-capital-first-time-houthi-war"
+          },
+          {
+            "name": "Saudi Gazette: coalition on KAFD attack",
+            "url": "https://saudigazette.com.sa/article/666506/saudi-arabia/coalition-houthi-terrorists-used-drone-to-attack-kafd-tower"
+          }
+        ]
+      },
+      {
+        "story": 4,
+        "yesterday": "US strikes, Iranian mine-laying and the Hormuz standoff continue, with the ceasefire described as hanging by a thread. Detailed reporting on the last 72 hours was scarce.",
+        "backstory": "The US and Israel attacked Iran on 28 February 2026, killing Supreme Leader Ali Khamenei. His son Mojtaba succeeded him. After about 40 days of fighting, Pakistan brokered a ceasefire around 7-8 April. Talks in Islamabad failed on 12 April, and Trump extended the truce indefinitely on 21 April while keeping a naval blockade. Clashes over Hormuz and mine-laying followed in May and June. An interim deal was announced on 14 June, and Trump declared the ceasefire 'over' in early July while leaving room for talks.",
+        "precedent": "The 1987-88 Tanker War saw the US escort ships through a mined Gulf, and the Iranian mine strike on USS Samuel B. Roberts led to US retaliation. It ended only when Iran accepted a ceasefire after the Vincennes tragedy. Limited naval clashes can go on for months without either side formally ending the conflict.",
+        "timeline": [
+          {
+            "date": "1988-04",
+            "event": "Operation Praying Mantis after the mining of USS Samuel B. Roberts"
+          },
+          {
+            "date": "2026-02-28",
+            "event": "US and Israel strike Iran"
+          },
+          {
+            "date": "2026-04-08",
+            "event": "Pakistan-brokered ceasefire (some reports say 7 April)"
+          },
+          {
+            "date": "2026-06-14",
+            "event": "Trump announces an agreement to end the war"
+          },
+          {
+            "date": "2026-07",
+            "event": "Trump declares the ceasefire 'over' amid a naval fight for Hormuz"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Anadolu: 108-day timeline",
+            "url": "https://aa.com.tr/en/us-israel-iran-war/timeline-how-the-us-israel-war-with-iran-unfolded-over-108-days/3967739"
+          },
+          {
+            "name": "Axios: ceasefire over, battle for Hormuz",
+            "url": "https://axios.com/2026/07/09/trump-iran-strait-hormuz-battle"
+          },
+          {
+            "name": "Fortune: undeclared naval war",
+            "url": "https://www.fortune.com/2026/07/12/us-iran-ceasefire-facade-strait-of-hormuz-fighting-undeclared-naval-war/"
+          }
+        ]
+      },
+      {
+        "story": 5,
+        "yesterday": "Schumer's reported decision comes on top of weeks of Democratic positioning ahead of the new Congress. A Punchbowl report in mid-November said his 2028 decision was already looming over his leadership bid.",
+        "backstory": "Schumer has led Senate Democrats since 2017. Pressure on his leadership grew after Democrats' 2024 losses and after the 2025 government shutdown fight. Insiders reported in November 2025 that he would not run in 2028. Dick Durbin's 2025 retirement announcement began a wave of senior Democratic departures. Rep. Alexandria Ocasio-Cortez has been floated as a possible primary challenger. The Nvidia-China and Fed items fit this picture of a Washington reshuffling around a Democratic Congress arriving on 3 January.",
+        "precedent": "Harry Reid announced in 2015 that he would retire in 2016, and Schumer, his chosen successor, took over. An early announcement can ease a succession, but it also makes the incumbent a lame duck.",
+        "timeline": [
+          {
+            "date": "2017-01",
+            "event": "Schumer becomes Senate Democratic leader"
+          },
+          {
+            "date": "2025-04",
+            "event": "Durbin announces retirement"
+          },
+          {
+            "date": "2025-11",
+            "event": "Insiders report Schumer will retire in 2028"
+          },
+          {
+            "date": "2026-11-17",
+            "event": "Punchbowl: 2028 decision looms over his leadership bid"
+          },
+          {
+            "date": "2027-01-03",
+            "event": "New Congress convenes"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Political Wire, 17 Nov 2026",
+            "url": "https://politicalwire.com/2026/11/17/schumers-2028-decision-looms-over-leadership-bid/"
+          },
+          {
+            "name": "Fox News on Durbin retirement",
+            "url": "https://www.foxnews.com/politics/biden-effect-hits-senate-wave-retirements-clears-path-younger-dems"
+          }
+        ]
+      },
+      {
+        "story": 6,
+        "yesterday": "The India Biennale '26 opened to the public on 4 December at Purana Qila and other Delhi sites. Modi's formal inauguration is scheduled for today, 7 December.",
+        "backstory": "The India Art Architecture Design Biennale began in 2023 when Modi inaugurated its first edition at the Red Fort on 8 December. This second edition is themed 'Tat Tvam Asi' and runs from 4 December 2026 to 21 March 2027. It has more than 100 projects across more than 20 heritage sites, including Purana Qila, Humayun's Tomb and Lodhi Garden. It is part of India's push to use culture as soft power.",
+        "precedent": "The Venice Biennale, founded in 1895, shows how an art fair can become a national showcase. Governments use biennales to project cultural prestige.",
+        "timeline": [
+          {
+            "date": "2023-12-08",
+            "event": "First India Art Architecture Design Biennale inaugurated at the Red Fort"
+          },
+          {
+            "date": "2026-09-19",
+            "event": "Second edition announced for 4 December"
+          },
+          {
+            "date": "2026-12-04",
+            "event": "Public opening at Purana Qila"
+          },
+          {
+            "date": "2026-12-07",
+            "event": "Scheduled formal inauguration by Modi"
+          },
+          {
+            "date": "2027-03-21",
+            "event": "Scheduled close"
+          }
+        ],
+        "sources": [
+          {
+            "name": "DD India: PM to inaugurate on Dec 7",
+            "url": "https://ddindia.co.in/2026/12/india-biennale-kicks-off-tomorrow-pm-to-formally-inaugurate-mega-show-on-dec-7/"
+          },
+          {
+            "name": "Newsonair: India Biennale 2026",
+            "url": "https://newsonair.gov.in/india-biennale-2026-creates-opportunities-for-emerging-talent-and-international-cultural-exchange/"
+          },
+          {
+            "name": "Narendra Modi site on 2023 edition",
+            "url": "https://www.narendramodi.in/forums-like-india-art-architecture-design-biennale-are-vital-to-celebrating-and-nurturing-our-rich-cultural-heritage-pm-576769"
+          }
+        ]
+      },
+      {
+        "story": 7,
+        "yesterday": "On 2-3 December, University of Zadar archaeologists reported a roughly 150 m wooden foundation underwater off Pakoštane, Croatia, at about 5 m depth.",
+        "backstory": "The Zadar team led by Mate Parica has been working on submerged Neolithic sites on the Adriatic coast. In 2021 it reported a submerged Neolithic settlement near Croatia, and in 2023 a 7,000-year-old stone road off Korčula linked to the Soline settlement. Radiocarbon dating of the Pakoštane wood is under way. The structure may have supported a stone building, a bridge or an embankment. Adriatic sea levels have risen by tens of metres since the last Ice Age, which preserves coastal prehistoric sites underwater.",
+        "precedent": "Pavlopetri off southern Greece, a Bronze Age town found underwater in 1967, showed how well submerged settlements preserve town layout. It is a model for reading sunken coastal sites.",
+        "timeline": [
+          {
+            "date": "2021-06",
+            "event": "Submerged Neolithic settlement reported near Croatia"
+          },
+          {
+            "date": "2023-05",
+            "event": "7,000-year-old road found off Korčula"
+          },
+          {
+            "date": "2026-12-03",
+            "event": "Wooden foundation off Pakoštane reported"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Archaeology: Prehistoric wood foundation off Croatia",
+            "url": "https://archaeology.org/news/2026/12/03/prehistoric-wood-foundation-found-off-croatian-coast/"
+          },
+          {
+            "name": "Archaeology: 2023 Neolithic road",
+            "url": "https://archaeology.org/news/2023/05/09/230509-croatia-neolithic-road"
+          },
+          {
+            "name": "Greek Reporter",
+            "url": "https://greekreporter.com/2026/12/03/prehistoric-structure-adriatic-sea/"
+          }
+        ]
+      }
+    ],
+    "notes": "Some of today's headlines could not be independently confirmed in the background research: Eisenkot's announcement that he has formed a government, the Sbeih killing (one source, which spells the name differently), Schumer's retirement (earlier reporting only anticipated it), and the Turkish and Egyptian archaeology items. US-Iran coverage found ends in July 2026, so the backstory stops there. The Houthi reports disagree on which tower was hit and on casualties. Modi's inauguration today is scheduled, not yet confirmed as completed. The Nvidia-China and Fed stories were not given a memory flight. The Pearl Harbor entry is from general knowledge."
+  },
+  "exam": {
+    "upsc": {
+      "lenses": [
+        {
+          "story": 1,
+          "papers": [
+            "GS2"
+          ],
+          "topics": [
+            "Comparison of the Indian constitutional scheme with that of other countries",
+            "Parliament and State Legislatures - structure, functioning, conduct of business",
+            "Salient features of the Representation of People's Act"
+          ],
+          "angle": "A minority government that depends on outside support is a live comparison with India's coalition era (1989-2014) and with minority governments such as Narasimha Rao's in 1991. India-Israel ties (defence, agriculture, I2U2, the India-Israel FTA talks) are institutional, so a change of PM matters mostly for continuity of policy. Treat the event itself as an indirect link and use it for comparative-institutions answers.",
+          "static": "Article 75(3) collective responsibility; Anti-defection (Tenth Schedule); Westminster model vs Israel's unicameral Knesset and constructive no-confidence; Bommai and hung-house conventions",
+          "facts": [
+            "Israel's Knesset is unicameral with 120 seats; 61 votes are needed for a majority.",
+            "Israel has no single written constitution; it relies on Basic Laws.",
+            "Article 75(3): India's Council of Ministers is collectively responsible to the Lok Sabha.",
+            "India's Constitution has no German-style constructive vote of no confidence."
+          ],
+          "mcq": {
+            "question": "Consider the following statements about the Indian parliamentary system:\n1. The Council of Ministers is collectively responsible to the Lok Sabha under Article 75(3).\n2. The Constitution expressly provides that a government can be removed only if the House simultaneously elects a successor (constructive vote of no confidence).\nWhich of the statements given above is/are correct?",
+            "options": [
+              "1 only",
+              "2 only",
+              "Both 1 and 2",
+              "Neither 1 nor 2"
+            ],
+            "answer": 0,
+            "explain": "Article 75(3) establishes collective responsibility to the Lok Sabha. India has no constructive no-confidence provision; that is a German (Basic Law) feature."
+          },
+          "mains": "Minority and coalition governments test the parliamentary form. Discuss, with Indian examples, how they affect policy stability and accountability. (150 words)"
+        },
+        {
+          "story": 2,
+          "papers": [
+            "GS2"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests"
+          ],
+          "angle": "India's line is condemnation of terrorism and the 7 October 2023 attacks, support for a negotiated two-state solution and humanitarian aid to Gaza. Leadership killings raise questions of international humanitarian law and escalation risk. India's stakes are indirect: West Asia stability, energy, diaspora and trade corridors.",
+          "static": "International humanitarian law: Geneva Conventions 1949, Additional Protocols 1977, distinction, proportionality, ICRC; India's two-state policy",
+          "facts": [
+            "The four Geneva Conventions were adopted in 1949; India is a party to them.",
+            "India is not a party to Additional Protocols I and II of 1977.",
+            "The principle of distinction requires parties to separate combatants from civilians.",
+            "India officially supports a sovereign, independent Palestine living alongside Israel in peace."
+          ],
+          "mcq": {
+            "question": "With reference to international humanitarian law, consider the following statements:\n1. The four Geneva Conventions were adopted in 1949 and India is a party to them.\n2. India is a party to Additional Protocol I of 1977.\n3. The principle of distinction requires parties to a conflict to differentiate between combatants and civilians.\nWhich of the statements given above are correct?",
+            "options": [
+              "1 only",
+              "2 and 3 only",
+              "1 and 3 only",
+              "1, 2 and 3"
+            ],
+            "answer": 2,
+            "explain": "India ratified the 1949 Conventions but has not ratified Additional Protocols I or II. Distinction is a core IHL principle."
+          },
+          "mains": "Targeted killings of militant leaders complicate efforts at ceasefire in West Asia. Examine India's balancing approach towards the Israel-Palestine conflict. (150 words)"
+        },
+        {
+          "story": 3,
+          "papers": [
+            "GS2",
+            "GS3"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Indian diaspora",
+            "Security challenges and their management in border areas (maritime security context)"
+          ],
+          "angle": "Saudi Arabia is among India's top trade and crude suppliers and hosts a very large Indian diaspora, so strikes on Riyadh raise safety and remittance concerns. Houthi activity also threatens Red Sea and Bab-el-Mandeb shipping, on which India's Europe-bound trade relies. India evacuated citizens from Yemen in 2015 (Operation Raahat) and its Navy runs anti-piracy deployments in the Gulf of Aden.",
+          "static": "Bab-el-Mandeb, Red Sea chokepoints, Yemen conflict; Operation Raahat 2015; Indian Navy deployments; India-Saudi Strategic Partnership Council",
+          "facts": [
+            "Bab-el-Mandeb connects the Red Sea with the Gulf of Aden, between Yemen and Djibouti/Eritrea.",
+            "The Suez Canal links the Red Sea with the Mediterranean Sea.",
+            "India evacuated its nationals from Yemen in April 2015 under Operation Raahat.",
+            "The Indian Navy has had anti-piracy patrols in the Gulf of Aden since 2008."
+          ],
+          "mcq": {
+            "question": "The Bab-el-Mandeb strait, often in the news for Houthi attacks on shipping, connects which of the following?",
+            "options": [
+              "Red Sea and Gulf of Aden",
+              "Persian Gulf and Gulf of Oman",
+              "Red Sea and Mediterranean Sea",
+              "Arabian Sea and Bay of Bengal"
+            ],
+            "answer": 0,
+            "explain": "Bab-el-Mandeb lies between Yemen and Djibouti/Eritrea and links the Red Sea to the Gulf of Aden. Hormuz links the Persian Gulf and the Gulf of Oman; the Suez Canal links the Red Sea and the Mediterranean."
+          },
+          "mains": "Attacks by non-state actors on Red Sea shipping and Gulf cities threaten India's economic and strategic interests. Discuss India's response options. (250 words)"
+        },
+        {
+          "story": 4,
+          "papers": [
+            "GS2",
+            "GS3"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Indian economy and issues relating to planning, mobilization of resources (energy)",
+            "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests"
+          ],
+          "angle": "Hormuz is the most direct India link: a large share of India's crude and LNG imports passes through it, so mining or closure would hit prices, the rupee, inflation and the fiscal position. India also has stakes in Chabahar port and the INSTC via Iran, and it must balance ties with Washington and Tehran. Relevant levers are SPR, diversification of suppliers and naval escort or evacuation capacity.",
+          "static": "JCPOA 2015 and US withdrawal 2018; Strait of Hormuz geography; Chabahar and INSTC; India's Strategic Petroleum Reserves; energy security",
+          "facts": [
+            "The Strait of Hormuz links the Persian Gulf with the Gulf of Oman; Iran and Oman border it.",
+            "Roughly a fifth of world oil consumption passes through Hormuz.",
+            "The JCPOA was concluded in 2015; the US withdrew in 2018.",
+            "Chabahar port is in Iran's Sistan-Baluchestan province on the Gulf of Oman."
+          ],
+          "mcq": {
+            "question": "Consider the following statements:\n1. The Strait of Hormuz connects the Persian Gulf with the Gulf of Oman.\n2. Chabahar port in Iran lies on the coast of the Persian Gulf.\nWhich of the statements given above is/are correct?",
+            "options": [
+              "1 only",
+              "2 only",
+              "Both 1 and 2",
+              "Neither 1 nor 2"
+            ],
+            "answer": 0,
+            "explain": "Hormuz joins the Persian Gulf to the Gulf of Oman. Chabahar is on the Gulf of Oman, outside the Persian Gulf, which is why it is valued as a route avoiding Hormuz."
+          },
+          "mains": "How would a prolonged disruption in the Strait of Hormuz affect India's economy and energy security? Suggest measures to build resilience. (250 words)"
+        },
+        {
+          "story": 5,
+          "papers": [
+            "GS2",
+            "GS3"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Indian economy and issues relating to planning, mobilization of resources",
+            "Government policies and interventions for development in various sectors (semiconductors)"
+          ],
+          "angle": "US Fed rate decisions drive global capital flows, the dollar and the rupee, so pressure on the Fed's independence matters for India's markets and RBI policy. A Democratic Congress could alter US trade and tariff politics, which affects India's trade talks. US chip export controls on Nvidia shape the global semiconductor supply chain in which India's Semiconductor Mission is trying to find a place. Schumer's retirement is domestic US politics with no direct India link.",
+          "static": "US Federal Reserve structure and dual mandate; central bank independence; capital flows and taper-tantrum effect; India Semiconductor Mission; export controls",
+          "facts": [
+            "The Fed Board of Governors has seven members, appointed by the US President and confirmed by the Senate, with 14-year terms.",
+            "The Fed Chair serves a four-year term as chair.",
+            "The US Congress is bicameral: a 100-member Senate and a 435-member House of Representatives.",
+            "India Semiconductor Mission was approved in December 2021 with an outlay of Rs 76,000 crore."
+          ],
+          "mcq": {
+            "question": "Consider the following statements about the US Federal Reserve:\n1. The Board of Governors has seven members who serve staggered 14-year terms.\n2. The Chair of the Board of Governors is appointed for a six-year term.\nWhich of the statements given above is/are correct?",
+            "options": [
+              "2 only",
+              "Both 1 and 2",
+              "Neither 1 nor 2",
+              "1 only"
+            ],
+            "answer": 3,
+            "explain": "Governors serve 14-year staggered terms; the Chair and Vice Chair are appointed to four-year terms as chair, not six."
+          },
+          "mains": "Shifts in US monetary policy and technology export controls have spillover effects on emerging economies. Analyse the implications for India. (250 words)"
+        },
+        {
+          "story": 6,
+          "papers": [
+            "Prelims",
+            "GS1"
+          ],
+          "topics": [
+            "Indian culture - salient aspects of Art Forms from ancient to modern times",
+            "Art and Culture (Prelims: History of India - cultural)"
+          ],
+          "angle": "A government-backed biennale in Delhi, held across heritage sites such as Purana Qila, fits India's use of art and culture as soft power and cultural diplomacy. It also relates to institutions such as the Lalit Kala Akademi and the Ministry of Culture. Revise the contemporary art ecosystem, as Prelims occasionally asks about it.",
+          "static": "Kochi-Muziris Biennale (India's first, 2012); Lalit Kala Akademi (1954); Ministry of Culture and national academies; soft power",
+          "facts": [
+            "Kochi-Muziris Biennale, first held in 2012, is India's first biennale of contemporary art.",
+            "Lalit Kala Akademi, the national academy of fine arts, was set up in 1954.",
+            "Sangeet Natak Akademi (1953) was the first national academy of arts in independent India.",
+            "The Venice Biennale, begun in 1895, is held in Italy."
+          ],
+          "mcq": {
+            "question": "The Kochi-Muziris Biennale, regarded as India's first international biennale of contemporary art, is held in which State?",
+            "options": [
+              "Tamil Nadu",
+              "Kerala",
+              "Karnataka",
+              "Maharashtra"
+            ],
+            "answer": 1,
+            "explain": "Its first edition was in Kochi, Kerala, in 2012."
+          },
+          "mains": "Cultural events and institutions contribute to a nation's soft power. Discuss with reference to India's contemporary arts. (150 words)"
+        },
+        {
+          "story": 7,
+          "papers": [
+            "Prelims",
+            "GS1"
+          ],
+          "topics": [
+            "Indian culture - salient aspects of Art Forms, Literature and Architecture from ancient to modern times",
+            "Ancient history - prehistoric and archaeological sources",
+            "Heritage conservation (Prelims: History of India)"
+          ],
+          "angle": "The link to India is indirect: these are foreign finds, but they illustrate archaeological methods (underwater archaeology, settlement dating) that India also uses. ASI's Underwater Archaeology Wing, set up in 2001, has worked on sites such as Dwarka. Use them as a peg for heritage law and conservation questions.",
+          "static": "ASI (1861); AMASR Act 1958 and 2010 amendment; UNESCO World Heritage Convention 1972; underwater archaeology in India",
+          "facts": [
+            "The Archaeological Survey of India was established in 1861; Alexander Cunningham was its first Director-General.",
+            "ASI works under the Union Ministry of Culture.",
+            "The AMASR Act 1958 treats a monument as ancient if it is at least 100 years old.",
+            "The UNESCO World Heritage Convention was adopted in 1972."
+          ],
+          "mcq": {
+            "question": "Consider the following statements:\n1. The Archaeological Survey of India was established in 1861.\n2. Under the AMASR Act 1958, an ancient monument is one that has existed for not less than 100 years.\n3. The ASI functions under the Ministry of Tourism.\nWhich of the statements given above are correct?",
+            "options": [
+              "1 and 2 only",
+              "2 and 3 only",
+              "1 and 3 only",
+              "1, 2 and 3"
+            ],
+            "answer": 0,
+            "explain": "ASI was founded in 1861 and the AMASR Act uses a 100-year threshold. ASI is under the Ministry of Culture, not Tourism."
+          },
+          "mains": "Archaeology is vital for reconstructing ancient history. Discuss the role of new methods such as underwater archaeology in India. (150 words)"
+        }
+      ],
+      "desk": [
+        {
+          "headline": "Parliament passes Constitution (132nd Amendment) Bill, 2026 and Delimitation (Second) Bill for 33% women's quota",
+          "category": "polity",
+          "papers": [
+            "Prelims",
+            "GS2"
+          ],
+          "summary": "Lok Sabha passed the Constitution (132nd Amendment) Bill, 2026 on 1 December (363-166). Rajya Sabha followed on 3 December by 177-65, along with the Delimitation (Second) Bill and a Union Territories Laws (Amendment) bill. The package enables 33% reservation for women in the Lok Sabha and state assemblies, tied to a fresh delimitation exercise. An earlier version, the 131st Amendment Bill, failed to get a two-thirds majority in the Lok Sabha in April 2026.",
+          "why": "Constitutional amendment procedure, delimitation and women's representation are recurring GS2 and Prelims themes. Revise Article 368 (special majority and state ratification), Articles 81 and 82 (Lok Sabha strength, readjustment after each Census), the Delimitation Commission, and the 106th Amendment (2023).",
+          "facts": [
+            "Lok Sabha passed the 132nd Amendment Bill on 1 December 2026 with 363 votes for and 166 against.",
+            "Rajya Sabha passed it on 3 December 2026 by 177 votes to 65.",
+            "Article 368(2) requires ratification by at least half of the State legislatures for amendments touching the representation of States in Parliament.",
+            "The earlier Constitution (131st Amendment) Bill failed to secure a two-thirds majority in the Lok Sabha in April 2026."
+          ],
+          "mcq": {
+            "question": "Under Article 368, which additional step is required for a constitutional amendment that affects the representation of States in Parliament?",
+            "options": [
+              "Ratification by legislatures of at least half of the States",
+              "Prior approval of the Supreme Court",
+              "Assent of the Governors of all States",
+              "A national referendum"
+            ],
+            "answer": 0,
+            "explain": "Article 368(2) requires, beyond a special majority in each House, ratification by the legislatures of not less than half of the States for amendments touching matters such as representation of States in Parliament. The Constitution has no referendum provision and no Supreme Court approval step."
+          },
+          "sources": [
+            {
+              "name": "The Week: Rajya Sabha passes landmark delimitation bills, 177 ayes to 65 noes",
+              "url": "https://www.theweek.in/news/india/2026/12/03/rajya-sabha-passes-landmark-delimitation-bills-177-ayes-to-65-noes.amp.html"
+            },
+            {
+              "name": "Deccan Herald: Parliament passes 3 bills for implementation of 33% women quota",
+              "url": "https://www.deccanherald.com/india/parliament-passes-3-bills-for-implementation-of-33-women-quota-in-lok-sabha-assemblies-4240622"
+            },
+            {
+              "name": "PRS Legislative Research: The Delimitation Bill, 2026",
+              "url": "https://prsindia.org/billtrack/the-delimitation-bill-2026"
+            }
+          ]
+        },
+        {
+          "headline": "RBI hikes repo rate by 50 bps to 6% and keeps calibrated tightening stance",
+          "category": "economy",
+          "papers": [
+            "Prelims",
+            "GS3"
+          ],
+          "summary": "The Monetary Policy Committee, meeting 2-4 December, raised the repo rate by 50 basis points to 6% on 4 December. The decision was by a 5-1 majority, with one member preferring a 25 bps hike. The RBI retained its calibrated tightening stance. Reports say the move followed inflation breaching the upper tolerance band.",
+          "why": "Monetary policy tools, the MPC and the inflation-targeting framework are staple Prelims and GS3 topics. Revise the RBI Act 1934 (MPC under Section 45ZB), the 4% target with a +/-2% band, and repo, reverse repo, MSF and CRR.",
+          "facts": [
+            "The repo rate was raised by 50 basis points to 6% on 4 December 2026.",
+            "The MPC vote was 5-1; the dissenting member favoured a 25 bps hike.",
+            "The stance remains 'calibrated tightening'.",
+            "Inflation targeting in India is 4% with a tolerance band of 2% on either side."
+          ],
+          "mcq": {
+            "question": "After the RBI's 4 December 2026 policy announcement, what is the policy repo rate?",
+            "options": [
+              "5.75%",
+              "6.00%",
+              "6.25%",
+              "5.50%"
+            ],
+            "answer": 1,
+            "explain": "The MPC raised the repo rate by 50 basis points to 6.00% (from 5.50%), per Deccan Herald and Swarajya. Confirm against the RBI press release."
+          },
+          "sources": [
+            {
+              "name": "RBI press release (monetary policy)",
+              "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116"
+            },
+            {
+              "name": "Deccan Herald: RBI MPC live updates, repo rate hiked by 50 bps to 6%",
+              "url": "https://www.deccanherald.com/business/rbi-mpc-meeting-live-updtaes-repo-rate-hiked-by-50-bps-to-6-4241534"
+            },
+            {
+              "name": "Swarajya: RBI hikes key lending rate by 50 bps to 6%",
+              "url": "https://swarajyamag.com/economy/rbi-hikes-key-lending-rate-by-50-basis-points-to-6-per-cent-after-inflation-breaches-upper-tolerance-limit"
+            }
+          ]
+        },
+        {
+          "headline": "UNESCO inscribes henna traditions on Intangible Cultural Heritage list; India's 17th element",
+          "category": "culture",
+          "papers": [
+            "Prelims",
+            "GS1"
+          ],
+          "summary": "UNESCO inscribed henna traditions at the 21st session of its Intergovernmental Committee for the Safeguarding of Intangible Cultural Heritage in Xiamen, China, on 3 December 2026. It is a multinational nomination led by the UAE, and India is among the participating countries. The Ministry of Culture says this takes India's count of elements on UNESCO's intangible heritage lists to 17.",
+          "why": "UNESCO heritage listings are a regular Prelims question, and the distinction between intangible heritage and World Heritage Sites is often tested. Revise the 2003 UNESCO Convention, its Representative and Urgent Safeguarding lists, and India's earlier inscriptions such as Deepavali in December 2025.",
+          "facts": [
+            "Henna traditions were inscribed on 3 December 2026 at the 21st ICH Committee session in Xiamen, China.",
+            "The nomination is multinational and was led by the UAE.",
+            "Per the Ministry of Culture, India now has 17 elements on UNESCO's intangible heritage lists.",
+            "The 20th ICH session was held at the Red Fort, New Delhi, in December 2025, and Deepavali was inscribed there."
+          ],
+          "mcq": {
+            "question": "The 21st session of the UNESCO Intergovernmental Committee for the Safeguarding of Intangible Cultural Heritage, which inscribed henna traditions, was held in which city?",
+            "options": [
+              "New Delhi",
+              "Xiamen",
+              "Paris",
+              "Abu Dhabi"
+            ],
+            "answer": 1,
+            "explain": "Reports place the 21st session in Xiamen, China, on 3 December 2026. New Delhi hosted the 20th session in December 2025."
+          },
+          "sources": [
+            {
+              "name": "Swarajya: UNESCO inscribes henna traditions, taking India's tally to 17",
+              "url": "https://swarajyamag.com/news-brief/unesco-inscribes-henna-traditions-on-intangible-heritage-list-taking-indias-global-cultural-tally-to-17"
+            },
+            {
+              "name": "Asianet Newsable: Henna rituals inscribed on UNESCO list, India's 17th element",
+              "url": "https://newsable.asianetnews.com/world/henna-rituals-inscribed-on-unesco-list-marking-indias-17th-element-articleshow-p52ewoh"
+            }
+          ]
+        }
+      ],
+      "notes": "Today's India desk has three items instead of five, all dated 1-4 December, because little fresh environment, science or international-relations coverage was found. The RBI figures (50 bps hike to 6%, 5-1 vote) come from news summaries, so confirm them against the RBI press release. Winter Session of Parliament is scheduled for 21-30 December 2026."
+    },
+    "fsot": {
+      "lenses": [
+        {
+          "story": 1,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "Washington's core interests are the US-Israel security relationship, Gaza ceasefire and hostage diplomacy, and regional normalization. The State Department (Bureau of Near Eastern Affairs) and NSC would engage a new government, and US military aid under the 2016 ten-year MOU (about $3.8bn a year) and Congress's appropriations power are the main levers. Washington generally says it works with whichever government Israelis elect; no US position is reported in the story, so treat that as the default stance.",
+          "static": "Parliamentary government formation in Israel: 120-seat Knesset, 61-seat majority, president tasks a member to form a government, and the Knesset must approve it in a confidence vote. Minority governments rely on outside support.",
+          "facts": [
+            "Israel's Knesset has 120 seats; a governing majority is normally 61 seats.",
+            "Israel has no written single constitution; Basic Laws, including Basic Law: The Government, serve as constitutional law.",
+            "Israel uses nationwide proportional representation with an electoral threshold, which makes coalition governments the norm.",
+            "Gadi Eisenkot is a former IDF chief of staff, serving 2015 to 2019."
+          ],
+          "mcq": {
+            "question": "How many seats does the Israeli Knesset have?",
+            "options": [
+              "100",
+              "120",
+              "150",
+              "435"
+            ],
+            "answer": 1,
+            "explain": "The Knesset has 120 members elected by national proportional representation. A coalition normally needs 61 seats for a majority."
+          },
+          "essay": "Should the US government engage differently with a minority Israeli coalition that depends on outside parliamentary support? Argue for or against."
+        },
+        {
+          "story": 2,
+          "areas": [
+            "U.S. Government, History, and Society",
+            "World History and Geography"
+          ],
+          "angle": "The US treats Hamas as a terrorist organization and has backed Israel's right to target its leadership, while pressing for ceasefire terms and civilian protection. Relevant tools are the State Department's Foreign Terrorist Organization designation, Treasury sanctions, and Leahy-law and arms-transfer scrutiny in Congress. Washington's stated reaction is not reported here, so check official statements.",
+          "static": "Foreign Terrorist Organization designation under Section 219 of the Immigration and Nationality Act, and the Hamas structure: the political bureau and the armed wing, the Izz ad-Din al-Qassam Brigades.",
+          "facts": [
+            "The Secretary of State designates Foreign Terrorist Organizations under Section 219 of the Immigration and Nationality Act.",
+            "The US designated Hamas a Foreign Terrorist Organization in 1997.",
+            "Hamas's armed wing is the Izz ad-Din al-Qassam Brigades.",
+            "Hamas has governed Gaza since 2007, after its conflict with Fatah."
+          ],
+          "mcq": {
+            "question": "Which US official has statutory authority to designate a group as a Foreign Terrorist Organization?",
+            "options": [
+              "The Secretary of the Treasury",
+              "The Attorney General",
+              "The Secretary of State",
+              "The Director of National Intelligence"
+            ],
+            "answer": 2,
+            "explain": "Under INA Section 219 the Secretary of State, in consultation with the Treasury and Justice, designates FTOs. Treasury separately administers sanctions."
+          },
+          "essay": "Do targeted killings of militant leaders advance or undermine prospects for a durable Gaza ceasefire? Argue a position for US policy."
+        },
+        {
+          "story": 3,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "A Houthi strike on central Riyadh threatens a key US partner, Gulf energy infrastructure and US personnel and nationals in Saudi Arabia. CENTCOM, the State Department (NEA), and Treasury sanctions are the main tools. The US re-designated the Houthis (Ansar Allah) as an FTO in 2025. Details of this strike are inconsistent, so avoid relying on them.",
+          "static": "Yemen's conflict: the Houthis seized Sanaa in 2014, a Saudi-led coalition intervened in March 2015, and UN Security Council Resolution 2216 (2015) imposed an arms embargo on the Houthis.",
+          "facts": [
+            "Houthis (Ansar Allah) took control of Yemen's capital Sanaa in September 2014.",
+            "A Saudi-led coalition intervened in Yemen in March 2015.",
+            "UN Security Council Resolution 2216 (2015) imposed an arms embargo on Houthi leaders and allied forces.",
+            "Bab-el-Mandeb strait links the Red Sea to the Gulf of Aden, bordering Yemen."
+          ],
+          "mcq": {
+            "question": "Which strait, bordering Yemen, links the Red Sea to the Gulf of Aden?",
+            "options": [
+              "Strait of Hormuz",
+              "Bab-el-Mandeb",
+              "Strait of Malacca",
+              "Bosporus"
+            ],
+            "answer": 1,
+            "explain": "Bab-el-Mandeb lies between Yemen and Djibouti/Eritrea. Hormuz is at the Persian Gulf's mouth."
+          },
+          "essay": "Should the US expand its defense commitments to Saudi Arabia in response to Houthi attacks? Argue for or against."
+        },
+        {
+          "story": 4,
+          "areas": [
+            "U.S. Government, History, and Society",
+            "World History and Geography",
+            "Economics"
+          ],
+          "angle": "US interests are freedom of navigation, oil-market stability, Iran's nuclear program, and force protection in the Gulf. CENTCOM, the Navy's Fifth Fleet, State, and Treasury (OFAC sanctions) are the key actors. Legally, the War Powers Resolution and Congress's power to declare war frame debate over continued strikes. The story reports Trump calling the ceasefire 'on massive life support'.",
+          "static": "War Powers Resolution of 1973: the president must report to Congress within 48 hours of introducing forces into hostilities, and forces must be withdrawn within 60 days, with a 30-day extension, absent authorization. Also the Strait of Hormuz as a chokepoint.",
+          "facts": [
+            "The War Powers Resolution (1973) requires a presidential report to Congress within 48 hours of introducing armed forces into hostilities.",
+            "About one-fifth of global oil consumption passes through the Strait of Hormuz.",
+            "The 2015 JCPOA limited Iran's nuclear program; the US withdrew from it in May 2018.",
+            "The US Navy's Fifth Fleet is headquartered in Bahrain."
+          ],
+          "mcq": {
+            "question": "Under the War Powers Resolution of 1973, within what period must the President report to Congress after introducing US forces into hostilities?",
+            "options": [
+              "24 hours",
+              "48 hours",
+              "30 days",
+              "60 days"
+            ],
+            "answer": 1,
+            "explain": "The report is due within 48 hours. The 60-day clock, plus a 30-day withdrawal extension, runs from that report."
+          },
+          "essay": "Should Congress require explicit authorization before the US continues strikes on Iran? Argue for or against."
+        },
+        {
+          "story": 5,
+          "areas": [
+            "U.S. Government, History, and Society",
+            "Economics"
+          ],
+          "angle": "The Fed's independence, congressional control after the transition, and export controls on advanced chips to China all shape US economic statecraft. Commerce's Bureau of Industry and Security administers export controls under the Export Control Reform Act of 2018. The Fed sets rates through the FOMC under its statutory mandate. Treat the specific claims in the story as unverified headline-level reports.",
+          "static": "Fed independence and dual mandate (maximum employment, stable prices, moderate long-term interest rates); the 20th Amendment sets the start of congressional terms at noon on January 3; and BIS export controls.",
+          "facts": [
+            "The 20th Amendment sets the start of congressional terms at noon on January 3.",
+            "The Federal Reserve's statutory mandate is maximum employment, stable prices and moderate long-term interest rates.",
+            "The FOMC has 12 voting members, including the seven Board governors.",
+            "Commerce's Bureau of Industry and Security administers US dual-use export controls."
+          ],
+          "mcq": {
+            "question": "Which is part of the Federal Reserve's statutory mandate set by Congress?",
+            "options": [
+              "Maximum employment",
+              "A balanced federal budget",
+              "A fixed exchange-rate target",
+              "Balanced trade"
+            ],
+            "answer": 0,
+            "explain": "The Federal Reserve Act directs the Fed to promote maximum employment, stable prices and moderate long-term interest rates. The others are not mandated."
+          },
+          "essay": "Should a President publicly press the Federal Reserve to cut interest rates? Argue for or against, addressing central bank independence."
+        },
+        {
+          "story": 6,
+          "areas": [
+            "World History and Geography"
+          ],
+          "angle": "Details are thin, so the angle is general. Cultural events like biennales are part of India's soft power, which matters to the US-India partnership, the Quad, and State's Bureau of Educational and Cultural Affairs, which runs US public diplomacy and exchanges. Washington has no reported position on this event.",
+          "static": "India's political geography and cultural diplomacy: New Delhi is the capital, the PM heads government, and the Indian Council for Cultural Relations promotes cultural exchange. India's first biennale was Kochi-Muziris (2012).",
+          "facts": [
+            "New Delhi is India's capital; the Prime Minister heads the government, with the President as ceremonial head of state.",
+            "The Kochi-Muziris Biennale, in Kerala, launched in 2012 as India's first international biennale.",
+            "The Venice Biennale, founded in 1895, is the oldest and best-known art biennale.",
+            "The Indian Council for Cultural Relations was founded in 1950 to promote cultural exchange."
+          ],
+          "mcq": {
+            "question": "In which Indian state was the Kochi-Muziris Biennale, India's first international art biennale, launched in 2012?",
+            "options": [
+              "Kerala",
+              "Maharashtra",
+              "Tamil Nadu",
+              "Rajasthan"
+            ],
+            "answer": 0,
+            "explain": "Kochi is in Kerala. The Biennale was first held in December 2012."
+          },
+          "essay": "How valuable is cultural diplomacy compared with traditional security cooperation in the US-India relationship? Argue a position."
+        },
+        {
+          "story": 7,
+          "areas": [
+            "World History and Geography"
+          ],
+          "angle": "Archaeological finds relate to US cultural heritage diplomacy. The State Department runs the Ambassadors Fund for Cultural Preservation, and the Cultural Property Implementation Act of 1983 implements the 1970 UNESCO Convention through import restrictions and bilateral agreements. These stories are headline-level, with no reported US position.",
+          "static": "Periodization and regions: prehistoric/Neolithic settlements (agriculture, sedentism), Roman Anatolia, and Egypt's Western Desert, part of the Sahara. Also the 1970 UNESCO Convention on illicit trafficking in cultural property.",
+          "facts": [
+            "The Neolithic period is marked by the adoption of farming and permanent settlement.",
+            "Rome gained its first Anatolian province, Asia, in 133 BC.",
+            "The Western Desert covers roughly two-thirds of Egypt's land area.",
+            "The US Cultural Property Implementation Act (1983) implements the 1970 UNESCO Convention."
+          ],
+          "mcq": {
+            "question": "Which international instrument does the US Cultural Property Implementation Act of 1983 implement?",
+            "options": [
+              "1954 Hague Convention on the Law of Armed Conflict",
+              "1970 UNESCO Convention on illicit trafficking in cultural property",
+              "1972 World Heritage Convention",
+              "1982 UN Convention on the Law of the Sea"
+            ],
+            "answer": 1,
+            "explain": "The CPIA implements Articles 7(b) and 9 of the 1970 UNESCO Convention, allowing import restrictions on cultural property."
+          },
+          "essay": "Should the US use bilateral cultural property agreements as a tool of foreign policy? Argue for or against."
+        }
+      ],
+      "desk": [
+        {
+          "headline": "NATO foreign ministers meet in Brussels as Rubio warns Ukraine war could spread",
+          "category": "Foreign policy",
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "summary": "NATO foreign ministers met in Brussels on December 2, 2026, with Secretary of State Marco Rubio attending. Rubio backed Poland's right to defend itself after Russian missiles entered Polish airspace on November 20, but NATO Secretary General Mark Rutte said there was 'at this point, no consensus' on intercepting missiles over Ukraine. Rubio also said he would not tell Ukraine how to fight its war.",
+          "why": "The FSOT often probes US alliance commitments and NATO decision-making. Revise Article 5 of the North Atlantic Treaty (collective defence), the consensus rule in the North Atlantic Council, and how hybrid attacks are treated.",
+          "facts": [
+            "NATO foreign ministers met in Brussels on December 2, 2026.",
+            "Three Russian cruise missiles entered Polish airspace on November 20, per Al Jazeera.",
+            "NATO has not invoked Article 5 during Russia's war on Ukraine."
+          ],
+          "mcq": {
+            "question": "Which NATO provision treats an armed attack on one member as an attack on all?",
+            "options": [
+              "Article 2",
+              "Article 4",
+              "Article 5",
+              "Article 10"
+            ],
+            "answer": 2,
+            "explain": "Article 5 is the collective defence clause. Article 4 provides for consultations, Article 10 covers accession, and Article 2 covers political and economic cooperation."
+          },
+          "sources": [
+            {
+              "name": "Al Jazeera: As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
+              "url": "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in"
+            },
+            {
+              "name": "NATO: Foreign ministers address security challenges and strong support for Ukraine",
+              "url": "https://nato.int/en/news-and-events/articles/news/2026/12/02/nato-foreign-ministers-address-security-challenges-and-strong-support-for-ukraine"
+            }
+          ]
+        },
+        {
+          "headline": "Senior State Department officials depart ahead of Democratic-controlled Congress",
+          "category": "Government",
+          "areas": [
+            "U.S. Government, History, and Society"
+          ],
+          "summary": "An AP report dated December 3, 2026 says at least six senior State Department officials have left since mid-October, all but one appointed by Trump or the White House. Departures include executive secretary Lisa Kenna, who announced her retirement in mid-November, and legal adviser Brock Dahl, who plans to resign by the end of December. The exits come as Democrats prepare to take control of Congress in January and have pledged investigations, including into the USAID shutdown.",
+          "why": "Candidates should understand congressional oversight of the executive branch and the roles of career versus political appointees at State. Revise the Foreign Service Act, Senate confirmation of ambassadors, and how divided government changes investigations.",
+          "facts": [
+            "At least six senior State officials have left since mid-October, per AP.",
+            "Kimberly Guilfoyle, ambassador to Greece, resigned in mid-October under pressure over corruption allegations.",
+            "Policy planning chief Jeremy Lewin was removed in late October.",
+            "Republicans lost both chambers in the midterms; Democrats take control in January."
+          ],
+          "mcq": {
+            "question": "Which congressional function will Democrats chiefly use to examine the USAID shutdown?",
+            "options": [
+              "Treaty ratification",
+              "Oversight and investigations",
+              "Impeachment of judges",
+              "Apportionment"
+            ],
+            "answer": 1,
+            "explain": "Committees use oversight powers (hearings, subpoenas, document requests) to investigate executive actions. Ratification, judicial impeachment and apportionment are different functions."
+          },
+          "sources": [
+            {
+              "name": "AJC (AP): State Department sees high-level departures before Democrats take control of Congress",
+              "url": "https://www.ajc.com/news/2026/12/state-department-sees-high-level-departures-before-democrats-take-control-of-congress/"
+            }
+          ]
+        },
+        {
+          "headline": "Congress faces December 11 funding deadline amid Iran war funding dispute",
+          "category": "Government",
+          "areas": [
+            "U.S. Government, History, and Society",
+            "Economics"
+          ],
+          "summary": "A stopgap signed September 2 funds the government through December 11, and a lapse could begin December 12. As of November 30, none of the 12 FY2027 appropriations bills had become law; the House had passed three and the Senate none. Some Democratic senators, including Chris Van Hollen, want any stopgap to bar funds for the Iran conflict, while Republicans such as Tom Cole want full-year bills.",
+          "why": "The appropriations process and shutdowns are core US government material. Revise the Antideficiency Act, the Constitution's Appropriations Clause (Art. I, Sec. 9), continuing resolutions, and the 60-vote Senate cloture threshold.",
+          "facts": [
+            "Federal funding expires December 11, 2026; a lapse could start December 12.",
+            "As of Nov. 30, none of 12 FY2027 appropriations bills had become law.",
+            "The House had passed three FY2027 bills and the Senate none as of Nov. 30.",
+            "The White House requested $5 billion for Golden Dome missile defense."
+          ],
+          "mcq": {
+            "question": "What is the usual stopgap measure Congress passes to keep agencies funded when regular appropriations bills are not enacted?",
+            "options": [
+              "A rescission package",
+              "A continuing resolution",
+              "A reconciliation bill",
+              "A supplemental authorization"
+            ],
+            "answer": 1,
+            "explain": "A continuing resolution funds agencies temporarily, usually at prior-year levels. Rescissions cancel funds, reconciliation is a budget procedure, and authorizations do not appropriate money."
+          },
+          "sources": [
+            {
+              "name": "WJLA: Congress faces Dec. 11 deadline to avoid another government shutdown",
+              "url": "https://wjla.com/news/local/story/congress-government-shutdown-deadling-holidays-capitol-hill-extension-funding-gap-givernment-operations-defense-spending-iran-military-washington-dc-local-maryland"
+            }
+          ]
+        },
+        {
+          "headline": "US economy unexpectedly sheds 6,000 jobs in November; unemployment falls to 4.0%",
+          "category": "Economy",
+          "areas": [
+            "Economics",
+            "Mathematics and Statistics"
+          ],
+          "summary": "The Labor Department's report released December 4, 2026 showed payrolls fell by 6,000 in November, against forecasts of about 90,000 (Bloomberg and Reuters). The unemployment rate fell to 4.0% from 4.1% (Al Jazeera). October's gain was revised down to 144,000 from 165,000, and the 12-month average gain is 67,000 per month.",
+          "why": "Labour-market indicators and the Fed's dual mandate are staple Economics topics. Revise how the unemployment rate is calculated, why it can fall when the labour force shrinks, and the difference between payroll (establishment) and household surveys.",
+          "facts": [
+            "Payrolls fell 6,000 in November 2026, per the Dec. 4 report.",
+            "Economists forecast about +90,000 jobs (Bloomberg and Reuters).",
+            "October's gain was revised to 144,000 from 165,000.",
+            "The unemployment rate was 4.0%, down from 4.1%."
+          ],
+          "mcq": {
+            "question": "Forecasts were +90,000 jobs and the actual figure was -6,000. By how many jobs did the actual figure miss the forecast?",
+            "options": [
+              "84,000",
+              "90,000",
+              "96,000",
+              "106,000"
+            ],
+            "answer": 2,
+            "explain": "90,000 - (-6,000) = 96,000."
+          },
+          "sources": [
+            {
+              "name": "Al Jazeera: US job market shrinks unexpectedly as economy loses 6,000 jobs",
+              "url": "https://www.aljazeera.com/economy/2026/12/4/us-job-market-shrinks-as-economy-loses-6000-jobs"
+            }
+          ]
+        },
+        {
+          "headline": "Senate rejected Iran war powers measure 51-48 on 19 November (background to the funding fight)",
+          "category": "Government",
+          "areas": [
+            "U.S. Government, History, and Society"
+          ],
+          "summary": "On November 19, 2026 the Senate rejected a measure to limit Trump's war powers in Iran, 51-48, with three Republicans voting for it. The House has passed Iran war powers resolutions in 2026. Iran war restrictions are now a sticking point in the December 11 funding talks. This vote is older than the 48-hour window and is included as background.",
+          "why": "Questions on separation of powers often cover war powers. Revise the 1973 War Powers Resolution (60-day clock, concurrent-resolution issues after INS v. Chadha) and Congress's power to declare war and control funding.",
+          "facts": [
+            "The Senate vote on Nov. 19, 2026 was 51-48 against the measure.",
+            "The House has passed Iran war powers resolutions in 2026, per Al Jazeera.",
+            "A presidential veto would require two-thirds of each chamber to override."
+          ],
+          "mcq": {
+            "question": "Which 1973 law requires the president to notify Congress after introducing US forces into hostilities and sets a 60-day clock?",
+            "options": [
+              "Authorization for Use of Military Force of 2001",
+              "War Powers Resolution",
+              "National Security Act of 1947",
+              "Neutrality Act"
+            ],
+            "answer": 1,
+            "explain": "The War Powers Resolution of 1973 requires notification within 48 hours and limits deployments to 60 days without congressional authorization."
+          },
+          "sources": [
+            {
+              "name": "Al Jazeera: Senate Republicans reject measure to limit Trump's war powers in Iran",
+              "url": "https://aljazeera.com/news/2026/11/19/senate-republicans-in-us-reject-measure-to-limit-trumps-war-powers-in-iran"
+            },
+            {
+              "name": "CFR: Congress declines to demand a say in the Iran war",
+              "url": "https://www.cfr.org/articles/congress-declines-to-demand-a-say-in-the-iran-war"
+            }
+          ]
+        }
+      ],
+      "notes": "Figures on the Washington desk come largely from news summaries. Check the unemployment figure against the Bureau of Labor Statistics and the Senate war-powers vote against the Senate record. The war-powers item is older than 48 hours and is included as background to the funding dispute. No Supreme Court or society item could be verified for this window."
+    }
+  },
+  "counsel": {
+    "overview": "Today's stories share a single thread: long-standing leaders and settled arrangements are under strain while the wars around the Gulf refuse to settle. In Israel, Eisenkot's claim to have formed a government could end Netanyahu's long tenure, even as a reported strike on Hamas's military chief shows the Gaza war continuing. Houthi drones reaching Riyadh and the US-Iran standoff over Hormuz show the same conflict spreading across the Gulf. In Washington, Schumer's reported 2028 exit and the arrival of a Democratic Congress on 3 January point to a reshuffling of power that will test the White House's executive-led approach. Culture and archaeology, from the India Biennale to a drowned Croatian foundation, are a quieter reminder of how long societies have built and rebuilt.",
+    "omens": [
+      {
+        "title": "Leadership change after long tenures",
+        "detail": "Netanyahu may lose power if Eisenkot wins a confidence vote (story 1), and Schumer is reported to be leaving the Senate leadership track in 2028 (story 5). Muninn's precedents, the fragile 2021 Bennett-Lapid coalition and Reid's 2015 early retirement, show that such transitions can be unstable or smooth."
+      },
+      {
+        "title": "Decapitation without settlement",
+        "detail": "Israel's killing of Hamas military chiefs (story 2) follows a series of earlier strikes, and none has ended the war. Muninn's precedent of Yassin and Rantisi in 2004 suggests Hamas survives such losses."
+      },
+      {
+        "title": "The Gulf as one theatre",
+        "detail": "Houthi strikes on Riyadh (story 3) and the Hormuz standoff (story 4) both sit inside the US-Iran confrontation, whose ceasefire Trump calls on 'massive life support'. Reports on the Riyadh strikes conflict, so treat details as unconfirmed."
+      },
+      {
+        "title": "A new Congress, new scrutiny",
+        "detail": "Democrats take Congress on 3 January (story 5), with oversight of chip exports to China and pressure on the Fed on their horizon. The same shift will shape Iran war funding debates in Washington."
+      }
+    ],
+    "method": "Huginn searched today's news first. Muninn then flew one memory flight per story, in parallel, to find what led up to it, while the UPSC and FSOT researchers wrote exam lenses and desks. Odin's counsel combines both ravens' reports. The ravens use live web search, so check early figures against the linked sources."
+  }
+}
