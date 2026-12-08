@@ -1,0 +1,1135 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T00:35:05.615Z",
+  "huginn": {
+    "date": "2026-12-08",
+    "overview": "The world is watching three overlapping standoffs. The US-Iran confrontation around the Strait of Hormuz is unresolved. Israel's post-election coalition deadline has just passed. Sudan's mediation framework is cracking after the UAE walked out. Meanwhile Asia's diplomacy is reshuffling around a rare Kim-Xi state visit.",
+    "stories": [
+      {
+        "headline": "Eisenkot races Israel's coalition deadline as unity talks with Netanyahu falter",
+        "category": "geopolitics",
+        "region": "Middle East",
+        "summary": "President Isaac Herzog tasked Gadi Eisenkot with forming Israel's next government on 8 November, giving him 28 days, which expired on 6 December. The law allows up to 14 more days. Eisenkot's bloc holds 48 of 120 seats against Netanyahu's 53, with Arab parties on 19, and a government needs 61. Reports before the deadline said he planned to tell Herzog a government was ready, and others said he might seek an extension. Which he chose was not confirmed at the time of writing.",
+        "analysis": "Israel's parliamentary system rewards whoever can assemble 61 seats, not whoever wins the most votes. Eisenkot's bloc therefore depends on Arab parties, which his ally Naftali Bennett reportedly opposes relying on. Netanyahu has offered a rotation or unity arrangement, and Eisenkot has rejected serving under him. If Eisenkot fails, Herzog can hand the task to another MK, who gets 28 days with no extension, and Netanyahu is considered the likeliest choice. The outcome shapes Israel's Gaza, Iran and Lebanon policy.",
+        "watch": "Whether Eisenkot has notified Herzog or been granted an extension to about 20 December, and whether a confidence vote is scheduled within the following week.",
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/1/eisenkot-inks-deal-with-bennett-can-he-form-a-government-now"
+          },
+          {
+            "name": "Ynetnews",
+            "url": "https://www.ynetnews.com/article/bjiyvxeeqg"
+          }
+        ]
+      },
+      {
+        "headline": "Tanker blasts in Hormuz, with Iran blaming mines and the US disputing it",
+        "category": "geopolitics",
+        "region": "Middle East / Gulf",
+        "summary": "Iran's Revolutionary Guards said that around 1 December and again in the days since, three oil tankers struck naval mines in the Strait of Hormuz. US Central Command said on 29 November that it destroyed an Iranian maritime drone trying to lay mines. It says the main shipping lanes are free of mines and has called some IRGC mine claims false, attributing one tanker hit to an Iranian missile and drone. Iran says normal shipping will not resume until the US lifts its naval blockade of Iranian ports and ends the war.",
+        "analysis": "Hormuz carries a large share of the world's seaborne oil, so each contested incident moves insurance rates and diplomacy. Both sides are contesting the narrative: Iran wants to show the strait is unsafe without its consent, and Washington wants to show it is open. Pakistan has mediated since the April Islamabad talks, the first direct senior US-Iran meeting since 1979, and a June memorandum reportedly broke down when fighting resumed. The cause of the blasts remains independently unverified.",
+        "watch": "Whether Pakistan convenes a fresh round of US-Iran talks and whether the US blockade is eased.",
+        "sources": [
+          {
+            "name": "gCaptain",
+            "url": "https://gcaptain.com/irans-revolutionary-guards-say-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz/"
+          },
+          {
+            "name": "Gulf News",
+            "url": "https://gulfnews.com/world/mena/us-disputes-iran-mine-claim-says-el-gaia-crude-oil-tanker-was-hit-by-iranian-missile-and-drone-instead-1.500674671"
+          },
+          {
+            "name": "Arab News",
+            "url": "https://www.arabnews.com/node/2652789/pakistan"
+          }
+        ]
+      },
+      {
+        "headline": "UAE quits the Sudan Quad as peace efforts falter",
+        "category": "geopolitics",
+        "region": "Africa / Gulf",
+        "summary": "On 2 December the UAE announced it was leaving the four-country Quad (US, Saudi Arabia, Egypt, UAE) working to end Sudan's civil war, with immediate effect. It cited a lack of consensus on its proposed peace roadmap and called its role in Sudan purely humanitarian. Sudan's government welcomed the exit. Secretary of State Marco Rubio said Washington wants a 60 to 90 day humanitarian ceasefire.",
+        "analysis": "Khartoum had refused to engage with the Quad because the UAE has long been accused of backing the Rapid Support Forces, which Abu Dhabi denies. The exit may remove that objection but also removes a key party with leverage over the RSF. Saudi Arabia, Egypt, Qatar, France and the UK may take larger roles. Humanitarian conditions remain dire, with fewer than 70,000 people reportedly left in El Fasher and over 11 million people displaced.",
+        "watch": "Whether Saudi Arabia and Egypt launch a new mediation track and whether a humanitarian truce is agreed.",
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/3/what-does-the-uaes-quad-withdrawal-mean-for-sudans-peace-process"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan"
+          },
+          {
+            "name": "Daily Maverick",
+            "url": "https://www.dailymaverick.co.za/article/2026-12-02-uae-pulls-out-of-sudan-peace-group-as-efforts-to-end-war-falter.md"
+          }
+        ]
+      },
+      {
+        "headline": "Kim Jong Un makes first North Korean state visit to China in 44 years",
+        "category": "geopolitics",
+        "region": "East Asia",
+        "summary": "Kim Jong Un arrived in Beijing by armored train on 1 December for a state visit at Xi Jinping's invitation, the first by a North Korean leader in 44 years. The two held a welcome ceremony and talks at the Great Hall of the People, and the visit was expected to run through Wednesday. Xinhua gave no details of what was discussed.",
+        "analysis": "North Korea has leaned heavily on Russia since 2022, and the visit signals a balancing move back toward its largest economic lifeline, China. Analysts quoted say it builds Kim's leverage before any renewed diplomacy with the United States. For Beijing, hosting Kim reasserts its role as the key actor on the peninsula. The Korea Times and others read it as a rebalancing, not a break with Moscow.",
+        "watch": "Any joint statement on trade, aid or denuclearization language, and any signal of a US-North Korea meeting.",
+        "sources": [
+          {
+            "name": "Korea JoongAng Daily",
+            "url": "https://www.koreajoongangdaily.com/korea/kim-jongun-meets-xi-jinping-in-beijing-on-north-koreas-first-state-visit-in-44-years/12999949"
+          },
+          {
+            "name": "Korea Times",
+            "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen"
+          },
+          {
+            "name": "Cyprus Mail",
+            "url": "https://cyprus-mail.com/2026/12/01/hosting-kim-for-first-state-visit-chinas-xi-urges-deeper-ties"
+          }
+        ]
+      },
+      {
+        "headline": "Winter storms flood Gaza displacement camps as Trump's Board of Peace meets",
+        "category": "geopolitics",
+        "region": "Middle East",
+        "summary": "A roundup of 4 December reports that Gaza's Winter Emergency Committee declared displacement sites disaster areas after repeated storms flooded tents, and many schools suspended classes. Separately, a roundup of Middle East news reported that Trump convened his Board of Peace to advance his Gaza plan. Sourcing for this item is thinner than for the others.",
+        "analysis": "The 20-point Gaza plan and its coordination mechanisms were meant to move from ceasefire to reconstruction. The humanitarian reality, with shelter shortages and flooding, tests whether the political framework can deliver. Delays in reconstruction and aid access are central to whether the ceasefire holds.",
+        "watch": "Aid and shelter deliveries, and any decision by the Board of Peace on a stabilization force.",
+        "sources": [
+          {
+            "name": "Drop Site News",
+            "url": "https://dropsitenews.com/p/palestinian-death-israeli-prison-democrats-house-hezbollah-lebanon"
+          },
+          {
+            "name": "Le Temps",
+            "url": "https://www.letemps.ch/en/world/middle-east/middle-east-our-coverage-from-30-november-to-2-december-2026"
+          }
+        ]
+      },
+      {
+        "headline": "Roman-era marble statue unearthed at ancient Perge in southwestern Turkey",
+        "category": "history",
+        "region": "Turkey / Mediterranean",
+        "summary": "A Roman-era statue has been found at the ancient city of Perge in southwestern Turkey, according to Archaeology magazine and Turkish press. The roughly 1,800-year-old marble figure bears marks on the forehead suggesting a metal wreath once crowned it. Ministry announcement dates are reported inconsistently, so the exact date is uncertain.",
+        "analysis": "Perge in Pamphylia was a prosperous Roman city known for its theatre, stadium and colonnaded street, and its elites paid for public statuary. Such portraits help date civic life and show how local notables used Roman imperial styles. Finds like this are also part of Turkey's heritage promotion and tourism strategy.",
+        "watch": "Publication of the excavation team's identification of who the statue depicts and its dating.",
+        "sources": [
+          {
+            "name": "Archaeology magazine",
+            "url": "https://archaeology.org/?p=63346"
+          },
+          {
+            "name": "Archaeology magazine news",
+            "url": "https://archaeology.org/news/131016-germany-prehistory-migration-dna"
+          }
+        ]
+      }
+    ],
+    "threads_to_watch": [
+      "Eisenkot coalition mandate and Knesset vote",
+      "Hormuz mine claims and US naval blockade",
+      "Pakistan-mediated US-Iran talks",
+      "Sudan mediation after UAE exit",
+      "Kim-Xi summit outcomes",
+      "Gaza winter humanitarian crisis and Board of Peace"
+    ],
+    "notes": "Today's brief carries six stories rather than seven, and has no culture story or coverage of Europe, the Americas, South Asia or the Russia-Ukraine front. The Israel story could not be updated beyond 6 December. The Gaza item rests on thinner sourcing, and the Perge announcement date is uncertain."
+  },
+  "muninn": {
+    "date": "2026-12-07",
+    "overview": "The recent past shows stalemates in several places. Israel's election left two blocs short of a majority. Hormuz is contested by competing mine and attack claims. Sudan's Quad lost a member whose conduct was disputed. Alongside this, Kim's Beijing visit shows great-power patrons being re-engaged as wars drag on.",
+    "on_this_day": {
+      "year": 1941,
+      "event": "On 7-8 December 1941 Japan attacked Pearl Harbor, and the US declared war on Japan the next day. The 7th in Hawaii was 8 December across the date line in Asia.",
+      "why_it_matters": "A naval blockade and oil embargo on Japan helped push it into the attack. That echoes today's US blockade of Iranian ports and the Hormuz oil standoff."
+    },
+    "memories": [
+      {
+        "story": 1,
+        "yesterday": "Eisenkot's 28-day mandate, given on 8 Nov, ran out on 6 Dec. Under Israeli law Herzog may grant up to 14 more days, which would run to about 20 Dec. Just before the deadline Eisenkot was reported to be weighing an extension request, after Bennett ruled out a minority government backed by Arab parties. Netanyahu's offer of a unity government under his own leadership has been rejected so far.",
+        "backstory": "The 2026 election left Netanyahu's religious-nationalist bloc on 53 seats, eight short of 61. The parties opposed to him held 48, and the Arab-led parties held 19. Neither side has a clear majority without them. Herzog first held back the mandate, then tasked Eisenkot on 8 Nov after 67 MKs recommended him, including the Arab-led parties. Eisenkot has ruled out sitting in government with the Arab parties but needs them outside the coalition. Netanyahu has pitched a unity government on his terms. Reports say these include no state inquiry into 7 October during its term. If Eisenkot fails, the mandate goes to Netanyahu for 28 days with no extension.",
+        "precedent": "After the April 2019 election Netanyahu could not form a government, and the Knesset dissolved rather than hand the mandate to another candidate. Israel then went through repeated elections. The lesson is that a mandate deadlock can lead to another election rather than a government.",
+        "timeline": [
+          {
+            "date": "2026-10",
+            "event": "Israeli election leaves Netanyahu's bloc on 53 seats, the opposition on 48 and the Arab parties on 19"
+          },
+          {
+            "date": "2026-11-06",
+            "event": "Herzog announces he will name a candidate on Sunday, after 67 MKs back Eisenkot"
+          },
+          {
+            "date": "2026-11-08",
+            "event": "Herzog formally tasks Eisenkot with forming a government, with 28 days"
+          },
+          {
+            "date": "2026-11",
+            "event": "Netanyahu and Eisenkot meet on a unity government and part without agreement"
+          },
+          {
+            "date": "2026-12-06",
+            "event": "The 28-day mandate period ends. An extension of up to 14 days is possible"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera: Eisenkot open to Netanyahu joining next government",
+            "url": "https://aljazeera.com/news/2026/11/8/israels-president-tasks-eisenkot-to-form-new-coalition-government"
+          },
+          {
+            "name": "Al Jazeera: Can Netanyahu and Eisenkot form a unity government",
+            "url": "https://www.aljazeera.com/news/2026/11/15/can-netanyahu-and-eisenkot-form-a-unity-government-in-israel"
+          },
+          {
+            "name": "Ynet: Eisenkot mulls mandate extension",
+            "url": "https://www.ynetnews.com/article/bk11ylc0jmg"
+          },
+          {
+            "name": "Israel Hayom, 8 Nov 2026",
+            "url": "https://www.israelhayom.com/2026/11/08/eisenkot-tasked-with-forming-government-calls-for-unity/"
+          }
+        ]
+      },
+      {
+        "story": 2,
+        "yesterday": "Iranian media reported another tanker exploding in Hormuz after striking a mine on 29 Nov. Tasnim said it had left an Iran-designated route. On the same day CENTCOM said it struck an Iranian uncrewed vessel that was trying to lay mines. The US keeps denying Iran's mine explanation for tanker blasts. The US blockade of Iranian ports continues.",
+        "backstory": "The US-Iran war has turned Hormuz into a contested corridor. The IRGC says ships must use routes it designates, and it blames mines for tanker explosions. CENTCOM says it cleared the lanes of mines in August. In the El Gaia case it said an Iranian missile and drone caused the damage, not a mine. The US has enforced a naval blockade of Iranian ports and redirected dozens of vessels. Pakistan, with Army Chief Asim Munir shuttling to Tehran, is the main mediator, building on the April Islamabad talks. No binding deal has resulted.",
+        "precedent": "In the 1980s Tanker War, Iran and Iraq attacked shipping in the Gulf, and Iran laid mines in 1987-88. The US reflagged Kuwaiti tankers and escorted them under Operation Earnest Will, and the USS Samuel B. Roberts hit a mine in 1988. The lesson is that mines in a chokepoint are cheap to lay and hard to attribute, and they risk escalation.",
+        "timeline": [
+          {
+            "date": "2026-04",
+            "event": "Islamabad talks between the US and Iran, with Pakistan mediating"
+          },
+          {
+            "date": "2026-08",
+            "event": "CENTCOM says it has cleared international lanes in Hormuz of mines"
+          },
+          {
+            "date": "2026-10-18",
+            "event": "IRGC says two tankers caught fire after hitting mines"
+          },
+          {
+            "date": "2026-11-29",
+            "event": "Iran reports a tanker exploding on a mine. CENTCOM says it struck a mine-laying Iranian drone boat"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera: Iran says two tankers catch fire after hitting mines",
+            "url": "https://www.aljazeera.com/news/2026/10/18/iran-says-two-tankers-catch-fire-after-hitting-mines-in-strait-of-hormuz"
+          },
+          {
+            "name": "Gulf News: US disputes Iran mine claim on El Gaia",
+            "url": "https://gulfnews.com/world/mena/us-disputes-iran-mine-claim-says-el-gaia-crude-oil-tanker-was-hit-by-iranian-missile-and-drone-instead-1.500674671"
+          },
+          {
+            "name": "SCMP: Oil tanker has exploded in Strait of Hormuz, says IRGC",
+            "url": "https://www.scmp.com/news/world/middle-east/article/3367515/oil-tanker-has-exploded-strait-hormuz-says-irans-irgc"
+          },
+          {
+            "name": "Maritime Executive: As diplomacy picks up, Iran claims mine strike",
+            "url": "https://maritime-executive.com/article/as-diplomacy-picks-up-iran-claims-mine-strike-on-ship-in-strait-of-hormuz"
+          }
+        ]
+      },
+      {
+        "story": 3,
+        "yesterday": "On 2 Dec the UAE announced it was leaving the Sudan Quad with immediate effect. It said its vision for peace had not won consensus and that it could better support efforts from outside the group. Secretary of State Rubio urged the UAE to help deliver a 60-90 day humanitarian ceasefire, whether through the Quad or unilaterally. The group is now three countries: the US, Saudi Arabia and Egypt.",
+        "backstory": "The Quad (US, Saudi Arabia, Egypt, UAE) put forward a plan in September 2025 for a three-month humanitarian truce, then a permanent ceasefire and a nine-month transition to civilian rule. Sudan's army chief rejected it, alleging that the UAE's role made the Quad biased. The UAE is widely accused of backing the Rapid Support Forces, which it denies. In February 2026 an Emirati diplomat said the UAE would not withdraw from the Quad's efforts. Analysts link the exit to the failure of the Quad's diplomacy and to the UAE's shifting priorities, including its push to elect Lana Nusseibeh as UN secretary-general.",
+        "precedent": "The Syrian 'Friends of Syria' contact groups of 2012-2015 fragmented as members backed rival factions and their mediation lost credibility. The lesson is that a mediating group whose members back different sides cannot broker a lasting ceasefire.",
+        "timeline": [
+          {
+            "date": "2025-09",
+            "event": "Quad proposes a humanitarian truce, ceasefire and nine-month civilian transition"
+          },
+          {
+            "date": "2025-late",
+            "event": "Sudan's army chief rejects the plan and accuses the UAE of bias"
+          },
+          {
+            "date": "2026-02-26",
+            "event": "Senior Emirati diplomat says the UAE will not withdraw from the Quad's efforts"
+          },
+          {
+            "date": "2026-12-02",
+            "event": "UAE withdraws from the Quad with immediate effect"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera: UAE withdraws from Quad group set up to end war in Sudan",
+            "url": "https://aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan"
+          },
+          {
+            "name": "Al Jazeera: What does the UAE's Quad withdrawal mean",
+            "url": "https://www.aljazeera.com/news/2026/12/3/what-does-the-uaes-quad-withdrawal-mean-for-sudans-peace-process"
+          },
+          {
+            "name": "Africanews: UAE withdraws from Sudan Quad peace talks",
+            "url": "https://www.africanews.com/2026/12/02/uae-withdraws-from-sudan-quad-peace-talks-as-ceasefire-efforts-stall/"
+          },
+          {
+            "name": "The National: UAE will not withdraw from efforts (Feb 2026)",
+            "url": "https://www.thenationalnews.com/news/uae/2026/02/26/uae-wont-withdraw-from-efforts-to-achieve-lasting-peace-in-sudan-says-senior-diplomat"
+          }
+        ]
+      },
+      {
+        "story": 4,
+        "yesterday": "On 1 Dec Kim and his wife Ri Sol-ju were welcomed at the Great Hall of the People, followed by a summit with Xi and a state banquet. Xi pledged more high-level exchanges, stable trade and cooperation on cross-border infrastructure. Reports found no detailed agreements beyond these general pledges.",
+        "backstory": "The last North Korean state visit to China was by Kim Il Sung in 1982. Kim Jong Il never made one, and Kim Jong Un has made several unofficial trips, with this described as his seventh visit to China. Ties cooled after China backed UN sanctions on the North in 2017 and North Korea grew closer to Russia in the war in Ukraine. Xi visited Pyongyang in June 2026, his first visit in seven years, and the Beijing state visit returns that call. Prospects for US-North Korea talks remain unclear.",
+        "precedent": "Kim Il Sung's 1982 state visit to Beijing came as China was reorienting under Deng Xiaoping, and Pyongyang sought to keep its patron's backing. The lesson is that the North uses high-level visits to China to secure economic support and balance its other partners.",
+        "timeline": [
+          {
+            "date": "1982",
+            "event": "Kim Il Sung makes the last North Korean state visit to China"
+          },
+          {
+            "date": "2018-2019",
+            "event": "Kim Jong Un makes several unofficial trips to China around his summits with Trump"
+          },
+          {
+            "date": "2026-06-08",
+            "event": "Xi visits Pyongyang, his first visit in seven years"
+          },
+          {
+            "date": "2026-12-01",
+            "event": "Kim makes a state visit to Beijing and meets Xi"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Korea JoongAng Daily: Kim meets Xi on first state visit in 44 years",
+            "url": "https://www.koreajoongangdaily.com/korea/kim-jongun-meets-xi-jinping-in-beijing-on-north-koreas-first-state-visit-in-44-years/12999949"
+          },
+          {
+            "name": "SCMP: Kim takes overnight train to China",
+            "url": "https://scmp.com/news/china/diplomacy/article/3376362/north-koreas-kim-jong-un-takes-overnight-train-china-first-state-visit"
+          },
+          {
+            "name": "Al Jazeera: Xi and Kim pledge to boost ties at Pyongyang summit",
+            "url": "https://www.aljazeera.com/amp/economy/2026/6/9/xi-kim-pledge-to-boost-ties-at-rare-pyongyang-summit"
+          },
+          {
+            "name": "Cyprus Mail: Xi urges deeper ties",
+            "url": "https://cyprus-mail.com/2026/12/01/hosting-kim-for-first-state-visit-chinas-xi-urges-deeper-ties"
+          }
+        ]
+      },
+      {
+        "story": 5,
+        "yesterday": "Heavy storms in early December flooded Gaza's tent camps again. A five-year-old boy died, and the UN said Israeli restrictions are hampering relief. The Board of Peace blamed Hamas for obstructing aid, and COGAT said Hamas operatives blocked stormwater drains. On 1 Dec Trump was briefed at the White House by board figures including Blair, Witkoff and Mladenov. A temporary base is planned in Rafah.",
+        "backstory": "The October 2025 ceasefire left most of Gaza's population in tents and damaged shelters. The Board of Peace held its first meeting in Washington in February 2026, with reported pledges of about 17 billion dollars. Floods in early November killed five people and hit shelters across about 26,000 households. The Board then said Israel's preparations were insufficient. Israel says it let in over 8,200 trucks, including 91,000 tents. The Shelter Cluster says about 294,000 families need winter shelter assistance, and 54 percent of existing shelters are in poor condition. Blame is disputed between the Board and the UN on one side and Israel and Hamas on the other.",
+        "precedent": "Gaza's displaced families in tents, flooded by winter storms, echo the winter of 2023-24 in Rafah. The wider lesson from postwar reconstruction under outside governance, such as Bosnia after 1995, is that emergency relief often outpaces political agreement and then stalls on security.",
+        "timeline": [
+          {
+            "date": "2025-10",
+            "event": "Gaza ceasefire takes effect"
+          },
+          {
+            "date": "2026-02-19",
+            "event": "Board of Peace holds first meeting in Washington"
+          },
+          {
+            "date": "2026-11-10",
+            "event": "Board of Peace says Israel's response to flooding is insufficient"
+          },
+          {
+            "date": "2026-12-01",
+            "event": "Board officials brief Trump on Gaza plan progress"
+          },
+          {
+            "date": "2026-12-04",
+            "event": "Storms batter Gaza, with calls on Israel and Hamas to remove obstacles to aid"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera: Israel and Hamas urged to remove obstacles to aid",
+            "url": "https://aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza"
+          },
+          {
+            "name": "Khaleej Times: Board of Peace urges Israel to protect Gaza from floods",
+            "url": "https://www.khaleejtimes.com/mena/trump-board-of-peace-urge-israel-protect-gaza-winter-floods"
+          },
+          {
+            "name": "Al-Monitor: Board of Peace says Israel too slow",
+            "url": "https://www.al-monitor.com/originals/2026/11/trump-board-peace-says-israel-too-slow-floods-ravage-gaza"
+          },
+          {
+            "name": "Al Jazeera: Board of Peace first meeting",
+            "url": "https://www.aljazeera.com/news/2026/2/19/proof-of-concept-what-trump-can-achieve-in-first-board-of-peace-meeting"
+          }
+        ]
+      },
+      {
+        "story": 6,
+        "yesterday": "Culture and Tourism Minister Mehmet Nuri Ersoy announced on 1 Dec a roughly 1,800-year-old marble statue of a woman. It is 174 cm tall and was found about three metres down in the palaestra of the North Baths at Perge. Its pose and dress follow the 'Pudicitia' type, a figure of modesty.",
+        "backstory": "Perge, about 17 km east of Antalya, was a major city of Pamphylia and a centre of Roman-era sculpture. Excavations have produced many statues, including five reported in 2025, and finds from the theatre are displayed in a dedicated gallery at the Antalya Museum. The new find adds to that record of civic statuary from the second century AD.",
+        "precedent": "Pompeii and Herculaneum show how excavated civic sculpture reveals how cities displayed wealth and virtue. Likewise Perge's statues show wealthy families funding public bath and gymnasium decoration.",
+        "timeline": [
+          {
+            "date": "c. 2nd century AD",
+            "event": "Statue carved in the Roman period and placed in the North Baths complex"
+          },
+          {
+            "date": "2025-02",
+            "event": "Five Roman statues reported at Perge"
+          },
+          {
+            "date": "2026-12-01",
+            "event": "Minister Ersoy announces the new marble statue"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Greek City Times: Marble statue of a woman unearthed at Perge",
+            "url": "https://greekcitytimes.com/2026/12/02/roman-marble-statue-woman-perge-antalya/"
+          },
+          {
+            "name": "Hurriyet Daily News: 1,800-year-old female statue at Perge",
+            "url": "https://www.hurriyetdailynews.com/1-800-year-old-female-statue-unearthed-at-perge-230052"
+          },
+          {
+            "name": "Archaeology magazine: Roman-era statue unearthed",
+            "url": "https://archaeology.org/?p=63346"
+          },
+          {
+            "name": "Greek Reporter: Five Roman statues at Perge (Feb 2025)",
+            "url": "https://greekreporter.com/2025/02/13/roman-statues-ancient-city-perge/"
+          }
+        ]
+      }
+    ],
+    "notes": "Not confirmed at the time of writing: whether Herzog granted Eisenkot an extension after 6 December, any December Hormuz incident (the latest found is 29 November), and the date of the Board of Peace meeting (only a 1 December White House briefing was found). The Eisenkot election date is given only as October. The Kim visit has no confirmed agreements. The historical precedents (2019 Israeli deadlock, 1980s Tanker War, Syria contact groups, 1982 Kim Il Sung visit, Pompeii, Bosnia) and the Pearl Harbor entry come from general knowledge, not linked sources. The Perge precedent is a loose parallel."
+  },
+  "exam": {
+    "upsc": {
+      "lenses": [
+        {
+          "story": 1,
+          "papers": [
+            "Prelims",
+            "GS2"
+          ],
+          "topics": [
+            "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests",
+            "Comparison of the Indian constitutional scheme with that of other countries"
+          ],
+          "angle": "India's link is indirect. A new Israeli government shapes the pace of defence, technology and IMEC cooperation, and India's balance between Israel and Palestine. The story is also a good comparative case of coalition-making in a proportional-representation parliament, set against India's own first-past-the-post system.",
+          "static": "Israel's Knesset: 120 seats, party-list proportional representation, 61 needed for a majority; Basic Laws instead of a codified constitution; India-Israel ties since 1992.",
+          "facts": [
+            "Israel's Knesset has 120 members, elected nationwide by closed party-list proportional representation.",
+            "A governing coalition needs the confidence of at least 61 Knesset members.",
+            "Israel has no single codified constitution; it relies on Basic Laws and judicial precedent.",
+            "India and Israel established full diplomatic relations in January 1992."
+          ],
+          "mcq": {
+            "question": "Consider the following statements about Israel's political system:\n1. The Knesset is elected by party-list proportional representation with the whole country as a single constituency.\n2. Israel has a single, fully codified written constitution.\nWhich of the statements given above is/are correct?",
+            "options": [
+              "1 only",
+              "2 only",
+              "Both 1 and 2",
+              "Neither 1 nor 2"
+            ],
+            "answer": 0,
+            "explain": "The Knesset's 120 members are elected nationwide by proportional representation. Israel has no single codified constitution, only Basic Laws, so statement 2 is wrong."
+          },
+          "mains": "Coalition governments in proportional-representation systems face frequent instability. Using the Israeli example, compare this with India's experience of coalition politics under the first-past-the-post system. (150 words)"
+        },
+        {
+          "story": 2,
+          "papers": [
+            "Prelims",
+            "GS2",
+            "GS3"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Infrastructure: Energy",
+            "Important International institutions, agencies and fora, their structure, mandate"
+          ],
+          "angle": "India has a direct stake. A large share of its crude oil and most of its Qatari LNG move through the Strait of Hormuz, so mines, blockades or insurance shocks hit freight rates, fuel prices and the current account. India also has Indian seafarers at risk, trade stakes in Iran's Chabahar port, and a large Gulf diaspora.",
+          "static": "Strait of Hormuz geography; UNCLOS transit passage (Part III); freedom of navigation; India's energy security and Chabahar.",
+          "facts": [
+            "The Strait of Hormuz links the Persian Gulf with the Gulf of Oman; Iran lies to its north, Oman's Musandam to its south.",
+            "UNCLOS Part III gives ships and aircraft the right of transit passage through straits used for international navigation.",
+            "The United States has signed but not ratified UNCLOS; Iran also has not ratified it.",
+            "Qatar's LNG exports reach the world largely through the Strait of Hormuz."
+          ],
+          "mcq": {
+            "question": "Consider the following statements:\n1. The Strait of Hormuz connects the Persian Gulf with the Gulf of Oman.\n2. The Bab-el-Mandeb connects the Red Sea with the Mediterranean Sea.\n3. Oman's Musandam peninsula lies on the southern side of the Strait of Hormuz.\nWhich of the statements given above are correct?",
+            "options": [
+              "1 and 2 only",
+              "1 and 3 only",
+              "2 and 3 only",
+              "1, 2 and 3"
+            ],
+            "answer": 1,
+            "explain": "Hormuz joins the Persian Gulf and Gulf of Oman, with Musandam on its southern shore. Bab-el-Mandeb joins the Red Sea with the Gulf of Aden, not the Mediterranean (that is the Suez Canal)."
+          },
+          "mains": "Disruption in the Strait of Hormuz is a direct threat to India's energy security. Examine India's vulnerabilities and the diplomatic and strategic options available to it. (250 words)"
+        },
+        {
+          "story": 3,
+          "papers": [
+            "Prelims",
+            "GS2"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Important International institutions, agencies and fora, their structure, mandate"
+          ],
+          "angle": "India's link is mostly indirect but real. It evacuated its nationals from Sudan in 2023 (Operation Kaveri), has an Indian community there, and values its UAE and Saudi partnerships. The Quad split shows how Gulf rivalries shape African conflicts, and Africa outreach is a stated Indian priority.",
+          "static": "Sudan's civil war (SAF vs RSF, from April 2023); mediation formats; African Union suspension; Operation Kaveri.",
+          "facts": [
+            "Sudan's war began in April 2023 between the Sudanese Armed Forces and the paramilitary Rapid Support Forces.",
+            "India's Operation Kaveri in 2023 evacuated Indians from Sudan, via Port Sudan and Jeddah.",
+            "The African Union suspended Sudan's membership after the October 2021 military coup.",
+            "Sudan borders seven countries: Egypt, Libya, Chad, Central African Republic, South Sudan, Ethiopia and Eritrea."
+          ],
+          "mcq": {
+            "question": "Which one of the following countries does NOT share a land border with Sudan?",
+            "options": [
+              "Chad",
+              "Eritrea",
+              "Kenya",
+              "Libya"
+            ],
+            "answer": 2,
+            "explain": "Kenya has no border with Sudan, though it borders South Sudan. Chad, Eritrea and Libya all border Sudan."
+          },
+          "mains": "The Sudan conflict shows how external patrons prolong civil wars in Africa. Discuss, and suggest what role India can play in humanitarian and diplomatic efforts. (150 words)"
+        },
+        {
+          "story": 4,
+          "papers": [
+            "Prelims",
+            "GS2"
+          ],
+          "topics": [
+            "India and its neighbourhood- relations",
+            "Effect of policies and politics of developed and developing countries on India's interests"
+          ],
+          "angle": "This matters indirectly. Closer China-North Korea ties reduce the leverage of sanctions and complicate the stability of the Korean peninsula, where India has trade and Indo-Pacific interests. It also feeds into the China-Russia-North Korea alignment, which affects India's strategic calculus in East Asia.",
+          "static": "1961 China-North Korea Treaty; Six-Party Talks; UN sanctions on North Korea; India's restrictions on trade with North Korea since 2017.",
+          "facts": [
+            "The 1961 Sino-North Korean Treaty of Friendship, Cooperation and Mutual Assistance contains a mutual-defence clause.",
+            "China hosted the Six-Party Talks on North Korea's nuclear programme from 2003.",
+            "The Six-Party Talks involved China, the two Koreas, the United States, Russia and Japan.",
+            "India has an embassy in Pyongyang; it curbed most trade with North Korea in 2017 under UN sanctions."
+          ],
+          "mcq": {
+            "question": "Which one of the following countries was NOT a participant in the Six-Party Talks on North Korea's nuclear programme?",
+            "options": [
+              "Japan",
+              "Russia",
+              "India",
+              "South Korea"
+            ],
+            "answer": 2,
+            "explain": "The six parties were China, the two Koreas, the United States, Russia and Japan. India was never a participant."
+          },
+          "mains": "How does deepening China-North Korea engagement affect the sanctions regime and security in East Asia? What are the implications for India? (150 words)"
+        },
+        {
+          "story": 5,
+          "papers": [
+            "Prelims",
+            "GS2"
+          ],
+          "topics": [
+            "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests",
+            "Important International institutions, agencies and fora, their structure, mandate"
+          ],
+          "angle": "India supports a two-state solution, recognised Palestine in 1988 and sends humanitarian aid to Gaza, so the relief situation and the new governance arrangements for Gaza touch its policy. The link is mainly diplomatic and humanitarian, with Indian interests in West Asia stability, energy and IMEC.",
+          "static": "UNRWA mandate; India's Palestine policy; Fourth Geneva Convention; UN Security Council role in the Gaza peace plan.",
+          "facts": [
+            "UNRWA was established by UN General Assembly resolution 302 (IV) in 1949 to assist Palestine refugees.",
+            "India recognised the State of Palestine in 1988.",
+            "The Fourth Geneva Convention (1949) protects civilians in times of war and under occupation.",
+            "India has long contributed funds to UNRWA and sent medicines and relief supplies to Gaza."
+          ],
+          "mcq": {
+            "question": "The United Nations Relief and Works Agency for Palestine Refugees in the Near East (UNRWA) was established by which of the following?",
+            "options": [
+              "UN Security Council",
+              "UN General Assembly",
+              "Economic and Social Council",
+              "UN High Commissioner for Refugees"
+            ],
+            "answer": 1,
+            "explain": "UNRWA was created by UN General Assembly resolution 302 (IV) of December 1949 and reports to the Assembly."
+          },
+          "mains": "Evaluate India's evolving approach to the Israel-Palestine question, with reference to the humanitarian crisis in Gaza. (150 words)"
+        },
+        {
+          "story": 6,
+          "papers": [
+            "Prelims",
+            "GS1"
+          ],
+          "topics": [
+            "Indian culture will cover the salient aspects of Art Forms, Literature and Architecture from ancient to modern times"
+          ],
+          "angle": "The link to India is indirect. The find is mainly of interest for heritage and archaeology, and for how states protect and recover antiquities. India itself has been seeking the return of trafficked artefacts, and the 1970 UNESCO Convention is the key international framework.",
+          "static": "Perge in Pamphylia (Antalya province); 1970 UNESCO Convention on illicit trafficking of cultural property; 1972 World Heritage Convention.",
+          "facts": [
+            "Perge was an ancient city of Pamphylia, in what is now Antalya province in southern Turkey.",
+            "The 1970 UNESCO Convention targets the illicit import, export and transfer of ownership of cultural property.",
+            "The 1972 UNESCO World Heritage Convention covers cultural and natural sites of outstanding universal value.",
+            "The 2003 UNESCO Convention safeguards intangible cultural heritage."
+          ],
+          "mcq": {
+            "question": "Which one of the following UNESCO conventions deals specifically with prohibiting and preventing the illicit import, export and transfer of ownership of cultural property?",
+            "options": [
+              "Convention of 1970",
+              "Convention of 1972",
+              "Convention of 2003",
+              "Convention of 2005"
+            ],
+            "answer": 0,
+            "explain": "The 1970 Convention covers illicit trafficking in cultural property. 1972 is World Heritage, 2003 is intangible heritage and 2005 is cultural diversity of expressions."
+          },
+          "mains": "Why is the repatriation of looted and trafficked antiquities important for cultural diplomacy? Discuss with reference to India's efforts. (150 words)"
+        }
+      ],
+      "desk": [
+        {
+          "headline": "RBI raises repo rate by 50 bps to 6.00%, retains calibrated tightening stance",
+          "category": "economy",
+          "papers": [
+            "Prelims",
+            "GS3"
+          ],
+          "summary": "The RBI's Monetary Policy Committee, meeting 2-4 December 2026, raised the policy repo rate by 50 basis points to 6.00%. Reports say the vote was 5-1, with one member preferring a 25 bps hike. The stance stays 'calibrated tightening', and the hike follows a 25 bps increase in October 2026 that took the repo rate to 5.50%.",
+          "why": "Monetary policy tools, the MPC and the inflation-targeting framework are staple Prelims and GS3 topics. Revise the LAF corridor (repo, SDF, MSF), the RBI Act 1934 as amended in 2016, and the 4% (+/-2%) CPI target.",
+          "facts": [
+            "Policy repo rate is now 6.00% after a 50 bps hike announced on 4 December 2026.",
+            "The Standing Deposit Facility rate is reported at 5.75% and the MSF rate and Bank Rate at 6.25%.",
+            "The previous repo rate was 5.50%, after a 25 bps hike in October 2026.",
+            "The MPC retained the stance of 'calibrated tightening'."
+          ],
+          "mcq": {
+            "question": "Under India's flexible inflation targeting framework, which body decides the policy repo rate?",
+            "options": [
+              "Monetary Policy Committee of the RBI",
+              "Finance Commission",
+              "Union Ministry of Finance directly",
+              "Financial Stability and Development Council"
+            ],
+            "answer": 0,
+            "explain": "The RBI Act 1934, as amended in 2016, vests the policy rate decision in the six-member Monetary Policy Committee."
+          },
+          "sources": [
+            {
+              "name": "RBI press release (MPC)",
+              "url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?fn=2752&prid=64116"
+            },
+            {
+              "name": "Moneylife",
+              "url": "https://www.moneylife.in/article/rbi-raises-repo-rate-by-50bps-to-6-percentage-retains-calibrated-tightening-stance/82355.html"
+            },
+            {
+              "name": "Drishti IAS",
+              "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/rbi-monetary-policy-review-december-2026"
+            }
+          ]
+        },
+        {
+          "headline": "Supreme Court constitutes five-judge bench on 2023 law for Election Commissioner appointments; hearing from 8 December",
+          "category": "polity",
+          "papers": [
+            "Prelims",
+            "GS2"
+          ],
+          "summary": "A five-judge Constitution Bench is to hear petitions challenging the Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023, starting 8 December 2026. The Act replaced the CJI on the selection panel with a Union Cabinet Minister nominated by the Prime Minister. A two-judge bench split on 23 September 2026 and both judges agreed the CJI should constitute a five-judge bench.",
+          "why": "Independence of the Election Commission and the judiciary-executive balance in appointments are core GS2 themes. Revise Article 324 and the 2023 Anoop Baranwal judgment.",
+          "facts": [
+            "The Act's selection committee is the PM, the Leader of the Opposition and a Union Minister nominated by the PM.",
+            "The Act followed the Anoop Baranwal v Union of India (2023) ruling, which had included the CJI in an interim panel.",
+            "The five-judge bench is reported as Justices Sundresh, Misra, Varale, Bishnoi and Upadhyaya.",
+            "Article 324 vests superintendence, direction and control of elections in the Election Commission."
+          ],
+          "mcq": {
+            "question": "Which Article of the Constitution vests the superintendence, direction and control of elections in the Election Commission?",
+            "options": [
+              "Article 280",
+              "Article 315",
+              "Article 324",
+              "Article 368"
+            ],
+            "answer": 2,
+            "explain": "Article 324 provides for the Election Commission. Article 280 is the Finance Commission, 315 the Public Service Commissions and 368 amendment."
+          },
+          "sources": [
+            {
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/india-news/sc-forms-5-judge-bench-to-hear-challenge-to-2023-law-on-cec-ec-appointment-126120500102_1.html"
+            },
+            {
+              "name": "ThePrint",
+              "url": "https://theprint.in/india/five-judge-sc-bench-to-hear-on-dec-8-pleas-challenging-2023-law-on-cec-ec-appointments/3118342/"
+            },
+            {
+              "name": "Supreme Court Observer",
+              "url": "https://www.scobserver.in/?p=23031"
+            }
+          ]
+        },
+        {
+          "headline": "India and Angola sign seven MoUs and agreements after Joint Commission Meeting",
+          "category": "international",
+          "papers": [
+            "Prelims",
+            "GS2"
+          ],
+          "summary": "India and Angola signed seven MoUs and agreements after the Joint Commission Meeting between External Affairs Minister S. Jaishankar and Angolan Foreign Minister Tete Antonio in New Delhi on 4 December 2026. The accords reportedly cover areas including sustainable urban development, higher education, and science, technology and innovation. Two broadcasting agreements were reportedly signed by Prasar Bharati.",
+          "why": "India-Africa ties and resource diplomacy are recurring GS2 themes. Revise India-Africa Forum Summit and the Africa outreach under Global South diplomacy.",
+          "facts": [
+            "The Joint Commission Meeting took place in New Delhi on 4 December 2026.",
+            "Seven MoUs and agreements were signed.",
+            "Angolan President Lourenco made a state visit to India in May 2025.",
+            "President Murmu's November 2025 visit was the first by an Indian President to Angola."
+          ],
+          "mcq": {
+            "question": "The Joint Commission Meeting that produced seven India-Angola agreements in December 2026 was led on the Indian side by which office-holder?",
+            "options": [
+              "Prime Minister",
+              "External Affairs Minister",
+              "Commerce Minister",
+              "President"
+            ],
+            "answer": 1,
+            "explain": "EAM S. Jaishankar co-chaired the meeting with his Angolan counterpart Tete Antonio."
+          },
+          "sources": [
+            {
+              "name": "All India Radio News",
+              "url": "https://newsonair.gov.in/india-angola-sign-seven-agreements-to-boost-bilateral-ties/"
+            },
+            {
+              "name": "Hans India",
+              "url": "https://www.thehansindia.com/news/cities/new-delhi/india-and-angola-sign-seven-mous-agreements-after-second-joint-commission-meeting-1148459"
+            }
+          ]
+        },
+        {
+          "headline": "UNESCO inscribes henna rituals and practices on Intangible Cultural Heritage list; India's 17th element",
+          "category": "culture",
+          "papers": [
+            "Prelims",
+            "GS1"
+          ],
+          "summary": "UNESCO's Intergovernmental Committee, meeting at its 21st session in Xiamen, China, inscribed 'Henna: Rituals, Aesthetic and Social Practices' on the Representative List of the Intangible Cultural Heritage of Humanity. It is a multinational inscription and takes India's tally on the list to 17. Deepavali was inscribed in December 2025.",
+          "why": "UNESCO heritage lists are frequent Prelims questions. Revise the 2003 Convention for Safeguarding of Intangible Cultural Heritage and the difference from World Heritage Sites.",
+          "facts": [
+            "Henna's inscription is reported as India's 17th ICH element.",
+            "The 21st Intergovernmental Committee session was held in Xiamen, China.",
+            "Deepavali was inscribed in December 2025 at the New Delhi session.",
+            "The inscription is multinational, not India-only."
+          ],
+          "mcq": {
+            "question": "Henna was inscribed in December 2026 on which UNESCO list?",
+            "options": [
+              "World Heritage List",
+              "Representative List of the Intangible Cultural Heritage of Humanity",
+              "Memory of the World Register",
+              "List of Intangible Cultural Heritage in Need of Urgent Safeguarding"
+            ],
+            "answer": 1,
+            "explain": "Henna rituals and practices were added to the Representative List of the ICH of Humanity."
+          },
+          "sources": [
+            {
+              "name": "All India Radio News",
+              "url": "https://newsonair.gov.in/unesco-inscribes-henna-rituals-and-practices-on-representative-list-of-intangible-cultural-heritage-of-humanity/"
+            },
+            {
+              "name": "Swarajya",
+              "url": "https://swarajyamag.com/news-brief/unesco-inscribes-henna-traditions-on-intangible-heritage-list-taking-indias-global-cultural-tally-to-17"
+            }
+          ]
+        }
+      ],
+      "notes": "The India desk has four items today rather than five: no environment or science item could be verified for the last 48 hours. Details come largely from news summaries, so check the RBI vote split and the SDF and MSF rates against the RBI release. The henna inscription date is reported as 3 or 4 December."
+    },
+    "fsot": {
+      "lenses": [
+        {
+          "story": 1,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "Washington's core interests are continuity of the security partnership, Gaza and Iran policy, and regional normalization. These run through the State Department's Bureau of Near Eastern Affairs, the Defense Department, and Congress, which appropriates the military aid under the 2016 MOU. The US treats the coalition outcome as Israel's sovereign affair, so expect statements of support for the 'alliance' rather than for a particular leader.",
+          "static": "Israel's parliamentary system: no written constitution but Basic Laws; the President tasks an MK with forming a government (28 days, extendable by up to 14); 61 of 120 Knesset seats are needed for a confidence vote; failure can lead to another candidate or fresh elections.",
+          "facts": [
+            "The Knesset has 120 seats, so a governing coalition needs at least 61 members.",
+            "Israel has no single written constitution; its Basic Laws, including Basic Law: The Government, serve constitutional functions.",
+            "The president assigns a Knesset member to form a government, initially for 28 days, extendable by up to 14 days.",
+            "A 2016 US-Israel MOU provides $38 billion in military aid over fiscal years 2019 to 2028."
+          ],
+          "mcq": {
+            "question": "In Israel's parliamentary system, which official formally tasks a Knesset member with forming a government after an election?",
+            "options": [
+              "The Speaker of the Knesset",
+              "The President of Israel",
+              "The President of the Supreme Court",
+              "The outgoing Prime Minister"
+            ],
+            "answer": 1,
+            "explain": "Under Basic Law: The Government, the President, after consulting party factions, assigns a member of the Knesset to form a government. The role is largely ceremonial otherwise."
+          },
+          "essay": "Should the United States publicly stay neutral during an ally's coalition negotiations, or signal its policy preferences? Argue one side."
+        },
+        {
+          "story": 2,
+          "areas": [
+            "Economics",
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "Freedom of navigation and energy-price stability are core US interests, and US Central Command (CENTCOM, with the Fifth Fleet in Bahrain) carries out maritime security and the reported blockade. The State Department and Treasury (sanctions through OFAC) shape the pressure on Iran, while the War Powers Resolution and Congress's oversight role matter for any use of force. Washington has publicly disputed Iran's account and says shipping lanes are clear.",
+          "static": "Strait of Hormuz chokepoint economics and the law of the sea: UNCLOS transit passage, the difference between territorial sea and straits used for international navigation, naval blockade as an act of war under international law, and why oil and insurance prices react to risk.",
+          "facts": [
+            "The Strait of Hormuz links the Persian Gulf to the Gulf of Oman and is roughly 21 miles wide at its narrowest.",
+            "Roughly a fifth of global oil consumption normally transits Hormuz, making it the world's most important oil chokepoint.",
+            "UNCLOS Part III guarantees 'transit passage' through straits used for international navigation; the US has not ratified UNCLOS.",
+            "Iran signed but never ratified UNCLOS; the US Fifth Fleet is headquartered in Bahrain."
+          ],
+          "mcq": {
+            "question": "Under the UN Convention on the Law of the Sea, which passage regime applies to ships and aircraft crossing a strait used for international navigation, such as Hormuz?",
+            "options": [
+              "Innocent passage, which can be suspended at will by the coastal state",
+              "Transit passage, which the coastal state may not suspend",
+              "Archipelagic sea lanes passage",
+              "Right of hot pursuit"
+            ],
+            "answer": 1,
+            "explain": "UNCLOS Part III provides transit passage through international straits, and bordering states may not suspend it. Innocent passage is weaker and applies in the territorial sea."
+          },
+          "essay": "Is a naval blockade an effective and legitimate tool for pressuring Iran, compared with sanctions and negotiation? Argue for or against."
+        },
+        {
+          "story": 3,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "The US interest is ending the war between the Sudanese Armed Forces and the Rapid Support Forces, curbing mass atrocities and famine, and limiting outside influence on the Red Sea. The State Department leads, with the Secretary seeking a 60 to 90 day humanitarian ceasefire. The UAE's exit from the Quad, reported as welcomed by Sudan's government, complicates a mediation that depended on a main alleged RSF backer being at the table.",
+          "static": "Sudan's war since April 2023 between the Sudanese Armed Forces and the Rapid Support Forces; the 'Quad' mediation format; humanitarian ceasefire versus a permanent ceasefire; sanctions and the role of external patrons; Sudan's geography (Nile, Khartoum, Darfur).",
+          "facts": [
+            "Fighting between the Sudanese army and the RSF began in April 2023.",
+            "The Quad of the US, Saudi Arabia, Egypt and the UAE proposed a humanitarian truce in September 2025.",
+            "Khartoum lies at the confluence of the Blue Nile and the White Nile.",
+            "Darfur is Sudan's western region and the RSF's historical base."
+          ],
+          "mcq": {
+            "question": "Which city sits at the confluence of the Blue Nile and the White Nile, forming the main Nile?",
+            "options": [
+              "Port Sudan",
+              "Juba",
+              "Khartoum",
+              "Wadi Halfa"
+            ],
+            "answer": 2,
+            "explain": "Khartoum, Sudan's capital, lies where the Blue Nile meets the White Nile. Port Sudan is on the Red Sea, Juba is in South Sudan, and Wadi Halfa is on Lake Nasser."
+          },
+          "essay": "Should the US pressure a close Gulf partner over its alleged role in a foreign conflict, even at the cost of broader strategic cooperation? Argue one side."
+        },
+        {
+          "story": 4,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "The US interest is denuclearization and deterrence on the Korean Peninsula, supported by the US-ROK alliance and the State Department's Bureau of East Asian and Pacific Affairs together with US Indo-Pacific Command. A Kim visit to Beijing signals Chinese leverage over Pyongyang and a possible dilution of UN sanctions enforcement, which the US advocates through the Security Council and Treasury designations.",
+          "static": "Korean War armistice (1953), the 1961 China-DPRK friendship treaty, the 1953 US-ROK Mutual Defense Treaty, UN Security Council sanctions on the DPRK since resolution 1718 (2006), the Six-Party Talks, and China as North Korea's main trade partner.",
+          "facts": [
+            "The Korean War armistice was signed on 27 July 1953; no peace treaty has been concluded.",
+            "China and North Korea signed a Treaty of Friendship, Cooperation and Mutual Assistance in July 1961.",
+            "UN Security Council Resolution 1718 (2006) imposed the first sanctions on North Korea after its nuclear test.",
+            "The Six-Party Talks on North Korea's nuclear programme began in 2003 and involved China, the US, Japan, Russia and both Koreas."
+          ],
+          "mcq": {
+            "question": "How was the fighting in the Korean War halted in 1953?",
+            "options": [
+              "A peace treaty signed by all belligerents",
+              "An armistice agreement signed at Panmunjom",
+              "A US-DPRK mutual defense pact",
+              "A UN General Assembly resolution mandating withdrawal"
+            ],
+            "answer": 1,
+            "explain": "An armistice, not a peace treaty, was signed on 27 July 1953, so the two Koreas remain technically at war."
+          },
+          "essay": "Is engaging China as a broker the best route to constrain North Korea's nuclear programme, or does it strengthen Beijing's hand? Argue one side."
+        },
+        {
+          "story": 5,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "The US interest is consolidating the ceasefire-based plan the President put forward in 2025, easing humanitarian suffering, and preventing renewed war, with the Board of Peace as its chosen vehicle. The State Department, Defense Department and the White House envoy-led process drive policy, while Congress controls any funding.",
+          "static": "Gaza's humanitarian architecture: UNRWA (est. 1949), OCHA and WFP; humanitarian access under international humanitarian law (Fourth Geneva Convention); the October 2025 ceasefire and the UN Security Council's endorsement of a Board of Peace and a stabilization force.",
+          "facts": [
+            "The Gaza Strip is roughly 41 km long and 365 square kilometres in area.",
+            "UNRWA was created by UN General Assembly Resolution 302 in 1949 to serve Palestine refugees.",
+            "A Gaza ceasefire under the US-brokered plan took effect on 10 October 2025.",
+            "UN Security Council Resolution 2803 (November 2025) endorsed the Board of Peace and an International Stabilization Force."
+          ],
+          "mcq": {
+            "question": "Which UN agency, established in 1949, is mandated to provide services to Palestine refugees?",
+            "options": [
+              "UNHCR",
+              "UNRWA",
+              "UNICEF",
+              "World Food Programme"
+            ],
+            "answer": 1,
+            "explain": "UNRWA was created by UNGA Resolution 302 (1949) specifically for Palestine refugees. UNHCR covers other refugees worldwide."
+          },
+          "essay": "Should US-backed reconstruction and aid in Gaza be channelled through new bodies such as the Board of Peace or through existing UN agencies? Argue one side."
+        },
+        {
+          "story": 6,
+          "areas": [
+            "World History and Geography",
+            "Mathematics and Statistics",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "A discovery in Turkey is not a bilateral crisis, but it touches US cultural diplomacy and cultural property policy. The State Department's Bureau of Educational and Cultural Affairs runs the Cultural Property Advisory Committee and the Ambassadors Fund for Cultural Preservation, and import restrictions come under the 1983 Convention on Cultural Property Implementation Act.",
+          "static": "Pamphylia and Roman Asia Minor; Perge near Antalya on Turkey's Mediterranean coast; Apollonius of Perga and conic sections; the 1970 UNESCO Convention against illicit trafficking of cultural property.",
+          "facts": [
+            "Perge was a city of ancient Pamphylia, near modern Antalya on Turkey's Mediterranean coast.",
+            "Apollonius of Perga, c. 262 to 190 BC, wrote the Conics, naming the ellipse, parabola and hyperbola.",
+            "The 1970 UNESCO Convention targets illicit import, export and transfer of cultural property.",
+            "The US implemented that convention through the 1983 Convention on Cultural Property Implementation Act."
+          ],
+          "mcq": {
+            "question": "The mathematician Apollonius, born in the ancient city of Perge, is best known for his systematic study of which subject?",
+            "options": [
+              "Conic sections",
+              "Probability theory",
+              "Calculus of variations",
+              "Non-Euclidean geometry"
+            ],
+            "answer": 0,
+            "explain": "Apollonius of Perga's Conics systematised the ellipse, parabola and hyperbola. Probability, calculus of variations and non-Euclidean geometry are far later developments."
+          },
+          "essay": "Should antiquities unearthed in one country remain there, or should museums abroad be allowed to hold and display them? Argue one side."
+        }
+      ],
+      "desk": [
+        {
+          "headline": "November jobs report shows 6,000 jobs lost as unemployment dips to 4.0% ahead of Fed decision",
+          "category": "Economy",
+          "areas": [
+            "Economics",
+            "Mathematics and Statistics"
+          ],
+          "summary": "The economy shed 6,000 jobs in November, against economist expectations of gains of at least 86,000. The unemployment rate edged down from 4.1% to 4.0%, and the BLS revised September and October down by a combined 78,000 jobs. The Federal Reserve holds its final decision of the year on Wednesday, December 9, and economists expect a rate increase because inflation is above target.",
+          "why": "FSOT economics questions test how to read labor-market data, including payrolls versus the unemployment rate and why the two can diverge. Revise the establishment survey versus the household survey, labor force participation, and the Fed's dual mandate and federal funds rate tools.",
+          "facts": [
+            "The economy lost 6,000 jobs in November 2026, per Gray DC reporting of the BLS report published December 4.",
+            "Unemployment was 4.0% in November, down from 4.1% in October.",
+            "September payrolls were revised to 3,000 from an initially reported 60,000.",
+            "September and October were lowered by a combined 78,000 jobs."
+          ],
+          "mcq": {
+            "question": "The BLS revised September 2026 job growth from an initial 60,000 to 3,000. By how many jobs was September's figure cut?",
+            "options": [
+              "3,000",
+              "57,000",
+              "60,000",
+              "78,000"
+            ],
+            "answer": 1,
+            "explain": "60,000 minus 3,000 equals 57,000. The 78,000 figure is the combined downward revision for September and October."
+          },
+          "sources": [
+            {
+              "name": "KPTV/Gray DC: US economy loses 6,000 jobs in November (Dec 4, 2026)",
+              "url": "https://www.kptv.com/2026/12/04/us-economy-loses-6000-jobs-november/?outputType=amp"
+            }
+          ]
+        },
+        {
+          "headline": "Congress faces December 11 funding deadline with no appropriations bills passed",
+          "category": "Government",
+          "areas": [
+            "U.S. Government, History, and Society"
+          ],
+          "summary": "The current stopgap funding law runs through December 11, 2026, and a funding lapse could begin December 12 without new appropriations or another continuing resolution. Reporting says Congress has passed none of its 12 annual appropriations bills, with disputes over Iran war funding limits and policy riders. Goldman Sachs analysts expect a temporary extension rather than a full settlement.",
+          "why": "The appropriations process, continuing resolutions and shutdowns are core U.S. government content for the exam. Revise Congress's power of the purse (Article I, Section 9), the 12 appropriations bills, and the Antideficiency Act.",
+          "facts": [
+            "The current stopgap funding runs through December 11, 2026.",
+            "A funding lapse could begin December 12 without new appropriations or another continuing resolution.",
+            "IBTimes reports Congress has passed none of its 12 annual appropriations bills.",
+            "The House passed its FY2027 NDAA in July 2026, per Holland & Knight."
+          ],
+          "mcq": {
+            "question": "Federal funding under the current stopgap expires on December 11, 2026. With no new law, on what date could a funding lapse begin?",
+            "options": [
+              "December 9",
+              "December 11",
+              "December 12",
+              "December 31"
+            ],
+            "answer": 2,
+            "explain": "Funding runs through December 11, so the first day without appropriated funds, and thus a possible lapse, is December 12."
+          },
+          "sources": [
+            {
+              "name": "IBTimes: Congress Faces Dec 11 Shutdown Deadline With Iran War Funding Limits Still in Dispute",
+              "url": "https://www.ibtimes.co.uk/congress-shutdown-deadline-iran-war-funding-dispute-1836057"
+            },
+            {
+              "name": "WJLA: Congress faces Dec. 11 deadline to avoid another government shutdown",
+              "url": "https://wjla.com/news/local/story/congress-government-shutdown-deadling-holidays-capitol-hill-extension-funding-gap-givernment-operations-defense-spending-iran-military-washington-dc-local-maryland"
+            },
+            {
+              "name": "Steptoe appropriations newsletter, Dec 4, 2026",
+              "url": "https://www.steptoe.com/en/news-publications/the-topline-steptoe-appropriations-newsletter-december-4-2026.html"
+            }
+          ]
+        },
+        {
+          "headline": "Senior State Department officials depart as Democrats prepare to take control of Congress",
+          "category": "Foreign policy",
+          "areas": [
+            "U.S. Government, History, and Society"
+          ],
+          "summary": "AP reports at least six senior State Department officials have left since mid-October, nearly all Trump or White House appointees. Legal Adviser Brock Dahl told colleagues he will resign by the end of December, and a further top aide to Secretary Rubio announced his resignation on December 4. The exits come as the administration prepares for expected congressional investigations once Democrats take control of Congress in January.",
+          "why": "Candidates should understand the State Department's structure, the mix of political appointees and career Foreign Service officers, and Congress's oversight role. Revise Senate confirmation of ambassadors and senior officials, and the Legal Adviser's role.",
+          "facts": [
+            "AP counts at least six senior State Department departures since mid-October 2026.",
+            "Brock Dahl, the Legal Adviser, said he will resign by the end of December.",
+            "Ambassador to Greece Kimberly Guilfoyle resigned under pressure in mid-October over corruption allegations, per AP.",
+            "Democrats have vowed to investigate the termination of USAID."
+          ],
+          "mcq": {
+            "question": "According to AP, which State Department post does Brock Dahl hold, from which he plans to resign by the end of December?",
+            "options": [
+              "Legal Adviser",
+              "Policy Planning Director",
+              "Ambassador to Greece",
+              "Executive Secretary"
+            ],
+            "answer": 0,
+            "explain": "AP identifies Dahl as the legal adviser, while the ambassador to Greece, policy planning and executive secretary posts are held by other officials."
+          },
+          "sources": [
+            {
+              "name": "AP via AJC: State Department sees high-level departures before Democrats take control of Congress (Dec 3, 2026)",
+              "url": "https://www.ajc.com/news/2026/12/state-department-sees-high-level-departures-before-democrats-take-control-of-congress/"
+            }
+          ]
+        },
+        {
+          "headline": "Trump signs Bipartisan American Affordability and Jobs Act overhauling federal permitting",
+          "category": "Government",
+          "areas": [
+            "U.S. Government, History, and Society",
+            "Economics"
+          ],
+          "summary": "President Trump signed H.R. 2347, the Bipartisan American Affordability and Jobs Act, on December 3, 2026. The law overhauls federal permitting by adjusting reviews under the National Environmental Policy Act and the Clean Water Act. The House cleared it 249-176 and the Senate approved it 62-33 in November, while many Democrats said it weakens environmental review.",
+          "why": "It shows the full path of a bill from passage in both chambers to presidential signature, a staple of civics questions. Revise NEPA, the Clean Water Act and the tension between infrastructure speed and environmental review.",
+          "facts": [
+            "The bill is formally H.R. 2347 and was signed December 3, 2026.",
+            "The House cleared the bill 249-176; the Senate approved it 62-33 in November.",
+            "The White House projects up to $1.5 trillion in added investment; these are administration estimates.",
+            "The law adjusts reviews under NEPA and the Clean Water Act."
+          ],
+          "mcq": {
+            "question": "Which pair of laws does the new Bipartisan American Affordability and Jobs Act primarily adjust reviews under?",
+            "options": [
+              "Clean Air Act and Endangered Species Act",
+              "National Environmental Policy Act and Clean Water Act",
+              "Antiquities Act and Homestead Act",
+              "Sherman Act and Clayton Act"
+            ],
+            "answer": 1,
+            "explain": "Reporting says the law changes permitting reviews under NEPA and the Clean Water Act."
+          },
+          "sources": [
+            {
+              "name": "White House: Fact Sheet, President Trump Signs Bipartisan American Affordability and Jobs Act into Law",
+              "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law/"
+            },
+            {
+              "name": "White House: Congressional Bill H.R. 2347 Signed into Law",
+              "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/"
+            }
+          ]
+        },
+        {
+          "headline": "US-led Gaza stabilization force to deploy up to 500 troops within 60 days",
+          "category": "World",
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "summary": "On December 3, the International Stabilization Force's commander, US Army Maj. Gen. Jasper Jeffers, said the force could send up to 500 personnel into Gaza within 60 days. Morocco, Albania and Kosovo have signed agreements to contribute troops, and the first contingent is expected to operate in Rafah. The force is under US command but no American troops will deploy to Gaza, and few details were given on disarming Hamas.",
+          "why": "Peacekeeping, multinational coalitions and the Gaza peace plan are recurring world-affairs and foreign policy topics. Revise the UN versus coalition-led force distinction and the history of Israel-Gaza ceasefire arrangements.",
+          "facts": [
+            "Maj. Gen. Jasper Jeffers commands the International Stabilization Force, headquartered in Kiryat Gat, Israel.",
+            "The force could send up to 500 personnel into Gaza within 60 days.",
+            "Morocco, Albania and Kosovo have signed agreements to contribute troops.",
+            "No American forces will deploy to Gaza, though the force is under US command."
+          ],
+          "mcq": {
+            "question": "Which set of countries has signed agreements to contribute troops to the first deployment of the Gaza International Stabilization Force?",
+            "options": [
+              "Egypt, Jordan and Saudi Arabia",
+              "Morocco, Albania and Kosovo",
+              "France, Germany and Italy",
+              "Japan, India and Brazil"
+            ],
+            "answer": 1,
+            "explain": "Reporting on Jeffers' December 3 briefing names Morocco, Albania and Kosovo as having signed."
+          },
+          "sources": [
+            {
+              "name": "Al Jazeera: Five hundred international troops to deploy to Gaza within two months",
+              "url": "https://www.aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months"
+            },
+            {
+              "name": "Al-Monitor: US-backed peacekeeping force to enter Gaza within 60 days, commander says",
+              "url": "https://www.al-monitor.com/originals/2026/12/us-backed-peacekeeping-force-enter-gaza-within-60-days-commander-says"
+            }
+          ]
+        }
+      ],
+      "notes": "The Washington desk has five items. Several (the permitting law, State Department departures, the Gaza force and the jobs report) are from 3-4 December, slightly older than 48 hours, because nothing more recent could be verified. The funding-deadline and Gaza items rest on search summaries, so check them against primary sources."
+    }
+  },
+  "counsel": {
+    "overview": "Today's stories share a pattern of deadlines, stalemates and contested claims. Israel's coalition clock has run out with neither bloc holding 61 seats, and the Hormuz standoff turns on rival accounts of what is hitting tankers. The UAE's exit from the Sudan Quad shows a mediating group failing when its members are suspected of backing a side, while Kim's Beijing visit shows a patron being re-engaged as wars drag on. In Gaza, winter floods test whether a ceasefire framework can deliver relief. The Perge statue is a quieter reminder of how long cities have displayed civic virtue and wealth in public.",
+    "omens": [
+      {
+        "title": "Mandates that run out",
+        "detail": "Stories 1 and 3: Eisenkot's 28-day mandate lapsed on 6 December with no majority, and the UAE left the Sudan Quad on 2 December after its roadmap won no consensus. In both cases the formal process outlived agreement among the parties."
+      },
+      {
+        "title": "Contested facts at sea and on land",
+        "detail": "Stories 2 and 5: Iran blames mines while CENTCOM points to a missile and drone, and in Gaza the Board of Peace, the UN, Israel and Hamas each blame others for blocked relief. Verify attribution before treating either side's claim as settled."
+      },
+      {
+        "title": "Patrons and mediators reshuffle",
+        "detail": "Stories 2, 3 and 4: Pakistan mediates between the US and Iran, the Sudan Quad is down to three, and Kim has turned to Xi. Mediation depends on who is trusted by each side."
+      },
+      {
+        "title": "Blockade and chokepoint echoes",
+        "detail": "Story 2 and Muninn's Pearl Harbor entry: the US blockade of Iranian ports and the Hormuz oil standoff echo the 1941 embargo on Japan and the 1980s Tanker War, where mines in a chokepoint were cheap to lay and hard to attribute."
+      }
+    ],
+    "method": "Huginn searched today's news first. Muninn then flew one memory flight per story, in parallel, to find what led up to it, while the UPSC and FSOT researchers wrote exam lenses and desks. Odin's counsel combines both ravens' reports. The ravens use live web search, so check early figures against the linked sources."
+  }
+}
