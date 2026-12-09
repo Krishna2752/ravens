@@ -1,0 +1,1192 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T00:35:10.594Z",
+  "huginn": {
+    "date": "2026-12-09",
+    "overview": "The world's mood on 9 December 2026 is one of grinding, unfinished wars: Saudi Arabia and the Houthis are escalating in Yemen, Gaza's ceasefire is fraying even as a foreign stabilisation force edges in, and Ukraine diplomacy has stalled. Beneath this, museums and archaeologists keep reopening old questions of who owns and who remembers the past. Coverage was thin for several regions today, so some items are developing stories dated days to weeks earlier.",
+    "stories": [
+      {
+        "headline": "Saudi-led coalition and Houthis escalate in Yemen, Red Sea ports targeted",
+        "category": "geopolitics",
+        "region": "Middle East / Red Sea",
+        "summary": "Around 5-6 December the Saudi-led coalition announced a 'decisive military response' to Houthi attacks on Saudi territory. The Houthis threatened major sites in Riyadh and, per the coalition, hit a floating pier at the Farasan Islands in the Red Sea with a ballistic missile. Al Jazeera reports the fighting has broken the largely holding 2022 UN-brokered truce, after Houthi gains along Yemen's Red Sea coast in September.",
+        "analysis": "The Houthis, backed by Iran, are using pressure on Saudi Red Sea infrastructure to extract concessions, while Riyadh wants them to accept a UN-backed peace plan. Both sides publicly state terms for peace (the Houthis offered a ceasefire via Oman) while still striking, a classic bargain-while-fighting pattern. The risk is to Bab el-Mandeb, a chokepoint for Suez trade, and to the Saudi-Iran thaw. Iran's and Saudi Arabia's foreign ministers reportedly met in Doha on 5 December, showing diplomacy running in parallel.",
+        "watch": "Whether Oman-mediated contacts produce a ceasefire, or Houthi strikes actually reach Riyadh.",
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/1/yemeni-government-forces-attack-houthi-held-territory-as-battles-spread"
+          }
+        ]
+      },
+      {
+        "headline": "Israel approves limited pilot of Gaza stabilisation force as strikes continue",
+        "category": "geopolitics",
+        "region": "Middle East / Gaza",
+        "summary": "On about 29-30 November Israel's cabinet approved an initial pilot deployment of the International Stabilization Force in Gaza, with the stated mission of disarming Hamas. Board of Peace envoy Nickolay Mladenov said a status of forces agreement had been signed. Reports differ on the force's size and on which countries will contribute, and Al Jazeera's weekly roundup reports continued Israeli strikes, with Gaza's health ministry counting 1,727 deaths since the October 2025 ceasefire.",
+        "analysis": "The force is the centrepiece of the second phase of the US-brokered Gaza plan, but it is politically fragile: a July approval was put on hold under pressure from far-right ministers. Israel keeps control of parts of Gaza and freedom to strike, so analysts quoted by Al Jazeera call the pilot a calculated gesture. The core unresolved issue is who disarms Hamas and who then governs Gaza. Casualty figures come from Gaza authorities and Al Jazeera's framing is critical of Israel, so weigh accordingly.",
+        "watch": "Whether troops actually enter Gaza and which contributing countries are named.",
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas"
+          },
+          {
+            "name": "Al Jazeera (Palestine weekly)",
+            "url": "https://aljazeera.com/news/2026/12/1/palestine-weekly-israel-kills-gaza-officials-settlers-run-amok"
+          }
+        ]
+      },
+      {
+        "headline": "Ukraine peace diplomacy stalls amid US-Russia diesel deal and strikes",
+        "category": "geopolitics",
+        "region": "Europe / Eurasia",
+        "summary": "Reporting from October 2026 shows Trump announcing sanctions easing tied to Russian diesel supplies to the US, while publicly criticising Zelensky. Putin reportedly told Trump the Kremlin was not ready to join talks, blaming Ukrainian drone strikes on Russian energy sites. Coverage dated December was thin, so the latest status of talks, including any Trump-Putin meeting at a December G20 in Miami, is unconfirmed.",
+        "analysis": "The war has become entangled with global fuel prices, which gives Washington an incentive to press Kyiv to stop hitting Russian refineries. Moscow benefits from any sanctions relief and sees no need for compromise, while Kyiv argues energy strikes are its main lever. European governments are caught between supporting Ukraine and a US that is bargaining with Russia directly. Treat this as background; the most recent developments are unverified.",
+        "watch": "Whether a Trump-Putin meeting at the December G20 in Miami is confirmed.",
+        "sources": [
+          {
+            "name": "Associated Press via KSAT",
+            "url": "https://www.ksat.com/news/world/2026/10/12/the-kremlin-relishes-in-the-us-russia-diesel-deal-and-trumps-criticism-of-zelenskyy/"
+          },
+          {
+            "name": "Philadelphia Inquirer",
+            "url": "https://www.inquirer.com/news/nation-world/trump-putin-russia-diesel-deal-sanctions-relief-pressure-ukraine-zelensky-20261013.html"
+          }
+        ]
+      },
+      {
+        "headline": "US-Iran confrontation over the Strait of Hormuz and the oil blockade",
+        "category": "geopolitics",
+        "region": "Persian Gulf",
+        "summary": "A US-Israel war on Iran was followed by a ceasefire from 8 April 2026. The US launched a ships-escort effort, 'Project Freedom', in May, and Axios reported in July that Trump considered the ceasefire over. RFE/RL, citing Reuters shipping data, says Iran shipped almost no crude through Hormuz for about seven weeks after a US naval blockade resumed in mid-July. Al Jazeera reported on 4 December that attacks in the strait were intensifying.",
+        "analysis": "Hormuz carries roughly a fifth of world oil, so a contest over it feeds directly into the global fuel crunch that also shapes Ukraine diplomacy. Washington's approach combines escorts, strikes on Iran's coastal military assets and an economic squeeze. Iran treats any US role in the strait as a ceasefire violation. India, a major oil importer, is directly exposed.",
+        "watch": "Any fresh Trump statement on a new Iran campaign and the status of the blockade.",
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/5/4/iran-warns-us-to-stay-out-of-hormuz-after-trump-says-us-will-guide-ships"
+          },
+          {
+            "name": "Axios",
+            "url": "https://axios.com/2026/07/09/trump-iran-strait-hormuz-battle"
+          },
+          {
+            "name": "Al Jazeera, 4 Dec",
+            "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next"
+          }
+        ]
+      },
+      {
+        "headline": "China's gray-zone pressure around Taiwan, per US commission's 2026 review",
+        "category": "geopolitics",
+        "region": "East Asia / Indo-Pacific",
+        "summary": "The US-China Economic and Security Review Commission's November 2026 report says China expanded the scale and sophistication of coercive gray-zone activities around Taiwan in 2026 while continuing to build military capability for a future conflict. Analysts at ASPI argue Beijing is testing whether US allies will bear costs to keep routine ties with Taiwan. This is a report-based development, not a single dated event today.",
+        "analysis": "Gray-zone tactics (coast guard patrols, drills, pressure on third countries) let Beijing raise costs without crossing the threshold of open war. The aim is to erode Taiwan's confidence and the willingness of allies such as Japan to show visible support. For exam purposes it shows how modern coercion works below the level of armed conflict.",
+        "watch": "Large-scale PLA drills or fresh pressure on Japan or other Taiwan partners.",
+        "sources": [
+          {
+            "name": "US-China Economic and Security Review Commission (Chapter 9)",
+            "url": "https://www.uscc.gov/sites/default/files/2026-11/Chapter_9--Taiwan_A_Crucial_Window_for_a_Critical_Partner.pdf"
+          },
+          {
+            "name": "ASPI Strategist",
+            "url": "https://www.aspistrategist.org.au/beijing-is-testing-who-will-stand-by-taiwan/"
+          }
+        ]
+      },
+      {
+        "headline": "Germany returns more than 8,000 Seidi Cave finds to Greece",
+        "category": "culture",
+        "region": "Europe",
+        "summary": "On Friday 4 December Germany handed over more than 8,000 prehistoric finds from Seidi Cave at the Greek Embassy in Berlin, per AP and Greek outlets. The items came from Saxony-Anhalt's state museum and the Federal Foreign Office, and will be reunited with other Seidi material at the Archaeological Museum of Thebes. They were excavated in 1941 in Boeotia by the German archaeologist Rudolf Stampfuss during the wartime occupation of Greece.",
+        "analysis": "Restitution is moving from case-by-case political fights to routine practice. This return is tied to wartime occupation rather than colonialism, showing that the principle also covers modern archaeological removals. It follows an earlier German return of Neolithic finds from Magoula Visviki in 2014. The British Museum remains the best-known holdout on the Parthenon Marbles.",
+        "watch": "Whether further German or other European returns to Greece and other states are announced.",
+        "sources": [
+          {
+            "name": "Times of Israel (AP)",
+            "url": "https://www.timesofisrael.com/germany-returns-thousands-of-prehistoric-finds-looted-by-nazis-from-greek-cave/"
+          },
+          {
+            "name": "Greek Reporter, 4 Dec",
+            "url": "https://greekreporter.com/2026/12/04/germany-return-greece-prehistoric-artifacts-looted-nazis"
+          },
+          {
+            "name": "Greek City Times",
+            "url": "https://greekcitytimes.com/2026/12/05/seidi-cave-artefacts/"
+          }
+        ]
+      },
+      {
+        "headline": "Possible Second Punic War mass deposit of skulls found under Roman amphitheatre in Cartagena",
+        "category": "history",
+        "region": "Spain / Mediterranean",
+        "summary": "Press coverage from about 3 December reports 390 human skulls and 22 horse skulls beneath the seating of the Roman amphitheatre in Cartagena, Spain, announced by the city council and the excavation team. About 20 samples are going to the Max Planck Institute in Leipzig. Archaeologist Noguera says the data suggest an episode of collective violence in the late Second Punic War. Cartagena was ancient Carthago Nova, captured by Scipio in 209 BCE.",
+        "analysis": "Carthago Nova was Carthage's key base in Iberia, and its fall to Rome in 209 BCE helped turn the Second Punic War (218-201 BCE) against Hannibal. The deposit offers physical evidence of a conflict otherwise known mainly from Roman writers such as Polybius and Livy. The link to Scipio is a working hypothesis: the deposit is about 200 years older than the 1st-century CE amphitheatre and awaits DNA and isotope results.",
+        "watch": "Results from the Max Planck analysis and a formal excavation report.",
+        "sources": [
+          {
+            "name": "Live Science",
+            "url": "https://www.livescience.com/archaeology/romans/an-episode-of-immense-violence-nearly-400-human-skulls-found-under-ancient-roman-amphitheater-in-spain-may-be-from-punic-wars"
+          },
+          {
+            "name": "Olive Press, 3 Dec",
+            "url": "https://www.theolivepress.es/spain-news/2026/12/03/cartagena-amphitheatre-skulls/"
+          }
+        ]
+      }
+    ],
+    "threads_to_watch": [
+      "Houthi-Saudi escalation and Bab el-Mandeb",
+      "Gaza stabilisation force deployment",
+      "Trump-Putin G20 Miami meeting",
+      "Hormuz blockade and oil prices",
+      "PLA gray-zone pressure on Taiwan",
+      "European restitution of wartime and colonial objects",
+      "Pakistan-Afghanistan conflict",
+      "Sudan RSF siege of El-Obeid"
+    ],
+    "notes": "Few items were dated exactly 9 December, so several stories are developing items from late November or earlier (Ukraine from October, Iran/Hormuz from May to December, Taiwan from a November report); each summary says so. Coverage of Africa and the Sahel, South Asia, Latin America and Europe beyond Ukraine was thin."
+  },
+  "muninn": {
+    "date": "2026-12-08",
+    "overview": "Several stories are variations on one theme: maritime chokepoints (Bab al-Mandeb, Hormuz) and negotiated frameworks (Gaza, Ukraine) that were set up before the hard questions were settled, and now strain. The two heritage stories show a quieter reckoning with the past, wartime loot returned and a Punic-era massacre re-examined, while Taiwan shows coercion below the level of war becoming routine.",
+    "on_this_day": {
+      "year": "1987",
+      "event": "The First Intifada began in Gaza, with unrest in Jabalia refugee camp on 8-9 December 1987 that spread across the occupied territories.",
+      "why_it_matters": "It was the first mass Palestinian uprising, and it ended in the Oslo process. Today's Gaza stabilisation force debate is another attempt to settle who governs and secures Gaza."
+    },
+    "memories": [
+      {
+        "story": 1,
+        "yesterday": "On 5 Dec a Houthi ballistic missile reportedly hit a floating pier at a Red Sea port in the Farasan Islands, and a power plant on Farasan was also reportedly attacked, with no injuries. The Saudi-led coalition answered with a declared 'decisive military response', and the Houthis threatened further strikes including on Riyadh. The Houthis frame their attacks as retaliation for Saudi strikes on Yemeni Red Sea islands.",
+        "backstory": "The Houthis took Sanaa in 2014 and Saudi Arabia led a military intervention from March 2015, which turned Yemen into a long proxy-flavoured stalemate. A UN-brokered truce in 2022 largely stopped the air war, but it was never turned into a settlement. In September 2026 the Houthis captured strategic areas on Yemen's Red Sea coast, advancing toward Bab al-Mandeb, and declared a blockade on Saudi shipping. In November the coalition struck Hodeidah port and sites in Saada and Amran, and on 29 Nov it said the war 'can end tomorrow' if the Houthis join a UN plan.",
+        "precedent": "The 1980s 'Tanker War' in the Gulf, when attacks on oil shipping drew outside navies into a regional conflict, is the closest parallel. It shows that strikes on shipping and ports tend to internationalise a local war and are hard to confine.",
+        "timeline": [
+          {
+            "date": "2014",
+            "event": "Houthis seize Sanaa"
+          },
+          {
+            "date": "March 2015",
+            "event": "Saudi-led coalition begins its intervention in Yemen"
+          },
+          {
+            "date": "2022",
+            "event": "UN-brokered truce takes hold"
+          },
+          {
+            "date": "September 2026",
+            "event": "Houthis capture Red Sea coast areas and declare a blockade on Saudi shipping"
+          },
+          {
+            "date": "25 Nov 2026",
+            "event": "Coalition strikes Hodeidah port amid Houthi attacks on Saudi Red Sea ports"
+          },
+          {
+            "date": "5 Dec 2026",
+            "event": "Houthi missile hits Farasan pier; coalition announces 'decisive military response'"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera, 5 Dec",
+            "url": "https://aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition"
+          },
+          {
+            "name": "The National, 5 Dec",
+            "url": "https://www.thenationalnews.com/news/mena/2026/12/05/saudi-led-coalition-launches-response-as-houthis-threaten-strikes-targeting-riyadh/"
+          },
+          {
+            "name": "Al Jazeera, 29 Nov",
+            "url": "https://aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan"
+          },
+          {
+            "name": "NPR, 18 Sept",
+            "url": "https://npr.org/2026/09/18/nx-s1-5973810/houthi-attacks-saudi-oil-world-markets"
+          }
+        ]
+      },
+      {
+        "story": 2,
+        "yesterday": "Around 29-30 Nov Israel approved an initial pilot deployment of the International Stabilization Force (ISF). Board of Peace envoy Nickolay Mladenov told the UN Security Council that Israel had signed the Status of Forces Agreement. Israeli ministers Smotrich and Strock urged Netanyahu to halt the force's entry, and the Board of Peace rejected that criticism. No start date has been given.",
+        "backstory": "The October 2025 ceasefire left the hardest questions open: Hamas disarmament, Israeli withdrawal lines and who governs Gaza. The Board of Peace, chaired by Trump, was set up to oversee a transition, with Mladenov as its senior envoy and a Palestinian technocratic committee for administration. Mladenov has repeatedly blamed both Hamas and Israel for delays, and in August warned the ceasefire risked collapse. The ISF's main task is to prepare the technocratic committee and vetted Palestinian police for weapons decommissioning.",
+        "precedent": "UNEF I, the UN force placed in Sinai after Suez in 1956, shows that peacekeepers can hold a line only while the parties consent. It was withdrawn in 1967 when Egypt asked, so a force that depends on Israeli and Hamas buy-in is fragile.",
+        "timeline": [
+          {
+            "date": "10 Oct 2025",
+            "event": "Gaza ceasefire takes effect"
+          },
+          {
+            "date": "28 Aug 2026",
+            "event": "Mladenov warns the ceasefire risks collapse"
+          },
+          {
+            "date": "c.29-30 Nov 2026",
+            "event": "Israel approves pilot ISF deployment and signs SOFA with Board of Peace"
+          },
+          {
+            "date": "30 Nov 2026",
+            "event": "Board of Peace officials brief Trump and the UN; reports name Morocco, Kosovo, Albania or Uganda as contributors (sources differ)"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Jewish Insider",
+            "url": "https://jewishinsider.com/2026/11/nickolay-mladenov-unsc-israel-gaza-international-stabilization-force/"
+          },
+          {
+            "name": "Al Jazeera, 30 Nov",
+            "url": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force"
+          },
+          {
+            "name": "Times of Israel",
+            "url": "https://www.timesofisrael.com/liveblog_entry/mladenov-multinational-gaza-peacekeeping-force-will-prepare-palestinian-technocrats-to-disarm-hamas/"
+          },
+          {
+            "name": "Al Jazeera, 28 Aug",
+            "url": "https://www.aljazeera.com/amp/news/2026/8/28/board-of-peace-envoy-mladenov-warns-gaza-ceasefire-risks-collapse"
+          }
+        ]
+      },
+      {
+        "story": 3,
+        "yesterday": "Verified coverage dated 7-8 Dec was thin. The latest verified picture is the aftermath of the October diesel arrangement and an energy-infrastructure truce that Zelenskyy accused Russia of violating. Putin has rejected many Trump proposals, and a Kremlin-linked source said he would return to talks only after securing the rest of Donbas.",
+        "backstory": "The US temporarily lifted sanctions on Russian diesel imports until April, with Russia promising 300,000 tonnes at first, 500,000 in November and a million in December. Washington hoped this would soften Moscow, while Kyiv argued that easing sanctions without concessions weakens US leverage. The deal came amid a global fuel crunch and sharp Trump-Zelenskyy exchanges over Ukrainian strikes on Russian refineries. Miami talks among US, Ukrainian and European officials preceded Trump's announcement of an energy-strike truce.",
+        "precedent": "Nixon-era 'linkage' diplomacy shows that economic carrots offered before concessions can entrench the other side's position. Kyiv's objection that sanctions relief should follow, not precede, a ceasefire echoes this.",
+        "timeline": [
+          {
+            "date": "Feb 2022",
+            "event": "Russia's full-scale invasion"
+          },
+          {
+            "date": "Oct 2026",
+            "event": "US eases sanctions on Russian diesel; Kremlin welcomes the deal"
+          },
+          {
+            "date": "Oct-Nov 2026",
+            "event": "Miami talks, then an announced energy-strike truce; Zelenskyy alleges violations"
+          },
+          {
+            "date": "Dec 2026",
+            "event": "Diesel deliveries scheduled to reach 1 million tonnes; talks stalled; G20 Miami meeting unconfirmed"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Hydrocarbon Processing",
+            "url": "https://hydrocarbonprocessing.com/news/2026/10/us-hopes-diesel-deal-can-soften-moscow-on-peace-talks/"
+          },
+          {
+            "name": "Atlantic Council",
+            "url": "https://www.atlanticcouncil.org/dispatches/energy-ukraine-russia-diesel-ceasefire/"
+          },
+          {
+            "name": "Times Free Press",
+            "url": "https://www.timesfreepress.com/news/2026/oct/12/the-kremlin-relishes-in-the-us-russia-diesel-deal-and-trumps-criticism-of-zelenskyy/"
+          }
+        ]
+      },
+      {
+        "story": 4,
+        "yesterday": "Around 3-4 Dec a tanker exploded in Hormuz after hitting a sea mine while trying to exit under US air cover, per the IRGC. The IRGC also threatened to close other export corridors benefiting the US, and Iran's security council head said the strait stays closed until Iran's seven conditions are met. Reports say Trump backed away from a planned 20 per cent levy on ships using the strait.",
+        "backstory": "After the US-Israel war on Iran and the 8 April ceasefire, Islamabad talks ended without a deal and Trump announced a blockade of Iranian ports in mid-April. CENTCOM said it would not impede neutral transit to non-Iranian destinations. In May the US ran escorts (Project Freedom), and CENTCOM resumed the blockade of Iranian ports in mid-July (sources give 14 or 15 July). Since then each side has tried to break or tighten the other's leverage over Gulf oil exports.",
+        "precedent": "The 1987-88 Operation Earnest Will, when the US reflagged and escorted Kuwaiti tankers during the Tanker War, is the clearest parallel. Mines and escorts produced incidents, such as the USS Samuel B. Roberts mine strike in 1988, that pushed escalation faster than policy intended.",
+        "timeline": [
+          {
+            "date": "8 Apr 2026",
+            "event": "Ceasefire after the US-Israel war on Iran"
+          },
+          {
+            "date": "13 Apr 2026",
+            "event": "Trump announces blockade of Iranian ports after Islamabad talks fail"
+          },
+          {
+            "date": "May 2026",
+            "event": "Project Freedom escorts"
+          },
+          {
+            "date": "Mid-July 2026",
+            "event": "CENTCOM resumes the blockade"
+          },
+          {
+            "date": "3-4 Dec 2026",
+            "event": "Tanker hits mine in Hormuz; IRGC threatens other corridors"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera, 4 Dec",
+            "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next"
+          },
+          {
+            "name": "Gulf News explainer",
+            "url": "https://gulfnews.com/world/mena/us-blockade-of-iran-what-it-means-how-it-works-and-what-could-happen-next-1.500609446"
+          },
+          {
+            "name": "NPR, 16 Apr",
+            "url": "https://www.npr.org/2026/04/16/nx-s1-5786608/u-s-and-iran-block-strait-of-hormuz-trapping-the-gulfs-oil-and-gas"
+          },
+          {
+            "name": "Atlantic Council",
+            "url": "https://www.atlanticcouncil.org/dispatches/the-strait-of-hormuz-is-open-but-the-us-blockade-remains-in-place-heres-what-that-means/"
+          }
+        ]
+      },
+      {
+        "story": 5,
+        "yesterday": "No single new event in the last 72 hours was verified; the story rests on the USCC 2026 Annual Report released about 18 Nov. Its Chapter 2 says China expanded gray zone coercion around Taiwan in 2026, rehearsing blockades and mobilising civilian fishing fleets. It also conducted a first-ever 'traffic enforcement operation' east of Taiwan.",
+        "backstory": "Gray zone activity, which stays below the threshold of armed conflict, has grown since the PLA's large 2022 exercises after Pelosi's visit. The USCC is a congressional advisory body that reports annually on US-China security and economic ties. Chapter 9 argues the next 24 months could shape cross-Strait relations for years, with Beijing watching Taiwan's 2026 and 2028 elections to see if coercion can work without force. It lists political influence, economic pressure, cyber and information operations, and lawfare as tools that erode Taiwan's will to resist.",
+        "precedent": "Beijing's incremental coercion resembles the 1950s-60s Offshore Islands crises, which probed US resolve without full war. It also resembles Russia's 2014 'salami tactics' in Crimea, where steps each fell below the threshold for a response.",
+        "timeline": [
+          {
+            "date": "Aug 2022",
+            "event": "Large PLA exercises around Taiwan"
+          },
+          {
+            "date": "Mar 2026",
+            "event": "USCC bulletin notes PLA drone incursions near Pratas"
+          },
+          {
+            "date": "Jun 2026",
+            "event": "USCC bulletin on unannounced large-scale naval deployments"
+          },
+          {
+            "date": "Sept 2026",
+            "event": "USCC-contracted report on gray zone threats to trans-Pacific undersea cables"
+          },
+          {
+            "date": "18 Nov 2026",
+            "event": "USCC 2026 Annual Report released"
+          }
+        ],
+        "sources": [
+          {
+            "name": "USCC 2026 Ch. 9 Taiwan",
+            "url": "https://www.uscc.gov/annual-report/2026/chapter-9-taiwan-a-crucial-window-for-a-critical-partner"
+          },
+          {
+            "name": "USCC 2026 Ch. 2 year in review",
+            "url": "https://www.uscc.gov/annual-report/2026/chapter-2-us-china-security-and-foreign-affairs-year-in-review"
+          },
+          {
+            "name": "USCC 2026 Executive Summary",
+            "url": "https://www.uscc.gov/sites/default/files/2026-11/2026_Executive_Summary.pdf"
+          }
+        ]
+      },
+      {
+        "story": 6,
+        "yesterday": "On Friday 4 Dec Germany handed over more than 8,000 prehistoric finds from Seidi Cave at the Greek Embassy in Berlin. The items came from Saxony-Anhalt's state museum and the Federal Foreign Office. They will be reunited with other Seidi material at the Archaeological Museum of Thebes.",
+        "backstory": "The finds were excavated in 1941 in Boeotia by German archaeologist Rudolf Stampfuss during the Axis occupation of Greece. They were thought lost for decades. Saxony-Anhalt's state archaeologist Harald Meller said the return fulfils an obligation to right wartime injustice. A similar return of more than 10,000 Neolithic items from Magoula Visviki in Thessaly was reported in 2014, so this is part of a longer Greek-German pattern.",
+        "precedent": "The 1998 Washington Principles on Nazi-confiscated art set the moral template for restitution without litigation. Germany's return here, tied to wartime occupation rather than colonialism, shows how the principle is spreading to archaeology.",
+        "timeline": [
+          {
+            "date": "1941",
+            "event": "Seidi Cave finds excavated by Stampfuss under occupation"
+          },
+          {
+            "date": "2014",
+            "event": "Germany returns over 10,000 Magoula Visviki finds to Greece"
+          },
+          {
+            "date": "4 Dec 2026",
+            "event": "Seidi Cave finds handed over in Berlin"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Times of Israel (AP)",
+            "url": "https://www.timesofisrael.com/germany-returns-thousands-of-prehistoric-finds-looted-by-nazis-from-greek-cave/"
+          },
+          {
+            "name": "Greek Reporter, 4 Dec",
+            "url": "https://greekreporter.com/2026/12/04/germany-return-greece-prehistoric-artifacts-looted-nazis"
+          },
+          {
+            "name": "Greek City Times",
+            "url": "https://greekcitytimes.com/2026/12/05/seidi-cave-artefacts/"
+          },
+          {
+            "name": "To Vima",
+            "url": "https://www.tovima.com/culture/germany-returns-more-than-8700-prehistoric-seidi-cave-finds/"
+          }
+        ]
+      },
+      {
+        "story": 7,
+        "yesterday": "Press coverage from about 3 Dec reported 390 human skulls and 22 horse skulls beneath the Cartagena amphitheatre's seating. The city council and excavation team announced them, and about 20 samples are going to the Max Planck Institute in Leipzig. Archaeologist Noguera says the data suggest an episode of collective violence in the late Second Punic War.",
+        "backstory": "Carthago Nova (Qart Hadasht) was the Carthaginian base in Iberia, and Scipio captured it in 209 BCE, a turning point that gave Rome the Iberian silver and harbour. The skulls were first found by accident in late June. Most belong to men aged about 20-35, and pottery from the late 3rd to early 2nd century BCE plus a Carthaginian coin minted 220-215 BCE support the dating. The pit predates the 1st-century CE amphitheatre by about 200 years, so the Scipio link is a working hypothesis awaiting DNA and isotope results.",
+        "precedent": "Mass graves such as the Battle of Towton burials in England show that bone deposits can confirm or complicate written accounts of a battle. Here the question is whether Polybius and Livy's account of the sack matches the bones.",
+        "timeline": [
+          {
+            "date": "218-201 BCE",
+            "event": "Second Punic War"
+          },
+          {
+            "date": "209 BCE",
+            "event": "Scipio captures Carthago Nova"
+          },
+          {
+            "date": "1st century CE",
+            "event": "Amphitheatre built over the earlier deposit"
+          },
+          {
+            "date": "Late June 2026",
+            "event": "First skulls found by accident"
+          },
+          {
+            "date": "3 Dec 2026",
+            "event": "Discovery publicly announced; Max Planck analysis pending"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Live Science",
+            "url": "https://www.livescience.com/archaeology/romans/an-episode-of-immense-violence-nearly-400-human-skulls-found-under-ancient-roman-amphitheater-in-spain-may-be-from-punic-wars"
+          },
+          {
+            "name": "ARA",
+            "url": "https://en.ara.cat/culture/390-skulls-found-under-the-cartagena-amphitheater-that-could-be-from-the-time-of-scipio_1_5931307.html"
+          },
+          {
+            "name": "Olive Press, 3 Dec",
+            "url": "https://www.theolivepress.es/spain-news/2026/12/03/cartagena-amphitheatre-skulls/"
+          }
+        ]
+      }
+    ],
+    "notes": "Sources differ on contributing countries to the Gaza force and on the date the Hormuz blockade resumed (14 or 15 July). The 1,727 Gaza death toll, France's 2026 restitution law and the Project Freedom escorts were not independently re-verified. Coverage of Ukraine after mid-November was thin. The Scipio link for the Cartagena skulls is a hypothesis pending DNA and isotope results. Precedent examples and the on-this-day entry draw on background knowledge."
+  },
+  "exam": {
+    "upsc": {
+      "lenses": [
+        {
+          "story": 1,
+          "papers": [
+            "Prelims",
+            "GS2",
+            "GS3"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Security challenges and their management in border areas (maritime security)"
+          ],
+          "angle": "A large share of India's Europe-bound trade and much of its energy and fertiliser trade uses the Red Sea and Bab-el-Mandeb route, so renewed attacks raise freight and insurance costs. India has deployed naval ships in the Gulf of Aden since 2008 and has evacuated nationals from Yemen before. The link is direct for shipping and energy, indirect for Yemen's internal politics.",
+          "static": "Chokepoints (Bab-el-Mandeb, Suez, Hormuz), UNSC Resolution 2216 (2015), Yemen civil war actors, Operation Raahat 2015, Indian Navy anti-piracy deployments.",
+          "facts": [
+            "Bab-el-Mandeb separates Yemen on the Arabian Peninsula from Djibouti and Eritrea, linking the Red Sea with the Gulf of Aden.",
+            "Houthis (Ansar Allah) seized Sanaa in September 2014, triggering the Saudi-led military intervention of March 2015.",
+            "UNSC Resolution 2216 (April 2015) imposed an arms embargo on Houthi leaders and demanded their withdrawal from seized areas.",
+            "India's Operation Raahat (2015) evacuated Indian nationals and foreigners from Yemen by sea and air."
+          ],
+          "mcq": {
+            "question": "Bab-el-Mandeb Strait connects which of the following water bodies?",
+            "options": [
+              "Persian Gulf and Gulf of Oman",
+              "Red Sea and Gulf of Aden",
+              "Mediterranean Sea and Red Sea",
+              "Arabian Sea and Bay of Bengal"
+            ],
+            "answer": 1,
+            "explain": "Bab-el-Mandeb lies between Yemen and the Horn of Africa and links the Red Sea with the Gulf of Aden. The Persian Gulf-Gulf of Oman link is the Strait of Hormuz."
+          },
+          "mains": "Red Sea shipping disruptions expose the vulnerability of global trade chokepoints. Examine the implications for India's economy and maritime strategy. (150 words)"
+        },
+        {
+          "story": 2,
+          "papers": [
+            "Prelims",
+            "GS2"
+          ],
+          "topics": [
+            "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests",
+            "Important International institutions, agencies and fora, their structure, mandate"
+          ],
+          "angle": "India backs a two-state solution and has long contributed troops to UN peacekeeping, so an ISF with a Gaza mandate raises questions about India's possible role and stance. Stability in West Asia also protects Indian energy supplies, the large Indian diaspora in the Gulf and trade corridors such as IMEC. The link is policy-level rather than direct.",
+          "static": "UN Charter Chapter VI and VII, UN peacekeeping vs multinational force, Oslo Accords 1993, India's Palestine policy (recognition 1988), IMEC.",
+          "facts": [
+            "Chapter VII of the UN Charter empowers the Security Council to authorise enforcement action against threats to international peace.",
+            "India recognised the State of Palestine in 1988 and supports a negotiated two-state solution.",
+            "UN peacekeeping missions are created by the Security Council and need host-state consent; multinational forces are often authorised but not UN-run.",
+            "The Oslo Accords (1993) created the Palestinian Authority as an interim self-government body."
+          ],
+          "mcq": {
+            "question": "Which Chapter of the UN Charter provides the legal basis for the Security Council to authorise enforcement action, including use of force, to maintain international peace?",
+            "options": [
+              "Chapter II",
+              "Chapter VI",
+              "Chapter VII",
+              "Chapter XII"
+            ],
+            "answer": 2,
+            "explain": "Chapter VII deals with action regarding threats to the peace, breaches of the peace and acts of aggression. Chapter VI covers pacific settlement of disputes."
+          },
+          "mains": "Discuss the challenges of deploying an international stabilisation force in a post-conflict setting such as Gaza, and evaluate India's likely approach. (150 words)"
+        },
+        {
+          "story": 3,
+          "papers": [
+            "GS2",
+            "Prelims"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Strategic autonomy in major-power relations"
+          ],
+          "angle": "A prolonged Ukraine war and shifting sanctions affect India's discounted Russian crude, fertiliser, defence supplies and its strategic autonomy. Easing of US-Russia energy curbs may reduce India's price advantage and complicate secondary-sanctions risk. India has consistently called for dialogue and abstained on key UN votes.",
+          "static": "Strategic autonomy, Budapest Memorandum 1994, G7 price cap on Russian crude (Dec 2022), UNGA abstentions, India-Russia defence and energy ties.",
+          "facts": [
+            "Under the Budapest Memorandum (1994), Ukraine gave up Soviet-era nuclear weapons for security assurances from Russia, the UK and the US.",
+            "The G7 and allies imposed a price cap on Russian seaborne crude oil in December 2022.",
+            "India has abstained on UN votes critical of Russia's invasion and urges dialogue and diplomacy.",
+            "Russia became one of India's largest crude suppliers after 2022."
+          ],
+          "mcq": {
+            "question": "The Budapest Memorandum of 1994 is associated with which of the following?",
+            "options": [
+              "Ukraine's renunciation of nuclear weapons in return for security assurances",
+              "Establishment of the Minsk peace process for Donbas",
+              "Russia's accession to the G8",
+              "Creation of the NATO-Russia Council"
+            ],
+            "answer": 0,
+            "explain": "Ukraine acceded to the NPT as a non-nuclear state and transferred Soviet warheads to Russia, receiving assurances from Russia, the UK and the US. The Minsk agreements date from 2014-15."
+          },
+          "mains": "Critically examine how sanctions and shifting great-power diplomacy over Ukraine shape India's strategic autonomy and energy security. (250 words)"
+        },
+        {
+          "story": 4,
+          "papers": [
+            "Prelims",
+            "GS2",
+            "GS3"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Infrastructure: Energy"
+          ],
+          "angle": "India imports most of its crude oil and a large share of LNG and LPG from the Gulf, much of it through Hormuz, so a blockade hits prices, the current account and inflation directly. The large Indian workforce in the Gulf and the Chabahar project with Iran are also exposed. This is one of the most direct West Asia links for India.",
+          "static": "Strait of Hormuz geography, UNCLOS transit passage (Part III), India's strategic petroleum reserves, Chabahar port, India-Iran relations.",
+          "facts": [
+            "The Strait of Hormuz lies between Iran and Oman and connects the Persian Gulf with the Gulf of Oman.",
+            "Roughly a fifth of world oil consumption passes through Hormuz, per US energy agency estimates.",
+            "India ratified UNCLOS in 1995; the United States has signed but not ratified it.",
+            "India's strategic petroleum reserves at Visakhapatnam, Mangaluru and Padur hold about 5.33 million tonnes."
+          ],
+          "mcq": {
+            "question": "Consider the following statements about the Strait of Hormuz.\n1. It lies between Iran and Oman.\n2. It connects the Persian Gulf with the Gulf of Oman.\n3. It connects the Red Sea with the Gulf of Aden.\nWhich of the statements given above is/are correct?",
+            "options": [
+              "1 only",
+              "1 and 2 only",
+              "2 and 3 only",
+              "1, 2 and 3"
+            ],
+            "answer": 1,
+            "explain": "Hormuz lies between Iran and Oman and links the Persian Gulf to the Gulf of Oman. The Red Sea-Gulf of Aden link is Bab-el-Mandeb."
+          },
+          "mains": "A closure or blockade of the Strait of Hormuz poses a multi-dimensional risk to India. Analyse the vulnerabilities and suggest a resilience strategy. (250 words)"
+        },
+        {
+          "story": 5,
+          "papers": [
+            "GS2",
+            "Prelims"
+          ],
+          "topics": [
+            "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests"
+          ],
+          "angle": "Instability across the Taiwan Strait threatens Indo-Pacific sea lanes and global semiconductor supply, on which India's electronics ambitions depend. It also tests India's Quad and Act East positioning and its cautious unofficial ties with Taipei. The link is indirect but strategic.",
+          "static": "One China policy, Taiwan Relations Act 1979, Quad, Indo-Pacific, gray-zone warfare, India-Taipei Association (1995), semiconductor supply chains.",
+          "facts": [
+            "The Taiwan Relations Act (1979) is a US law governing unofficial relations with Taiwan after Washington recognised the PRC.",
+            "The US-China Economic and Security Review Commission was created by Congress in 2000 and reports annually.",
+            "India has no formal diplomatic ties with Taiwan; the India-Taipei Association was set up in 1995.",
+            "Gray-zone tactics are coercive actions below the threshold of armed conflict, such as coast guard patrols and air incursions."
+          ],
+          "mcq": {
+            "question": "The Taiwan Relations Act of 1979 is best described as:",
+            "options": [
+              "A bilateral treaty between the United States and Taiwan",
+              "A domestic law enacted by the US Congress",
+              "A resolution of the UN Security Council",
+              "A joint communique between the United States and China"
+            ],
+            "answer": 1,
+            "explain": "It is a US statute passed by Congress after the US switched recognition to Beijing, setting the framework for unofficial ties and arms sales to Taiwan."
+          },
+          "mains": "Gray-zone coercion is reshaping security in the Indo-Pacific. Discuss its implications for India's foreign policy choices. (150 words)"
+        },
+        {
+          "story": 6,
+          "papers": [
+            "Prelims",
+            "GS1"
+          ],
+          "topics": [
+            "Indian culture: salient aspects of Art Forms, Literature and Architecture",
+            "Important International institutions, agencies and fora, their structure, mandate"
+          ],
+          "angle": "India has itself been reclaiming stolen antiquities from abroad, so the global restitution trend strengthens its legal and diplomatic case. The Greek case is a European precedent, not an India-specific event.",
+          "static": "UNESCO 1970 Convention on illicit trafficking of cultural property, Antiquities and Art Treasures Act 1972, AMASR Act 1958, Parthenon Marbles dispute, India's repatriation drives.",
+          "facts": [
+            "The 1970 UNESCO Convention addresses prohibiting and preventing illicit import, export and transfer of ownership of cultural property.",
+            "Under India's Antiquities and Art Treasures Act 1972, an antiquity must be at least 100 years old.",
+            "The Parthenon Marbles in the British Museum remain Greece's best-known restitution claim.",
+            "Paleolithic means Old Stone Age, the earliest and longest phase of human prehistory."
+          ],
+          "mcq": {
+            "question": "Which UNESCO instrument specifically deals with preventing the illicit import, export and transfer of ownership of cultural property?",
+            "options": [
+              "Convention of 1970",
+              "World Heritage Convention of 1972",
+              "Convention for Intangible Cultural Heritage of 2003",
+              "Convention on Underwater Cultural Heritage of 2001"
+            ],
+            "answer": 0,
+            "explain": "The 1970 Convention targets illicit trafficking in cultural property. The 1972 Convention covers World Heritage, 2003 intangible heritage and 2001 underwater heritage."
+          },
+          "mains": "Repatriation of cultural artefacts is increasingly a tool of soft power and historical justice. Discuss with reference to India's experience. (150 words)"
+        },
+        {
+          "story": 7,
+          "papers": [
+            "GS1"
+          ],
+          "topics": [
+            "Indian culture: salient aspects of Art Forms, Literature and Architecture"
+          ],
+          "angle": "The link to India is indirect and the Second Punic War itself is outside the UPSC syllabus. It is useful mainly as an example of archaeology shaping historical knowledge, which relates to the ASI's role in India.",
+          "static": "Archaeological Survey of India (1861), AMASR Act 1958, methods of dating and excavation, Indo-Roman trade (Arikamedu, Muziris).",
+          "facts": [
+            "The Archaeological Survey of India was founded in 1861, with Alexander Cunningham as its first Director-General.",
+            "The Second Punic War (218-201 BCE) was fought between Rome and Carthage, with Hannibal as Carthage's famed commander.",
+            "Carthago Nova (modern Cartagena) was captured by Rome under Scipio in 209 BCE.",
+            "Arikamedu near Puducherry and Muziris in Kerala are key sites of Indo-Roman trade."
+          ],
+          "mcq": {
+            "question": "Which of the following statements about the Archaeological Survey of India is correct?",
+            "options": [
+              "It was established in 1861 and Alexander Cunningham was its first Director-General",
+              "It functions under the Ministry of Tourism",
+              "It was established by the Government of India Act 1935",
+              "It functions under the Ministry of Education"
+            ],
+            "answer": 0,
+            "explain": "ASI was set up in 1861 under Alexander Cunningham and works under the Ministry of Culture."
+          },
+          "mains": "How do archaeological discoveries refine our understanding of ancient trade and cultural contacts? Illustrate with Indo-Roman evidence. (150 words)"
+        }
+      ],
+      "desk": [
+        {
+          "headline": "RBI raises repo rate by 50 bps to 6.00% and keeps 'calibrated tightening' stance",
+          "category": "economy",
+          "papers": [
+            "Prelims",
+            "GS3"
+          ],
+          "summary": "The RBI's Monetary Policy Committee met on 2-4 December 2026 and raised the policy repo rate by 50 basis points to 6.00%, from 5.50%. The stance stays 'calibrated tightening'. Reports say the decision was 5-1, with one member preferring a 25 bps hike, and that inflation had moved past the upper tolerance band. The FY27 GDP growth forecast was raised to 7.5% from 7.2%.",
+          "why": "Monetary policy, the repo rate and the inflation-targeting framework are staple Prelims and GS3 topics. Revise: MPC composition, the 4% (+/-2%) inflation target, and the repo, reverse repo, SDF and MSF corridor.",
+          "facts": [
+            "MPC met 2-4 December 2026 and raised the repo rate by 50 bps to 6.00%.",
+            "The repo rate was 5.50% before this decision.",
+            "The stance is 'calibrated tightening'.",
+            "Reported FY27 GDP growth forecast is 7.5%, up from 7.2%.",
+            "The next MPC meeting is reported for 3-5 February 2027."
+          ],
+          "mcq": {
+            "question": "After the RBI Monetary Policy Committee's December 2026 meeting, what is the policy repo rate?",
+            "options": [
+              "5.75%",
+              "6.00%",
+              "6.25%",
+              "5.50%"
+            ],
+            "answer": 1,
+            "explain": "The RBI press release and most reports say the repo rate was raised by 50 bps from 5.50% to 6.00%."
+          },
+          "sources": [
+            {
+              "name": "RBI press release",
+              "url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?fn=2752&prid=64116"
+            },
+            {
+              "name": "Deccan Herald live updates",
+              "url": "https://www.deccanherald.com/business/rbi-mpc-meeting-live-updtaes-repo-rate-hiked-by-50-bps-to-6-4241534"
+            },
+            {
+              "name": "Moneylife",
+              "url": "https://www.moneylife.in/article/rbi-raises-repo-rate-by-50bps-to-6-percentage-retains-calibrated-tightening-stance/82355.html"
+            }
+          ]
+        },
+        {
+          "headline": "UNESCO inscribes Henna rituals and practices on the Intangible Cultural Heritage list, with India among the nominating countries",
+          "category": "culture",
+          "papers": [
+            "Prelims",
+            "GS1"
+          ],
+          "summary": "UNESCO inscribed 'Henna: Rituals, Aesthetic and Social Practices' on the Representative List of the Intangible Cultural Heritage of Humanity at the 21st session of its Intergovernmental Committee in Xiamen, China. India joined as part of a multinational extension of an existing UAE-led listing. Reports say this takes India's total of ICH elements to 17.",
+          "why": "UNESCO heritage lists and the Convention on Intangible Cultural Heritage are recurring Prelims and GS1 art and culture questions. Revise: the difference between the Representative List and the Urgent Safeguarding List, the 2003 Convention, and India's earlier inscriptions such as Deepavali (December 2025).",
+          "facts": [
+            "The inscription is on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity.",
+            "The 21st Intergovernmental Committee session was held in Xiamen, China.",
+            "India's entry is a multinational extension of an existing UAE-led inscription.",
+            "Reports put India's ICH element count at 17.",
+            "Deepavali was India's 16th element, inscribed in December 2025 at the New Delhi session."
+          ],
+          "mcq": {
+            "question": "According to reports on the December 2026 UNESCO decision, how many Indian elements are now on UNESCO's intangible cultural heritage lists after Henna was added?",
+            "options": [
+              "15",
+              "16",
+              "17",
+              "18"
+            ],
+            "answer": 2,
+            "explain": "All India Radio, Swarajya and other reports say Henna takes India's tally to 17. Deepavali, inscribed in December 2025, was the 16th."
+          },
+          "sources": [
+            {
+              "name": "All India Radio News (newsonair), 4 Dec 2026",
+              "url": "https://newsonair.gov.in/unesco-inscribes-henna-rituals-and-practices-on-representative-list-of-intangible-cultural-heritage-of-humanity/"
+            },
+            {
+              "name": "Swarajya",
+              "url": "https://swarajyamag.com/news-brief/unesco-inscribes-henna-traditions-on-intangible-heritage-list-taking-indias-global-cultural-tally-to-17"
+            },
+            {
+              "name": "GKToday",
+              "url": "https://www.gktoday.in/india-joins-unescos-multinational-henna-inscription/"
+            }
+          ]
+        },
+        {
+          "headline": "ISRO to resume PSLV flights after two successive failures but set to miss its 17-launch target",
+          "category": "science",
+          "papers": [
+            "Prelims",
+            "GS3"
+          ],
+          "summary": "A Business Today report of 1 December 2026 says ISRO plans to launch the PSLV in December after two successive failures. It also says ISRO is on track to fall well short of its target of 17 launches in the financial year ending March 2027.",
+          "why": "Space technology and launch vehicles are regular Prelims and GS3 science and technology topics. Revise: PSLV versus GSLV roles, NavIC, Gaganyaan, and the IN-SPACe framework.",
+          "facts": [
+            "Business Today (1 Dec 2026) reports ISRO plans to resume PSLV flights in December.",
+            "The report says ISRO is on track to miss its 17-launch target for the financial year ending March.",
+            "The PSLV is reported to have had two successive failures before this."
+          ],
+          "mcq": {
+            "question": "Which ISRO launch vehicle was reported in December 2026 to be set to resume flights after two successive failures?",
+            "options": [
+              "GSLV Mk III",
+              "SSLV",
+              "PSLV",
+              "LVM3"
+            ],
+            "answer": 2,
+            "explain": "The Business Today report of 1 December 2026 says ISRO will resume PSLV flights after two successive failures."
+          },
+          "sources": [
+            {
+              "name": "Business Today, 1 Dec 2026",
+              "url": "https://www.businesstoday.in/india/story/isro-to-launch-pslv-next-month-after-two-successive-failures-says-report-570469-2026-12-01"
+            }
+          ]
+        }
+      ],
+      "notes": "Only three India items could be verified, and all are four to eight days old rather than within 48 hours (RBI decision 4 December, Henna inscription about 3-4 December, ISRO report 1 December). There is no polity or international-relations item today. The ISRO item rests on a single secondary report."
+    },
+    "fsot": {
+      "lenses": [
+        {
+          "story": 1,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "Washington's interests are freedom of navigation through the Red Sea and Bab el-Mandeb, protection of Saudi and Gulf partners, and counter-Houthi pressure. State, Treasury (OFAC) and DoD/CENTCOM are key, and the Houthis (Ansarallah) are a US-designated Foreign Terrorist Organization. Any new US strikes would raise War Powers and congressional-authorization questions.",
+          "static": "Chokepoints and Yemen's conflict: the Houthi-Saudi war since 2015, UNSC Resolution 2216 (arms embargo on Houthis), the UN-brokered truce of April 2022.",
+          "facts": [
+            "The Bab el-Mandeb connects the Red Sea to the Gulf of Aden and separates Yemen from Djibouti and Eritrea.",
+            "UNSC Resolution 2216 (April 2015) imposed an arms embargo on Houthi leaders and demanded that they withdraw from seized areas.",
+            "The Farasan Islands lie in the Red Sea off Saudi Arabia's southwest coast, near Jizan.",
+            "The US State Department designated Ansarallah (the Houthis) a Foreign Terrorist Organization, effective March 2025."
+          ],
+          "mcq": {
+            "question": "The Bab el-Mandeb strait, a key chokepoint at the southern entrance to the Red Sea, lies between Yemen and which two African states?",
+            "options": [
+              "Djibouti and Eritrea",
+              "Somalia and Kenya",
+              "Sudan and Egypt",
+              "Ethiopia and Somalia"
+            ],
+            "answer": 0,
+            "explain": "Bab el-Mandeb separates the Arabian Peninsula (Yemen) from Djibouti and Eritrea on the African side. It links the Red Sea with the Gulf of Aden."
+          },
+          "essay": "Should the US prioritise a negotiated Yemen settlement over military action to secure Red Sea shipping? Argue for or against."
+        },
+        {
+          "story": 2,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "The US is the architect of the October 2025 ceasefire framework and backs the Board of Peace and an international stabilization force as an alternative to US troops on the ground. State, DoD and the NSC lead, with Congress watching funding and any deployment questions. Washington's goals are Hamas disarmament, Israeli security and a pathway to reconstruction.",
+          "static": "UN peacekeeping versus Security Council-authorized multinational forces: Chapter VI (peaceful settlement), Chapter VII (enforcement), and the difference between consent-based peacekeeping and a coalition mandate.",
+          "facts": [
+            "A Gaza ceasefire under the US-brokered plan took effect on 10 October 2025.",
+            "UNSC Resolution 2803 (November 2025) endorsed the Gaza plan, the Board of Peace and an international stabilization force.",
+            "Nickolay Mladenov is a Bulgarian diplomat and former UN Special Coordinator for the Middle East Peace Process.",
+            "Chapter VII of the UN Charter covers action on threats to the peace, breaches of the peace and aggression."
+          ],
+          "mcq": {
+            "question": "Which chapter of the UN Charter provides the Security Council's authority to take enforcement action, including the use of force, in response to threats to international peace?",
+            "options": [
+              "Chapter VI",
+              "Chapter VII",
+              "Chapter VIII",
+              "Chapter XII"
+            ],
+            "answer": 1,
+            "explain": "Chapter VII covers threats to the peace, breaches of the peace and acts of aggression. Chapter VI addresses pacific settlement of disputes, VIII regional arrangements, and XII the trusteeship system."
+          },
+          "essay": "Is an international stabilization force without Hamas's consent a workable path to Gaza's security? Argue for or against."
+        },
+        {
+          "story": 3,
+          "areas": [
+            "U.S. Government, History, and Society",
+            "Economics",
+            "World History and Geography"
+          ],
+          "angle": "Sanctions easing touches Treasury (OFAC), Commerce (BIS), State and Congress, which holds oversight under CAATSA. Allies in Europe and Kyiv worry that bilateral US-Russia energy deals undercut pressure and unity. Executive flexibility under IEEPA meets congressional review of relief for Russia.",
+          "static": "How economic sanctions work: IEEPA authority, OFAC licensing, secondary sanctions, price caps, and the 2017 CAATSA review mechanism for Russia sanctions relief.",
+          "facts": [
+            "Russia launched its full-scale invasion of Ukraine on 24 February 2022.",
+            "The 1994 Budapest Memorandum gave Ukraine security assurances in exchange for giving up Soviet-era nuclear weapons.",
+            "CAATSA (2017) lets Congress review and potentially block presidential relief of certain Russia sanctions.",
+            "OFAC, part of the Treasury Department, administers and enforces US economic and trade sanctions programs."
+          ],
+          "mcq": {
+            "question": "Which US government office administers and enforces most economic sanctions programs, including those on Russia?",
+            "options": [
+              "Office of Foreign Assets Control (Treasury)",
+              "Bureau of Industry and Security (Commerce)",
+              "Financial Crimes Enforcement Network",
+              "Directorate of Defense Trade Controls (State)"
+            ],
+            "answer": 0,
+            "explain": "OFAC at Treasury administers sanctions programs. BIS handles export controls, FinCEN anti-money-laundering rules, and DDTC arms export controls."
+          },
+          "essay": "Should the US ease sanctions on Russia before a ceasefire in Ukraine? Argue for or against."
+        },
+        {
+          "story": 4,
+          "areas": [
+            "U.S. Government, History, and Society",
+            "Economics",
+            "World History and Geography"
+          ],
+          "angle": "Washington's interests are open shipping through Hormuz, stable oil prices and constraining Iran. DoD (CENTCOM, Fifth Fleet), Treasury, State and the NSC are central. A naval blockade raises War Powers Resolution and law-of-armed-conflict questions, and congressional authorization debates.",
+          "static": "Hormuz as a chokepoint, with roughly a fifth of global oil consumption passing through. Also covered: the War Powers Resolution (1973) and sanctions on Iran's oil exports.",
+          "facts": [
+            "The Strait of Hormuz lies between Iran and Oman and is about 33 km wide at its narrowest.",
+            "The US Fifth Fleet and Naval Forces Central Command are headquartered in Bahrain.",
+            "The War Powers Resolution (1973) requires notifying Congress within 48 hours of introducing armed forces into hostilities.",
+            "The strait links the Persian Gulf with the Gulf of Oman and Arabian Sea."
+          ],
+          "mcq": {
+            "question": "Under the War Powers Resolution of 1973, within how many hours must the President notify Congress after introducing US armed forces into hostilities?",
+            "options": [
+              "24 hours",
+              "48 hours",
+              "72 hours",
+              "96 hours"
+            ],
+            "answer": 1,
+            "explain": "The WPR requires a written report within 48 hours, and sets a 60-day clock (plus 30 for withdrawal) absent congressional authorization."
+          },
+          "essay": "Is a naval blockade an effective tool for pressuring Iran, or does it risk wider war? Argue for or against."
+        },
+        {
+          "story": 5,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "The USCC is a congressional advisory body, so its report informs Congress, not executive policy. Relevant US actors include State, DoD/INDOPACOM, Commerce and the NSC under the Taiwan Relations Act. Washington's long-standing line is opposition to unilateral changes to the status quo.",
+          "static": "The One China policy framework: three US-China communiqués (1972, 1979, 1982), the Taiwan Relations Act (1979) and the Six Assurances (1982). Gray-zone tactics fall below the threshold of armed conflict.",
+          "facts": [
+            "Congress created the US-China Economic and Security Review Commission in 2000, and it reports to Congress annually, usually in November.",
+            "The Taiwan Relations Act (1979) provides for arms of a defensive character for Taiwan.",
+            "The 1979 act is US law; the Six Assurances of 1982 were policy statements, not a statute.",
+            "Taiwan is separated from mainland China by the Taiwan Strait."
+          ],
+          "mcq": {
+            "question": "Which 1979 US law governs unofficial relations with Taiwan and provides for the sale of arms of a defensive character?",
+            "options": [
+              "Taiwan Relations Act",
+              "Taiwan Travel Act",
+              "Shanghai Communique",
+              "Six Assurances"
+            ],
+            "answer": 0,
+            "explain": "The Taiwan Relations Act was enacted by Congress in 1979. The Shanghai Communique (1972) and Six Assurances (1982) are not statutes, and the Taiwan Travel Act dates from 2018."
+          },
+          "essay": "Should the US move beyond strategic ambiguity on Taiwan to deter gray-zone coercion? Argue for or against."
+        },
+        {
+          "story": 6,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "US interest is in cultural property protection and repatriation norms, handled by State's Cultural Heritage Center and enforced with DHS/HSI and the Justice Department. The US implements the 1970 UNESCO Convention through the CPIA (1983) and bilateral agreements. The wider restitution trend informs debates about museum holdings and soft-power diplomacy.",
+          "static": "Cultural property law: 1970 UNESCO Convention, 1995 UNIDROIT Convention, the US CPIA, and debates around the Parthenon Marbles.",
+          "facts": [
+            "The 1970 UNESCO Convention addresses illicit import, export and transfer of ownership of cultural property.",
+            "The US Convention on Cultural Property Implementation Act was passed in 1983.",
+            "The 1995 UNIDROIT Convention sets rules on return of stolen or illegally exported cultural objects.",
+            "The Palaeolithic spans from the earliest stone tools to about 12,000 years ago."
+          ],
+          "mcq": {
+            "question": "Which US statute implements the 1970 UNESCO Convention on illicit trafficking in cultural property?",
+            "options": [
+              "Convention on Cultural Property Implementation Act",
+              "Native American Graves Protection and Repatriation Act",
+              "Antiquities Act of 1906",
+              "Archaeological Resources Protection Act"
+            ],
+            "answer": 0,
+            "explain": "The CPIA (1983) implements the 1970 UNESCO Convention. The other statutes concern domestic Native American remains, federal lands and archaeological sites."
+          },
+          "essay": "Should museums be obliged to return artefacts to their countries of origin? Argue for or against."
+        },
+        {
+          "story": 7,
+          "areas": [
+            "World History and Geography"
+          ],
+          "angle": "There is no direct US policy dimension, but the story fits cultural diplomacy and heritage cooperation, for example through State's Ambassadors Fund for Cultural Preservation. It also tests classical history knowledge relevant to the exam.",
+          "static": "The Second Punic War (218-201 BC): Hannibal's campaign in Italy, Roman strategy in Iberia, Scipio Africanus, and Zama (202 BC).",
+          "facts": [
+            "Carthago Nova, today's Cartagena, was founded by Carthage's Hasdrubal around 228 BC.",
+            "Scipio Africanus captured Carthago Nova in 209 BC during the Second Punic War.",
+            "The Second Punic War lasted from 218 to 201 BC.",
+            "Scipio defeated Hannibal at Zama in 202 BC."
+          ],
+          "mcq": {
+            "question": "Which Roman commander captured Carthago Nova (modern Cartagena) in 209 BC?",
+            "options": [
+              "Scipio Africanus",
+              "Fabius Maximus",
+              "Marcellus",
+              "Flaminius"
+            ],
+            "answer": 0,
+            "explain": "Publius Cornelius Scipio, later called Africanus, took the Carthaginian Spanish base in 209 BC. Fabius, Marcellus and Flaminius fought in Italy."
+          },
+          "essay": "Should governments fund archaeology of conflict sites as a matter of diplomacy? Argue for or against."
+        }
+      ],
+      "desk": [
+        {
+          "headline": "Congress faces Friday funding deadline as Trump and Hegseth tie a shutdown to Ukraine aid and troop posture",
+          "category": "Government",
+          "areas": [
+            "U.S. Government, History, and Society",
+            "Economics"
+          ],
+          "summary": "Federal funding runs out this Friday (Dec 11) unless Congress passes a stopgap bill. Trump has threatened to pull troops from Asia, Europe and Africa if Democrats force a shutdown. A draft Hegseth memo reportedly says a shutdown would create conditions to end Ukraine aid and withdraw troops from Europe.",
+          "why": "Appropriations, shutdowns and executive-legislative tension over war and spending powers are core civics content. Revise the Appropriations Clause (Art. I, Sec. 9, cl. 7), continuing resolutions and the Antideficiency Act.",
+          "facts": [
+            "Government funding expires Friday, Dec 11, 2026 absent a new stopgap or appropriations deal.",
+            "Trump threatened to move troops from Asia, Europe and Africa if Democrats force a shutdown.",
+            "POLITICO obtained a draft Hegseth memo linking a shutdown to ending Ukraine aid and leaving Europe."
+          ],
+          "mcq": {
+            "question": "Which constitutional provision most directly requires that money be drawn from the Treasury only through appropriations made by law?",
+            "options": [
+              "Article I, Section 9, clause 7",
+              "Article II, Section 2, clause 1",
+              "Article III, Section 1",
+              "Sixteenth Amendment"
+            ],
+            "answer": 0,
+            "explain": "The Appropriations Clause (Art. I, Sec. 9, cl. 7) bars spending without a statutory appropriation, which is why lapsed funding triggers a shutdown. Art. II, Sec. 2 is commander-in-chief and pardon power, Art. III is the judiciary, and the 16th Amendment concerns income tax."
+          },
+          "sources": [
+            {
+              "name": "Just Security Early Edition, Dec 8, 2026",
+              "url": "https://www.justsecurity.org/177080/early-edition-december-8-2026/"
+            },
+            {
+              "name": "Democracy Now headlines, Dec 8, 2026",
+              "url": "https://www.democracynow.org/2026/12/8/headlines"
+            }
+          ]
+        },
+        {
+          "headline": "ICC states unanimously approve terms for diplomatic contact with the U.S. as sanctions loom",
+          "category": "Foreign policy",
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "summary": "The International Criminal Court's 125 member states unanimously approved a resolution setting terms for diplomatic contact with the United States. The ICC is trying to delay U.S. sanctions due to take effect April 7, 2027. A contact group of up to 11 states will be formed, according to Reuters as relayed by Just Security.",
+          "why": "US relations with international tribunals and the Rome Statute regime are a recurring foreign policy theme. Revise the ICC's jurisdiction and the fact that the US is not a party to the Rome Statute.",
+          "facts": [
+            "The ICC's 125 member states unanimously approved the resolution.",
+            "US sanctions on the ICC are set to take effect April 7, 2027.",
+            "A contact group of up to 11 states will be formed."
+          ],
+          "mcq": {
+            "question": "In which city is the International Criminal Court headquartered?",
+            "options": [
+              "Geneva",
+              "The Hague",
+              "Brussels",
+              "Vienna"
+            ],
+            "answer": 1,
+            "explain": "The ICC sits in The Hague, Netherlands. Geneva hosts many UN bodies but not the ICC."
+          },
+          "sources": [
+            {
+              "name": "Just Security Early Edition, Dec 8, 2026 (citing Reuters)",
+              "url": "https://www.justsecurity.org/177080/early-edition-december-8-2026/"
+            }
+          ]
+        },
+        {
+          "headline": "Federal judge overturns Trump policy returning refugees without green cards to federal custody",
+          "category": "Government",
+          "areas": [
+            "U.S. Government, History, and Society"
+          ],
+          "summary": "Judge Richard Stearns overturned an administration policy that would have returned tens of thousands of refugees without green cards to federal custody after one year in the US. Separately, a federal judge issued a temporary restraining order blocking release of further unredacted USAID files.",
+          "why": "Judicial review of executive immigration action is a staple of US government questions. Revise the structure of the federal courts and the refugee-versus-asylee distinction.",
+          "facts": [
+            "Judge Richard Stearns overturned the one-year refugee custody-return policy.",
+            "The policy affected tens of thousands of refugees lacking green cards.",
+            "A separate TRO on Sunday blocked release of more unredacted USAID files."
+          ],
+          "mcq": {
+            "question": "A ruling by a federal district court judge is normally first appealed to which court?",
+            "options": [
+              "The US Court of Appeals for the relevant circuit",
+              "The Supreme Court directly",
+              "The Court of Federal Claims",
+              "The state supreme court"
+            ],
+            "answer": 0,
+            "explain": "District court decisions go to the regional circuit court of appeals, and the Supreme Court may then take the case by certiorari."
+          },
+          "sources": [
+            {
+              "name": "Democracy Now headlines, Dec 8, 2026",
+              "url": "https://www.democracynow.org/2026/12/8/headlines"
+            },
+            {
+              "name": "Just Security Early Edition, Dec 8, 2026",
+              "url": "https://www.justsecurity.org/177080/early-edition-december-8-2026/"
+            }
+          ]
+        },
+        {
+          "headline": "Fed holds its December 8-9 FOMC meeting, with new economic projections due",
+          "category": "Economy",
+          "areas": [
+            "Economics",
+            "Mathematics and Statistics"
+          ],
+          "summary": "The Federal Open Market Committee meets December 8-9, 2026, a meeting that comes with a Summary of Economic Projections. This report does not carry the outcome; the statement is on federalreserve.gov.",
+          "why": "The Fed's dual mandate and policy tools are central FSOT economics content. Revise the federal funds rate, the dot plot and which meetings carry projections.",
+          "facts": [
+            "The 2026 FOMC calendar lists a December 8-9 meeting.",
+            "March, June, September and December meetings are associated with a Summary of Economic Projections.",
+            "The Fed's statutory dual mandate is maximum employment and stable prices."
+          ],
+          "mcq": {
+            "question": "Which of these 2026 FOMC meetings is associated with a Summary of Economic Projections?",
+            "options": [
+              "January 27-28",
+              "April 28-29",
+              "July 28-29",
+              "December 8-9"
+            ],
+            "answer": 3,
+            "explain": "Per the Fed's 2026 calendar, the SEP meetings are March, June, September and December. January, April and July are not."
+          },
+          "sources": [
+            {
+              "name": "Federal Reserve FOMC calendars",
+              "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+            }
+          ]
+        },
+        {
+          "headline": "UN Water Conference opens in Abu Dhabi",
+          "category": "World",
+          "areas": [
+            "World History and Geography",
+            "Mathematics and Statistics"
+          ],
+          "summary": "The third UN water conference in about 50 years opened in Abu Dhabi. Secretary-General Guterres said 2.1 billion people lack safely managed drinking water and 3.4 billion lack safe sanitation.",
+          "why": "Global development and resource questions often appear in the geography and world affairs areas. Revise the Sustainable Development Goals, especially SDG 6, and the idea of transboundary water management.",
+          "facts": [
+            "The conference is only the third UN water conference in about 50 years.",
+            "Guterres said 2.1 billion people lack safely managed drinking water.",
+            "Guterres said 3.4 billion people lack safe sanitation."
+          ],
+          "mcq": {
+            "question": "Using Guterres' figures, how many more people lack safe sanitation than lack safely managed drinking water?",
+            "options": [
+              "0.7 billion",
+              "1.3 billion",
+              "2.1 billion",
+              "5.5 billion"
+            ],
+            "answer": 1,
+            "explain": "3.4 billion minus 2.1 billion equals 1.3 billion. 5.5 billion is the sum, not the difference."
+          },
+          "sources": [
+            {
+              "name": "Democracy Now headlines, Dec 8, 2026 (citing UN)",
+              "url": "https://www.democracynow.org/2026/12/8/headlines"
+            }
+          ]
+        }
+      ],
+      "notes": "Washington coverage for 7-8 December rests mainly on the Just Security and Democracy Now daily roundups, which relay Reuters, AP, NYT and POLITICO, so cross-check against primary sources. The Fed item gives no rate decision because the 8-9 December outcome was not confirmed."
+    }
+  },
+  "counsel": {
+    "overview": "Today's stories share one pattern: arrangements built to pause conflict before its hardest questions were answered are now under strain. In the Gulf and Red Sea, Hormuz (story 4) and Bab el-Mandeb (story 1) show how quickly local fighting reaches global shipping and fuel prices, which in turn shapes the Ukraine bargaining over a US-Russia diesel deal (story 3). In Gaza, a stabilisation force (story 2) is being tried before the disarmament and governance questions are settled. Taiwan (story 5) shows coercion kept deliberately below the level of war. Meanwhile the Seidi Cave return and the Cartagena skulls (stories 6 and 7) show societies revisiting wartime violence and loss long after the event.",
+    "omens": [
+      {
+        "title": "Chokepoints are the new front line",
+        "detail": "Stories 1 and 4 show Bab el-Mandeb and Hormuz both under attack at once, which links Yemen, the Gulf and fuel prices, and bears on India's energy security."
+      },
+      {
+        "title": "Frameworks before settlements",
+        "detail": "The Gaza stabilisation force (story 2) and the Ukraine diesel and energy-truce arrangements (story 3) were set up before core disputes were settled. Muninn's precedents, UNEF I in 1956 and Nixon-era linkage, both warn that consent and sequencing matter."
+      },
+      {
+        "title": "Coercion below the threshold of war",
+        "detail": "Taiwan's gray-zone pressure (story 5) and the mine and escort incidents around Hormuz (story 4) both aim to raise costs without declaring war, and both carry escalation risk."
+      },
+      {
+        "title": "Memory of wartime violence returns",
+        "detail": "Germany's return of Seidi Cave finds taken under occupation (story 6) and the Cartagena skulls from the Second Punic War (story 7) show how archaeology reopens old wars."
+      }
+    ],
+    "method": "Huginn searched today's news first. Muninn then flew one memory flight per story, in parallel, to find what led up to it, while the UPSC and FSOT researchers wrote exam lenses and desks. Odin's counsel combines both ravens' reports. The ravens use live web search, so check early figures against the linked sources."
+  }
+}
