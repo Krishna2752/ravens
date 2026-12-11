@@ -1,0 +1,1196 @@
+{
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T00:35:14+00:00",
+ "huginn": {
+  "date": "2026-12-11",
+  "overview": "The world on 11 December 2026 is stuck in the middle of several negotiations. Ukraine peace talks are paused until after the New Year, US-Iran diplomacy over the Strait of Hormuz is open in words but frozen in practice, and the Gaza ceasefire is still waiting for its international force. Meanwhile culture and archaeology supply quieter continuities: UNESCO has just inscribed a shared Christmas Eve tradition, and early-December digs keep adding to the ancient record.",
+  "stories": [
+   {
+    "headline": "Ukraine talks stall into 2027 as Kyiv, Washington and Europe line up positions",
+    "category": "geopolitics",
+    "region": "Eastern Europe",
+    "summary": "Kremlin spokesman Dmitry Peskov said on 7 December that no new trilateral round is planned before the New Year. On 9 December Ukrainian negotiator Rustem Umerov said Ukraine, the US and European partners had agreed positions on the future of the talks process, including security guarantees and a post-war 'Ukraine Prosperity Plan'. Territory remains the main sticking point in the talks.",
+    "analysis": "Moscow is slow-walking a calendar while Kyiv and its backers try to show a united front, so that any delay is seen as Russia's choice. Territory (who holds what in the east) and the shape of security guarantees are the core disputes, and neither can be settled by procedure alone. US envoys Witkoff and Kushner are reported to be working in parallel on a large prisoner exchange, which is the one area where deals have repeatedly been possible. The war is entering its fifth winter, which raises the pressure on air defence and energy.",
+    "watch": "Whether Russia names a date for a new round, or the prisoner exchange goes ahead, before the end of the year.",
+    "sources": [
+     {
+      "name": "Wisevoter",
+      "url": "https://wisevoter.com/world/2026/12/10/ukraine-us-europe-agree-peace-talk-positions"
+     },
+     {
+      "name": "Al-Monitor",
+      "url": "https://www.al-monitor.com/originals/2026/12/ukraine-us-and-european-negotiators-discuss-further-peace-talks-security"
+     },
+     {
+      "name": "IntelliNews",
+      "url": "https://www.intellinews.com/kremlin-says-no-new-ukraine-peace-talks-are-planned-before-2027/"
+     }
+    ]
+   },
+   {
+    "headline": "Iran says channels to Washington are open, but wants the US to move first on Hormuz",
+    "category": "geopolitics",
+    "region": "Middle East / Persian Gulf",
+    "summary": "At the Doha Forum on 6 December, Foreign Minister Abbas Araghchi said diplomatic channels with the US remain open if Washington shows seriousness. He called Iran's proposal to reopen the Strait of Hormuz and halt hostilities still on the table, and pointed to the June memorandum of understanding as a possible basis. Trump has publicly said the US no longer needs a deal, though an Iranian source says Washington has discussed the wording of a proposal.",
+    "analysis": "Both sides are bargaining over sequencing: Iran wants the US to ease its naval blockade or release frozen assets first, and the US wants the strait open first. Hormuz carries a large share of the world's seaborne oil, so the standoff reaches well beyond the two parties. The gap between Trump's public stance and Iranian accounts of private contacts is typical of coercive diplomacy, and neither account can be taken at face value.",
+    "watch": "Any mediated round (Qatar, Pakistan or others) or a first concrete step on the blockade or the strait.",
+    "sources": [
+     {
+      "name": "CGTN",
+      "url": "https://news.cgtn.com/news/2026-12-06/Iran-signals-openness-to-talks-with-US-amid-Strait-of-Hormuz-tensions-1SE3MAxy8cU/p.html"
+     },
+     {
+      "name": "IBTimes",
+      "url": "https://www.ibtimes.com/iran-us-proposal-reopen-strait-hormuz-3810613"
+     },
+     {
+      "name": "MS NOW",
+      "url": "https://www.ms.now/news/us-iran-war-talks-strait-of-hormuz-doha"
+     }
+    ]
+   },
+   {
+    "headline": "Gaza stabilisation force nears entry as Israel signs its status-of-forces agreement",
+    "category": "geopolitics",
+    "region": "Middle East / Gaza",
+    "summary": "Board of Peace director-general Nickolay Mladenov told the AP on 4 December that the International Stabilization Force could enter Gaza within 30 to 60 days. Israel has approved an initial pilot deployment and signed the Status of Forces Agreement. Morocco is the best-confirmed troop contributor, and Israeli officials have also mentioned Uganda. Mladenov has told the UN Security Council that both Hamas and Israel share blame for delays.",
+    "analysis": "The force is the hinge of the second phase of the ceasefire plan: Hamas disarmament and phased Israeli withdrawal depend on a neutral presence on the ground. Contributing states are cautious about being drawn into fighting, so the mandate and rules of engagement matter as much as troop numbers. Domestic politics add friction: President Herzog has asked Gadi Eisenkot to form a government, with a deadline extendable to 20 December.",
+    "watch": "The first foreign troops on the ground, and whether Hamas disarmament verification starts alongside them.",
+    "sources": [
+     {
+      "name": "AP via AJC",
+      "url": "https://www.ajc.com/news/2026/12/international-force-could-enter-gaza-in-a-month-board-of-peace-head-tells-the-ap/"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/30/israel-clears-stabilisation-force-to-enter-gaza-what-happens-next"
+     }
+    ]
+   },
+   {
+    "headline": "Sudan's war grinds on across Darfur and Blue Nile as sanctions and a cholera outbreak add pressure",
+    "category": "geopolitics",
+    "region": "Africa / Sudan",
+    "summary": "CFR's conflict tracker lists the army retaking a town in North Darfur, and an RSF and SPLM-N offensive that reportedly seized Geissan in Blue Nile State. It also records UK sanctions on gold and finance networks tied to the war, an EU Parliament vote backing terror designation of the RSF, a cholera outbreak that killed at least 58 people in three days, and funding cuts threatening UN food aid.",
+    "analysis": "Sudan's war has become a multi-front contest with outside backers and gold revenue sustaining it. Sanctions aim at the money, but enforcement across Gulf and African trading routes is weak. The humanitarian system is shrinking just as disease and displacement grow, so the death toll will probably be driven as much by hunger and cholera as by combat.",
+    "watch": "Whether the Blue Nile front widens, whether more states follow the EU Parliament on the RSF designation, and the UN Security Council's decision on renewing Sudan sanctions, due around 11 December.",
+    "sources": [
+     {
+      "name": "CFR Global Conflict Tracker",
+      "url": "https://www.cfr.org/global-conflict-tracker/conflict/power-struggle-sudan/alerts"
+     }
+    ]
+   },
+   {
+    "headline": "Brazil's Supreme Court weighs the Dosimetria Law that could shorten Bolsonaro's sentence",
+    "category": "geopolitics",
+    "region": "Latin America / Brazil",
+    "summary": "A Rio Times regional roundup of 4 December says Brazil's Supreme Court is holding a virtual judgment on the Dosimetria Law, running to 15 December, which could shorten former president Jair Bolsonaro's sentence. The same roundup notes Argentina's peso at a 2026 low and Peru bracing for El Niño floods. A 3 December roundup reported Brazil's economy shrinking 0.4 percent.",
+    "analysis": "The case tests how far Brazil's courts and Congress will go in softening the punishments imposed after the post-2022 election unrest. It sits in the middle of a polarised pre-election year. Economic weakness across the region adds to the political strain.",
+    "watch": "The Supreme Court's result after 15 December and the reaction from Bolsonaro's camp.",
+    "sources": [
+     {
+      "name": "Rio Times, Latin American Pulse 4 Dec 2026",
+      "url": "https://www.riotimesonline.com/latin-american-pulse-for-friday-december-4-2026/"
+     },
+     {
+      "name": "Rio Times, Latin American Pulse 3 Dec 2026",
+      "url": "https://riotimesonline.com/latin-american-pulse-for-thursday-december-3-2026"
+     }
+    ]
+   },
+   {
+    "headline": "UNESCO inscribes a shared Christmas Eve tradition of Ukraine, Lithuania and Poland",
+    "category": "culture",
+    "region": "Europe / Global",
+    "summary": "On 1 December UNESCO's Intergovernmental Committee, meeting in Xiamen, China from 30 November to 5 December for its 21st session, added the traditional celebration of Christmas Eve in Ukraine, Lithuania and Poland to the Representative List of the Intangible Cultural Heritage of Humanity. Other practices from several countries were added to the lists at the same session.",
+    "analysis": "Intangible heritage listings protect living practices (rituals, food, music) and not monuments. A joint, three-country entry shows how shared traditions can carry cultural diplomacy, including for Ukraine during the war. For UPSC readers, the ICH lists come from the 2003 Convention and differ from the World Heritage List under the 1972 Convention.",
+    "watch": "Which other nominations from the session are announced in full.",
+    "sources": [
+     {
+      "name": "Eurointegration",
+      "url": "https://www.eurointegration.com.ua/eng/news/2026/12/1/7251182/"
+     },
+     {
+      "name": "GKToday",
+      "url": "https://www.gktoday.in/unesco-adds-cultural-traditions-to-its-intangible-heritage-lists/"
+     }
+    ]
+   },
+   {
+    "headline": "Early-December digs: a prehistoric settlement in Egypt's Western Desert and a physicians' quarter in a Japanese palace",
+    "category": "history",
+    "region": "Global / Egypt, Japan",
+    "summary": "Archaeology magazine's news feed for 1 to 3 December reports a prehistoric settlement uncovered in Egypt's Western Desert, and physicians' quarters identified in a Japanese imperial palace. It also lists a possible Roman funerary monument in Italy and a well-preserved Roman chain in Switzerland.",
+    "analysis": "The Western Desert find fits a growing picture of the Sahara as a green, populated landscape before aridification, which pushed people towards the Nile valley and helped shape early Egyptian state formation. The Japanese palace find is a reminder that courts ran medical institutions long before modern states.",
+    "watch": "Full excavation reports and dating for the Western Desert settlement, and Archaeology magazine's Top 10 Discoveries of 2026 in its January-February 2027 issue.",
+    "sources": [
+     {
+      "name": "Archaeology magazine, news 3 Dec 2026",
+      "url": "https://archaeology.org/news/131016-germany-prehistory-migration-dna"
+     },
+     {
+      "name": "Archaeology magazine, Top 10 Discoveries of 2026",
+      "url": "https://archaeology.org/collection/top-10-discoveries-of-2026/"
+     }
+    ]
+   }
+  ],
+  "threads_to_watch": [
+   "Russia naming a date for new Ukraine talks",
+   "US-Iran sequencing on Hormuz and the blockade",
+   "First International Stabilization Force troops in Gaza",
+   "Israeli government formation (Eisenkot, 20 December deadline)",
+   "Sudan: Blue Nile front, UN sanctions renewal, RSF terror designation",
+   "Brazil Supreme Court Dosimetria Law ruling after 15 December",
+   "Archaeology magazine Top 10 of 2026"
+  ],
+  "notes": "Coverage of 11 December itself was thin, so most stories are dated 1 to 10 December and are still developing. Several items rest on news summaries and not full-page reads, so details are best checked against the linked sources. The archaeology items are based on headlines and a few follow-up reports."
+ },
+ "muninn": {
+  "date": "2026-12-10",
+  "overview": "Most of today's stories are processes that stalled, not ones that broke. Ukraine's talks, the Iran channel and Gaza's force all hinge on sequencing: who moves first, and who consents to what. The pattern in the recent past is that mediators keep channels alive while the parties wait, and that short-cycle decisions (Sudan sanctions, Brazil's judgment, Gaza's pilot) now carry the weight. The quieter stories, a shared Christmas Eve and two digs, are reminders of older continuities across borders.",
+  "on_this_day": {
+   "year": 1994,
+   "event": "On 11 December 1994 Russian forces entered Chechnya on Boris Yeltsin's orders, beginning the First Chechen War.",
+   "why_it_matters": "It was an early test of Russia's attempt to impose control by force on a breakaway region, and it ended in the 1996 Khasavyurt accords. It echoes the question that sits behind today's Ukraine talks, namely what a negotiated end can look like when Moscow refuses to settle for less than its aims."
+  },
+  "memories": [
+   {
+    "story": 1,
+    "yesterday": "On 4 December Ukraine, five European states, the EU and NATO issued a joint statement after consultations in Washington. It urged Russia to agree a date for a meeting. On 7 December Peskov said no agreement exists on a new trilateral round before year-end, though it was too early to call the process stalled. Kyiv's side says it still hopes for a round by the end of the year but has no date.",
+    "backstory": "Direct US-Russia-Ukraine contacts were revived in 2025 after the February Oval Office rupture between Trump and Zelensky. They produced a series of US-brokered formats in the Gulf and Switzerland. Reported rounds in 2026 include Abu Dhabi on 4-5 February and Geneva on 17-18 February. The core obstacles have not moved since 2022: Russian demands for Ukrainian territory in the Donbas and for limits on Ukraine's military and alignment, against Kyiv's insistence on security guarantees and no recognition of annexations. Europe has worked to stay inside the process through the Coalition of the Willing and by coordinating positions with Washington before any meeting with Moscow.",
+    "precedent": "The 1953 Korean armistice talks at Panmunjom dragged on for two years while fighting continued, because each side used the battlefield to improve its bargaining position. It suggests that pauses in such talks often reflect a belief on one side that time is working for it, not a lack of channels.",
+    "timeline": [
+     {
+      "date": "2022-02-24",
+      "event": "Russia launches its full-scale invasion of Ukraine"
+     },
+     {
+      "date": "2025-02-28",
+      "event": "Trump-Zelensky Oval Office confrontation reshapes the diplomatic track"
+     },
+     {
+      "date": "2026-02-04",
+      "event": "Trilateral talks in Abu Dhabi (4-5 Feb)"
+     },
+     {
+      "date": "2026-02-17",
+      "event": "Trilateral round in Geneva (17-18 Feb)"
+     },
+     {
+      "date": "2026-12-04",
+      "event": "Ukraine, European states, the EU and NATO call on Russia to set a meeting date"
+     },
+     {
+      "date": "2026-12-07",
+      "event": "Peskov says no trilateral round has been agreed before New Year"
+     }
+    ],
+    "sources": [
+     {
+      "name": "Fakty (Peskov, 7 Dec)",
+      "url": "https://fakty.com.ua/ru/svit/20261207-u-kremli-zayavyly-shho-ne-planuyut-trystoronnih-peregovoriv-shhodo-ukrayiny-do-kintsya-roku/"
+     },
+     {
+      "name": "Latin Times: Kremlin, no new Ukraine talks before New Year",
+      "url": "https://www.latintimes.com/kremlin-no-new-ukraine-talks-before-new-year-602341"
+     },
+     {
+      "name": "Kurs: Kremlin on slowing of talks",
+      "url": "https://kurs.com.ua/en/novost/1491465-u-kremli-zajavili-pro-galmuvannja-peregovornogo-procesu-shodo-ukrayini"
+     }
+    ]
+   },
+   {
+    "story": 2,
+    "yesterday": "At the 24th Doha Forum around 5-6 December, Araghchi said Iran's channels to Washington remain open if the US shows it is serious. He said Iran's plan to reopen Hormuz and end hostilities remains on the table, and that some American and Iranian demands overlap. Meanwhile the IRGC claimed five 'violating' tankers exploded and burned east of the strait. Trump said days earlier that the US was not currently talking to Iran and was focusing on economic pressure.",
+    "backstory": "Iran and the US have been in open confrontation since the June 2025 twelve-day war, and 2026 brought a wider conflict that closed or contested the Strait of Hormuz. Since then diplomacy has run mostly through Qatari and Pakistani intermediaries. Qatar hosted Hormuz talks in late August and Iran published a seven-day plan to reopen the strait in late September. Iranian delegations were in Qatar again at the end of October and in November. Tehran's consistent line is that Washington must show good faith and honour earlier commitments before Iran moves. Washington has insisted on nuclear talks.",
+    "precedent": "The 1987-88 Tanker War shows how a Gulf shipping crisis can end through a mix of naval pressure and a face-saving ceasefire, once both sides stop wanting the status quo. It also shows that the sequencing question (who moves first) usually gets solved by mediators, not by the parties.",
+    "timeline": [
+     {
+      "date": "2025-06",
+      "event": "Twelve-day Israel-Iran war with US strikes on Iranian nuclear sites"
+     },
+     {
+      "date": "2026-08-27",
+      "event": "Iran and Qatar hold Hormuz talks amid hopes of renewed US dialogue"
+     },
+     {
+      "date": "2026-09-25",
+      "event": "Iran sets out a seven-day plan to reopen the Strait of Hormuz"
+     },
+     {
+      "date": "2026-10-31",
+      "event": "Araghchi calls US outreach a positive step as a delegation is in Qatar"
+     },
+     {
+      "date": "2026-12-06",
+      "event": "Araghchi at the Doha Forum says channels are open but conditional"
+     }
+    ],
+    "sources": [
+     {
+      "name": "CGTN: Iran signals openness to talks",
+      "url": "https://news.cgtn.com/news/2026-12-06/Iran-signals-openness-to-talks-with-US-amid-Strait-of-Hormuz-tensions-1SE3MAxy8cU/share_amp.html"
+     },
+     {
+      "name": "Siasat: Iran's FM says diplomacy still possible",
+      "url": "https://www.siasat.com/irans-fm-says-diplomacy-still-possible-if-us-shows-seriousness-3594279/"
+     },
+     {
+      "name": "Al Jazeera: Iran's seven-day Hormuz plan",
+      "url": "https://www.aljazeera.com/news/2026/9/25/whats-in-irans-seven-day-plan-to-reopen-the-strait-of-hormuz"
+     }
+    ]
+   },
+   {
+    "story": 3,
+    "yesterday": "Israel's security cabinet approved an initial pilot deployment of the International Stabilization Force late on 29-30 November. Israel and the Board of Peace then signed the status-of-forces agreement, which Mladenov welcomed. Israel keeps the right to approve which countries send troops and which contingents enter.",
+    "backstory": "The force comes out of the October 2025 Gaza ceasefire and the Trump-led Board of Peace framework, endorsed by the UN Security Council in November 2025. Deployment stalled for a year over the sequencing of Israeli withdrawal and Hamas disarmament. Israel signalled acceptance of a force in July 2026, with an Israeli official mentioning around 200 personnel from friendly countries such as Uganda and Morocco. Morocco is the best-confirmed contributor, with officers joining the force on 20 November. Kosovo and Albania are also reported, while Turkey is excluded. The cabinet defines the pilot's mission narrowly as disarming Hamas, and the force is to work first in areas outside Israeli control.",
+    "precedent": "The 1982 Multinational Force in Beirut entered under a consensual but narrow mandate and was dragged into the conflict, ending after the October 1983 barracks bombings. It teaches that a stabilisation force whose mission depends on one party disarming another is vulnerable if consent frays.",
+    "timeline": [
+     {
+      "date": "2025-10-10",
+      "event": "Gaza ceasefire takes effect"
+     },
+     {
+      "date": "2025-11-17",
+      "event": "UN Security Council endorses the Gaza peace plan and a stabilisation force"
+     },
+     {
+      "date": "2026-07-26",
+      "event": "Israeli government signals it will allow an international force in"
+     },
+     {
+      "date": "2026-11-20",
+      "event": "Moroccan officers photographed joining the force"
+     },
+     {
+      "date": "2026-11-30",
+      "event": "Israel approves a pilot deployment and signs the status-of-forces agreement"
+     }
+    ],
+    "sources": [
+     {
+      "name": "Al Jazeera: Israel clears stabilisation force",
+      "url": "https://www.aljazeera.com/news/2026/11/30/israel-clears-stabilisation-force-to-enter-gaza-what-happens-next"
+     },
+     {
+      "name": "JNS: Board of Peace envoy welcomes signing",
+      "url": "https://www.jns.org/news/israel-news/board-of-peace-envoy-welcomes-israels-signing-of-gaza-stabilization-force-agreement"
+     },
+     {
+      "name": "Defense Post",
+      "url": "https://thedefensepost.com/2026/12/01/israel-gaza-stabilization-force/"
+     },
+     {
+      "name": "Al Jazeera: Israel nods to force (July)",
+      "url": "https://www.aljazeera.com/news/2026/7/26/israeli-government-nods-to-international-stabilisation-force-in-gaza"
+     }
+    ]
+   },
+   {
+    "story": 4,
+    "yesterday": "The UN stepped up an emergency cholera response in North Darfur in early December, with vaccination aimed at tens of thousands. More than 3,300 people fled villages in Geisan locality, Blue Nile, as security worsened. The Security Council's Sudan sanctions regime, renewed in October for two months, expires on 11 December, so a renewal decision is due.",
+    "backstory": "The war between the army under Burhan and the Rapid Support Forces under Hemedti began on 15 April 2023 in Khartoum and spread to Darfur, Kordofan and the south-east. The RSF's capture of El Fasher in late October 2025 consolidated its hold on Darfur and was accompanied by mass-atrocity reports. Mediation by the US, Saudi Arabia, Egypt and the UAE (the Quad) has repeatedly failed to bring a lasting truce. Famine, displacement and repeated cholera outbreaks have followed the collapse of health and water systems. The UN arms embargo and targeted sanctions, in force since 2004 for Darfur, have been renewed on short cycles in 2026.",
+    "precedent": "The Darfur crisis of 2003-05 produced the same combination of militia violence, mass displacement and disease, and an arms embargo that was poorly enforced. It teaches that sanctions without monitoring and without control of outside arms flows rarely change the course of such a war.",
+    "timeline": [
+     {
+      "date": "2023-04-15",
+      "event": "Fighting between the army and RSF erupts in Khartoum"
+     },
+     {
+      "date": "2025-10-26",
+      "event": "RSF takes El Fasher, the last army stronghold in Darfur"
+     },
+     {
+      "date": "2026-10",
+      "event": "UN Security Council unanimously renews Sudan sanctions for two months, to 11 December"
+     },
+     {
+      "date": "2026-12-04",
+      "event": "Sudan Tribune reports UN cholera push in North Darfur and flight from Blue Nile villages"
+     },
+     {
+      "date": "2026-12-11",
+      "event": "Sanctions regime due for renewal"
+     }
+    ],
+    "sources": [
+     {
+      "name": "Sudan Tribune, 4 Dec",
+      "url": "https://sudantribune.com/article/318583"
+     },
+     {
+      "name": "UN News, Oct 2026",
+      "url": "https://news.un.org/en/story/2026/10/1168556"
+     },
+     {
+      "name": "The Nation: Darfur, RSF and cholera",
+      "url": "https://www.thenation.com/article/world/darfur-sudan-rapid-support-forces-cholera-genocide/"
+     }
+    ]
+   },
+   {
+    "story": 5,
+    "yesterday": "The Supreme Court's virtual plenary opened on 4 December and has run to 15 December. By 6 December six justices had voted to uphold the Dosimetria Law, with Moraes as rapporteur, while barring any pardon for crimes against democracy. The law's application remains suspended by Moraes until the judgment ends, and a request for review or a move to the live plenary could still delay it.",
+    "backstory": "Bolsonaro was convicted in September 2025 over the plot to overturn the 2022 election, which culminated in the 8 January 2023 riots in Brasilia, and received a sentence of more than 27 years. Congress responded with the Dosimetria Law, which revises how sentences for the riot-related offences are calculated and could sharply cut his term. Congressional leaders Motta and Alcolumbre pressed Moraes to release the case, and the court has taken about six months to bring it to judgment. The court's reported line is that Congress may legislate on penalties but cannot amnesty attacks on democracy.",
+    "precedent": "Argentina's 1987 Due Obedience law and the later 2005 Supreme Court ruling that struck down such laws show courts policing legislative attempts to soften accountability for attacks on constitutional order. Brazil's court is instead leaning toward upholding sentence recalculation while rejecting amnesty, a narrower path.",
+    "timeline": [
+     {
+      "date": "2023-01-08",
+      "event": "Rioters storm Brazil's Congress, presidential palace and Supreme Court"
+     },
+     {
+      "date": "2025-09-11",
+      "event": "Supreme Court convicts Bolsonaro of plotting a coup"
+     },
+     {
+      "date": "2026-12-04",
+      "event": "Virtual judgment of the Dosimetria Law begins"
+     },
+     {
+      "date": "2026-12-06",
+      "event": "Six votes in favour of validity reported"
+     },
+     {
+      "date": "2026-12-15",
+      "event": "Virtual session scheduled to close at 23:59"
+     }
+    ],
+    "sources": [
+     {
+      "name": "STF: majority to validate Dosimetria Law",
+      "url": "https://noticias.stf.jus.br/postsnoticias/stf-tem-maioria-para-validar-lei-da-dosimetria/"
+     },
+     {
+      "name": "STF: Entenda o julgamento",
+      "url": "https://noticias.stf.jus.br/postsnoticias/entenda-stf-vai-julgar-acoes-contra-lei-da-dosimetria/"
+     },
+     {
+      "name": "Migalhas",
+      "url": "https://www.migalhas.com.br/quentes/469859/stf-comeca-a-julgar-lei-da-dosimetria-nesta-sexta-feira"
+     }
+    ]
+   },
+   {
+    "story": 6,
+    "yesterday": "On 1 December, at the 21st session of UNESCO's Intergovernmental Committee in Xiamen, China, the joint Christmas Eve tradition of Ukraine, Lithuania and Poland was added to the Representative List of Intangible Cultural Heritage. Ukraine's foreign ministry stressed its significance during Russia's war.",
+    "backstory": "Lithuania initiated the three-country nomination and the final file was submitted on 31 March 2025. UNESCO describes the practice as shared rituals, customs and symbols that blend Christian and pre-Christian elements, centred on family unity and generational continuity. Ukraine's Sviatvechir, Lithuania's Kucios and Poland's Wigilia share the meatless twelve-dish supper, the empty place for absent or dead relatives, and the hay under the tablecloth. The three nations were once joined in the Polish-Lithuanian Commonwealth, which explains the overlap.",
+    "precedent": "Ukrainian borscht cooking was placed on UNESCO's urgent safeguarding list in July 2022, in the middle of the war and over Russian objections. It shows that heritage lists have become one arena in which national identity is contested in wartime.",
+    "timeline": [
+     {
+      "date": "1569",
+      "event": "Union of Lublin creates the Polish-Lithuanian Commonwealth, joining much of the area's shared customs"
+     },
+     {
+      "date": "2022-07",
+      "event": "UNESCO inscribes Ukrainian borscht cooking on the urgent safeguarding list"
+     },
+     {
+      "date": "2025-03-31",
+      "event": "Final trilateral nomination submitted"
+     },
+     {
+      "date": "2026-12-01",
+      "event": "Inscription announced at the Xiamen session"
+     }
+    ],
+    "sources": [
+     {
+      "name": "Ukraine MFA",
+      "url": "https://mfa.gov.ua/en/news/tradiciyu-svyatvechora-v-ukrayini-litvi-ta-polshchi-vklyucheno-do-reprezentativnogo-spisku-nematerialnoyi-kulturnoyi-spadshchini-lyudstva-yunesko"
+     },
+     {
+      "name": "Eurointegration",
+      "url": "https://www.eurointegration.com.ua/eng/news/2026/12/1/7251182/"
+     },
+     {
+      "name": "Meduza",
+      "url": "https://meduza.io/en/news/2026/12/02/unesco-adds-the-christmas-eve-traditions-of-ukraine-poland-and-lithuania-to-its-intangible-heritage-list"
+     },
+     {
+      "name": "Lithuanian Ministry of Culture",
+      "url": "https://lrkm.lrv.lt/en/the-way-to-unesco-the-easter-palms-verbos-and-christmas-eve-kucios-tradition/"
+     }
+    ]
+   },
+   {
+    "story": 7,
+    "yesterday": "Around 29 November to 1 December an Egyptian-Italian mission announced an about 8,500-year-old settlement on the Rajih Plateau in the Farafra Oasis. Archaeology magazine also reported that excavation at Heiankyo, in Kyoto, identified Anpukuden Hall, a residence for court physicians.",
+    "backstory": "Farafra has been studied by Italian teams since 1987. This team, the Farafra Oasis Prehistory Project led by Giulio Lucarini, found about 200 features pointing to a stable community, not a camp, dating to the Holocene humid phase, when the Sahara was greener. Heiankyo was the Japanese capital from 794. The excavated stone-lined ditch is tied to the palace's rebuilding in 960 after fire, and the site adds detail on how physicians lived near the emperor.",
+    "precedent": "Nabta Playa, in Egypt's southern Western Desert, has shown since the 1970s that herders were building stone monuments and settling there thousands of years before the pharaohs. The Farafra find reinforces the view that Saharan peoples fed the later Nile civilisation.",
+    "timeline": [
+     {
+      "date": "794",
+      "event": "Heiankyo founded as imperial capital"
+     },
+     {
+      "date": "960",
+      "event": "Heian palace reconstructed, when the ditch near Anpukuden was built"
+     },
+     {
+      "date": "1987",
+      "event": "Italian archaeologists begin work in Farafra"
+     },
+     {
+      "date": "2026-11-29",
+      "event": "Farafra settlement reported"
+     },
+     {
+      "date": "2026-12-01",
+      "event": "Archaeology magazine reports both discoveries"
+     }
+    ],
+    "sources": [
+     {
+      "name": "Archaeology: Egypt Western Desert settlement",
+      "url": "https://archaeology.org/news/2026/12/01/prehistoric-settlement-uncovered-in-egypts-western-desert/"
+     },
+     {
+      "name": "Archaeology: Japanese palace physicians' quarters",
+      "url": "https://archaeology.org/news/2026/12/01/physicians-quarters-identified-in-japanese-imperial-palace/"
+     },
+     {
+      "name": "Ancient Origins: Farafra",
+      "url": "https://www.ancient-origins.net/news-history-archaeology/farafra-8500-year-old-prehistoric-settlement-ragheb-plateau-egypt-00128495"
+     }
+    ]
+   }
+  ],
+  "notes": "Some details differ between sources: Abu Dhabi talks are confirmed for February 2026, while reports of a November round were not independently confirmed, and the Iran memorandum of June and Mladenov's 30-60 day timeline come from single reports. For Sudan, the outcome of the 11 December sanctions decision is not yet known, and for Brazil coverage after 6 December was not found. A few timeline entries (Union of Lublin, 1982 Beirut, 1953 Korea, the Tanker War, Nabta Playa, Chechnya) are historical background and not from today's search. UNESCO's own listing page should be checked for the final inscription status."
+ },
+ "exam": {
+  "upsc": {
+   "lenses": [
+    {
+     "story": 1,
+     "papers": [
+      "Prelims",
+      "GS2"
+     ],
+     "topics": [
+      "Effect of policies and politics of developed and developing countries on India's interests",
+      "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests"
+     ],
+     "angle": "India has avoided condemning Russia, abstained on UN votes and urged dialogue, while keeping Russian oil and defence supplies. A durable settlement would ease energy, fertiliser and supply-chain pressures and test India's strategic autonomy. Security guarantees for Ukraine also shape European and US bandwidth for the Indo-Pacific.",
+     "static": "Budapest Memorandum 1994; India's strategic autonomy; UNGA abstentions on Ukraine; Samarkand 2022 'not an era of war' remark",
+     "facts": [
+      "Budapest Memorandum (1994): Ukraine gave up Soviet-era nuclear weapons in exchange for security assurances from Russia, the UK and the US.",
+      "Russia launched its full-scale invasion of Ukraine on 24 February 2022.",
+      "India's PM told Russia's president at the 2022 SCO Samarkand summit that 'today's era is not of war'.",
+      "India has abstained on most UN General Assembly and Security Council votes critical of Russia over Ukraine."
+     ],
+     "mcq": {
+      "question": "The 1994 Budapest Memorandum on Security Assurances is best described as:",
+      "options": [
+       "An arrangement under which Ukraine gave up Soviet-era nuclear weapons in return for assurances of its sovereignty and territorial integrity",
+       "A NATO treaty guaranteeing collective defence of Ukraine under Article 5",
+       "A Russia-Ukraine agreement on the lease of Black Sea Fleet bases in Crimea",
+       "An EU association agreement granting Ukraine candidate status"
+      ],
+      "answer": 0,
+      "explain": "Signed by Ukraine, Russia, the UK and the US, it gave assurances, not binding guarantees, as Ukraine joined the NPT as a non-nuclear state. It is not an Article 5-type commitment."
+     },
+     "mains": "The Ukraine war has tested India's policy of strategic autonomy. Examine how a negotiated settlement, including security guarantees for Ukraine, would affect India's interests. (150 words)"
+    },
+    {
+     "story": 2,
+     "papers": [
+      "Prelims",
+      "GS2",
+      "GS3"
+     ],
+     "topics": [
+      "Effect of policies and politics of developed and developing countries on India's interests",
+      "Indian diaspora and West Asia relations",
+      "Energy security"
+     ],
+     "angle": "A large share of India's crude, LPG and LNG, and millions of Indian workers, depend on the Gulf, so Hormuz disruption hits India directly. A US-Iran thaw would help Chabahar and the North-South corridor, while sanctions pressure complicates both. India needs to balance ties with Iran, Israel, the Gulf states and the US.",
+     "static": "Strait of Hormuz geography; JCPOA 2015 and US withdrawal 2018; Chabahar port; International North-South Transport Corridor",
+     "facts": [
+      "The Strait of Hormuz lies between Iran and Oman and links the Persian Gulf with the Gulf of Oman.",
+      "Roughly a fifth of global oil consumption normally passes through Hormuz.",
+      "The JCPOA was agreed in 2015; the US withdrew from it in 2018 and reimposed sanctions.",
+      "India is developing Chabahar port in Iran as a route to Afghanistan and Central Asia, bypassing Pakistan."
+     ],
+     "mcq": {
+      "question": "The Strait of Hormuz connects which of the following water bodies?",
+      "options": [
+       "Persian Gulf and Gulf of Oman",
+       "Red Sea and Gulf of Aden",
+       "Persian Gulf and Red Sea",
+       "Arabian Sea and Bay of Bengal"
+      ],
+      "answer": 0,
+      "explain": "Hormuz, between Iran and Oman, links the Persian Gulf to the Gulf of Oman and then the Arabian Sea. Bab-el-Mandeb links the Red Sea and Gulf of Aden."
+     },
+     "mains": "Why is the Strait of Hormuz critical to India's energy security and economy? Discuss the options India has to reduce its vulnerability to disruptions in West Asia. (250 words)"
+    },
+    {
+     "story": 3,
+     "papers": [
+      "GS2"
+     ],
+     "topics": [
+      "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests",
+      "Important international institutions, agencies and fora, their structure, mandate"
+     ],
+     "angle": "India backs a two-state solution and has long supplied UN peacekeepers, so a Gaza stabilisation force raises questions of mandate and participation. Stability in Gaza matters for Gulf energy, shipping routes and Indian workers in the region. India's position is balanced between Israel and Palestine, and its role here is indirect.",
+     "static": "UN peacekeeping (Chapter VI and VII); Status of Forces Agreement (SOFA); India's Palestine policy; India as a troop contributor",
+     "facts": [
+      "A SOFA sets the legal status of foreign troops in a host state, including jurisdiction, privileges and immunities.",
+      "UN peacekeeping missions need Security Council authorisation, and troop contributors keep national control over their contingents.",
+      "India recognised the State of Palestine in 1988 and has repeatedly endorsed a two-state solution.",
+      "India has been among the largest troop contributors to UN peacekeeping missions over the decades."
+     ],
+     "mcq": {
+      "question": "A 'Status of Forces Agreement' (SOFA) typically:",
+      "options": [
+       "Defines the legal status, jurisdiction and immunities of foreign troops stationed in a host country",
+       "Commits signatories to automatic collective defence against attack",
+       "Transfers command of host-country troops to the United Nations",
+       "Sets limits on the number of nuclear warheads each party may hold"
+      ],
+      "answer": 0,
+      "explain": "A SOFA governs how a host state's laws apply to visiting forces. Collective defence, UN command and arms limits are matters of other kinds of treaties."
+     },
+     "mains": "Examine the challenges of deploying an international stabilisation force in a conflict zone without a clear political settlement. What should India's approach be to such missions? (150 words)"
+    },
+    {
+     "story": 4,
+     "papers": [
+      "GS1",
+      "GS2"
+     ],
+     "topics": [
+      "Effect of policies and politics of developed and developing countries on India's interests",
+      "Important international institutions, agencies and fora, their structure, mandate"
+     ],
+     "angle": "Sudan hosts a large Indian community and sits on the Red Sea, whose shipping lanes matter for Indian trade. India ran Operation Kaveri in 2023 to evacuate its citizens. The humanitarian crisis is largely indirect for India, but it tests India's Africa outreach and UN peace diplomacy.",
+     "static": "Sudan's civil war (SAF vs RSF); Operation Kaveri 2023; terror designation of armed groups; humanitarian response of UN agencies",
+     "facts": [
+      "Fighting between the Sudanese Armed Forces and the Rapid Support Forces began on 15 April 2023.",
+      "Operation Kaveri (2023) was India's evacuation of its nationals from Sudan, using Jeddah as a staging point.",
+      "Sudan borders the Red Sea, which links to the Suez Canal route used by much of India's trade with Europe.",
+      "Darfur's earlier conflict from 2003 led the ICC to issue warrants against Sudan's then president Omar al-Bashir."
+     ],
+     "mcq": {
+      "question": "Operation Kaveri, undertaken by the Government of India in 2023, was related to the evacuation of Indian nationals from:",
+      "options": [
+       "Sudan",
+       "Ukraine",
+       "Israel",
+       "Afghanistan"
+      ],
+      "answer": 0,
+      "explain": "Operation Kaveri was the Sudan evacuation. Operation Ganga was for Ukraine, Operation Ajay for Israel and Operation Devi Shakti for Afghanistan."
+     },
+     "mains": "The civil war in Sudan shows the limits of international mechanisms in preventing humanitarian crises in Africa. Discuss, and suggest how India can contribute. (150 words)"
+    },
+    {
+     "story": 5,
+     "papers": [
+      "GS2"
+     ],
+     "topics": [
+      "Comparison of the Indian constitutional scheme with that of other countries",
+      "Structure, organization and functioning of the Judiciary"
+     ],
+     "angle": "This is a comparative-constitutional case, not a direct India issue. It shows how apex courts handle politically charged cases and how legislatures may respond by revising sentencing rules. India shares platforms with Brazil, including BRICS, IBSA and G20, so Brazil's democratic stability matters to its partners.",
+     "static": "Separation of powers; judicial review in India (Art. 13, 32, 226); basic structure doctrine; IBSA and BRICS",
+     "facts": [
+      "Brazil's Supreme Federal Court convicted former president Jair Bolsonaro in September 2025 over a plot to overturn the 2022 election.",
+      "Brazil is a federal presidential republic with a Congress made up of a Senate and a Chamber of Deputies.",
+      "India, Brazil and South Africa form IBSA, launched through the 2003 Brasilia Declaration.",
+      "In India, courts can strike down laws that violate the Constitution's basic structure, as held in Kesavananda Bharati (1973)."
+     ],
+     "mcq": {
+      "question": "The IBSA Dialogue Forum brings together which three countries?",
+      "options": [
+       "India, Brazil and South Africa",
+       "India, Bangladesh and Sri Lanka",
+       "India, Brazil and Saudi Arabia",
+       "India, Bhutan and South Korea"
+      ],
+      "answer": 0,
+      "explain": "IBSA was formalised by the 2003 Brasilia Declaration among India, Brazil and South Africa, three large multicultural democracies of the Global South."
+     },
+     "mains": "Compare the role of the judiciary in checking executive and legislative excesses in India with that in another democracy of your choice. (150 words)"
+    },
+    {
+     "story": 6,
+     "papers": [
+      "Prelims",
+      "GS1"
+     ],
+     "topics": [
+      "Indian culture: salient aspects of art forms, literature and architecture from ancient to modern times",
+      "Prelims: History of India and Indian National Movement (art and culture)"
+     ],
+     "angle": "India has many entries on UNESCO's intangible heritage lists, so how listings work is a recurring exam theme. Joint nominations like this one show cultural diplomacy through shared traditions, a model for India's own multinational nominations such as Nawrouz. The story is not about India.",
+     "static": "2003 UNESCO Convention for the Safeguarding of the Intangible Cultural Heritage; Representative List; India's ICH elements; difference from World Heritage Convention 1972",
+     "facts": [
+      "The ICH Convention was adopted in 2003 and has Representative List, Urgent Safeguarding List and Register of Good Safeguarding Practices.",
+      "Durga Puja in Kolkata was inscribed on the Representative List in 2021.",
+      "Garba of Gujarat was inscribed on the Representative List in 2023.",
+      "Kumbh Mela (2017) and Yoga (2016) are also on India's list of Representative List elements."
+     ],
+     "mcq": {
+      "question": "Consider the following statements:\n1. The UNESCO Convention for the Safeguarding of the Intangible Cultural Heritage was adopted in 2003.\n2. Durga Puja in Kolkata has been inscribed on the Representative List of the Intangible Cultural Heritage of Humanity.\n3. The Taj Mahal is inscribed on the Representative List of the Intangible Cultural Heritage of Humanity.\nWhich of the statements given above are correct?",
+      "options": [
+       "1 and 2 only",
+       "2 and 3 only",
+       "1 and 3 only",
+       "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explain": "Statements 1 and 2 are correct. The Taj Mahal is a monument on the World Heritage List (cultural), not an intangible heritage element."
+     },
+     "mains": "What is intangible cultural heritage? Discuss the importance of UNESCO recognition for the protection and promotion of India's living traditions. (150 words)"
+    },
+    {
+     "story": 7,
+     "papers": [
+      "Prelims",
+      "GS1"
+     ],
+     "topics": [
+      "Indian culture: salient aspects of art forms, literature and architecture from ancient to modern times",
+      "Prelims: History of India (prehistoric and ancient)"
+     ],
+     "angle": "These are foreign finds with no direct link to India. They are useful as a reminder of how archaeology shapes the reconstruction of history, a point that matters for Indian sites such as the Harappan cities. Treat this as background reading, not a priority.",
+     "static": "Archaeological sources of history; Harappan sites (Dholavira, Rakhigarhi); ASI and the Ancient Monuments and Archaeological Sites and Remains Act 1958",
+     "facts": [
+      "The Archaeological Survey of India functions under the Ministry of Culture and protects monuments of national importance.",
+      "The Ancient Monuments and Archaeological Sites and Remains Act was passed in 1958.",
+      "Dholavira in Gujarat became India's first Harappan site on the UNESCO World Heritage List in 2021.",
+      "Radiocarbon dating measures decay of carbon-14 and works for organic material up to roughly 50,000 years old."
+     ],
+     "mcq": {
+      "question": "Which one of the following Harappan sites in India has been inscribed on the UNESCO World Heritage List?",
+      "options": [
+       "Dholavira",
+       "Lothal",
+       "Kalibangan",
+       "Rakhigarhi"
+      ],
+      "answer": 0,
+      "explain": "Dholavira in Kutch, Gujarat was inscribed in 2021. Lothal has been proposed but not inscribed, and Kalibangan and Rakhigarhi are not on the list."
+     },
+     "mains": "How has archaeology changed our understanding of ancient Indian history? Illustrate with reference to the Indus Valley Civilisation. (150 words)"
+    }
+   ],
+   "desk": [
+    {
+     "headline": "RBI MPC raises repo rate by 50 bps to 6.00%, retains calibrated tightening",
+     "category": "economy",
+     "summary": "The Monetary Policy Committee, meeting 2-4 December 2026, raised the policy repo rate by 50 basis points to 6.00%. The stance stays 'calibrated tightening'. RBI projects FY27 CPI inflation at 5.3% and real GDP growth at 7.5%.",
+     "why": "Monetary policy tools, the inflation-targeting framework and the MPC's composition are staple Prelims and GS3 topics. Revise the LAF corridor (repo, SDF, MSF), the RBI Act 1934 as amended in 2016, and the 4% (+/-2%) inflation target.",
+     "facts": [
+      "Repo rate raised by 50 bps to 6.00% on 4 December 2026.",
+      "SDF rate is 5.75%; MSF rate and Bank Rate are 6.25%.",
+      "Vote on the hike was 5-1; one member preferred 25 bps.",
+      "FY27 projections: CPI inflation 5.3%, real GDP growth 7.5%."
+     ],
+     "mcq": {
+      "question": "After the December 2026 MPC decision, which of the following correctly states the LAF corridor?",
+      "options": [
+       "SDF 5.75%, repo 6.00%, MSF 6.25%",
+       "SDF 5.50%, repo 6.00%, MSF 6.50%",
+       "SDF 6.00%, repo 6.25%, MSF 6.50%",
+       "SDF 5.75%, repo 6.25%, MSF 6.00%"
+      ],
+      "answer": 0,
+      "explain": "Per the RBI press release, the repo rate is 6.00%, the SDF 5.75% and the MSF 6.25%. The SDF sits below the repo rate and the MSF above it."
+     },
+     "sources": [
+      {
+       "name": "RBI press release (prid 64116)",
+       "url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116"
+      },
+      {
+       "name": "Swarajya: RBI hikes key lending rate by 50 bps to 6%",
+       "url": "https://swarajyamag.com/economy/rbi-hikes-key-lending-rate-by-50-basis-points-to-6-per-cent-after-inflation-breaches-upper-tolerance-limit"
+      }
+     ],
+     "papers": [
+      "Prelims",
+      "GS3"
+     ]
+    },
+    {
+     "headline": "PM Modi begins four-nation tour: Czech Republic, Canada, US (G20 Miami), Belgium",
+     "category": "international",
+     "summary": "PM Modi's 10-17 December 2026 tour starts in Prague, the first visit by an Indian PM to the Czech Republic. It then goes to Canada (11-12 Dec), the 21st G20 Leaders' Summit in Miami (14-15 Dec) and Brussels (16-17 Dec). In Canada the two sides aim to finalise a CEPA targeting $70 billion in two-way trade by 2030.",
+     "why": "Bilateral visits, G20 and trade agreements regularly feature in GS2 and in Prelims 'in news' questions. Link this to the static syllabus on India's strategic partnerships, India-Canada relations since the 2023-24 strain, and the G20 structure.",
+     "facts": [
+      "Czech Republic leg is 10-11 December, at PM Andrej Babis's invitation.",
+      "Canada leg is 11-12 December, Modi's first bilateral visit there since 2015.",
+      "G20 Leaders' Summit in Miami is on 14-15 December, hosted by the US.",
+      "Belgium leg (16-17 Dec) includes a meeting with Costa and von der Leyen."
+     ],
+     "mcq": {
+      "question": "In which city is the 21st G20 Leaders' Summit, attended by PM Modi in December 2026, being held?",
+      "options": [
+       "Toronto",
+       "Miami",
+       "Brussels",
+       "Prague"
+      ],
+      "answer": 1,
+      "explain": "The MEA announcement lists the 21st G20 Leaders' Summit in Miami, United States, on 14-15 December 2026."
+     },
+     "sources": [
+      {
+       "name": "Morung Express (MEA announcement)",
+       "url": "https://www.morungexpress.com/pm-modis-dec-10-17-four-nation-tour-to-deepen-indias-bilateral-partnerships-mea"
+      },
+      {
+       "name": "DD India",
+       "url": "https://ddindia.co.in/2026/12/pm-modis-dec-10-17-four-nation-tour-to-deepen-indias-bilateral-partnerships-mea/"
+      }
+     ],
+     "papers": [
+      "Prelims",
+      "GS2"
+     ]
+    },
+    {
+     "headline": "India-EU FTA nears signing; MEA cites strong political commitment to sign before end-2026",
+     "category": "international",
+     "summary": "MEA Secretary Sibi George said both sides have a strong political commitment to sign the India-EU FTA before the end of 2026. Signing is expected around Modi's Brussels visit on 16-17 December, subject to internal processes on both sides. EU member-state ambassadors were due to consider draft decisions on signing and conclusion on 9 December.",
+     "why": "Free trade agreements and India's trade diplomacy are recurring GS2 and GS3 themes. Revise FTA versus CEPA versus PTA, EU trade instruments such as CBAM, and India's other recent trade pacts.",
+     "facts": [
+      "MEA's Sibi George said both sides are committed to signing before end-2026.",
+      "EU ambassadors were due to take up draft signing decisions on 9 December.",
+      "Modi meets Costa and von der Leyen in Brussels on 16-17 December.",
+      "Signing on those dates is expected, not confirmed."
+     ],
+     "mcq": {
+      "question": "Which of the following is NOT a leg of PM Modi's 10-17 December 2026 tour?",
+      "options": [
+       "Czech Republic",
+       "Canada",
+       "Belgium",
+       "Japan"
+      ],
+      "answer": 3,
+      "explain": "The tour covers the Czech Republic, Canada, the United States (G20 Miami) and Belgium. Japan is not included."
+     },
+     "sources": [
+      {
+       "name": "NewKerala (MEA briefing, 9 Dec 2026)",
+       "url": "https://www.newkerala.com/news/a/strong-political-commitment-sign-india-eu-fta-before-end-476.htm"
+      },
+      {
+       "name": "Morung Express",
+       "url": "https://www.morungexpress.com/pm-modis-dec-10-17-four-nation-tour-to-deepen-indias-bilateral-partnerships-mea"
+      }
+     ],
+     "papers": [
+      "Prelims",
+      "GS2",
+      "GS3"
+     ]
+    }
+   ],
+   "notes": "Only three India items could be verified for 9 to 11 December, so this desk is shorter than usual and has no polity, environment, science or culture item today. The RBI decision is dated 4 December, outside the 48-hour window, but is the latest major economy item confirmed. The India-EU FTA signing is expected around 16-17 December and is not yet confirmed. Check The Hindu, Indian Express, Down To Earth or PIB for other items."
+  },
+  "fsot": {
+   "lenses": [
+    {
+     "story": 1,
+     "areas": [
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "Washington's interest is a durable ceasefire that deters renewed Russian attack without open-ended US commitments. The State Department, Defense Department and NSC lead diplomacy, but any binding security guarantee would need Senate advice and consent (two-thirds) if made as a treaty, and Congress controls appropriations for aid. Allies in Europe want a role in guarantees and in the settlement terms.",
+     "static": "Security assurances versus security guarantees: the 1994 Budapest Memorandum offered political assurances only, while NATO Article 5 is a binding collective-defence commitment ratified by member states.",
+     "facts": [
+      "Under the 1994 Budapest Memorandum, Ukraine gave up Soviet-era nuclear weapons for assurances of sovereignty and territorial integrity from the US, UK and Russia.",
+      "Russia annexed Crimea in March 2014 and launched its full-scale invasion of Ukraine in February 2022.",
+      "NATO's Article 5 treats an armed attack on one member as an attack on all; Ukraine is not a NATO member.",
+      "Under Article II of the US Constitution, treaties require the consent of two-thirds of senators present."
+     ],
+     "mcq": {
+      "question": "Which 1994 agreement gave Ukraine assurances of its territorial integrity by the US, UK and Russia in exchange for giving up nuclear weapons on its soil?",
+      "options": [
+       "Helsinki Final Act",
+       "Budapest Memorandum",
+       "Minsk agreements",
+       "Treaty of Tashkent"
+      ],
+      "answer": 1,
+      "explain": "The Budapest Memorandum (December 1994) accompanied Ukraine's accession to the NPT as a non-nuclear state. It gave political assurances, not a binding defence guarantee."
+     },
+     "essay": "Should the United States offer Ukraine a legally binding security guarantee ratified by the Senate, or rely on European-led assurances backed by US intelligence and arms? Argue one side."
+    },
+    {
+     "story": 2,
+     "areas": [
+      "World History and Geography",
+      "Economics",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "The US interest is freedom of navigation through Hormuz, preventing an Iranian nuclear weapon, and stable energy markets. State, Treasury (OFAC sanctions), Defense (the Fifth Fleet is based in Bahrain) and the White House all play roles. The reported US position is that Washington does not need a deal, which affects bargaining leverage.",
+     "static": "Maritime chokepoints and energy security: Hormuz links the Persian Gulf to the Gulf of Oman, and disruption raises global oil prices because supply cannot easily be rerouted.",
+     "facts": [
+      "Roughly one-fifth of global petroleum consumption passes through the Strait of Hormuz, making it the world's most important oil chokepoint.",
+      "The 2015 JCPOA limited Iran's nuclear programme in exchange for sanctions relief; the US withdrew in May 2018.",
+      "The E3 (France, Germany, UK) triggered the JCPOA snapback mechanism in 2025, and UN sanctions on Iran were reimposed in September 2025.",
+      "The US Navy's Fifth Fleet is headquartered in Manama, Bahrain."
+     ],
+     "mcq": {
+      "question": "In which year did the United States withdraw from the Joint Comprehensive Plan of Action (JCPOA) with Iran?",
+      "options": [
+       "2015",
+       "2018",
+       "2020",
+       "2022"
+      ],
+      "answer": 1,
+      "explain": "President Trump announced US withdrawal from the JCPOA in May 2018 and reimposed sanctions. The deal itself was concluded in 2015."
+     },
+     "essay": "Should Washington make a first move, such as limited sanctions relief, to reopen talks with Iran, or insist Iran act first on Hormuz and its nuclear programme? Argue one side."
+    },
+    {
+     "story": 3,
+     "areas": [
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "The US wants the Gaza ceasefire framework to hold, with a multinational force enabling Israeli withdrawal and reconstruction without US ground troops. State, Defense (including CENTCOM coordination) and the White House drive this, and a UN Security Council mandate gives the force international legitimacy. Congress holds war-powers and funding oversight if US support expands.",
+     "static": "Status of Forces Agreements (SOFAs): bilateral agreements that set the legal status, jurisdiction and privileges of foreign forces on a host state's territory.",
+     "facts": [
+      "A SOFA defines which country has criminal jurisdiction over visiting troops and what privileges and immunities they hold.",
+      "UN Security Council Resolution 2803 (November 2025) endorsed the Board of Peace and an International Stabilization Force for Gaza.",
+      "The UN Security Council has five permanent members with veto power: the US, UK, France, Russia and China.",
+      "The Abraham Accords (2020) normalised relations between Israel and the UAE and Bahrain, later also Morocco and Sudan."
+     ],
+     "mcq": {
+      "question": "What does a Status of Forces Agreement (SOFA) primarily establish?",
+      "options": [
+       "The size of a host country's defence budget",
+       "The legal status and jurisdiction over foreign troops stationed in a host country",
+       "A mutual-defence commitment between signatories",
+       "The rules of engagement for UN peacekeepers"
+      ],
+      "answer": 1,
+      "explain": "A SOFA sets out the legal treatment of foreign military personnel in a host state, including criminal jurisdiction and immunities. It is not itself a defence pact."
+     },
+     "essay": "Should the United States contribute personnel or funding to a Gaza stabilisation force, or limit itself to diplomatic and logistical support? Argue one side."
+    },
+    {
+     "story": 4,
+     "areas": [
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "US interests are ending mass atrocities, limiting Gulf and regional spoilers, and protecting humanitarian access. State (including the Bureau of African Affairs and PRM), USAID functions now folded into State, and Treasury (OFAC) use sanctions and designations. The US determined in January 2025 that the RSF committed genocide, which shapes its sanctions policy.",
+     "static": "Sanctions and terrorism designations: State designates Foreign Terrorist Organizations under INA section 219, while Treasury's OFAC administers sanctions; the EU Parliament's votes are non-binding political signals.",
+     "facts": [
+      "Sudan's war between the army (SAF) and the Rapid Support Forces (RSF) began in April 2023.",
+      "UN Security Council Resolution 1593 (2005) referred the Darfur situation to the International Criminal Court.",
+      "South Sudan became independent from Sudan in 2011 after a referendum.",
+      "The US is not a party to the Rome Statute of the ICC."
+     ],
+     "mcq": {
+      "question": "Which body received the 2005 UN Security Council referral of the situation in Darfur, Sudan, under Resolution 1593?",
+      "options": [
+       "International Court of Justice",
+       "International Criminal Court",
+       "International Tribunal for the Law of the Sea",
+       "Permanent Court of Arbitration"
+      ],
+      "answer": 1,
+      "explain": "Resolution 1593 referred Darfur to the ICC prosecutor. The ICJ hears disputes between states, not individual criminal cases."
+     },
+     "essay": "Is designating the RSF as a terrorist organisation an effective tool to end Sudan's war, or does it risk blocking humanitarian access and negotiations? Argue one side."
+    },
+    {
+     "story": 5,
+     "areas": [
+      "U.S. Government, History, and Society",
+      "World History and Geography"
+     ],
+     "angle": "This is mainly a Brazilian domestic matter, but it affects the US-Brazil relationship, which has seen tariffs and sanctions tied to the Bolsonaro case in 2025. US tools include State Department diplomacy, Treasury's Global Magnitsky sanctions and USTR trade measures. Washington's stated position should be checked against official statements, but the diplomatic risk is of being seen as interfering in another democracy's judiciary.",
+     "static": "Separation of powers in comparative perspective: Brazil's 1988 Constitution gives the Supreme Federal Tribunal (STF) both constitutional review and original jurisdiction over some criminal cases.",
+     "facts": [
+      "Brazil's STF convicted Jair Bolsonaro in September 2025 over a plot to remain in power after losing the 2022 election.",
+      "Brazil gained independence from Portugal in 1822 and is a federal presidential republic under its 1988 Constitution.",
+      "Brazil is the largest economy in Latin America and a founding member of BRICS.",
+      "The Global Magnitsky Act (2016) lets the US sanction foreign persons for serious human-rights abuse or corruption."
+     ],
+     "mcq": {
+      "question": "Which US law authorises sanctions on foreign individuals for serious human-rights abuse or corruption anywhere in the world?",
+      "options": [
+       "Global Magnitsky Human Rights Accountability Act",
+       "CAATSA",
+       "Helms-Burton Act",
+       "Smith-Mundt Act"
+      ],
+      "answer": 0,
+      "explain": "The Global Magnitsky Act (2016) extended the original Russia-specific Magnitsky Act. CAATSA targets Russia, Iran and North Korea; Helms-Burton concerns Cuba."
+     },
+     "essay": "Should the US use tariffs or sanctions to respond to judicial proceedings against a political ally in another democracy, or leave them to that country's institutions? Argue one side."
+    },
+    {
+     "story": 6,
+     "areas": [
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "This story has limited direct policy weight, but it shows cultural diplomacy and multilateral heritage regimes. The US announced in July 2025 that it would leave UNESCO, effective 31 December 2026, so the State Department's Bureau of International Organization Affairs is relevant. Multi-country listings like this also show cultural cooperation among Ukraine, Poland and Lithuania, key partners for US policy.",
+     "static": "UNESCO's 2003 Convention for the Safeguarding of the Intangible Cultural Heritage differs from the 1972 World Heritage Convention, which protects sites; the US is a party to the latter but not the 2003 convention.",
+     "facts": [
+      "The Convention for the Safeguarding of the Intangible Cultural Heritage was adopted in 2003 and entered into force in 2006.",
+      "The 1972 World Heritage Convention protects cultural and natural sites; the US was among its first parties.",
+      "The US left UNESCO in 1984, rejoined in 2003, left again in 2018 and rejoined in July 2023.",
+      "The US announced in July 2025 that it would withdraw from UNESCO again, effective 31 December 2026."
+     ],
+     "mcq": {
+      "question": "Under which US president did the United States first withdraw from UNESCO, in 1984?",
+      "options": [
+       "Jimmy Carter",
+       "Ronald Reagan",
+       "George H. W. Bush",
+       "Bill Clinton"
+      ],
+      "answer": 1,
+      "explain": "The Reagan administration withdrew effective December 1984, citing mismanagement and political bias. The US rejoined in 2003 under George W. Bush."
+     },
+     "essay": "Does US withdrawal from UNESCO weaken or strengthen American influence in cultural and educational diplomacy? Argue one side."
+    },
+    {
+     "story": 7,
+     "areas": [
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "These digs have little direct policy content, but they connect to US cultural diplomacy and antiquities protection. The State Department's Cultural Property Advisory Committee and Ambassadors Fund for Cultural Preservation support heritage work abroad, and the 1983 Convention on Cultural Property Implementation Act enables bilateral import restrictions on looted antiquities.",
+     "static": "The African Humid Period: the Sahara was wetter and greener roughly 14,500 to 5,000 years ago, supporting herders and settlements in areas now hyper-arid, such as Egypt's Western Desert.",
+     "facts": [
+      "The Sahara's African Humid Period ended roughly 5,000 years ago, driving populations toward the Nile Valley.",
+      "Heian-kyo (modern Kyoto) became Japan's imperial capital in 794 and remained so until 1868, when the court moved to Tokyo.",
+      "Japan's earlier capital Nara (Heijo-kyo) was the seat of government from 710 to 784.",
+      "The US Convention on Cultural Property Implementation Act (1983) implements the 1970 UNESCO Convention against illicit trafficking in antiquities."
+     ],
+     "mcq": {
+      "question": "In 794 the Japanese imperial court moved to Heian-kyo. What is that city called today?",
+      "options": [
+       "Nara",
+       "Kyoto",
+       "Kamakura",
+       "Osaka"
+      ],
+      "answer": 1,
+      "explain": "Heian-kyo is modern Kyoto, capital of the Heian period (794-1185) and seat of the emperor until 1868."
+     },
+     "essay": "Should the US prioritise funding archaeological preservation abroad as soft power, or focus cultural budgets on domestic heritage? Argue one side."
+    }
+   ],
+   "desk": [
+    {
+     "headline": "Congress races a December 11 deadline to avert a partial government shutdown",
+     "category": "Government",
+     "summary": "Government funding under the September stopgap expires at midnight on Friday, December 11. Congress is weighing a year-end package that would extend funding at current levels, probably into March or April. Democrats want limits on offensive operations in the Iran war, and the package could also carry a farm bill, health provisions and a possible extension of Section 702 surveillance powers.",
+     "why": "The FSOT tests how appropriations, continuing resolutions and shutdown dynamics work, including the roles of the House and Senate and the filibuster threshold. Revise the 12 appropriations bills, the Antideficiency Act and the Article I power of the purse, and how war powers interact with funding.",
+     "facts": [
+      "The current funding deadline is midnight Friday, December 11, 2026.",
+      "A continuing resolution keeps agencies funded at existing levels without new full-year appropriations.",
+      "Reported package items include a farm bill, Medicare payment fixes and a possible Section 702 extension.",
+      "Democrats are seeking limits on offensive operations in the Iran war."
+     ],
+     "mcq": {
+      "question": "Which constitutional provision is the basis for Congress controlling federal spending, making funding lapses possible?",
+      "options": [
+       "Article I, Section 9, Clause 7 (the Appropriations Clause)",
+       "Article II, Section 2 (the Commander in Chief Clause)",
+       "Article III, Section 1 (judicial power)",
+       "The Twenty-Fifth Amendment"
+      ],
+      "answer": 0,
+      "explain": "Article I, Section 9, Clause 7 says no money may be drawn from the Treasury except by appropriations made by law, so funding lapses cause shutdowns."
+     },
+     "sources": [
+      {
+       "name": "CP24 (AP): Hemp, Iran war, food stamps - what is in play as Congress weighs mega bill",
+       "url": "https://www.cp24.com/news/world/2026/12/07/hemp-iran-war-food-stamps-what-is-in-play-as-us-congress-weighs-mega-bill-to-avert-shutdown/"
+      }
+     ],
+     "areas": [
+      "U.S. Government, History, and Society"
+     ]
+    },
+    {
+     "headline": "Wave of senior departures hits the State Department, including its top lawyer",
+     "category": "Foreign policy",
+     "summary": "AP reports at least six senior State Department officials have left since mid-October. They include Legal Adviser Brock Dahl, who plans to resign by the end of December, and Rubio's executive secretary Lisa Kenna. The departures come before Democrats take control of Congress in January and are expected to launch investigations.",
+     "why": "Candidates should understand how the State Department is organized, including the Secretary, Legal Adviser, Policy Planning staff and the career versus political appointee split. Revise congressional oversight of foreign policy and the Senate's advice and consent role.",
+     "facts": [
+      "At least six senior State officials have departed since mid-October, per AP (December 3).",
+      "Legal Adviser Brock Dahl plans to resign by the end of December.",
+      "Democrats say they will investigate the USAID termination once they control Congress in January.",
+      "Kimberly Guilfoyle, ambassador to Greece, resigned under pressure in mid-October."
+     ],
+     "mcq": {
+      "question": "Which State Department office advises the Secretary on questions of international and domestic law?",
+      "options": [
+       "Office of the Legal Adviser",
+       "Bureau of Intelligence and Research",
+       "Policy Planning Staff",
+       "Bureau of Diplomatic Security"
+      ],
+      "answer": 0,
+      "explain": "The Office of the Legal Adviser, headed by the Legal Adviser, is the department's legal counsel. Policy Planning gives long-range strategic advice, not legal advice."
+     },
+     "sources": [
+      {
+       "name": "Federal News Network (AP): State Department sees high-level departures before Democrats take control of Congress",
+       "url": "https://federalnewsnetwork.com/workforce/2026/12/state-department-sees-high-level-departures-before-democrats-take-control-of-congress/"
+      },
+      {
+       "name": "ABC News (AP): Top Rubio aide becomes the latest senior official to leave",
+       "url": "https://abcnews.com/US/wireStory/top-rubio-aide-latest-senior-official-leave-us-138678059"
+      }
+     ],
+     "areas": [
+      "U.S. Government, History, and Society"
+     ]
+    },
+    {
+     "headline": "US economy unexpectedly sheds 6,000 jobs in November; unemployment falls to 4.0%",
+     "category": "Economy",
+     "summary": "The BLS jobs report released December 4 showed nonfarm payrolls fell by 6,000 in November, well below forecasts of roughly 82,000 to 90,000. The unemployment rate dipped to 4.0% from 4.1% while labor force participation slipped to 61.8%. September and October were revised down by a combined 78,000 jobs.",
+     "why": "The FSOT economics and statistics areas test labor-market indicators and how to read them. Revise the unemployment rate formula, the labor force participation rate, and how a falling participation rate can lower unemployment without job gains.",
+     "facts": [
+      "Nonfarm payrolls fell by 6,000 in November 2026 (BLS report, December 4).",
+      "Unemployment rate fell to 4.0% from 4.1%.",
+      "Labor force participation slipped by 0.1 point to 61.8%.",
+      "September's gain was revised from +60,000 to +3,000."
+     ],
+     "mcq": {
+      "question": "September's payroll gain was revised from 60,000 to 3,000. By what percentage was it revised down?",
+      "options": [
+       "57%",
+       "78%",
+       "95%",
+       "5%"
+      ],
+      "answer": 2,
+      "explain": "The change is 60,000 - 3,000 = 57,000. Then 57,000 / 60,000 = 0.95, a 95% downward revision."
+     },
+     "sources": [
+      {
+       "name": "Fox Business: US economy unexpectedly shed 6,000 jobs in November",
+       "url": "https://foxbusiness.com/economy/us-jobs-report-november-2026"
+      },
+      {
+       "name": "Stateline: Jobs shed nationwide last month, government report shows",
+       "url": "https://stateline.org/2026/12/04/repub/jobs-shed-nationwide-last-month-government-report-shows/"
+      }
+     ],
+     "areas": [
+      "Economics",
+      "Mathematics and Statistics"
+     ]
+    },
+    {
+     "headline": "Supreme Court takes up RNC v. Mi Familia Vota on Arizona proof-of-citizenship voting laws",
+     "category": "Society",
+     "summary": "The Court took up Arizona's documentary proof-of-citizenship requirement for voter registration and its removal of suspected noncitizens from the rolls. Argument was reported for December 8, though the date is not confirmed from the Court's own calendar. The case asks whether federal law or a consent decree bars Arizona's requirement, and whether the 90-day pre-election quiet period bars removals.",
+     "why": "Elections law sits at the intersection of federalism and civil rights. Revise the Elections Clause (Article I, Section 4), the National Voter Registration Act of 1993 and the Voting Rights Act.",
+     "facts": [
+      "Certiorari was granted on June 29, 2026, per the Court's docket as cited in search results.",
+      "In an earlier 5-4 order, the Court partly stayed a lower-court ruling on Arizona's law.",
+      "One question presented concerns the National Voter Registration Act's 90-day quiet period for systematic removals."
+     ],
+     "mcq": {
+      "question": "Which constitutional clause gives states the initial power to set the 'times, places and manner' of congressional elections, subject to congressional override?",
+      "options": [
+       "Elections Clause, Article I, Section 4",
+       "Supremacy Clause, Article VI",
+       "Commerce Clause, Article I, Section 8",
+       "Guarantee Clause, Article IV, Section 4"
+      ],
+      "answer": 0,
+      "explain": "Article I, Section 4 lets state legislatures set the manner of congressional elections while Congress may make or alter such regulations."
+     },
+     "sources": [
+      {
+       "name": "Supreme Court question presented, No. 25-1017",
+       "url": "https://www.supremecourt.gov/qp/25-01017qp.pdf"
+      },
+      {
+       "name": "Ballotpedia News: Supreme Court agrees to review Arizona's proof-of-citizenship laws",
+       "url": "https://news.ballotpedia.org/2026/07/02/u-s-supreme-court-agrees-to-review-arizonas-documentary-proof-of-citizenship-and-noncitizen-voter-removal-laws/"
+      }
+     ],
+     "areas": [
+      "U.S. Government, History, and Society"
+     ]
+    },
+    {
+     "headline": "US-Iran diplomacy stalled as Gulf states urge talks and Hormuz shipping attacks continue",
+     "category": "World",
+     "summary": "Qatar said on December 1 that it is still working to revive US-Iran talks after a months-long break. The sides remain far apart over the Strait of Hormuz despite an April ceasefire and a June memorandum. On December 6, regional states including Saudi Arabia, Qatar, Turkiye, Pakistan and Egypt urged diplomacy while the IRGC claimed ships were on fire.",
+     "why": "The Strait of Hormuz and Gulf geography are core World History and Geography material. Revise the strait's role in oil shipping, the history of US-Iran relations and the role of third-party mediators such as Qatar.",
+     "facts": [
+      "Qatar said on December 1 that mediation efforts continue despite a months-long break.",
+      "An April ceasefire and a June memorandum have not produced a final deal.",
+      "Disputes center on control and security of the Strait of Hormuz."
+     ],
+     "mcq": {
+      "question": "The Strait of Hormuz connects the Persian Gulf to which body of water?",
+      "options": [
+       "Gulf of Oman and Arabian Sea",
+       "Red Sea",
+       "Mediterranean Sea",
+       "Black Sea"
+      ],
+      "answer": 0,
+      "explain": "Hormuz links the Persian Gulf with the Gulf of Oman and then the Arabian Sea. The Red Sea is reached via Bab el-Mandeb."
+     },
+     "sources": [
+      {
+       "name": "Khaleej Times: Mediator Qatar says efforts ongoing to revive US-Iran talks",
+       "url": "https://www.khaleejtimes.com/mena/mediator-qatar-efforts-to-revive-us-iran-talks-ongoing"
+      },
+      {
+       "name": "Al Jazeera live blog, December 6, 2026",
+       "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut"
+      }
+     ],
+     "areas": [
+      "World History and Geography"
+     ]
+    }
+   ],
+   "notes": "The outcome of the 11 December funding deadline was not known at the time of writing, so check whether Congress passed a stopgap. The 8 December argument date in the Arizona voting case comes from secondary sources and could not be confirmed from the Court's calendar. The December Federal Reserve decision was left out because reports conflicted."
+  }
+ },
+ "counsel": {
+  "overview": "Today's stories share one pattern: processes that were meant to pause or end conflict are waiting on sequencing. Ukraine's talks (story 1), the Iran channel over Hormuz (story 2) and Gaza's stabilisation force (story 3) all hinge on who moves first and who consents to what, while mediators keep channels open. Sudan (story 4) and Brazil's Supreme Court (story 5) show how short-cycle decisions, a sanctions renewal and a virtual judgment closing on 15 December, now carry the weight. Meanwhile UNESCO's joint Christmas Eve listing and the two early-December digs (stories 6 and 7) show older continuities that cross borders. Together they suggest a week where the next small step matters more than any grand settlement.",
+  "omens": [
+   {
+    "title": "Sequencing is the real dispute",
+    "detail": "Russia has named no date for new Ukraine talks (story 1), Iran wants the US to move first on Hormuz (story 2), and Gaza's force depends on Israeli consent and Hamas disarmament (story 3). Muninn's precedents, Panmunjom, the Tanker War and Beirut 1982, suggest mediators and narrow mandates decide how such standoffs end."
+   },
+   {
+    "title": "Short deadlines now carry the weight",
+    "detail": "The UN Security Council's Sudan sanctions regime runs to 11 December (story 4), Brazil's Supreme Court virtual session closes on 15 December (story 5), and the Gaza pilot force is said to be 30 to 60 days from entry (story 3). Each is a date to check soon."
+   },
+   {
+    "title": "Sanctions and courts as tools of pressure",
+    "detail": "Sudan's war faces UK sanctions, an EU Parliament vote on the RSF and a cholera crisis (story 4), while Brazil's court is leaning towards upholding sentence recalculation but rejecting amnesty (story 5). Both show that pressure without enforcement or consent has limited reach."
+   },
+   {
+    "title": "Heritage as quiet diplomacy",
+    "detail": "A Christmas Eve tradition shared by Ukraine, Lithuania and Poland is now on UNESCO's list (story 6), and the Farafra settlement and Kyoto physicians' quarter add to the ancient record (story 7). They link to the Ukraine war (story 1) through the use of heritage listings to assert identity in wartime."
+   }
+  ],
+  "method": "Huginn searched today's news first. Muninn then flew one memory flight per story, in parallel, to find what led up to it, while the UPSC and FSOT researchers wrote exam lenses and desks. Odin's counsel combines both ravens' reports. The ravens use live web search, so check early figures against the linked sources."
+ }
+}
