@@ -1,0 +1,1232 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T00:35:01+00:00",
+  "huginn": {
+    "date": "2026-12-12",
+    "overview": "The world is in a long, grinding bargaining phase. Ukraine's war and the standoff with Iran are both stuck between talks and sanctions, and neither has a clear exit. In culture and history, the week's news is about what survives: UNESCO added 60 living traditions, and Spanish archaeologists may have found a Roman-era massacre site.",
+    "stories": [
+      {
+        "headline": "Ukraine, US and European negotiators meet on peace terms and security guarantees as Zelenskyy questions Washington's aims",
+        "category": "geopolitics",
+        "region": "Europe / Eastern Europe",
+        "summary": "Reuters reported on Dec 9 that officials from Ukraine, the US and Europe met to discuss how to move toward a settlement with Russia, including security guarantees and post-war reconstruction. Separately, Zelenskyy said the current US administration does not want Ukraine to win the war. US envoys Jared Kushner and Steve Witkoff last met Putin in Moscow in November.",
+        "analysis": "Kyiv is trying to turn battlefield endurance into binding guarantees before any ceasefire. Washington wants a quick deal and fears escalation, and Europe is increasingly the main funder and guarantor. That gap in aims explains why talks keep running without producing a settlement. Russia says it is willing to talk but has not accepted European participation. Security guarantees are the hardest issue because they decide whether any ceasefire lasts.",
+        "watch": "Whether a new round is scheduled (Abu Dhabi has been floated as a venue) and whether Moscow accepts a format that includes Europeans.",
+        "sources": [
+          {
+            "name": "The Star (Reuters report), Dec 10 2026",
+            "url": "https://www.thestar.com.my/news/world/2026/12/10/ukraine-us-and-european-negotiators-discuss-further-peace-talks-security-guarantees"
+          },
+          {
+            "name": "ThePrint",
+            "url": "https://theprint.in/world/ukraine-us-and-european-negotiators-discuss-further-peace-talks-security-guarantees/3122518/"
+          }
+        ]
+      },
+      {
+        "headline": "Europe agrees a negotiating framework offering Russia conditional sanctions relief, with a 'snapback' clause",
+        "category": "geopolitics",
+        "region": "Europe",
+        "summary": "Politico reported on Dec 6, citing four European officials, that Ukraine's European allies have agreed a framework for talks with Russia. It would ease sanctions gradually in return for compliance with a peace deal. The EU is also developing a 'snapback' mechanism that would reinstate sanctions at once if Russia violates the terms. Officials say relief would also depend on agreement on territory and security, and a joint US-Europe sanctions plan does not yet exist.",
+        "analysis": "Sanctions are Europe's main bargaining chip, and the framework tries to use them without conceding them up front. Snapback borrows the logic of the UN snapback on Iran: relief that can be reversed quickly. It also shows Europe positioning itself as a party to the talks, not a bystander to a US-Russia channel. The risk is that Moscow rejects any format that makes relief conditional on territory and security terms.",
+        "watch": "Whether Washington aligns with the European sanctions sequencing, and whether Russia responds to the framework.",
+        "sources": [
+          {
+            "name": "Kyiv Independent",
+            "url": "https://kyivindependent.com/europe-outlines-framework-for-russia-peace-talks-develops-sanctions-snapback-mechanism-politico-reports/"
+          },
+          {
+            "name": "Meduza, Dec 7 2026",
+            "url": "https://meduza.io/en/news/2026/12/07/europe-ready-to-discuss-lifting-sanctions-on-russia-but-only-after-a-ceasefire"
+          }
+        ]
+      },
+      {
+        "headline": "Iran's foreign minister in Baghdad warns that 'neither war nor peace' serves no one, as US sanctions pressure grows",
+        "category": "geopolitics",
+        "region": "Middle East",
+        "summary": "On Dec 9 Abbas Araghchi met Iraqi counterpart Fuad Hussein in Baghdad. He said the US is pressing countries, Iraq included, to tighten sanctions on Iran. Border security, oil and Kurdish groups were on the agenda, and Iraq proposed a regional initiative to bring Iranian and US leaders to talks. In Doha on Dec 5, Araghchi had acknowledged the costs of sanctions but showed no sign of backing down.",
+        "analysis": "Iraq is where US sanctions and Iranian influence collide. Baghdad needs US goodwill and dollar access but also depends on Iranian energy, trade and political networks. Iran wants to keep its Iraqi foothold as the squeeze tightens. Iraq's mediation offer reflects a wish to avoid becoming the battlefield. Al Jazeera frames the visit as taking place amid a US war with Iran, which shows how fragile the current pause is.",
+        "watch": "Whether Washington or Tehran accepts the Iraqi mediation offer, and whether new US secondary sanctions target Iraqi entities.",
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://aljazeera.com/news/2026/12/9/irans-araghchi-visits-iraq-amid-us-war-why-it-matters"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://aljazeera.com/news/2026/12/9/iran-fm-araghchis-iraq-visit-to-discuss-borders-oil-and-kurdish-groups"
+          },
+          {
+            "name": "Hurriyet Daily News",
+            "url": "https://www.hurriyetdailynews.com/iraq-proposes-regional-diplomatic-initiative-for-talks-with-iranian-us-leaders-230361"
+          }
+        ]
+      },
+      {
+        "headline": "US Treasury sanctions a network shipping Iranian oil, led by a Russian national, and blocks two tankers",
+        "category": "geopolitics",
+        "region": "Middle East / Gulf",
+        "summary": "On Dec 8 the US Treasury sanctioned a network run by Viktor Baranskyi, a former Ukrainian lawmaker who became a Russian national, together with two Moldovan-national relatives, and blocked two tankers. Treasury says the network moved hundreds of millions of dollars of Iranian oil tied to the IRGC. A Dec 9 digest also reported a Saudi-led coalition interception of a Houthi missile and two drones; that report has not been independently confirmed.",
+        "analysis": "The sanctions show Washington widening its pressure on Iran to third-country intermediaries, here a Russian national, linking the Iran and Ukraine files. Russian and Iranian sanctions-evasion networks share shipping and finance channels. The Yemen front, if the Houthi report holds, shows how sanctions enforcement and proxy violence keep working on each other.",
+        "watch": "Further US designations of shippers and buyers, and any Houthi strike that causes damage or casualties in Saudi Arabia.",
+        "sources": [
+          {
+            "name": "BNN Bloomberg/AP, Dec 8 2026",
+            "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/08/us-sanctions-global-network-it-says-helped-transport-iranian-oil-in-latest-economic-pressure-tactic/"
+          },
+          {
+            "name": "Inquirer",
+            "url": "https://www.inquirer.com/news/nation-world/us-sanctions-bessent-iran-economy-oil-russian-national-baranskyi--20261208.html"
+          },
+          {
+            "name": "Drop Site News, Dec 9 2026",
+            "url": "https://www.dropsitenews.com/p/eisenkot-israeli-military-house-defense-bill-rsf-sudan"
+          }
+        ]
+      },
+      {
+        "headline": "RSF: 35 journalists killed for their work in 2026, the lowest toll in 20 years",
+        "category": "geopolitics",
+        "region": "Global",
+        "summary": "Reporters Without Borders said 35 journalists were killed worldwide because of their work between Dec 1, 2025 and Dec 1, 2026, the lowest figure in the 20 years it has counted and a 49% drop on the previous 12 months. RSF calls the progress 'deceptive': 474 journalists were detained in 46 countries on Dec 1.",
+        "analysis": "A lower count does not mean freer media. RSF attributes the fall largely to a temporary drop in deaths in conflict zones, while pressure has shifted to detention, access limits, lawsuits and online harassment. Latin America accounted for 18 of the 35 deaths, with Mexico the deadliest country at nine. The figure counts killings only, so it should be read alongside numbers on jailing and censorship.",
+        "watch": "RSF's separate tallies of jailed and missing journalists, and whether the drop holds in 2027.",
+        "sources": [
+          {
+            "name": "RSF",
+            "url": "https://rsf.org/en/fewer-journalists-killed-2026-deceptive-sign-progress"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/9/number-of-journalists-killed-worldwide-falls-but-progress-deceptive-rsf"
+          },
+          {
+            "name": "Devdiscourse (Reuters World News Summary)",
+            "url": "https://www.devdiscourse.com/article/international/4018944-reuters-world-news-summary"
+          }
+        ]
+      },
+      {
+        "headline": "UNESCO adds 60 living traditions to its intangible heritage lists at Xiamen session",
+        "category": "culture",
+        "region": "East Asia / Global",
+        "summary": "UNESCO's 21st Intergovernmental Committee for intangible heritage met in Xiamen, China, from 30 November to 5 December and inscribed about 60 practices. Reported entries include Laos' larb, Guatemala's Maya sauces and the Black Christ of Esquipulas pilgrimage (Guatemala and Panama). On the Urgent Safeguarding List, reports name Mongolia's ethno-veterinary knowledge, the Spain-Morocco esparto practices and Vietnam's Mo Muong. Counts differ slightly between sources.",
+        "analysis": "Intangible heritage covers practices, food, ritual and knowledge, not monuments. Listing is partly cultural protection and partly soft power, because states use it to claim and promote traditions. Joint nominations, such as Guatemala-Panama and Spain-Morocco, show the convention being used to build shared heritage across borders. The Urgent Safeguarding List is the part that carries real obligations, because it flags traditions at risk of dying out.",
+        "watch": "India's and other South Asian nominations in coming cycles, and any disputes over contested claims.",
+        "sources": [
+          {
+            "name": "Time Out",
+            "url": "https://www.timeout.com/news/these-cultural-traditions-are-now-unesco-protected-from-henna-to-chinese-food-120926"
+          },
+          {
+            "name": "GKToday",
+            "url": "https://www.gktoday.in/unesco-adds-cultural-traditions-to-its-intangible-heritage-lists/"
+          },
+          {
+            "name": "Wanderlust",
+            "url": "https://www.wanderlustmagazine.com/news/from-chinese-cuisine-to-barbadian-road-tennis-unesco-adds-60-living-traditions-to-its-intangible-cultural-heritage-lists/"
+          }
+        ]
+      },
+      {
+        "headline": "Nearly 400 skulls under Cartagena's Roman amphitheatre may be a Second Punic War massacre",
+        "category": "history",
+        "region": "Spain / Mediterranean",
+        "summary": "Archaeologists in Cartagena, ancient Qart Hadasht or Carthago Nova, found 390 skulls, mostly of men aged 20 to 35, and 22 horses beneath the Roman amphitheatre. A Carthaginian coin of about 220-215 BC and radiocarbon dates from the horse bones fit the Second Punic War. One hypothesis links the deposit to Scipio's capture of the city in 209 BC. The lead researcher is more cautious than press coverage, and DNA and further dating are under way.",
+        "analysis": "Qart Hadasht was the Carthaginian capital in Iberia. Scipio's capture of it in 209 BC gave Rome the silver mines and a base against Hannibal, so it was a turning point of the war. A mass deposit of young men and horses would give rare physical evidence of the violence behind a campaign known mostly from Polybius and Livy. The link to 209 BC is still a hypothesis. The deposit could come from a different episode of collective violence in the war's final years.",
+        "watch": "Radiocarbon and DNA results, which could show whether the dead were local Carthaginian-allied troops or others.",
+        "sources": [
+          {
+            "name": "Archaeology magazine, Dec 7 2026",
+            "url": "https://archaeology.org/news/2026/12/07/archaeologists-may-have-identified-mass-grave-dating-to-the-second-punic-war/"
+          },
+          {
+            "name": "Live Science",
+            "url": "https://www.livescience.com/archaeology/romans/an-episode-of-immense-violence-nearly-400-human-skulls-found-under-ancient-roman-amphitheater-in-spain-may-be-from-punic-wars"
+          },
+          {
+            "name": "Ara.cat",
+            "url": "https://en.ara.cat/culture/390-skulls-found-under-the-cartagena-amphitheater-that-could-be-from-the-time-of-scipio_1_5931307.html"
+          }
+        ]
+      }
+    ],
+    "threads_to_watch": [
+      "Next Ukraine-Russia-US-Europe round (Abu Dhabi?)",
+      "EU sanctions snapback mechanism",
+      "Iraq's mediation offer between Iran and US",
+      "US secondary sanctions on Iranian oil networks",
+      "Houthi attacks on Saudi Arabia",
+      "El-Obeid and the RSF offensive in Sudan",
+      "UNESCO intangible heritage nominations",
+      "Cartagena skull DNA and radiocarbon results"
+    ],
+    "notes": "Coverage for 11-12 December itself was thin, so the newest items are dated 5-10 December. Some items rest on news digests that were not checked against the original wire reports, and the Houthi interception in story 4 is unconfirmed. Asia-Pacific, India, Africa and Latin America are under-covered this week, so check early figures against the linked sources."
+  },
+  "muninn": {
+    "date": "2026-12-11",
+    "overview": "The recent past suggests that diplomacy over Ukraine and Iran is moving slowly through sequencing fights, with ceasefire first, guarantees next and sanctions relief last, and that sanctions are now the main bargaining chip in both. Neither conflict has a settlement, so the likeliest short-term outcome is more pressure plus mediation proposals. Elsewhere, falling journalist deaths and new heritage listings show that apparent improvements can mask deeper pressures and political uses of culture.",
+    "on_this_day": {
+      "year": "1991",
+      "event": "On 12 December 1991 the Russian Supreme Soviet ratified the Belavezha Accords, formally taking the Russian republic out of the Soviet Union and hastening its dissolution.",
+      "why_it_matters": "The Soviet breakup produced the independent Ukraine whose borders and security guarantees are still at issue in today's talks."
+    },
+    "memories": [
+      {
+        "story": 1,
+        "yesterday": "Ukrainian, US and European negotiators met around Dec 9 on peace terms and security guarantees, with Zelenskyy publicly questioning Washington's aims. This follows US envoys Witkoff and Kushner's November Moscow visit, when they asked Putin to let Europeans into the talks, after US-mediated Russia-Ukraine talks in Abu Dhabi.",
+        "backstory": "US-brokered diplomacy has run since late 2025, when Witkoff and Kushner presented a US peace plan to Putin in Moscow (Dec 2, 2025). They met Putin again in September 2026 and went on to Kyiv. The November 2026 Abu Dhabi round produced an agreement in principle on a large prisoner exchange, but territory, post-war security guarantees and Europe's role stayed unresolved. Russia says it will not consider a ceasefire until its wider demands on Europe's security architecture are met. Europeans have offered to provide guarantees once a deal is signed.",
+        "precedent": "The 1994 Budapest Memorandum gave Ukraine security 'assurances' in return for giving up Soviet-era nuclear weapons, but no enforcement mechanism. That is why Kyiv now insists on guarantees that bind. The lesson is that a guarantee is only as good as the commitment to act behind it.",
+        "timeline": [
+          {
+            "date": "1994-12",
+            "event": "Budapest Memorandum: Ukraine surrenders nuclear weapons in exchange for security assurances"
+          },
+          {
+            "date": "2025-12-02",
+            "event": "Witkoff and Kushner present the US peace plan to Putin in Moscow"
+          },
+          {
+            "date": "2026-09",
+            "event": "US envoys meet Putin in Moscow, then travel to Kyiv"
+          },
+          {
+            "date": "2026-11",
+            "event": "US-mediated Russia-Ukraine talks in Abu Dhabi, then Witkoff and Kushner see Putin in Moscow, asking him to include Europe in talks"
+          },
+          {
+            "date": "2026-12-09",
+            "event": "Ukrainian, US and European negotiators meet on terms and guarantees (per Reuters)"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Euronews: Witkoff and Kushner arrive in Moscow",
+            "url": "https://www.euronews.com/2026/11/12/witkoff-and-kushner-arrive-in-moscow-seeking-putins-blessing-to-bring-europe-into-ukraine-"
+          },
+          {
+            "name": "Al Jazeera: US envoys meet Putin",
+            "url": "https://www.aljazeera.com/news/2026/9/6/putin-meets-us-envoys-whats-behind-latest-diplomacy-on-russia-ukraine-war"
+          },
+          {
+            "name": "NPR: what we know about peace talks at the Kremlin (Dec 2025)",
+            "url": "https://www.npr.org/2025/12/02/nx-s1-5628387/what-we-know-about-russia-ukraine-peace-talks-at-the-kremlin"
+          }
+        ]
+      },
+      {
+        "story": 2,
+        "yesterday": "Politico reported on Dec 6, citing four European officials, that Europe agreed a negotiating framework with a route to gradually ease sanctions if Moscow complies with a peace deal. Brussels is also working on a snapback mechanism to reimpose sanctions at once on violation.",
+        "backstory": "European governments rejected pushes to lift sanctions without Russian concessions as early as spring 2025. The new framework sets a sequence: a ceasefire comes first, then talks on Europe's security architecture, and sanctions relief only after agreement on Ukraine's territory and security. The US has already relaxed some restrictions on Russian energy, which opens a gap with Europe. Russia has not accepted the proposed multilateral format with European participation. The details of the snapback and any relief timetable are still unpublished.",
+        "precedent": "The 2015 Iran nuclear deal (JCPOA) paired sanctions relief with a snapback clause, and the UN snapback was triggered in 2025. It shows such clauses can work, but also that relief, once granted, is hard to reverse in practice.",
+        "timeline": [
+          {
+            "date": "2015-07",
+            "event": "JCPOA creates the snapback model of conditional relief"
+          },
+          {
+            "date": "2025-03",
+            "event": "European leaders reject Russian demands for sanctions relief"
+          },
+          {
+            "date": "2026-11",
+            "event": "US envoys press Russia to admit Europe to the talks"
+          },
+          {
+            "date": "2026-12-06",
+            "event": "Politico reports the European framework and snapback mechanism"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Kyiv Independent on Politico report",
+            "url": "https://kyivindependent.com/europe-outlines-framework-for-russia-peace-talks-develops-sanctions-snapback-mechanism-politico-reports/"
+          },
+          {
+            "name": "Meduza",
+            "url": "https://meduza.io/en/news/2026/12/07/europe-ready-to-discuss-lifting-sanctions-on-russia-but-only-after-a-ceasefire"
+          },
+          {
+            "name": "Bloomberg (Mar 2025)",
+            "url": "https://www.bloomberg.com/news/articles/2025-03-27/european-leaders-reject-russian-demands-for-sanctions-relief"
+          }
+        ]
+      },
+      {
+        "story": 3,
+        "yesterday": "On Dec 9 at a joint press conference in Baghdad, Araghchi said the state of 'neither war nor peace' serves no regional country and must end. Iraqi FM Fuad Hussein proposed a regional initiative under which regional foreign ministry envoys would visit Tehran and then Washington, set to start in January if approved. Araghchi also said he was sure Iraq would not let US pressure push it into blockading Iran.",
+        "backstory": "The US and Iran are in a prolonged confrontation described in 2026 coverage as a US war on Iran, with a US naval blockade of Iranian ports reported from August. Earlier mediation by Pakistan and Qatar has not brought the sides closer to a settlement. Iraq is caught between two close partners, Washington and Tehran. Border trade, oil and Kurdish groups were on the visit's agenda.",
+        "precedent": "After the 1988 ceasefire in the Iran-Iraq War, the two states lived for years in a 'no war, no peace' limbo, with talks stalled over unresolved terms. It shows that armistices without a settlement can freeze a conflict for years.",
+        "timeline": [
+          {
+            "date": "1988-08",
+            "event": "Iran-Iraq War ceasefire, followed by a long no-war-no-peace period"
+          },
+          {
+            "date": "2026-08",
+            "event": "US begins a naval blockade of Iranian ports (per AP-based reporting)"
+          },
+          {
+            "date": "2026-12-09",
+            "event": "Araghchi in Baghdad; Iraq proposes a regional mediation initiative"
+          }
+        ],
+        "sources": [
+          {
+            "name": "The National: Iraq proposes regional initiative",
+            "url": "https://thenationalnews.com/news/mena/2026/12/09/iraq-proposes-regional-diplomatic-initiative-to-end-iran-war/"
+          },
+          {
+            "name": "Al Jazeera: Araghchi visits Iraq",
+            "url": "https://aljazeera.com/news/2026/12/9/irans-araghchi-visits-iraq-amid-us-war-why-it-matters"
+          },
+          {
+            "name": "Hurriyet Daily News",
+            "url": "https://www.hurriyetdailynews.com/iraq-proposes-regional-diplomatic-initiative-for-talks-with-iranian-us-leaders-230361"
+          }
+        ]
+      },
+      {
+        "story": 4,
+        "yesterday": "On Dec 8 the US Treasury, announced by Secretary Bessent, sanctioned a network run by Viktor Baranskyi, a former Ukrainian lawmaker who became a Russian national, plus two Moldovan-national relatives. It also blocked two tankers. Treasury says the network moved hundreds of millions of dollars of Iranian oil tied to the IRGC. The Houthi interception reported on Dec 9 could not be verified independently.",
+        "backstory": "The action belongs to a US economic-pressure campaign on Iran that Treasury has pursued alongside the naval blockade of Iranian ports begun in August. It also shows overlap between Russian and Iranian sanctions-evasion networks, which share shipping and finance channels. The Houthis, Iran-aligned in Yemen, have long been a front in the wider Iran confrontation.",
+        "precedent": "The 1980s Tanker War in the Gulf saw both sides attack oil shipping to starve the other of revenue. It shows how an oil-export squeeze can pull in third parties and spread beyond its original theatre.",
+        "timeline": [
+          {
+            "date": "1984",
+            "event": "Tanker War escalates in the Gulf during the Iran-Iraq War"
+          },
+          {
+            "date": "2026-08",
+            "event": "US naval blockade of Iranian ports and sanctions campaign begins"
+          },
+          {
+            "date": "2026-12-08",
+            "event": "Treasury sanctions Baranskyi network and two tankers"
+          }
+        ],
+        "sources": [
+          {
+            "name": "BNN Bloomberg/AP: US sanctions global network",
+            "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/08/us-sanctions-global-network-it-says-helped-transport-iranian-oil-in-latest-economic-pressure-tactic/"
+          },
+          {
+            "name": "Inquirer",
+            "url": "https://www.inquirer.com/news/nation-world/us-sanctions-bessent-iran-economy-oil-russian-national-baranskyi--20261208.html"
+          }
+        ]
+      },
+      {
+        "story": 5,
+        "yesterday": "On Dec 9 RSF published its annual round-up: 35 journalists killed for their work between Dec 1, 2025 and Dec 1, 2026, the lowest in the 20 years RSF has counted. That is a 49% drop on the prior 12 months. RSF calls the progress 'deceptive'.",
+        "backstory": "RSF attributes the fall largely to a temporary drop in deaths in conflict zones, notably the Middle East, Ukraine and Sudan. Latin America accounted for 18 of the 35 deaths, and Mexico, with nine, was the deadliest country. In Ukraine, 86% of attacks on journalists involved drones. RSF says pressure has shifted to detention, access limits, lawsuits and online harassment: 474 journalists were detained in 46 countries on Dec 1, and global press freedom is at a 25-year low.",
+        "precedent": "Journalist deaths peaked during the Iraq war years of the mid-2000s. Falling casualties since then have not meant a freer press, as repression has moved to exile, jail and censorship. The lesson is that fewer killings can coexist with a shrinking space for reporting.",
+        "timeline": [
+          {
+            "date": "2025-12-01",
+            "event": "Start of RSF's 2026 counting period"
+          },
+          {
+            "date": "2026-12-01",
+            "event": "End of counting period: 35 killed, 474 detained"
+          },
+          {
+            "date": "2026-12-09",
+            "event": "RSF publishes the round-up"
+          }
+        ],
+        "sources": [
+          {
+            "name": "RSF: Fewer journalists killed in 2026, a deceptive sign of progress",
+            "url": "https://rsf.org/en/fewer-journalists-killed-2026-deceptive-sign-progress"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/9/number-of-journalists-killed-worldwide-falls-but-progress-deceptive-rsf"
+          },
+          {
+            "name": "Euronews",
+            "url": "https://www.euronews.com/2026/12/09/journalists-continue-to-be-killed-held-hostage-and-intimidated-warns-press-freedom-body"
+          }
+        ]
+      },
+      {
+        "story": 6,
+        "yesterday": "The 21st session of UNESCO's Intangible Heritage Committee, held in Xiamen from Nov 30 to Dec 5, added about 60 elements to its lists. Reports call it the largest gathering in the committee's history. Chinese cuisine was among the headline inscriptions.",
+        "backstory": "UNESCO's 2003 Convention for the Safeguarding of the Intangible Cultural Heritage created lists of living practices such as rituals, crafts, food and games. China, a leading user of the system, was announced as host of the 2026 session in 2025. Other inscriptions mentioned include larb, Jerusalem sesame bread, Estonian mummers and Christmas Eve suppers, and Barbadian road tennis. Counts differ across sources (nominations were reported as 64 before the session).",
+        "precedent": "The 1972 World Heritage Convention began by protecting monuments and sites. The 2003 convention extended that logic to living practice, and listing is now also a form of cultural diplomacy and national branding. The lesson is that heritage lists serve identity as much as preservation.",
+        "timeline": [
+          {
+            "date": "1972",
+            "event": "World Heritage Convention adopted"
+          },
+          {
+            "date": "2003",
+            "event": "Convention for the Safeguarding of the Intangible Cultural Heritage adopted"
+          },
+          {
+            "date": "2026-11-30",
+            "event": "21st session opens in Xiamen"
+          },
+          {
+            "date": "2026-12-05",
+            "event": "Session closes with about 60 new elements"
+          }
+        ],
+        "sources": [
+          {
+            "name": "The Star: UNESCO adds 60 elements",
+            "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/05/unesco-adds-60-elements-to-intangible-cultural-heritage-lists"
+          },
+          {
+            "name": "UNESCO ICH: 21st session",
+            "url": "https://ich.unesco.org/en/events/21st-session-of-the-intergovernmental-committee-01054"
+          },
+          {
+            "name": "SCMP: Chinese cuisine on UNESCO list",
+            "url": "https://www.scmp.com/lifestyle/chinese-culture/article/3376592/chinese-cuisine-joins-unescos-top-table-intangible-cultural-heritage-list"
+          }
+        ]
+      },
+      {
+        "story": 7,
+        "yesterday": "Early-December reports described about 390 human skulls and 22 horses under Cartagena's Roman amphitheatre. Archaeologists tentatively link the deposit to collective violence in the final years of the Second Punic War, possibly Scipio's 209 BC capture of the city. Not all experts agree, and the dating is provisional.",
+        "backstory": "Carthago Nova (Cartagena) was the Carthaginian base in Iberia, founded around 227-225 BC by Hasdrubal. Scipio Africanus (then Publius Cornelius Scipio) took it by surprise assault in 209 BC, according to Polybius and Livy. That gave Rome the silver-rich port and a platform for expelling Carthage from Spain. First analyses reportedly suggest an age of about 2,200 years, with radiocarbon dating of the horses supporting the timeline; further dating of the human skulls is planned. The sample includes mostly young men, and some women have also been identified.",
+        "precedent": "The mass grave at the Battle of Towton (1461) shows how skeletal evidence can confirm or challenge the written record of a battle. The Cartagena deposit raises the same question: texts give the story, but bones test it.",
+        "timeline": [
+          {
+            "date": "c. 227 BC",
+            "event": "Carthaginians found Carthago Nova"
+          },
+          {
+            "date": "209 BC",
+            "event": "Scipio captures the city (per Polybius and Livy)"
+          },
+          {
+            "date": "2026-12",
+            "event": "Skull deposit under the amphitheatre reported, with a hypothesis linking it to the Punic War"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Archaeology magazine",
+            "url": "https://archaeology.org/news/2026/12/07/archaeologists-may-have-identified-mass-grave-dating-to-the-second-punic-war/"
+          },
+          {
+            "name": "Live Science",
+            "url": "https://www.livescience.com/archaeology/romans/an-episode-of-immense-violence-nearly-400-human-skulls-found-under-ancient-roman-amphitheater-in-spain-may-be-from-punic-wars"
+          },
+          {
+            "name": "Ara.cat",
+            "url": "https://en.ara.cat/culture/390-skulls-found-under-the-cartagena-amphitheater-that-could-be-from-the-time-of-scipio_1_5931307.html"
+          }
+        ]
+      }
+    ],
+    "notes": "The 9 December Reuters meeting in story 1 was not located directly, so its context comes from September and November 2026 coverage. The Houthi interception in story 4 could not be verified, and the August 2026 US blockade comes from AP-syndicated reporting that was not independently checked. Precedents, the founding date of Carthago Nova and the 1991 ratification date are from background knowledge. Inscription counts and the Scipio link in stories 6 and 7 vary by source."
+  },
+  "exam": {
+    "upsc": {
+      "lenses": [
+        {
+          "story": 1,
+          "papers": [
+            "Prelims",
+            "GS2"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests"
+          ],
+          "angle": "A Russia-Ukraine settlement shapes India's energy costs, fertiliser and edible-oil supply chains, and its Russia-West balancing. India has backed dialogue and diplomacy and avoided condemning Russia at the UN, so the shape of any security-guarantee deal tests that strategic autonomy. The India link is indirect and runs through economics and diplomacy.",
+          "static": "Budapest Memorandum (1994), NPT, security assurances versus security guarantees, strategic autonomy.",
+          "facts": [
+            "Under the 1994 Budapest Memorandum, Ukraine gave up Soviet-era nuclear weapons and joined the NPT as a non-nuclear state.",
+            "The US, UK and Russia gave Ukraine security assurances in the memorandum; these were political assurances, not treaty-bound guarantees.",
+            "Article 5 of the North Atlantic Treaty is NATO's collective-defence clause.",
+            "India has repeatedly said 'this is not an era of war' and urged dialogue on Ukraine."
+          ],
+          "mcq": {
+            "question": "The Budapest Memorandum of 1994 is associated with which of the following?",
+            "options": [
+              "Ukraine's accession to the NPT as a non-nuclear-weapon state in return for security assurances",
+              "Ukraine's admission to NATO's Partnership for Peace as a full ally",
+              "A ceasefire agreement between Ukraine and Russia over Donbas",
+              "An agreement on grain exports from Black Sea ports"
+            ],
+            "answer": 0,
+            "explain": "In 1994 Ukraine gave up its inherited nuclear weapons and joined the NPT. The US, UK and Russia gave security assurances in return. The other options describe different events."
+          },
+          "mains": "Security guarantees for Ukraine pose a dilemma between deterrence and de-escalation. Discuss how the outcome of Russia-Ukraine peace negotiations could affect India's strategic autonomy and economic interests. (150 words)"
+        },
+        {
+          "story": 2,
+          "papers": [
+            "Prelims",
+            "GS2"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Important International institutions, agencies and fora, their structure, mandate"
+          ],
+          "angle": "Conditional sanctions relief with a snapback clause borrows the logic of the Iran nuclear deal. It matters to India because Western sanctions on Russian oil, banks and shipping affect India's crude imports, payments and defence trade. India does not recognise unilateral sanctions and follows only those adopted by the UN Security Council.",
+          "static": "UN Security Council sanctions (Chapter VII), unilateral versus UN sanctions, JCPOA and UNSC Resolution 2231, snapback.",
+          "facts": [
+            "UNSC Resolution 2231 (2015) endorsed the JCPOA with Iran and contained a snapback provision to restore earlier UN sanctions.",
+            "The E3 (France, Germany, UK) triggered snapback on Iran in 2025, and UN sanctions were reimposed in late September 2025.",
+            "India's stated position is that it recognises UN sanctions but not unilateral country-specific sanctions.",
+            "UN sanctions are imposed by the Security Council under Chapter VII of the UN Charter, subject to the P5 veto."
+          ],
+          "mcq": {
+            "question": "In international relations, the 'snapback' mechanism, under which UN sanctions can be restored automatically if a party breaches its commitments, is associated with which of the following?",
+            "options": [
+              "UNSC Resolution 2231 endorsing the Iran nuclear deal",
+              "UNSC Resolution 1718 on North Korea",
+              "The Minsk agreements on eastern Ukraine",
+              "The Abraham Accords"
+            ],
+            "answer": 0,
+            "explain": "Resolution 2231 (2015), which endorsed the JCPOA, contains the snapback provision. The other options do not contain such a mechanism."
+          },
+          "mains": "Distinguish between UN-mandated and unilateral sanctions. How do secondary sanctions on third-country trade with Russia and Iran affect India's energy security and strategic autonomy? (250 words)"
+        },
+        {
+          "story": 3,
+          "papers": [
+            "GS2"
+          ],
+          "topics": [
+            "India and its neighbourhood- relations",
+            "Effect of policies and politics of developed and developing countries on India's interests"
+          ],
+          "angle": "A US-Iran escalation would endanger the Persian Gulf sea lanes that carry much of India's crude and LNG. It would also endanger the Indians living in the Gulf region and Chabahar, India's gateway to Afghanistan and Central Asia. Iraq is also a major crude supplier to India, so Baghdad's mediation role is of direct interest.",
+          "static": "Strait of Hormuz, Chabahar port, INSTC, West Asia policy ('Link West'), JCPOA.",
+          "facts": [
+            "The Strait of Hormuz links the Persian Gulf with the Gulf of Oman and the Arabian Sea.",
+            "Chabahar port is in Iran's Sistan-Baluchestan province, on the Gulf of Oman.",
+            "The International North-South Transport Corridor (INSTC) links India, Iran and Russia via sea, rail and road.",
+            "Iraq has long been among India's top crude oil suppliers."
+          ],
+          "mcq": {
+            "question": "Which strait connects the Persian Gulf with the Gulf of Oman?",
+            "options": [
+              "Strait of Hormuz",
+              "Bab-el-Mandeb",
+              "Strait of Malacca",
+              "Strait of Gibraltar"
+            ],
+            "answer": 0,
+            "explain": "The Strait of Hormuz lies between Iran and Oman and links the Persian Gulf to the Gulf of Oman. Bab-el-Mandeb links the Red Sea and the Gulf of Aden."
+          },
+          "mains": "West Asian tensions between the US and Iran pose multiple risks to India's energy security, connectivity and diaspora. Examine how India can balance its relations with Iran, the Gulf states and the US. (250 words)"
+        },
+        {
+          "story": 4,
+          "papers": [
+            "Prelims",
+            "GS2",
+            "GS3"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Indian Economy and issues relating to planning, mobilization of resources (energy)",
+            "Security challenges and their management (maritime security)"
+          ],
+          "angle": "Shadow fleets moving sanctioned oil, and Houthi attacks around the Red Sea, bear on freight and insurance costs and on the security of India's trade with Europe via Suez. The Indian Navy has deployed warships in the Gulf of Aden and Arabian Sea since the 2023-24 Red Sea attacks. Sanctions on tankers can also affect Indian refiners and shippers.",
+          "static": "Bab-el-Mandeb, Suez route, Houthis (Ansar Allah), Operation Sankalp, maritime security, Cape of Good Hope diversion.",
+          "facts": [
+            "The Bab-el-Mandeb strait separates Yemen on the Arabian Peninsula from Djibouti and Eritrea in Africa.",
+            "The Red Sea route via the Suez Canal links the Indian Ocean with the Mediterranean and carries a major share of Asia-Europe trade.",
+            "Operation Sankalp is the Indian Navy's maritime security deployment in the Gulf of Oman and Arabian Sea, begun in 2019.",
+            "Many ships have avoided the Red Sea since late 2023 and rerouted around the Cape of Good Hope, raising transit time and cost."
+          ],
+          "mcq": {
+            "question": "The Bab-el-Mandeb strait, often in the news because of Houthi attacks on shipping, lies between which of the following?",
+            "options": [
+              "Yemen and Djibouti",
+              "Oman and Iran",
+              "Egypt and Saudi Arabia",
+              "Somalia and Kenya"
+            ],
+            "answer": 0,
+            "explain": "Bab-el-Mandeb connects the Red Sea to the Gulf of Aden, with Yemen on the Asian side and Djibouti (and Eritrea) on the African side."
+          },
+          "mains": "Disruptions in the Red Sea and Persian Gulf have exposed the vulnerability of global sea lanes. Discuss India's interests and the role of the Indian Navy in securing them. (150 words)"
+        },
+        {
+          "story": 5,
+          "papers": [
+            "Prelims",
+            "GS2"
+          ],
+          "topics": [
+            "Government policies and interventions for development in various sectors and issues arising out of their design and implementation",
+            "Fundamental Rights"
+          ],
+          "angle": "RSF compiles the annual World Press Freedom Index, in which India has ranked in the lower half of 180 countries in recent years, a point regularly raised in debates on media freedom. A record low in journalist killings worldwide does not mean safer conditions, because RSF's index also weighs legal, political, economic and safety indicators. Use it to discuss press freedom under Article 19(1)(a), defamation, sedition-type laws and surveillance.",
+          "static": "Article 19(1)(a) and 19(2), Romesh Thappar v. State of Madras (1950), Express Newspapers case, Press Council of India, World Press Freedom Day (3 May).",
+          "facts": [
+            "Reporters Without Borders (RSF) is a Paris-based NGO that publishes the World Press Freedom Index annually.",
+            "The Constitution has no separate clause on press freedom; courts read it into Article 19(1)(a), subject to Article 19(2) restrictions.",
+            "Romesh Thappar v. State of Madras (1950) held that freedom of the press is part of freedom of speech and expression.",
+            "World Press Freedom Day is observed every year on 3 May."
+          ],
+          "mcq": {
+            "question": "With reference to freedom of the press in India, consider the following statements. 1. The Constitution contains a separate express article guaranteeing freedom of the press. 2. It is derived from the freedom of speech and expression under Article 19(1)(a). 3. It is subject to reasonable restrictions under Article 19(2). Which of the above are correct?",
+            "options": [
+              "1 and 2 only",
+              "2 and 3 only",
+              "1 and 3 only",
+              "1, 2 and 3"
+            ],
+            "answer": 1,
+            "explain": "There is no separate express article; press freedom is implied in Article 19(1)(a), and is subject to the reasonable restrictions of Article 19(2). So only statements 2 and 3 are correct."
+          },
+          "mains": "Press freedom is considered a pillar of democracy, yet journalists face legal and extra-legal pressures. Critically examine the safeguards and constraints on press freedom in India. (250 words)"
+        },
+        {
+          "story": 6,
+          "papers": [
+            "Prelims",
+            "GS1"
+          ],
+          "topics": [
+            "Indian culture will cover the salient aspects of Art Forms, Literature and Architecture from ancient to modern times",
+            "Important International institutions, agencies and fora, their structure, mandate"
+          ],
+          "angle": "India has a large number of elements on UNESCO's intangible heritage lists, so each session is a revision point for Prelims. India hosted the Committee's 20th session at Delhi's Red Fort in December 2025, where Deepavali was inscribed. The 2026 session in China is a reminder of how heritage diplomacy and soft power work.",
+          "static": "UNESCO 2003 Convention for the Safeguarding of the Intangible Cultural Heritage, Representative List, Urgent Safeguarding List, India's inscribed elements.",
+          "facts": [
+            "UNESCO's Convention for the Safeguarding of the Intangible Cultural Heritage was adopted in 2003 and entered into force in 2006.",
+            "India's inscriptions on the Representative List include Kumbh Mela (2017), Durga Puja in Kolkata (2021) and Garba of Gujarat (2023).",
+            "Yoga was inscribed on the Representative List in 2016, and Vedic chanting and Ramlila in 2008.",
+            "The Intangible Cultural Heritage lists are separate from the World Heritage List, which comes under the 1972 Convention."
+          ],
+          "mcq": {
+            "question": "Which one of the following Indian traditions was inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity in 2021?",
+            "options": [
+              "Durga Puja in Kolkata",
+              "Garba of Gujarat",
+              "Kumbh Mela",
+              "Yoga"
+            ],
+            "answer": 0,
+            "explain": "Durga Puja in Kolkata was inscribed in 2021. Garba was inscribed in 2023, Kumbh Mela in 2017 and Yoga in 2016."
+          },
+          "mains": "Intangible cultural heritage is a living tradition that is under threat from modernisation. Discuss the significance of UNESCO's recognition for India and the challenges of safeguarding such heritage. (150 words)"
+        },
+        {
+          "story": 7,
+          "papers": [
+            "Prelims"
+          ],
+          "topics": [
+            "History of the world (ancient context, for Prelims general awareness)"
+          ],
+          "angle": "The link to India is indirect: this is an archaeological story from Spain and a hypothesis, not a settled finding. Its use for an aspirant is as a prompt to revise the Punic Wars and the role of archaeology in reconstructing violent episodes of the past.",
+          "static": "Punic Wars (Rome vs Carthage), Hannibal, Scipio Africanus, Battle of Zama; archaeology as a source of history.",
+          "facts": [
+            "Cartagena in Spain was founded as Qart Hadasht by the Carthaginian general Hasdrubal around 228 BCE.",
+            "Rome captured the city, then called Carthago Nova, in 209 BCE under Scipio during the Second Punic War.",
+            "The Second Punic War (218-201 BCE) featured Hannibal's march across the Alps into Italy.",
+            "The war ended with Scipio Africanus's victory over Hannibal at Zama in 202 BCE."
+          ],
+          "mcq": {
+            "question": "The Battle of Zama (202 BCE), which decided the Second Punic War, was fought between which of the following?",
+            "options": [
+              "Rome under Scipio Africanus and Carthage under Hannibal",
+              "Rome under Julius Caesar and Pompey",
+              "Macedon under Alexander and Persia under Darius III",
+              "Carthage under Hamilcar and Syracuse"
+            ],
+            "answer": 0,
+            "explain": "At Zama in North Africa, the Roman army under Scipio Africanus defeated Hannibal's Carthaginian army, ending the Second Punic War."
+          },
+          "mains": "How do archaeological finds such as mass burials help historians reconstruct the past, and what are the limits of such evidence? Illustrate with examples. (150 words)"
+        }
+      ],
+      "desk": [
+        {
+          "headline": "Lok Sabha passes Constitution amendment and delimitation bills enabling 33% women's quota and an 850-seat House",
+          "category": "polity",
+          "papers": [
+            "Prelims",
+            "GS2"
+          ],
+          "summary": "On 1 December 2026 the Lok Sabha passed the Constitution (132nd Amendment) Bill, 2026 by 363 votes to 166, with 530 members voting and 354 needed for a two-thirds majority. Along with the Delimitation (Second) Bill, 2026 and a Union Territories Laws bill, it proposes raising Lok Sabha strength to 850 and reserving one-third of seats in the Lok Sabha and state and UT assemblies for women, including SC and ST women. The Centre aims to apply this from the 2029 general election. An earlier attempt, the Constitution (131st Amendment) Bill, 2026, failed to get the two-thirds majority.",
+          "why": "Constitutional amendment procedure (Article 368), delimitation and women's representation are staple GS2 and Prelims topics. Revise Articles 81, 82, 170, 330 and 332, the Delimitation Commission, and the 106th Amendment (Nari Shakti Vandan Adhiniyam, 2023).",
+          "facts": [
+            "Lok Sabha vote on 1 December 2026: 363 in favour, 166 against, one abstention.",
+            "530 members voted; 354 votes were needed for the two-thirds majority.",
+            "Bill proposes House strength of 850 and one-third reservation for women, covering SC and ST women.",
+            "Earlier Constitution (131st Amendment) Bill, 2026 failed to secure a two-thirds majority."
+          ],
+          "mcq": {
+            "question": "Which majority is required in the Lok Sabha to pass a Constitution amendment bill that does not need state ratification?",
+            "options": [
+              "Simple majority of members present and voting",
+              "Majority of total membership and two-thirds of members present and voting",
+              "Two-thirds of total membership only",
+              "Three-fourths of members present and voting"
+            ],
+            "answer": 1,
+            "explain": "Article 368 requires a majority of the total membership of the House plus two-thirds of members present and voting. In this vote, 354 was the two-thirds figure for 530 present."
+          },
+          "sources": [
+            {
+              "name": "The Week",
+              "url": "https://www.theweek.in/news/india/2026/12/01/lok-sabha-passes-women-reservation-bills.amp.html"
+            },
+            {
+              "name": "Outlook India",
+              "url": "https://www.outlookindia.com/national/delimitation-bill-passed-latest-update-50-percent-lok-sabha-seat-increase-womens-reservation-2026"
+            },
+            {
+              "name": "All India Radio (newsonair)",
+              "url": "https://newsonair.gov.in/voting-on-constitution-bill-2026-underway-in-lok-sabha/"
+            }
+          ]
+        },
+        {
+          "headline": "RBI raises repo rate by 50 bps to 6.00%, retains calibrated tightening stance",
+          "category": "economy",
+          "papers": [
+            "Prelims",
+            "GS3"
+          ],
+          "summary": "The RBI Monetary Policy Committee voted 5-1 on 4 December 2026 to raise the repo rate by 50 basis points to 6.00%. It kept its 'calibrated tightening' stance by the same 5-1 majority. This follows a 25 bps hike to 5.50% in October, the first hike since February 2023, and the RBI raised its FY27 GDP growth projection to 7.5% from 7.2%.",
+          "why": "Monetary policy tools, the MPC and inflation targeting recur in Prelims and GS3. Revise the repo rate and policy stances, the flexible inflation targeting framework (4% target, +/-2% band) and Section 45ZB of the RBI Act.",
+          "facts": [
+            "MPC voted 5-1 on 4 December 2026 to raise the repo rate by 50 bps to 6.00%.",
+            "The dissenting member favoured a 25 bps increase.",
+            "October 2026 hike to 5.50% was the first rise since February 2023.",
+            "Next MPC meeting is scheduled for 3-5 February 2027."
+          ],
+          "mcq": {
+            "question": "After the 4 December 2026 decision, what is the repo rate and the MPC's stance?",
+            "options": [
+              "5.75%, neutral",
+              "6.00%, calibrated tightening",
+              "6.00%, accommodative",
+              "5.50%, calibrated tightening"
+            ],
+            "answer": 1,
+            "explain": "The MPC raised the repo rate by 50 bps to 6.00% and retained a calibrated tightening stance, both by 5-1 votes."
+          },
+          "sources": [
+            {
+              "name": "RBI press release",
+              "url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116"
+            },
+            {
+              "name": "Moneylife",
+              "url": "https://www.moneylife.in/article/rbi-raises-repo-rate-by-50bps-to-6-percentage-retains-calibrated-tightening-stance/82355.html"
+            },
+            {
+              "name": "Swarajya",
+              "url": "https://swarajyamag.com/economy/rbi-hikes-key-lending-rate-by-50-basis-points-to-6-per-cent-after-inflation-breaches-upper-tolerance-limit"
+            }
+          ]
+        },
+        {
+          "headline": "PM Modi begins four-nation tour (10-17 December), starting with first-ever Indian PM visit to Czech Republic",
+          "category": "international",
+          "papers": [
+            "Prelims",
+            "GS2"
+          ],
+          "summary": "MEA announced on 7 December 2026 that PM Modi will travel from 10 to 17 December, starting in Prague on 10-11 December at the invitation of Czech PM Andrej Babis. This is the first visit to the Czech Republic by an Indian Prime Minister. Later legs reported are Canada, the G20 Leaders' Summit in Miami (14-15 December) and Belgium (16-17 December), where talks with EU leaders on the India-EU free trade agreement are expected.",
+          "why": "Bilateral visits, G20 and the India-EU FTA are regular GS2 material. Revise India's trade-agreement strategy, G20 structure and the Central Europe and EU relationship.",
+          "facts": [
+            "Tour dates are 10-17 December 2026, announced by MEA on 7 December.",
+            "Prague visit on 10-11 December is the first by an Indian PM to the Czech Republic.",
+            "G20 Leaders' Summit in Miami is reported for 14-15 December.",
+            "Belgium leg (16-17 December) includes India-EU FTA discussions with EU leaders."
+          ],
+          "mcq": {
+            "question": "The December 2026 visit of PM Modi to Prague is notable because it is:",
+            "options": [
+              "The first visit by an Indian PM to the Czech Republic",
+              "The first visit by an Indian PM to the EU",
+              "His first G20 summit",
+              "The first visit to Europe after the India-EU FTA was signed"
+            ],
+            "answer": 0,
+            "explain": "MEA described the Prague visit as the first by an Indian Prime Minister to the Czech Republic. The FTA is described as nearing signing, not signed."
+          },
+          "sources": [
+            {
+              "name": "Morung Express (MEA announcement)",
+              "url": "https://www.morungexpress.com/pm-modis-dec-10-17-four-nation-tour-to-deepen-indias-bilateral-partnerships-mea"
+            },
+            {
+              "name": "DD India",
+              "url": "https://ddindia.co.in/2026/12/pm-modis-dec-10-17-four-nation-tour-to-deepen-indias-bilateral-partnerships-mea/"
+            }
+          ]
+        },
+        {
+          "headline": "UNESCO inscribes multinational 'Henna' element on Intangible Cultural Heritage list, taking India's tally to 17",
+          "category": "culture",
+          "papers": [
+            "Prelims",
+            "GS1"
+          ],
+          "summary": "UNESCO's Intergovernmental Committee, meeting for its 21st session in Xiamen, China, inscribed 'Henna: Rituals, Aesthetic and Social Practices' on the Representative List of Intangible Cultural Heritage of Humanity in early December 2026. India joined this multinational inscription, taking its total of inscribed ICH elements to 17.",
+          "why": "UNESCO lists and Indian entries are frequent Prelims questions. Revise the 2003 UNESCO ICH Convention, the difference between ICH and World Heritage lists, and India's earlier ICH elements such as Durga Puja, Garba and Deepavali.",
+          "facts": [
+            "Henna was inscribed at the 21st session of the ICH Intergovernmental Committee in Xiamen, China.",
+            "India's tally of inscribed ICH elements is now 17.",
+            "The element is multinational, with India joining the inscription.",
+            "The session ran from 30 November to 5 December 2026."
+          ],
+          "mcq": {
+            "question": "Henna rituals were recently inscribed by UNESCO on which list?",
+            "options": [
+              "World Heritage List",
+              "Representative List of the Intangible Cultural Heritage of Humanity",
+              "Memory of the World Register",
+              "List of Intangible Cultural Heritage in Need of Urgent Safeguarding"
+            ],
+            "answer": 1,
+            "explain": "Henna: Rituals, Aesthetic and Social Practices was added to the Representative List of ICH of Humanity."
+          },
+          "sources": [
+            {
+              "name": "All India Radio (newsonair)",
+              "url": "https://newsonair.gov.in/unesco-inscribes-henna-rituals-and-practices-on-representative-list-of-intangible-cultural-heritage-of-humanity/"
+            },
+            {
+              "name": "Swarajya",
+              "url": "https://swarajyamag.com/news-brief/unesco-inscribes-henna-traditions-on-intangible-heritage-list-taking-indias-global-cultural-tally-to-17"
+            }
+          ]
+        },
+        {
+          "headline": "ISRO set to resume PSLV flights in early 2027 after two successive failures",
+          "category": "science",
+          "papers": [
+            "Prelims",
+            "GS3"
+          ],
+          "summary": "A 1 December 2026 Business Today report says ISRO plans to resume PSLV launches after two successive failures. Other reports say the first privately built PSLV is ready for its maiden launch in the first quarter of 2027. ISRO has also said it aims to end 2026 with the first operational SSLV launch.",
+          "why": "Launch vehicles and space-sector reforms are common Prelims and GS3 topics. Revise the PSLV, GSLV and SSLV payload classes, and IN-SPACe and NSIL roles.",
+          "facts": [
+            "ISRO's PSLV has had two successive failures, per a 1 December 2026 report.",
+            "PSLV flights are expected to resume in early 2027.",
+            "The first privately built PSLV is reported ready for a first-quarter 2027 maiden launch.",
+            "ISRO aims to close 2026 with the first operational SSLV launch."
+          ],
+          "mcq": {
+            "question": "Which Indian launch vehicle is designed for on-demand launches of small satellites?",
+            "options": [
+              "GSLV Mk III",
+              "SSLV",
+              "PSLV-XL",
+              "LVM3"
+            ],
+            "answer": 1,
+            "explain": "The Small Satellite Launch Vehicle (SSLV) is built for low-cost, quick-turnaround launches of small satellites to low Earth orbit."
+          },
+          "sources": [
+            {
+              "name": "Business Today",
+              "url": "https://www.businesstoday.in/india/story/isro-to-launch-pslv-next-month-after-two-successive-failures-says-report-570469-2026-12-01"
+            },
+            {
+              "name": "NewsBytes",
+              "url": "https://www.newsbytesapp.com/news/science/isro-to-resume-pslv-flights-next-year-after-2-failures/story"
+            }
+          ]
+        }
+      ],
+      "notes": "Most India desk items are dated 1-7 December, so they fall outside a strict 48-hour window. The Modi tour legs after Prague, the ISRO PSLV timing and the Rajya Sabha status of the women's quota and delimitation bills were not confirmed against primary sources. No environment item from the last 48 hours was verified, so science stands in for it. The RBI press release is the only primary source."
+    },
+    "fsot": {
+      "lenses": [
+        {
+          "story": 1,
+          "areas": [
+            "U.S. Government, History, and Society",
+            "World History and Geography"
+          ],
+          "angle": "Washington's interests are ending the war on terms that deter renewed Russian attack while managing relations with Moscow and European allies. The State Department, NSC and presidential envoys lead talks, but any binding security guarantee would raise Senate treaty-power questions. Zelenskyy's doubts about US aims reflect worry over a deal reached without sufficient Ukrainian and European input.",
+          "static": "Security guarantees versus alliance commitments: NATO Article 5, the 1994 Budapest Memorandum assurances, and the constitutional treaty process.",
+          "facts": [
+            "The 1994 Budapest Memorandum gave Ukraine security assurances, not binding guarantees, when it gave up Soviet-era nuclear weapons.",
+            "Russia annexed Crimea in 2014 and launched its full-scale invasion of Ukraine in February 2022.",
+            "NATO's Article 5 treats an armed attack on one member as an attack on all.",
+            "US treaties need two-thirds of Senators present to consent under Article II of the Constitution."
+          ],
+          "mcq": {
+            "question": "Under the US Constitution, what is required for the Senate to give consent to ratify a treaty containing a binding security guarantee?",
+            "options": [
+              "A simple majority of both the House and Senate",
+              "Two-thirds of Senators present",
+              "Three-fourths of the state legislatures",
+              "A simple majority of the Senate plus a presidential signature only"
+            ],
+            "answer": 1,
+            "explain": "Article II, Section 2 gives the president power to make treaties with the advice and consent of two-thirds of Senators present. Executive agreements avoid this but are less durable."
+          },
+          "essay": "Should the US offer Ukraine a legally binding security guarantee as part of a peace settlement? Argue for or against."
+        },
+        {
+          "story": 2,
+          "areas": [
+            "Economics",
+            "World History and Geography"
+          ],
+          "angle": "US and EU sanctions coordination is central to leverage over Russia, so a European framework offering conditional relief shapes what Washington can trade in talks. Treasury (OFAC) and State administer US measures, which rest on IEEPA and statutes such as CAATSA, while EU measures are separate legal acts. A snapback clause is meant to make relief reversible and so credible to hawks.",
+          "static": "How sanctions work as economic statecraft: sectoral versus targeted sanctions, asset freezes, and conditionality or snapback design.",
+          "facts": [
+            "EU restrictive measures under the Common Foreign and Security Policy are adopted by unanimity in the Council.",
+            "EU Russia sanctions need periodic renewal, so a single member state can threaten a veto at renewal.",
+            "Most immobilised Russian central bank assets in Europe are held at Euroclear, a Belgium-based depository.",
+            "Sanctions are most effective when multilateral, since unilateral measures are easier to evade through third countries."
+          ],
+          "mcq": {
+            "question": "How does the Council of the European Union normally adopt sanctions (restrictive measures) under the Common Foreign and Security Policy?",
+            "options": [
+              "Qualified majority vote",
+              "Unanimity",
+              "A decision of the European Commission alone",
+              "A majority vote of the European Parliament"
+            ],
+            "answer": 1,
+            "explain": "CFSP decisions, including sanctions, require unanimity in the Council, which gives individual members leverage over adoption and renewal."
+          },
+          "essay": "Should the West offer Russia conditional sanctions relief with a snapback clause before a final settlement? Argue for or against."
+        },
+        {
+          "story": 3,
+          "areas": [
+            "World History and Geography",
+            "Economics"
+          ],
+          "angle": "US interests include preventing an Iranian nuclear weapon, countering Iran-aligned militias, and keeping Iraq from becoming a sanctions-evasion channel. Treasury's OFAC and State enforce the maximum pressure policy, which rests on IEEPA national-emergency authorities. Iraq depends on Iranian gas and electricity and on US dollar access, so Baghdad balances both patrons.",
+          "static": "Iraq's position between the US and Iran, and secondary sanctions as a tool of US economic statecraft.",
+          "facts": [
+            "The International Emergency Economic Powers Act (1977) lets the president regulate transactions after declaring a national emergency.",
+            "The Iran-Iraq War ran from 1980 to 1988.",
+            "Iraq's central bank holds dollar accounts at the Federal Reserve Bank of New York, giving the US leverage.",
+            "Secondary sanctions threaten third-country firms that deal with a sanctioned party."
+          ],
+          "mcq": {
+            "question": "Which US statute is the main legal basis for presidents to impose economic sanctions after declaring a national emergency?",
+            "options": [
+              "International Emergency Economic Powers Act",
+              "Smith-Mundt Act",
+              "Neutrality Act of 1794",
+              "Glass-Steagall Act"
+            ],
+            "answer": 0,
+            "explain": "IEEPA (1977) authorizes the president to block property and regulate transactions in response to an unusual and extraordinary foreign threat."
+          },
+          "essay": "Is sanctions pressure on Iran more likely to produce negotiation or escalation? Argue your view."
+        },
+        {
+          "story": 4,
+          "areas": [
+            "Economics",
+            "U.S. Government, History, and Society",
+            "World History and Geography"
+          ],
+          "angle": "Treasury's OFAC targets networks that move Iranian oil, which funds Tehran and its partners, while the State Department and Defense Department address the Houthi threat to Red Sea shipping and Gulf partners. Washington has designated the Houthis (Ansar Allah) a Foreign Terrorist Organization, which adds criminal and financial penalties for material support.",
+          "static": "Red Sea and Bab el-Mandeb chokepoint geography, and the Yemen conflict's regional alignments.",
+          "facts": [
+            "The Bab el-Mandeb strait connects the Red Sea with the Gulf of Aden.",
+            "A Saudi-led coalition intervened in Yemen in March 2015 against the Houthis.",
+            "Houthis have controlled Sanaa, Yemen's capital, since taking it in 2014.",
+            "OFAC is part of the Treasury Department and administers US sanctions programs."
+          ],
+          "mcq": {
+            "question": "The Bab el-Mandeb strait links which two bodies of water?",
+            "options": [
+              "Red Sea and Gulf of Aden",
+              "Persian Gulf and Gulf of Oman",
+              "Mediterranean Sea and Red Sea",
+              "Black Sea and Mediterranean Sea"
+            ],
+            "answer": 0,
+            "explain": "Bab el-Mandeb lies between Yemen and the Horn of Africa and is a key route for Red Sea and Suez Canal shipping."
+          },
+          "essay": "Should the US prioritize sanctions on oil networks or military action to protect Red Sea shipping? Argue for one."
+        },
+        {
+          "story": 5,
+          "areas": [
+            "U.S. Government, History, and Society",
+            "Mathematics and Statistics"
+          ],
+          "angle": "Press freedom is a standing US human rights and democracy priority, pursued through State's Bureau of Democracy, Human Rights, and Labor, its annual human rights reports, and visa and diplomatic tools. Fewer killings may reflect fewer journalists working in danger zones or underreporting, so the trend needs careful reading.",
+          "static": "Press freedom in the First Amendment tradition and as a US foreign policy value; reading year-over-year counts and percent change.",
+          "facts": [
+            "Reporters Without Borders (RSF) is a Paris-based group that publishes the annual World Press Freedom Index.",
+            "The First Amendment, ratified in 1791, bars Congress from abridging freedom of the press.",
+            "Percent change equals (new minus old) divided by old, times 100.",
+            "Counts of killings can fall because of fewer reporters in conflict zones, not only improved safety."
+          ],
+          "mcq": {
+            "question": "In a hypothetical case, journalist deaths fall from 50 in one year to 35 the next. What is the percentage decrease?",
+            "options": [
+              "15%",
+              "30%",
+              "35%",
+              "43%"
+            ],
+            "answer": 1,
+            "explain": "The decrease is 15, divided by the original 50, which is 30%. Dividing by 35 gives about 43%, a common error."
+          },
+          "essay": "Should the US make press freedom an explicit condition of its security and aid partnerships? Argue for or against."
+        },
+        {
+          "story": 6,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "The US stake is mostly about multilateral influence and soft power. Washington announced in July 2025 that it would withdraw from UNESCO, effective at the end of 2026, citing bias and cost, which limits its voice in heritage and education norm-setting as China hosts the session. The State Department's Bureau of International Organization Affairs manages UN-system relations.",
+          "static": "UNESCO's role, the 2003 Convention for the Safeguarding of the Intangible Cultural Heritage, and US on-again, off-again UNESCO membership.",
+          "facts": [
+            "UNESCO is headquartered in Paris.",
+            "The 2003 Convention for the Safeguarding of the Intangible Cultural Heritage created the intangible heritage lists.",
+            "The US left UNESCO in 1984, rejoined in 2003, left in 2018, and rejoined in 2023.",
+            "Xiamen is a coastal city in China's Fujian province."
+          ],
+          "mcq": {
+            "question": "Where is UNESCO headquartered?",
+            "options": [
+              "Geneva",
+              "Paris",
+              "New York",
+              "Vienna"
+            ],
+            "answer": 1,
+            "explain": "UNESCO's headquarters is in Paris, France. Geneva hosts many other UN bodies and Vienna hosts the IAEA, among others."
+          },
+          "essay": "Should the US remain a member of UNESCO despite its objections to the organization? Argue for or against."
+        },
+        {
+          "story": 7,
+          "areas": [
+            "World History and Geography"
+          ],
+          "angle": "There is little direct policy angle, and the finding is only a hypothesis. It touches US cultural diplomacy and cultural property protection, such as the Ambassadors Fund for Cultural Preservation and the 1983 Cultural Property Implementation Act, which implements the 1970 UNESCO Convention. For exam purposes it is Roman and Carthaginian history.",
+          "static": "The Second Punic War (218-201 BC): Rome versus Carthage, Hannibal, and the Iberian theater centered on Carthago Nova.",
+          "facts": [
+            "The Second Punic War ran from 218 to 201 BC between Rome and Carthage.",
+            "Carthago Nova (modern Cartagena) was a Carthaginian base in Iberia.",
+            "Scipio (later Africanus) captured Carthago Nova in 209 BC.",
+            "Hannibal was defeated at Zama in 202 BC by Scipio."
+          ],
+          "mcq": {
+            "question": "Which Roman commander captured Carthago Nova (Cartagena) in 209 BC?",
+            "options": [
+              "Scipio Africanus",
+              "Fabius Maximus",
+              "Hannibal Barca",
+              "Pompey the Great"
+            ],
+            "answer": 0,
+            "explain": "Publius Cornelius Scipio, later called Africanus, took Carthago Nova in 209 BC. Hannibal was Carthaginian, and Pompey lived a century and a half later."
+          },
+          "essay": "Should the US government prioritize funding cultural heritage preservation abroad as a diplomatic tool? Argue for or against."
+        }
+      ],
+      "desk": [
+        {
+          "headline": "Fed raises federal funds target range by 25 basis points to 4-4.25 percent in a unanimous vote",
+          "category": "Economy",
+          "areas": [
+            "Economics",
+            "Mathematics and Statistics"
+          ],
+          "summary": "On December 9, 2026 the FOMC voted 12-0 to raise the target range by a quarter point to 4 to 4-1/4 percent. The statement says inflation remains high and the increase should help return it to the 2 percent goal in a timely way. It also says growth is strong and the Committee will keep maintaining ample reserves.",
+          "why": "The FSOT Economics area tests the Fed's dual mandate (maximum employment and stable prices) and how policy rates affect inflation, borrowing and output. Revise the tools of monetary policy and the difference between the target range, interest on reserves and the discount rate.",
+          "facts": [
+            "The FOMC vote on December 9, 2026 was 12-0.",
+            "The target range was raised by 1/4 percentage point to 4 to 4-1/4 percent.",
+            "The Committee's stated inflation goal is 2 percent.",
+            "The statement was released at 2:00 p.m. EST on December 9, 2026."
+          ],
+          "mcq": {
+            "question": "A 25 basis point increase moves the federal funds target range from 3.75-4.00 percent to which range?",
+            "options": [
+              "3.50-3.75 percent",
+              "4.00-4.25 percent",
+              "4.25-4.50 percent",
+              "4.75-5.00 percent"
+            ],
+            "answer": 1,
+            "explain": "25 basis points equals 0.25 percentage points, so both ends of the range rise by 0.25, giving 4.00-4.25 percent."
+          },
+          "sources": [
+            {
+              "name": "Federal Reserve press release, Dec 9, 2026",
+              "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+            }
+          ]
+        },
+        {
+          "headline": "House passes short-term funding bill 344-74 to avert a shutdown; Senate action pending",
+          "category": "Government",
+          "areas": [
+            "U.S. Government, History, and Society"
+          ],
+          "summary": "On December 9, 2026 the House passed a short-term bill funding most agencies through March 19, with full-year funding for the VA, military construction and the legislative branch. The Senate had earlier failed, 45-50, to advance Majority Leader Thune's broader package, which needed 60 votes. Thune then set up votes on the House bill; the Senate outcome was not reported in the source.",
+          "why": "Expect questions on the appropriations process, continuing resolutions and the Senate's 60-vote cloture threshold. Revise the Article I power of the purse and why failure to pass appropriations triggers a lapse in funding.",
+          "facts": [
+            "The House vote was 344-74 on December 9, 2026.",
+            "The bill funds most federal agencies through March 19.",
+            "Thune's broader package failed a Senate test vote 45-50; 60 votes were needed.",
+            "The previous funding deadline was midnight Friday, December 11."
+          ],
+          "mcq": {
+            "question": "How many votes are normally needed in the Senate to invoke cloture on most legislation, as in the failed 45-50 test vote?",
+            "options": [
+              "51",
+              "55",
+              "60",
+              "67"
+            ],
+            "answer": 2,
+            "explain": "Cloture on most legislation requires three-fifths of senators, or 60 votes. 67 applies to treaties and veto overrides."
+          },
+          "sources": [
+            {
+              "name": "KBTX (Dec 9, 2026)",
+              "url": "https://www.kbtx.com/2026/12/09/house-passes-short-term-government-funding-bill-avoid-looming-shutdown/"
+            }
+          ]
+        },
+        {
+          "headline": "Economy lost 6,000 jobs in November while unemployment fell to 4.0 percent",
+          "category": "Economy",
+          "areas": [
+            "Economics",
+            "Mathematics and Statistics"
+          ],
+          "summary": "The Bureau of Labor Statistics report released December 4, 2026 showed payrolls fell by about 6,000 against an expected gain near 90,000. Unemployment slipped from 4.1 to 4.0 percent, partly because the labor force shrank. Coverage cites 78,000 in downward revisions to September and October.",
+          "why": "The FSOT tests how the unemployment rate is calculated and why it can fall while employment falls. Revise the labor force, participation rate and the effect of revisions on data interpretation.",
+          "facts": [
+            "November payrolls fell by about 6,000 jobs, per news coverage of BLS data.",
+            "Unemployment fell from 4.1 to 4.0 percent.",
+            "The labor force contracted by 178,000, per coverage.",
+            "The labor force participation rate was 61.8 percent, per coverage."
+          ],
+          "mcq": {
+            "question": "Unemployment can fall even when payrolls fall. Which development best explains this?",
+            "options": [
+              "Discouraged workers leave the labor force",
+              "The participation rate rises sharply",
+              "Real wages grow faster than inflation",
+              "The CPI falls"
+            ],
+            "answer": 0,
+            "explain": "The unemployment rate is unemployed divided by labor force. If jobless people stop searching and leave the labor force, the rate falls even without job gains."
+          },
+          "sources": [
+            {
+              "name": "StockAnalysis report on BLS data",
+              "url": "https://stockanalysis.com/news/us-jobs-report-november-2026/"
+            },
+            {
+              "name": "Stateline",
+              "url": "https://stateline.org/2026/12/04/repub/jobs-shed-nationwide-last-month-government-report-shows/"
+            }
+          ]
+        },
+        {
+          "headline": "Supreme Court hears RNC v. Mi Familia Vota on Arizona proof-of-citizenship voting rules",
+          "category": "Government",
+          "areas": [
+            "U.S. Government, History, and Society"
+          ],
+          "summary": "The Court heard argument on December 8, 2026 on whether Arizona may require documentary proof of citizenship for registration for federal elections and remove suspected noncitizens from rolls shortly before an election. Reports say some justices were skeptical, with Justice Sotomayor asking how states can require more than the federal form. A decision is expected by the end of the term in June.",
+          "why": "The FSOT covers federalism, the Elections Clause and the role of the courts. Revise the National Voter Registration Act, the federal registration form and state authority over elections.",
+          "facts": [
+            "Argument was held Tuesday, December 8, 2026.",
+            "The case concerns Arizona voting laws and the National Voter Registration Act.",
+            "A decision is not expected before the term ends in June.",
+            "Louisiana v. Callais, decided April 2026, weakened Section 2 of the Voting Rights Act in a 6-3 ruling, per one report."
+          ],
+          "mcq": {
+            "question": "Which constitutional clause gives states the initial power to set the 'times, places and manner' of congressional elections, subject to congressional override?",
+            "options": [
+              "Elections Clause",
+              "Commerce Clause",
+              "Supremacy Clause",
+              "Necessary and Proper Clause"
+            ],
+            "answer": 0,
+            "explain": "Article I, Section 4 (the Elections Clause) lets states regulate congressional elections while Congress may alter those rules."
+          },
+          "sources": [
+            {
+              "name": "Democracy Docket",
+              "url": "https://www.democracydocket.com/news-alerts/why-protestors-and-advocates-rallied-outside-the-supreme-court-today/"
+            }
+          ]
+        },
+        {
+          "headline": "Rubio at NATO in Brussels presses for an end to the Ukraine war; US notes Venezuela reconciliation progress",
+          "category": "Foreign policy",
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "summary": "On December 2, 2026 Secretary Rubio met NATO Secretary General Mark Rutte in Brussels. They discussed deterrence and efforts to end the war in Ukraine, and he said the US message to Russia and Ukraine is that the war should end. A State Department roundup also welcomed progress in Venezuela's political reconciliation talks and said the US will keep economic pressure on Iran.",
+          "why": "The FSOT tests knowledge of NATO and its collective defense principle in Article 5, and of the Secretary of State's role in alliance diplomacy. Revise NATO's founding in 1949 and current US sanctions policy tools.",
+          "facts": [
+            "Rubio traveled to Brussels on December 2, 2026.",
+            "He met NATO Secretary General Mark Rutte.",
+            "The State roundup says over 1,000 political prisoners were released in Venezuela.",
+            "State, DHS and USTR issued a joint China business advisory."
+          ],
+          "mcq": {
+            "question": "Which NATO treaty article contains the collective defense commitment?",
+            "options": [
+              "Article 1",
+              "Article 5",
+              "Article 10",
+              "Article 51"
+            ],
+            "answer": 1,
+            "explain": "Article 5 of the 1949 North Atlantic Treaty says an armed attack on one member is an attack on all. Article 51 belongs to the UN Charter."
+          },
+          "sources": [
+            {
+              "name": "State Department bulletin (Dec 4, 2026)",
+              "url": "https://content.govdelivery.com/accounts/USSTATEBPA/bulletins/4352828"
+            }
+          ]
+        }
+      ],
+      "notes": "Several desk items are older than 48 hours (the jobs report of 4 December and the NATO visit of 2 December). The Senate outcome on the short-term funding bill was not confirmed. Jobs, Supreme Court and Venezuela details rest on secondary reports, and the Democracy Docket source is advocacy. No Society or History item was found."
+    }
+  },
+  "counsel": {
+    "overview": "Today's stories share one pattern: nobody can end the argument, so everyone fights over its terms. In Ukraine, Europe is drafting a sanctions framework with a snapback clause while Washington, Kyiv and Brussels still disagree on aims and on who sits at the table. In the Gulf, Iraq's mediation offer and a new US Treasury action against an Iranian oil network show talks and pressure running side by side. Muninn's precedents, the Budapest Memorandum, the JCPOA snapback and the 1988 no-war-no-peace limbo, all point to sequencing and enforcement as what decides whether a deal holds. The quieter stories carry the same warning: a record-low journalist death toll hides rising detention, and heritage listings are as much about identity and influence as preservation.",
+    "omens": [
+      {
+        "title": "Sequencing is the real dispute",
+        "detail": "Ukraine's guarantees (story 1), Europe's conditional sanctions relief (story 2) and Iraq's mediation offer on Iran (story 3) all turn on what comes first: a ceasefire, guarantees or relief. Muninn's precedents show that vague assurances (Budapest 1994) and frozen armistices (1988) leave the underlying conflict alive."
+      },
+      {
+        "title": "Sanctions are the shared bargaining chip",
+        "detail": "Europe's snapback framework (story 2) and the US action against a network shipping Iranian oil (story 4) both treat sanctions as a lever to be tightened or loosened. A Russian national at the centre of the Iranian network links the Ukraine and Iran files, and Iraq's balancing act (story 3) shows who pays when sanctions bite."
+      },
+      {
+        "title": "Falling numbers can mislead",
+        "detail": "RSF's lowest journalist death toll in 20 years (story 5) comes with 474 journalists detained and a quieter drop in conflict-zone coverage. Read it alongside the Ukraine and Iran stories (1 and 3), where reporting access shapes what the world knows."
+      },
+      {
+        "title": "Heritage is also politics",
+        "detail": "UNESCO's Xiamen session (story 6) shows China, Guatemala-Panama and Spain-Morocco using culture for influence, while the Cartagena skulls (story 7) remind us that bones test the written record. Both stories carry caveats about counts and dating."
+      }
+    ],
+    "method": "Huginn searched today's news first. Muninn then flew one memory flight per story, in parallel, to find what led up to it, while the UPSC and FSOT researchers wrote exam lenses and desks. Odin's counsel combines both ravens' reports. The ravens use live web search, so check early figures against the linked sources."
+  }
+}
