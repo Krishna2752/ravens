@@ -1,0 +1,1241 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T00:45:00+00:00",
+  "huginn": {
+    "date": "2026-12-13",
+    "overview": "The world is tense on several fronts at once: a sea standoff in the Gulf, a widening Houthi-Saudi exchange, and NATO's eastern flank hardening against Russia. Israel has just changed prime minister. Away from the conflicts, UNESCO's cultural lists and a grim find in Spain show how old traditions and old violence still shape identity.",
+    "stories": [
+      {
+        "headline": "Eisenkot ousts Netanyahu as Israel's prime minister in a 58-50 Knesset vote",
+        "category": "geopolitics",
+        "region": "Middle East",
+        "summary": "On 10 December 2026 the Knesset approved Gadi Eisenkot's government 58-50, making him Israel's 15th prime minister and ending Benjamin Netanyahu's tenure. The coalition is a minority government, and the Arab Joint List (11 seats) did not vote for or against it. Sources differ on whether the Joint List was absent or abstaining. In his address Eisenkot promised to strengthen the IDF, set up a state commission of inquiry into 7 October and restore national unity.",
+        "analysis": "A former army chief of staff replacing Netanyahu is a major shift in Israeli politics, after years in which Netanyahu's survival shaped war policy. Under Israeli law an incoming government needs only a simple majority of those voting, so Eisenkot could take office with fewer than 61 of 120 seats. That leaves him reliant on parties that disagree about Gaza, the ultra-Orthodox draft and the Arab parties' role. The promised inquiry into 7 October could reshape accountability for the security failure. Netanyahu's camp has warned of the dangers of the new government.",
+        "watch": "Whether the minority government survives its first budget and Knesset votes, and what Eisenkot does on the Gaza ceasefire and the Iran front.",
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/10/ahead-of-eisenkots-vote-of-confidence-who-stands-where-in-the-knesset"
+          },
+          {
+            "name": "Al-Monitor",
+            "url": "https://www.al-monitor.com/originals/2026/12/eisenkot-becomes-israels-prime-minister-ousting-netanyahu"
+          }
+        ]
+      },
+      {
+        "headline": "US and Iran remain locked in a standoff over the Strait of Hormuz",
+        "category": "geopolitics",
+        "region": "Middle East / Gulf",
+        "summary": "Iran's security chief Mohsen Rezaei says the strait stays closed until Iran's seven conditions are met, while the US keeps a blockade of Iranian ports and escorts commercial ships through. The IRGC said a tanker caught fire after hitting a sea mine while leaving the strait under US air cover. An advocacy tracker (United Against Nuclear Iran, not a neutral source) counted 98 US-facilitated transits over 3-5 December. USNI News reported 370 transits in October, against 56 in April.",
+        "analysis": "About a fifth of the world's oil normally passes through Hormuz, so any contest over who controls it reaches energy prices and inflation far beyond the region. Al Jazeera's analysis is that Iran is trying to break the US blockade without triggering a full-scale war. Iran has turned the strait into a toll-and-permission system, and USNI found nearly a third of ships using it have no Iran link. The US is trying to show the waterway is open without Iranian consent. Both sides are testing how much risk shipowners will bear, and transit data come from trackers with different methods.",
+        "watch": "Whether a mine or missile strike causes mass casualties or a major spill, and whether any back-channel talks appear.",
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next"
+          },
+          {
+            "name": "USNI News",
+            "url": "https://news.usni.org/2026/12/04/nearly-a-third-of-ships-sailing-through-tehran-tollbooth-arent-linked-to-iran"
+          },
+          {
+            "name": "United Against Nuclear Iran",
+            "url": "https://www.unitedagainstnucleariran.com/analysis/iran-shipping-update-december-9-2026"
+          }
+        ]
+      },
+      {
+        "headline": "Houthi strikes on Riyadh towers draw Saudi-led air raids on Yemen",
+        "category": "geopolitics",
+        "region": "Arabian Peninsula",
+        "summary": "In early December a Houthi drone hit Riyadh's Faisaliah Tower, and a later attack on a Riyadh tower wounded 13 people, according to Saudi Civil Defence. The Saudi-led coalition says it intercepted further missiles and drones and has struck Sanaa, Taiz and Saada. The Houthis claim a strike on a Sanaa substation killed 8 and wounded 51. The coalition has not commented, and the claim is unverified.",
+        "analysis": "The Houthis are now openly targeting Saudi Arabia's capital and its symbols of economic power. They have threatened Aramco's headquarters if Sanaa is attacked. This is the sharpest Saudi-Houthi fighting since the informal truce of recent years, and it is tied to the wider Iran confrontation. Yemeni government forces are also pressing the Houthis on the ground. Riyadh has been trying to protect its Vision 2030 investment image, so repeated hits on its skyline cost it politically as well as militarily.",
+        "watch": "Whether Aramco facilities are hit, and whether Oman or the UN can revive a truce channel.",
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower"
+          },
+          {
+            "name": "Shafaq News",
+            "url": "https://shafaq.com/en/Middle-East/Houthi-missiles-wound-thirteen-in-Riyadh-strike"
+          }
+        ]
+      },
+      {
+        "headline": "Estonia shuts every road crossing with Russia as British troops dig trenches",
+        "category": "geopolitics",
+        "region": "Europe / Baltics",
+        "summary": "Estonia closed all five of its land crossings with Russia from 30 November or 1 December (sources differ), for at least six months. Its security service had linked Russian intelligence to an arson attack and a sabotage attempt aimed at Estonian defence firms. Defence Minister Martin Herem says British troops are digging trenches along the border, with about 22 km complete. Moscow called the closure an 'anti-Russian stunt'.",
+        "analysis": "Hybrid pressure on NATO's frontier, such as sabotage, arson and drone incidents, is pushing Baltic states from deterrence in theory to physical barriers. Britain leads the NATO battlegroup in Estonia, with about 800 troops expected to rise to 1,200 in 2027. Rail freight links stay open, so Tallinn is cutting people-to-people crossings but not all trade. Estonian elections in March mean the June review of the closure will fall to a new government, and the border policy will become an election issue.",
+        "watch": "Any Russian retaliation or border incident, and what the March Estonian elections mean for the June review.",
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia"
+          },
+          {
+            "name": "ITV News",
+            "url": "https://www.itv.com/news/2026-12-04/the-british-soldiers-on-russias-border-building-natos-first-line-of-defence"
+          },
+          {
+            "name": "Anadolu Agency",
+            "url": "https://aa.com.tr/en/world/-uk-troops-dig-trenches-along-estonias-border-to-deter-potential-russian-attacks/4152815"
+          }
+        ]
+      },
+      {
+        "headline": "Sudan: El Fasher half-emptied, and the UAE leaves the US-led Quad on Sudan",
+        "category": "geopolitics",
+        "region": "Africa / Sudan",
+        "summary": "A Rio Times analysis of 3 December says fewer than 70,000 people remain in El Fasher, citing humanitarian groups quoted by Amnesty International. Amnesty and Yale's Humanitarian Research Lab contradict the RSF's claim that normal life has returned. The same piece reports the UAE said on 2 December it was leaving the Quad, the US-led group seeking a Sudan truce. Al Jazeera reported on 3 December that Sudan welcomed the exit, though the details of the withdrawal remain thinly sourced.",
+        "analysis": "The RSF took El Fasher on 26 October 2025, and a UN fact-finding mission said in February 2026 the killings bore hallmarks of genocide. The UAE has long been accused of backing the RSF, a charge it denies, so its exit from the Quad would weaken what was already a thin mediation framework. The war is a contest among regional patrons, with gold, ports and Red Sea access at stake. The WHO said in October that more than 700,000 displaced people were in Tawila, and its 2026 appeal was 23% funded as of 8 October.",
+        "watch": "Whether the Quad collapses or is reshaped, and whether the UN gets sustained access to Darfur.",
+        "sources": [
+          {
+            "name": "Rio Times",
+            "url": "https://riotimesonline.com/el-fasher-sudan-explained-2026"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2025/12/30/un-finds-sudans-el-fasher-a-crime-scene-first-access-since-rsf-takeover"
+          }
+        ]
+      },
+      {
+        "headline": "UNESCO adds henna rituals and the Christmas Eve tradition to its intangible heritage lists",
+        "category": "culture",
+        "region": "Global / India / Eastern Europe",
+        "summary": "The 21st session of UNESCO's Intangible Heritage Committee met in Xiamen, China, from 30 November to 5 December 2026. It inscribed henna rituals, a multinational entry led by the UAE, which takes India's count to 17 elements. It also inscribed the Christmas Eve tradition shared by Ukraine, Lithuania and Poland, and the pilgrimage to the Black Christ of Esquipulas (Guatemala and Panama). India's delegation was led by Dr Sandhya Purecha of the Sangeet Natak Akademi.",
+        "analysis": "Intangible heritage listing under the 2003 UNESCO Convention honours living practices rather than monuments, and states use it as a form of soft power. Multinational entries like henna and the Christmas Eve tradition show cultures that cross borders, which is notable when Ukraine, Lithuania and Poland are joined in a listing during a war on Russia's doorstep. India's Deepavali was inscribed at the 2025 session in New Delhi. Competition for inscriptions is growing, and the committee has capped how many nominations it takes each cycle.",
+        "watch": "India's nominations for the next cycle, and how the Convention handles contested cross-border claims.",
+        "sources": [
+          {
+            "name": "Eurointegration",
+            "url": "https://www.eurointegration.com.ua/eng/news/2026/12/1/7251182/"
+          },
+          {
+            "name": "Newsonair (All India Radio)",
+            "url": "https://newsonair.gov.in/unesco-inscribes-henna-rituals-and-practices-on-representative-list-of-intangible-cultural-heritage-of-humanity/"
+          },
+          {
+            "name": "Swarajya",
+            "url": "https://swarajyamag.com/news-brief/unesco-inscribes-henna-traditions-on-intangible-heritage-list-taking-indias-global-cultural-tally-to-17"
+          }
+        ]
+      },
+      {
+        "headline": "Nearly 400 skulls under Cartagena's Roman amphitheatre may be linked to Scipio's 209 BC conquest",
+        "category": "history",
+        "region": "Spain / Western Mediterranean",
+        "summary": "Excavators in Cartagena, the ancient Carthago Nova, reported 390 human skulls and 22 horse skulls beneath the Roman amphitheatre. Most of the dead were men aged 20 to 35, though women were also identified. Pottery points to the late third or early second century BC, and a Carthaginian coin was found. The leading theory ties the deposit to Scipio's capture of the city in 209 BC, but dig director José Miguel Noguera says the data do not yet allow that link.",
+        "analysis": "Carthago Nova was the Carthaginian Barcas' main base in Iberia, and Scipio Africanus's capture of it in 209 BC was a turning point of the Second Punic War. It gave Rome the silver mines and harbour that fed Hannibal's Spanish supply line. If confirmed, this would be rare physical evidence for the ancient accounts of a massacre when the city fell. Dates are still disputed, since sources give different coin ranges and a wider radiocarbon window of 207 to 50 BC. DNA and further radiocarbon work are under way and could change the picture.",
+        "watch": "Radiocarbon and DNA results that could confirm combatants, their origins and the date.",
+        "sources": [
+          {
+            "name": "Archaeology Magazine",
+            "url": "https://archaeology.org/news/2026/12/07/archaeologists-may-have-identified-mass-grave-dating-to-the-second-punic-war/"
+          },
+          {
+            "name": "Live Science",
+            "url": "https://www.livescience.com/archaeology/romans/an-episode-of-immense-violence-nearly-400-human-skulls-found-under-ancient-roman-amphitheater-in-spain-may-be-from-punic-wars"
+          },
+          {
+            "name": "Olive Press",
+            "url": "https://www.theolivepress.es/spain-news/2026/12/03/cartagena-amphitheatre-skulls/"
+          }
+        ]
+      }
+    ],
+    "threads_to_watch": [
+      "Eisenkot minority government's survival",
+      "Hormuz blockade and mine risk",
+      "Houthi-Saudi escalation and Aramco threat",
+      "Estonia border closure and March election",
+      "UAE exit from Sudan Quad",
+      "Russia-Ukraine talks stalled since November Abu Dhabi round",
+      "Cartagena radiocarbon and DNA results"
+    ],
+    "notes": "Search results were thin for 13 December itself, so most stories are dated 1-10 December 2026 and are still developing. Wire-service sites (Reuters, AP, BBC) were not directly reachable, so sourcing leans on Al Jazeera and specialist outlets. Several claims rest on single or partisan sources: the Sudan item (Rio Times), the Hormuz transit counts (an advocacy tracker), and the Houthi casualty claim in Sanaa (unverified). Sources differ on the Estonia closure date and on whether the Joint List was absent or abstaining. Muninn's follow-up search found trench reporting only for Latvia's border, so the report of British troops digging trenches in Estonia rests on the ITV and Anadolu pieces linked above. Coverage gaps: East and South Asia, Latin America, Ukraine front-line news and China."
+  },
+  "muninn": {
+    "date": "2026-12-12",
+    "overview": "Several of today's stories echo older patterns. Israel is facing an inquiry-and-accountability reckoning of the kind that followed 1973. The Gulf is replaying the 1980s Tanker War, with mines and escorts. The Baltic frontier is hardening in a way that recalls the Cold War's permanent borders. Even the Cartagena skulls and the UNESCO lists show how the past is still contested, whether as a Roman massacre or as national heritage.",
+    "on_this_day": {
+      "year": "1981",
+      "event": "On 13 December 1981 Poland's General Jaruzelski declared martial law and cracked down on the Solidarity movement.",
+      "why_it_matters": "A government used emergency powers against its own society as a Cold War frontier hardened. That resonates with today's Baltic border closures and the debate over who answers for national security failures."
+    },
+    "memories": [
+      {
+        "story": 1,
+        "yesterday": "On Thursday 10 December the Knesset approved Gadi Eisenkot's government 58-50, making him Israel's 15th prime minister. The Joint List did not vote against, which is how a minority government passed without 61 seats; reports differ on whether its members abstained or were absent. Netanyahu vowed in his speech to lead the opposition and topple the new government.",
+        "backstory": "Netanyahu resisted a formal state commission of inquiry into 7 October from 2023. In November 2025 his government chose a politically appointed inquiry committee instead, which critics said would not be independent. Eisenkot, a former IDF chief of staff and war-cabinet observer, emerged as Netanyahu's main rival in 2026 and pledged to open a state inquiry within his first weeks in office and to repeal the judicial overhaul. His narrow minority arrangement followed election-season talks.",
+        "precedent": "Israel's Agranat Commission (1973-74), set up after the Yom Kippur War, did not directly blame Golda Meir. Public anger forced her resignation anyway, and Rabin's government fell soon after. It shows that an inquiry's findings can matter less than the political reckoning that follows.",
+        "timeline": [
+          {
+            "date": "2023-10-07",
+            "event": "Hamas attack on southern Israel; Netanyahu declines a state commission of inquiry."
+          },
+          {
+            "date": "2025-11-16",
+            "event": "Government decides on an 'independent' inquiry committee for 7 October, short of a state commission."
+          },
+          {
+            "date": "2026-10",
+            "event": "Election season; Eisenkot pledges to open the inquiry in his first weeks."
+          },
+          {
+            "date": "2026-12-10",
+            "event": "Knesset approves Eisenkot's minority government 58-50."
+          }
+        ],
+        "sources": [
+          {
+            "name": "Axios",
+            "url": "https://axios.com/2026/12/10/israel-eisenkot-new-government-sworn-in"
+          },
+          {
+            "name": "Ynetnews",
+            "url": "https://ynetnews.com/article/sy9fswug7e"
+          },
+          {
+            "name": "Al-Monitor",
+            "url": "https://www.al-monitor.com/originals/2026/12/eisenkot-becomes-israels-prime-minister-ousting-netanyahu"
+          },
+          {
+            "name": "News of Bahrain",
+            "url": "https://www.newsofbahrain.com/en/article/eisenkot-pledges-7-october-inquiry-in-first-week-as-pm"
+          },
+          {
+            "name": "Israel Hayom",
+            "url": "https://www.israelhayom.com/2025/11/16/government-decides-on-an-independent-inquiry-committee-for-october-7/"
+          }
+        ]
+      },
+      {
+        "story": 2,
+        "yesterday": "Reports in recent days describe a tanker striking a naval mine and catching fire after using an unauthorised route, and two other tankers turning back or being disabled east of the strait. US destroyers have entered the strait to begin preparing for mine clearance. Traffic is thin, with only seven commodity vessels transiting on one recent day, down from 17 the day before.",
+        "backstory": "The standoff grows out of the 2026 US-Iran war. A US naval blockade of Iranian ports was announced in April 2026 after talks in Pakistan failed, and CENTCOM said it would not impede neutral transit to non-Iranian destinations. An Islamabad Memorandum of Understanding in June was meant to lower tensions, but Iran now says it will hold no talks until its seven conditions are met. Reports say these include an end to hostilities, lifting of sanctions and the blockade, release of frozen assets, war compensation and guarantees against renewed attack. Iran's navy says the strait will not be opened until its goals are achieved.",
+        "precedent": "The 1980s 'Tanker War' in the Gulf is the closest parallel. In 1987-88 the US reflagged and escorted Kuwaiti tankers, and a mined frigate, USS Samuel B. Roberts, prompted Operation Praying Mantis. Escorts and mines can escalate into direct naval clashes without either side intending a full war.",
+        "timeline": [
+          {
+            "date": "2026-04",
+            "event": "US announces blockade of Iranian ports after Pakistan-hosted talks fail."
+          },
+          {
+            "date": "2026-06",
+            "event": "Islamabad Memorandum of Understanding reached."
+          },
+          {
+            "date": "2026-07",
+            "event": "Standoff over the strait reported to intensify again."
+          },
+          {
+            "date": "2026-12",
+            "event": "Tanker hits mine; US destroyers begin mine-clearing preparations; Iran restates seven conditions."
+          }
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera, April 2026",
+            "url": "https://www.aljazeera.com/news/2026/4/13/trumps-threat-to-blockade-hormuz-why-its-wars-latest-major-escalation"
+          },
+          {
+            "name": "IBTimes",
+            "url": "https://www.ibtimes.co.uk/iran-strait-hormuz-closure-seven-us-conditions-1823602"
+          },
+          {
+            "name": "Qatar Tribune",
+            "url": "https://www.qatar-tribune.com/article/257489/world/iran-sets-seven-conditions-for-reopening-hormuz"
+          },
+          {
+            "name": "Shafaq News",
+            "url": "https://shafaq.com/en/World/Tanker-hits-mine-in-Hormuz-two-others-turn-back"
+          },
+          {
+            "name": "OPB, July 2026",
+            "url": "https://www.opb.org/article/2026/07/15/the-u-s-iran-standoff-over-the-strait-of-hormuz-intensifies/"
+          }
+        ]
+      },
+      {
+        "story": 3,
+        "yesterday": "On 5 December the Houthis publicly threatened a Riyadh tower and an Aramco office and told staff to leave. On 6 December a drone hit the Faisaliah Tower, which Saudi civil defence says caused limited damage and no injuries. The Houthis called it retaliation for coalition strikes on Sanaa. The coalition then struck Yemen widely, including a fuel depot in western Sanaa. Houthi media claim nine were killed in later strikes, which is unverified.",
+        "backstory": "Saudi Arabia and the Houthis have fought since the 2015 Saudi-led intervention. A truce from April 2022 largely cut cross-border strikes, and Saudi-Houthi roadmap talks followed in 2023. The Houthis' Red Sea campaign and the wider regional war, including the Iran conflict, have since eroded that détente. The 6 December strike on a Riyadh landmark is a symbolic escalation, since Faisaliah is a corporate and prestige target rather than an oil facility.",
+        "precedent": "The March 2022 Houthi strikes on Aramco facilities and the 2019 Abqaiq-Khurais attack showed that cheap drones can hit the kingdom's economic heart. After the 2022 attacks Saudi Arabia accepted a truce, and the same pressure applies now.",
+        "timeline": [
+          {
+            "date": "2015-03",
+            "event": "Saudi-led coalition intervenes in Yemen."
+          },
+          {
+            "date": "2022-04",
+            "event": "UN-brokered truce takes hold, sharply reducing cross-border strikes."
+          },
+          {
+            "date": "2026-12-05",
+            "event": "Houthis warn staff to leave a Riyadh tower and an Aramco office."
+          },
+          {
+            "date": "2026-12-06",
+            "event": "Drone strikes the Faisaliah Tower; coalition launches strikes on Sanaa and elsewhere."
+          }
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower"
+          },
+          {
+            "name": "The National",
+            "url": "https://thenationalnews.com/news/gulf/2026/12/06/office-tower-in-riyadh-is-struck-days-after-houthi-warning"
+          },
+          {
+            "name": "Khaleej Times",
+            "url": "https://www.khaleejtimes.com/world/gulf/saudi-arabia-riyadh-tower-attack-houthis-december-6"
+          },
+          {
+            "name": "SCMP",
+            "url": "https://scmp.com/news/world/middle-east/article/3377049/houthis-strike-landmark-saudi-skyscraper-power-plant-yemen-conflict-escalates"
+          },
+          {
+            "name": "Iraqi News",
+            "url": "https://www.iraqinews.com/arab-world-news/yemens-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit/"
+          }
+        ]
+      },
+      {
+        "story": 4,
+        "yesterday": "Estonia announced on 30 November that all its land crossings with Russia would close for at least six months, citing Russian sabotage and arson plots. The interior minister said they could reopen if Moscow ends its war in Ukraine and its aggressive actions against European states. Russia's foreign ministry called the move an 'anti-Russian stunt'. Estonia's defence forces blocked the Luhamaa and Koidula crossings with concrete blocks, dragon's teeth and wire.",
+        "backstory": "Estonia has steadily hardened its Russian frontier since 2022, with anti-tank defences along the southeast and around Narva. In October 2025 it closed a road that passes through Russian territory after Russian troops were seen there. In late 2026 officials blamed Moscow for sabotage, including an attempted attack on a drone-making Estonian defence firm. NATO's eastern flank is being fortified more broadly.",
+        "precedent": "The 1961 closure of the inner-German border and the Berlin Wall shows how a frontier closed 'temporarily' can become permanent. It also shows that a hardened border can be the clearest sign of a security rupture.",
+        "timeline": [
+          {
+            "date": "2022-02",
+            "event": "Russia's full-scale invasion of Ukraine; Baltic border security tightens."
+          },
+          {
+            "date": "2025-10",
+            "event": "Estonia closes a road through Russian territory after Russian military activity."
+          },
+          {
+            "date": "2026-11-30",
+            "event": "All crossings closed for at least six months."
+          }
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia"
+          },
+          {
+            "name": "ITV News",
+            "url": "https://www.itv.com/news/2026-11-30/estonia-closes-border-with-russia-as-fears-of-sabotage-grow"
+          },
+          {
+            "name": "United24 Media",
+            "url": "https://united24media.com/world/estonia-fortifies-closed-russian-border-crossings-with-rows-of-dragons-teeth-24880"
+          },
+          {
+            "name": "Euromaidan Press",
+            "url": "https://euromaidanpress.com/2025/10/11/estonia-closes-border-crossing-with-russia-amid-increased-military-activity/"
+          }
+        ]
+      },
+      {
+        "story": 5,
+        "yesterday": "On 3 December Al Jazeera reported that Sudan welcomed the UAE's exit from the Quad, saying it would let Khartoum engage more positively with the remaining members. Sudan also called for an end to outside 'interference'. Details of the withdrawal rest on that report.",
+        "backstory": "The RSF seized El Fasher, the army's last Darfur stronghold, in late October 2025 after a long siege, with mass atrocities reported. The Quad (US, Saudi Arabia, Egypt, UAE) then pushed a humanitarian truce. In November 2025 Sudan's army chief rejected it, citing the UAE's role, as Khartoum accuses Abu Dhabi of arming the RSF, which the UAE denies. In February 2026 an Emirati diplomat said the UAE would not withdraw from peace efforts, so the reported exit is a reversal.",
+        "precedent": "The Darfur war of 2003-05 saw outside patrons shape a conflict while mediators struggled to be neutral. As with the Quad, a mediator seen as a party loses its ability to broker.",
+        "timeline": [
+          {
+            "date": "2023-04",
+            "event": "War breaks out between the Sudanese army and the RSF."
+          },
+          {
+            "date": "2025-10",
+            "event": "RSF captures El Fasher."
+          },
+          {
+            "date": "2025-11-24",
+            "event": "Army chief rejects the Quad truce proposal, citing the UAE role."
+          },
+          {
+            "date": "2026-02-26",
+            "event": "Emirati diplomat says the UAE will not withdraw from peace efforts."
+          },
+          {
+            "date": "2026-12-03",
+            "event": "Sudan welcomes the UAE's reported Quad exit."
+          }
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera, Dec 2026",
+            "url": "https://www.aljazeera.com/news/2026/12/3/sudan-welcomes-uaes-quad-exit-calls-for-end-to-interference-in-affairs"
+          },
+          {
+            "name": "Al Jazeera, Nov 2025",
+            "url": "https://www.aljazeera.com/news/2025/11/24/sudan-army-chief-rejects-truce-proposal-citing-uae-role"
+          },
+          {
+            "name": "The National, Feb 2026",
+            "url": "https://www.thenationalnews.com/news/uae/2026/02/26/uae-wont-withdraw-from-efforts-to-achieve-lasting-peace-in-sudan-says-senior-diplomat"
+          }
+        ]
+      },
+      {
+        "story": 6,
+        "yesterday": "The 21st session of UNESCO's Intergovernmental Committee closed on 5 December in Xiamen. It added 60 elements to the intangible heritage lists, 56 to the Representative List and 3 to the Urgent Safeguarding List. Chinese cuisine was the headline inscription.",
+        "backstory": "UNESCO's 2003 Convention has turned living traditions such as foodways, festivals and crafts into an arena of national prestige. Nominations are often joint across borders, as with the Christmas Eve entry shared by Ukraine, Lithuania and Poland. China hosting the session shows how the lists have become a form of soft power.",
+        "precedent": "The 2022 inscription of Ukrainian borscht culture on the Urgent Safeguarding List, over Russian objections, shows that the lists double as cultural diplomacy.",
+        "timeline": [
+          {
+            "date": "2003-10",
+            "event": "UNESCO adopts the Convention for the Safeguarding of the Intangible Cultural Heritage."
+          },
+          {
+            "date": "2022-07",
+            "event": "Ukrainian borscht culture inscribed on the Urgent Safeguarding List."
+          },
+          {
+            "date": "2026-11-30",
+            "event": "21st committee session opens in Xiamen."
+          },
+          {
+            "date": "2026-12-05",
+            "event": "Session closes with 60 new elements."
+          }
+        ],
+        "sources": [
+          {
+            "name": "The Star",
+            "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/05/unesco-adds-60-elements-to-intangible-cultural-heritage-lists"
+          },
+          {
+            "name": "UNESCO ICH, 21st session",
+            "url": "https://ich.unesco.org/en/events/21st-session-of-the-intergovernmental-committee-01054"
+          },
+          {
+            "name": "Wanderlust",
+            "url": "https://www.wanderlustmagazine.com/news/from-chinese-cuisine-to-barbadian-road-tennis-unesco-adds-60-living-traditions-to-its-intangible-cultural-heritage-lists/"
+          }
+        ]
+      },
+      {
+        "story": 7,
+        "yesterday": "Reports from 3 to 9 December describe 390 human skulls and 22 horse skulls under Cartagena's Roman amphitheatre, spread over three levels in about 20 square metres. The deposit continues under ancient walls that cannot easily be removed. Radiocarbon dating is still pending, and early analyses suggest an age of roughly 2,200 years.",
+        "backstory": "Carthago Nova, the Carthaginian Qart Hadasht, was the Barcid base for Iberian silver and manpower. Scipio Africanus took it by surprise assault in 209 BC, and Polybius writes that he ordered his men to kill everyone they met to spread terror before the plunder began. The amphitheatre was built centuries later, and the skulls may predate it. Officials also raise the possibility of the 206 BC punishment of mutineers, so the link to the 209 BC massacre is not proven. Reported skull counts differ between sources (277 and 390).",
+        "precedent": "The mass grave at Towton (1461) shows how archaeology can give violent episodes, often described only in texts, a physical scale. The same caution about dating and attribution applies here.",
+        "timeline": [
+          {
+            "date": "209 BC",
+            "event": "Scipio captures Carthago Nova in the Second Punic War."
+          },
+          {
+            "date": "206 BC",
+            "event": "Scipio punishes mutiny ringleaders in the same city."
+          },
+          {
+            "date": "2026-12-03",
+            "event": "Reports of 390 skulls under the amphitheatre appear."
+          }
+        ],
+        "sources": [
+          {
+            "name": "Live Science",
+            "url": "https://www.livescience.com/archaeology/romans/an-episode-of-immense-violence-nearly-400-human-skulls-found-under-ancient-roman-amphitheater-in-spain-may-be-from-punic-wars"
+          },
+          {
+            "name": "Ara",
+            "url": "https://en.ara.cat/culture/390-skulls-found-under-the-cartagena-amphitheater-that-could-be-from-the-time-of-scipio_1_5931307.html"
+          },
+          {
+            "name": "Democrata",
+            "url": "https://www.democrata.es/en/culture/390-skulls-under-the-amphitheater-of-cartagena-the-lead-that-brings-them-closer-to-scipio-and-the-proof-that-is-missing/"
+          },
+          {
+            "name": "Archaeology Magazine",
+            "url": "https://archaeologymag.com/2026/12/skulls-found-under-roman-amphitheater-in-cartagena/"
+          }
+        ]
+      }
+    ],
+    "notes": "Muninn could not independently confirm several details: the Estonia trench reporting (found only for Latvia), the seven Iranian conditions (reported by outlets, not officially published), the UAE exit from the Sudan Quad (one Al Jazeera report), and the henna, Christmas Eve and Esquipulas inscriptions (the session and the 60 inscriptions were confirmed). Some precedents (Agranat Commission, the Tanker War, borscht, Towton) come from background knowledge, not from today's searches."
+  },
+  "exam": {
+    "upsc": {
+      "lenses": [
+        {
+          "story": 1,
+          "papers": [
+            "GS2"
+          ],
+          "topics": [
+            "Comparison of the Indian constitutional scheme with that of other countries",
+            "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests"
+          ],
+          "angle": "Israel is a key defence, technology and agriculture partner, and a change of PM affects the pace of India-Israel deals and West Asia diplomacy, including the IMEC corridor. For exam purposes the story is mainly a case study in parliamentary instability and minority governments, useful to compare with India's Tenth Schedule and the Westminster model.",
+          "static": "Israel's Basic Laws (no single codified constitution), the Knesset and proportional representation, State Commission of Inquiry Law 1968; compare India's Commissions of Inquiry Act 1952.",
+          "facts": [
+            "The Knesset is Israel's unicameral parliament with 120 members, elected by nationwide party-list proportional representation.",
+            "Israel has no single written constitution. It operates through a series of Basic Laws passed by the Knesset.",
+            "India and Israel established full diplomatic relations in January 1992; ties were elevated to a strategic partnership in 2017.",
+            "A state commission of inquiry in Israel is set up under a 1968 law and is headed by a judge."
+          ],
+          "mcq": {
+            "question": "With reference to Israel's political system, consider the following statements:\n1. Its legislature, the Knesset, is unicameral.\n2. The Knesset has 120 members.\n3. Members are elected from single-member constituencies by the first-past-the-post system.\nWhich of the statements given above are correct?",
+            "options": [
+              "1 and 2 only",
+              "2 and 3 only",
+              "1 and 3 only",
+              "1, 2 and 3"
+            ],
+            "answer": 0,
+            "explain": "The Knesset is a unicameral body of 120 members elected by national party-list proportional representation, not first-past-the-post, so statement 3 is wrong."
+          },
+          "mains": "Frequent changes of government in Israel show the limits of coalition politics in a proportional-representation system. Examine, and comment on what India can learn from such experiences. (150 words)"
+        },
+        {
+          "story": 2,
+          "papers": [
+            "GS2",
+            "GS3"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Infrastructure: Energy",
+            "Important International institutions, agencies and fora, their structure, mandate"
+          ],
+          "angle": "India imports most of its crude oil and a large share of its LNG and LPG, and a significant part of this comes from or passes through the Persian Gulf. A prolonged closure of Hormuz would raise prices, insurance and freight costs and threaten the inflation and current-account position. Around 9 million Indians in the Gulf and the Chabahar project add to India's exposure.",
+          "static": "UNCLOS 1982 regime of straits (transit passage, Article 38), India's energy security and strategic petroleum reserves, Chabahar port, the Gulf geography.",
+          "facts": [
+            "The Strait of Hormuz links the Persian Gulf with the Gulf of Oman and the Arabian Sea.",
+            "At its narrowest the strait is about 33 km wide, and the shipping lanes are only about 3 km wide each.",
+            "Roughly one-fifth of global oil consumption normally passes through the strait.",
+            "Under UNCLOS Article 38, ships and aircraft enjoy the right of transit passage through straits used for international navigation. Iran has signed but not ratified UNCLOS."
+          ],
+          "mcq": {
+            "question": "Which one of the following pairs of strait and the water bodies it connects is correctly matched?",
+            "options": [
+              "Strait of Hormuz - Red Sea and Gulf of Aden",
+              "Bab-el-Mandeb - Persian Gulf and Gulf of Oman",
+              "Strait of Hormuz - Persian Gulf and Gulf of Oman",
+              "Strait of Malacca - Arabian Sea and Bay of Bengal"
+            ],
+            "answer": 2,
+            "explain": "Hormuz connects the Persian Gulf and the Gulf of Oman. Bab-el-Mandeb connects the Red Sea and the Gulf of Aden, and Malacca links the Andaman Sea/Bay of Bengal with the South China Sea."
+          },
+          "mains": "A prolonged disruption in the Strait of Hormuz would be a major test of India's energy security. Discuss the vulnerabilities and suggest a medium-term strategy to reduce them. (250 words)"
+        },
+        {
+          "story": 3,
+          "papers": [
+            "GS2"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Indian diaspora",
+            "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests"
+          ],
+          "angle": "Saudi Arabia is among India's top energy suppliers and hosts a very large Indian diaspora whose remittances matter, so escalation raises both safety and economic concerns. The Houthis also threaten Red Sea and Bab-el-Mandeb shipping, which affects India's trade with Europe and has drawn the Indian Navy into maritime security deployments.",
+          "static": "Yemen conflict background (Houthis/Ansar Allah, Saudi-led coalition since 2015, UNSC Resolution 2216), Bab-el-Mandeb chokepoint, Operation Raahat 2015, Indian Navy anti-piracy and escort missions.",
+          "facts": [
+            "A Saudi-led coalition began air operations against the Houthis in Yemen in March 2015 after they seized Sanaa.",
+            "The Houthis follow Zaidi Shia Islam and are formally called Ansar Allah.",
+            "The Stockholm Agreement of 2018 covered a ceasefire in Hodeidah. A UN-brokered truce in April 2022 later lapsed.",
+            "India's Operation Raahat (2015) evacuated Indians and many foreign nationals from Yemen."
+          ],
+          "mcq": {
+            "question": "Operation Raahat, in which India evacuated its citizens and foreign nationals in 2015, was conducted in which country?",
+            "options": [
+              "Libya",
+              "Yemen",
+              "Ukraine",
+              "Sudan"
+            ],
+            "answer": 1,
+            "explain": "Operation Raahat (April 2015) evacuated people from conflict-hit Yemen. Libya, Ukraine and Sudan saw other operations (Operation Ganga for Ukraine, Operation Kaveri for Sudan)."
+          },
+          "mains": "The West Asian security crisis has put India's energy, trade and diaspora interests under strain at the same time. Examine how India can protect these interests while maintaining strategic autonomy. (250 words)"
+        },
+        {
+          "story": 4,
+          "papers": [
+            "GS2"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Important International institutions, agencies and fora, their structure, mandate"
+          ],
+          "angle": "The link to India is indirect. The story matters for how NATO's eastern flank and EU-Russia hostility shape sanctions, energy markets and India's balancing between Russia and the West. It also illustrates hardening borders and hybrid threats, which is a useful theme for internal security and border management answers.",
+          "static": "NATO (Article 5, Enhanced Forward Presence battlegroups in the Baltic states), Schengen external borders, Baltic states' geography, India's position on the Ukraine war.",
+          "facts": [
+            "Estonia joined both NATO and the European Union in 2004.",
+            "Estonia's land borders are with Russia and Latvia.",
+            "The UK leads the NATO multinational battlegroup stationed in Estonia under the Enhanced Forward Presence.",
+            "Estonia has been a member of the Schengen Area since December 2007."
+          ],
+          "mcq": {
+            "question": "Consider the following statements about Estonia:\n1. It became a member of NATO in 2004.\n2. It shares land borders with Russia and Latvia.\n3. It shares a land border with Lithuania.\nWhich of the statements given above are correct?",
+            "options": [
+              "1 only",
+              "1 and 2 only",
+              "2 and 3 only",
+              "1, 2 and 3"
+            ],
+            "answer": 1,
+            "explain": "Estonia joined NATO in 2004 and borders Russia and Latvia on land. Lithuania does not border Estonia; Latvia lies between them."
+          },
+          "mains": "NATO's eastern flank is being militarised and borders with Russia are being sealed. Analyse the implications of this for India's strategic autonomy and its relations with Europe and Russia. (150 words)"
+        },
+        {
+          "story": 5,
+          "papers": [
+            "GS2"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Important International institutions, agencies and fora, their structure, mandate",
+            "Indian diaspora"
+          ],
+          "angle": "India's link is mainly humanitarian and diplomatic. It ran Operation Kaveri in 2023 to evacuate its nationals from Sudan, and it has trade, peacekeeping and Red Sea security stakes in Africa. The report of the UAE leaving the Quad is thinly sourced, so treat it as unconfirmed.",
+          "static": "Sudan's civil war (SAF versus RSF since April 2023), the Quad for Sudan (US, Saudi Arabia, UAE, Egypt), UN peacekeeping, India-Africa relations, Operation Kaveri.",
+          "facts": [
+            "The war in Sudan began in April 2023 between the army (SAF) and the paramilitary Rapid Support Forces (RSF).",
+            "El Fasher is the capital of North Darfur and was the army's last major holdout in Darfur until the RSF took it in October 2025.",
+            "Sudan borders Egypt, Libya, Chad, Central African Republic, South Sudan, Ethiopia and Eritrea, and has a Red Sea coast.",
+            "India's Operation Kaveri (2023) evacuated Indians from Sudan through Port Sudan and Jeddah."
+          ],
+          "mcq": {
+            "question": "Which one of the following countries does NOT share a land border with Sudan?",
+            "options": [
+              "Chad",
+              "Eritrea",
+              "Egypt",
+              "Somalia"
+            ],
+            "answer": 3,
+            "explain": "Sudan borders Chad, Eritrea and Egypt, among others. Somalia has no border with Sudan; Ethiopia and South Sudan lie between them."
+          },
+          "mains": "The Sudan conflict shows how external patrons prolong civil wars in Africa. Discuss the role of regional powers and suggest what India can do to contribute to peace and humanitarian relief. (150 words)"
+        },
+        {
+          "story": 6,
+          "papers": [
+            "Prelims",
+            "GS1"
+          ],
+          "topics": [
+            "Indian culture will cover the salient aspects of Art Forms, Literature and Architecture from ancient to modern times",
+            "Important International institutions, agencies and fora, their structure, mandate"
+          ],
+          "angle": "India's inscriptions on the UNESCO list are a soft-power asset, and each new entry is a recurring Prelims question. The henna inscription is a shared cultural practice across India and West Asia, North Africa and South Asia, so it shows how culture works as diplomacy.",
+          "static": "UNESCO Convention for the Safeguarding of the Intangible Cultural Heritage (2003), Representative List versus Urgent Safeguarding List, India's elements (Kumbh Mela, Durga Puja, Garba, Deepavali), difference from the World Heritage Convention 1972.",
+          "facts": [
+            "The UNESCO Convention for the Safeguarding of the Intangible Cultural Heritage was adopted in 2003 and entered into force in 2006.",
+            "India ratified the ICH Convention in 2005.",
+            "Kumbh Mela (2017), Kolkata's Durga Puja (2021) and Garba of Gujarat (2023) are on the Representative List.",
+            "Yoga (2016) and Ramlila (2008 proclamation) are also on India's list of inscribed elements."
+          ],
+          "mcq": {
+            "question": "Which one of the following is inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity?",
+            "options": [
+              "Hampi group of monuments",
+              "Kumbh Mela",
+              "Taj Mahal",
+              "Ajanta Caves"
+            ],
+            "answer": 1,
+            "explain": "Kumbh Mela was inscribed on the ICH Representative List in 2017. Hampi, the Taj Mahal and Ajanta are tangible sites on the World Heritage List."
+          },
+          "mains": "Intangible cultural heritage is a living tradition, unlike monuments. Discuss the significance of UNESCO recognition for India's cultural diplomacy and the challenges of safeguarding such heritage. (150 words)"
+        },
+        {
+          "story": 7,
+          "papers": [
+            "GS1"
+          ],
+          "topics": [
+            "Salient features of world's history (as a link to ancient Mediterranean history)",
+            "Indian culture will cover the salient aspects of Art Forms, Literature and Architecture from ancient to modern times"
+          ],
+          "angle": "The link to India is indirect. The find is mainly a world-history and archaeology case study of how excavation can cast light on ancient wars. It is useful for comparing how India's ASI handles sites and human remains.",
+          "static": "Second Punic War (218-201 BC), Hannibal, Scipio Africanus, Carthago Nova, Battle of Zama; in India, the ASI and the Ancient Monuments and Archaeological Sites and Remains Act 1958.",
+          "facts": [
+            "Carthago Nova (modern Cartagena in Spain) was founded by the Carthaginian general Hasdrubal around 228 BC.",
+            "Scipio Africanus captured Carthago Nova in 209 BC during the Second Punic War.",
+            "Scipio defeated Hannibal at the Battle of Zama in 202 BC, ending the Second Punic War.",
+            "The Archaeological Survey of India protects centrally protected sites under the AMASR Act 1958."
+          ],
+          "mcq": {
+            "question": "In the Second Punic War, the Roman general Scipio Africanus defeated Hannibal at which battle?",
+            "options": [
+              "Cannae",
+              "Zama",
+              "Lake Trasimene",
+              "Actium"
+            ],
+            "answer": 1,
+            "explain": "Scipio defeated Hannibal at Zama in 202 BC. Cannae and Lake Trasimene were Hannibal's victories, and Actium (31 BC) was a later Roman civil war battle."
+          },
+          "mains": "Archaeological discoveries often change our understanding of ancient conflicts and societies. Discuss the role of archaeology in reconstructing history, with reference to India. (150 words)"
+        }
+      ],
+      "desk": [
+        {
+          "headline": "RBI MPC raises repo rate by 50 bps to 6.00%, keeps 'calibrated tightening' stance",
+          "category": "economy",
+          "papers": [
+            "Prelims",
+            "GS3"
+          ],
+          "summary": "The Monetary Policy Committee, meeting 2-4 December 2026, voted 5-1 to raise the repo rate by 50 basis points to 6.00%. It retained the 'calibrated tightening' stance and raised its FY27 GDP growth projection to 7.5% from 7.2%. One member preferred a 25 bps hike.",
+          "why": "Monetary policy tools, the inflation-targeting framework and MPC voting are staple Prelims and GS3 topics. Revise the RBI Act 1934 (Section 45ZB, MPC), the 4% (+/-2%) inflation target, and the repo, reverse repo, SDF and MSF corridor.",
+          "facts": [
+            "Repo rate raised by 50 bps to 6.00% on 4 December 2026.",
+            "MPC vote on the rate hike was 5-1.",
+            "Previous repo rate was 5.50%, after a 25 bps hike in October 2026.",
+            "Next MPC meeting is scheduled for 3-5 February 2027."
+          ],
+          "mcq": {
+            "question": "Which statutory body decides the policy repo rate in India?",
+            "options": [
+              "Monetary Policy Committee of the RBI",
+              "Union Finance Ministry",
+              "Financial Stability and Development Council",
+              "NITI Aayog"
+            ],
+            "answer": 0,
+            "explain": "Under Section 45ZB of the RBI Act, 1934, the six-member MPC determines the policy repo rate to meet the inflation target."
+          },
+          "sources": [
+            {
+              "name": "Swarajya",
+              "url": "https://swarajyamag.com/economy/rbi-hikes-key-lending-rate-by-50-basis-points-to-6-per-cent-after-inflation-breaches-upper-tolerance-limit"
+            }
+          ]
+        },
+        {
+          "headline": "Lok Sabha passes Constitution (132nd Amendment) Bill on women's reservation and delimitation",
+          "category": "polity",
+          "papers": [
+            "Prelims",
+            "GS2"
+          ],
+          "summary": "The Lok Sabha passed the Constitution (132nd Amendment) Bill, 2026 on 1 December 2026, with the Delimitation (Second) Bill and a Union Territories Laws (Amendment) Bill. The package ties 33% women's reservation to a 50% rise in Lok Sabha and Assembly seats. It followed the failure of the 131st Amendment Bill in April 2026. On 3 December the Supreme Court dismissed a plea to void votes cast by MPs facing disqualification proceedings.",
+          "why": "Constitutional amendment procedure, delimitation and women's representation are core GS2 themes. Revise Article 368, Articles 81, 82, 170 and 334A, and the 106th Amendment (2023).",
+          "facts": [
+            "The 131st Amendment Bill failed in Lok Sabha on 17 April 2026, with 298 votes for and 230 against.",
+            "The 132nd Amendment Bill passed Lok Sabha on 1 December 2026.",
+            "The bill provides 33% reservation, including for SC/ST women, in Lok Sabha and State/UT Assemblies."
+          ],
+          "mcq": {
+            "question": "A Constitution amendment bill under Article 368 requires which majority in each House of Parliament?",
+            "options": [
+              "Simple majority of members present and voting",
+              "Majority of total membership and two-thirds of members present and voting",
+              "Two-thirds of total membership",
+              "Three-fourths of members present and voting"
+            ],
+            "answer": 1,
+            "explain": "Article 368 requires a majority of the total membership of each House plus two-thirds of members present and voting. Some amendments also need ratification by half the states."
+          },
+          "sources": [
+            {
+              "name": "Swarajya",
+              "url": "https://swarajyamag.com/politics/modi-government-secures-two-third-majority-in-lok-sabha-to-pass-constitutional-amendment-bill-enabling-delimitation-womens-quota"
+            },
+            {
+              "name": "PRS Legislative Research (bill text)",
+              "url": "https://prsindia.org/files/bills_acts/bills_parliament/2026/Text_Constitution_(132nd)_Amendment_Bill_2026.pdf"
+            },
+            {
+              "name": "Deccan Herald",
+              "url": "https://www.deccanherald.com/india/supreme-court-rejects-plea-concerning-voting-on-delimitation-bill-by-disputed-mps-4240461"
+            }
+          ]
+        },
+        {
+          "headline": "PM Modi's four-nation tour (10-17 Dec): India-Czech Strategic Partnership, India-EU FTA and Canada CEPA in focus",
+          "category": "international",
+          "papers": [
+            "Prelims",
+            "GS2"
+          ],
+          "summary": "MEA announced a 10-17 December tour covering the Czech Republic, Canada, the United States and Belgium. India and the Czech Republic reportedly elevated ties to a Strategic Partnership. The India-EU FTA is hoped to be signed during the Belgium leg (16-17 December), and talks with Canada aim to finalise a CEPA targeting $70 billion bilateral trade by 2030.",
+          "why": "Bilateral partnerships and trade agreements are regular GS2 questions. Revise India's FTA architecture and the difference between a CEPA, an FTA and a strategic partnership.",
+          "facts": [
+            "Tour dates are 10-17 December 2026.",
+            "Countries: Czech Republic, Canada, United States, Belgium.",
+            "Belgium leg is on 16-17 December.",
+            "Canada talks aim for a CEPA and $70 billion trade by 2030."
+          ],
+          "mcq": {
+            "question": "Which of these countries is NOT part of PM Modi's 10-17 December 2026 four-nation tour?",
+            "options": [
+              "Czech Republic",
+              "Canada",
+              "Germany",
+              "Belgium"
+            ],
+            "answer": 2,
+            "explain": "The tour covers the Czech Republic, Canada, the United States and Belgium. Germany is not included."
+          },
+          "sources": [
+            {
+              "name": "Morung Express (MEA announcement)",
+              "url": "https://www.morungexpress.com/pm-modis-dec-10-17-four-nation-tour-to-deepen-indias-bilateral-partnerships-mea"
+            },
+            {
+              "name": "Asianet Newsable",
+              "url": "https://newsable.asianetnews.com/world/india-and-czech-republic-elevate-bilateral-ties-to-strategic-level-articleshow-icfh5c2"
+            },
+            {
+              "name": "NewKerala",
+              "url": "https://www.newkerala.com/news/a/strong-political-commitment-sign-india-eu-fta-before-end-476.htm"
+            }
+          ]
+        },
+        {
+          "headline": "UNESCO inscribes 'Henna: rituals, aesthetic and social practices'; India's ICH tally reaches 17",
+          "category": "culture",
+          "papers": [
+            "Prelims",
+            "GS1"
+          ],
+          "summary": "UNESCO's Intergovernmental Committee inscribed henna rituals and practices on the Representative List of the Intangible Cultural Heritage of Humanity on 3 December 2026 at its session in Xiamen, China. It is a multinational nomination, led by the UAE, that India is part of. It takes India's count of elements to 17.",
+          "why": "UNESCO heritage lists are frequent Prelims questions. Revise the 2003 UNESCO Convention for Safeguarding ICH and India's earlier elements, such as Kumbh Mela, Durga Puja and Deepavali (inscribed December 2025).",
+          "facts": [
+            "Henna was inscribed on 3 December 2026 at the Committee's session in Xiamen, China.",
+            "India's ICH count is now 17.",
+            "Deepavali was inscribed in December 2025 at the 20th session at Red Fort, New Delhi."
+          ],
+          "mcq": {
+            "question": "Henna rituals were inscribed in December 2026 on which UNESCO list?",
+            "options": [
+              "World Heritage List (cultural)",
+              "Representative List of the Intangible Cultural Heritage of Humanity",
+              "Memory of the World Register",
+              "List of Intangible Cultural Heritage in Need of Urgent Safeguarding"
+            ],
+            "answer": 1,
+            "explain": "Reports state it was inscribed on the Representative List of the Intangible Cultural Heritage of Humanity."
+          },
+          "sources": [
+            {
+              "name": "News on AIR",
+              "url": "https://newsonair.gov.in/unesco-inscribes-henna-rituals-and-practices-on-representative-list-of-intangible-cultural-heritage-of-humanity/"
+            },
+            {
+              "name": "Swarajya",
+              "url": "https://swarajyamag.com/news-brief/unesco-inscribes-henna-traditions-on-intangible-heritage-list-taking-indias-global-cultural-tally-to-17"
+            },
+            {
+              "name": "Odisha Bytes",
+              "url": "https://odishabytes.com/unesco-recognition-for-henna-indias-intangible-cultural-heritage-count-now-17-know-the-others/amp/"
+            }
+          ]
+        }
+      ],
+      "notes": "Four India items today; no verified environment or science item from the last 48 hours turned up, so that slot is left empty. Only the Modi tour falls inside the 48-hour window. The RBI decision (4 Dec), the Lok Sabha vote (1 Dec) and the UNESCO henna inscription (3 Dec) are 9-12 days old and are included as the most exam-relevant recent items. Outlets disagreed on the RBI hike (one reported 25 bps to 5.75%; the RBI release and most outlets reported 50 bps to 6.00%). The Rajya Sabha and state-ratification status of the 132nd Amendment was not verified, and the Czech Strategic Partnership and the India-EU FTA signing expectations come from secondary reports with no MEA primary page. Check these before memorising."
+    },
+    "fsot": {
+      "lenses": [
+        {
+          "story": 1,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "Washington's core interests are the security relationship, the 2016 ten-year military aid MOU, and hostage, Gaza and Iran diplomacy. State's Bureau of Near Eastern Affairs and the NSC would manage a transition, while Congress (not the executive alone) controls FMF appropriations. No official US position was reported, so treat it as unknown. On procedure, a new Israeli government needs only a simple majority of those voting in its confidence vote, so 58-50 suffices even though it is below 61 of 120.",
+          "static": "Parliamentary systems: confidence votes, constructive no-confidence, minority governments, and Israel's lack of a single written constitution (Basic Laws instead).",
+          "facts": [
+            "The Knesset is a unicameral parliament with 120 seats; 61 is an absolute majority.",
+            "Israel has no single written constitution; Basic Laws serve as constitutional building blocks.",
+            "A 2016 US-Israel MOU provides $38 billion in military aid over FY2019-FY2028.",
+            "A state commission of inquiry is established under Israel's Commissions of Inquiry Law of 1968."
+          ],
+          "mcq": {
+            "question": "How many seats does Israel's Knesset have?",
+            "options": [
+              "100",
+              "120",
+              "150",
+              "180"
+            ],
+            "answer": 1,
+            "explain": "The Knesset has 120 members, so a bloc needs 61 seats for an absolute majority."
+          },
+          "essay": "Should the US publicly engage with a new Israeli government on its first week in office, or hold back until its coalition is stable? Argue one side."
+        },
+        {
+          "story": 2,
+          "areas": [
+            "World History and Geography",
+            "Economics",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "The US interest is freedom of navigation and stable energy flows, enforced by the Navy (NAVCENT/Fifth Fleet in Bahrain) under presidential commander-in-chief authority, with sanctions run by Treasury OFAC and State. Congress's War Powers Resolution (1973) and the question of authorization for a blockade, itself an act of war in law of armed conflict terms, are the key legal debates. Allies and Gulf partners and the UN Security Council are the diplomatic venues.",
+          "static": "Straits and transit passage under UNCLOS, chokepoints in energy markets, and the US position that navigational provisions of UNCLOS reflect customary law.",
+          "facts": [
+            "Roughly a fifth of global oil consumption passes through the Strait of Hormuz.",
+            "UNCLOS Part III gives ships and aircraft the right of transit passage through international straits.",
+            "The US has signed but never ratified UNCLOS, yet treats its navigation provisions as customary law.",
+            "The US Fifth Fleet is headquartered in Manama, Bahrain."
+          ],
+          "mcq": {
+            "question": "Which statement best describes the US position on the UN Convention on the Law of the Sea (UNCLOS)?",
+            "options": [
+              "The US ratified it in 1994 and is bound as a full party",
+              "The US has not ratified it but accepts its navigation rules as customary international law",
+              "The US has rejected all of its navigation provisions as non-binding",
+              "The US withdrew from it after the 2003 Iraq war"
+            ],
+            "answer": 1,
+            "explain": "The Senate has never given advice and consent to UNCLOS, but successive administrations treat its navigational provisions as customary law."
+          },
+          "essay": "Is a naval blockade of a rival's ports a justified tool to reopen a chokepoint, or does it risk escalation that outweighs the benefit? Argue one side."
+        },
+        {
+          "story": 3,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "The US supports Saudi air defense and wants de-escalation to protect Gulf partners, shipping and the UN-led peace track, while Congress has long debated limits on support for the Saudi-led coalition under the War Powers Resolution. State designated the Houthis (Ansarallah) a Foreign Terrorist Organization in 2025, which shapes sanctions and aid. Relevant actors are the State Department's NEA bureau, Treasury OFAC and CENTCOM.",
+          "static": "Yemen's conflict: the 2014 Houthi takeover of Sanaa, the 2015 Saudi-led intervention, UNSCR 2216, and the 2022 UN-brokered truce.",
+          "facts": [
+            "Houthi forces took Sanaa in September 2014, prompting the Saudi-led coalition's intervention in March 2015.",
+            "UN Security Council Resolution 2216 (2015) imposed an arms embargo on Houthi leaders and allied forces.",
+            "A UN-brokered truce began in April 2022 and substantially reduced fighting.",
+            "The US designated the Houthis a Foreign Terrorist Organization effective March 2025."
+          ],
+          "mcq": {
+            "question": "UN Security Council Resolution 2216 (2015) on Yemen primarily did which of the following?",
+            "options": [
+              "Authorized a UN peacekeeping force in Sanaa",
+              "Imposed an arms embargo on Houthi leaders and their allies",
+              "Established a no-fly zone over all of Yemen",
+              "Recognized the Houthi authorities as Yemen's government"
+            ],
+            "answer": 1,
+            "explain": "Resolution 2216 demanded the Houthis withdraw from seized areas and extended an arms embargo to them and forces allied with them."
+          },
+          "essay": "Should Washington condition support for Saudi defense on a Saudi commitment to return to the UN peace track? Argue for or against."
+        },
+        {
+          "story": 4,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "Estonia is a NATO ally, so the US interest is deterrence on the Alliance's eastern flank, and Article 5 is the key commitment. The US works through NATO, EUCOM and State's Bureau of European and Eurasian Affairs; the Senate gave advice and consent to the NATO treaty in 1949. The border closure is also a matter of EU Schengen external border rules and of humanitarian exceptions for people crossing.",
+          "static": "NATO Article 5 collective defense, the Baltic states' accession in 2004, and NATO enhanced Forward Presence battlegroups.",
+          "facts": [
+            "Estonia joined both NATO and the European Union in 2004.",
+            "Article 5 of the North Atlantic Treaty treats an armed attack on one ally as an attack on all.",
+            "The UK leads the NATO battlegroup stationed at Tapa, Estonia, since 2017.",
+            "Article 5 has been invoked once, after the September 11, 2001 attacks."
+          ],
+          "mcq": {
+            "question": "What does Article 5 of the North Atlantic Treaty commit each ally to do if another is attacked?",
+            "options": [
+              "Send troops automatically within 48 hours",
+              "Take such action as it deems necessary, including the use of armed force",
+              "Immediately declare war on the aggressor",
+              "Refer the matter solely to the UN Security Council"
+            ],
+            "answer": 1,
+            "explain": "Article 5 leaves each ally to decide the action it deems necessary, which may include armed force; it is not automatic."
+          },
+          "essay": "Should the US press its Baltic allies to keep borders with Russia open for civilians, or back their right to close them? Argue one side."
+        },
+        {
+          "story": 5,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "The US interests are ending mass atrocity and famine, limiting Gulf and Russian influence and preserving a regional order; it works with Saudi Arabia, the UAE and Egypt in the diplomatic Quad. State, USAID's successor functions and Treasury sanctions are the tools; the US made a genocide determination against the RSF in January 2025. The UAE exit is thinly sourced, so treat it as unconfirmed.",
+          "static": "Sudan's war from April 2023 between the army (SAF) and Rapid Support Forces (RSF), the Quad mediation format, and the Genocide Convention's legal definition.",
+          "facts": [
+            "Sudan's war began on 15 April 2023 between the SAF and the RSF.",
+            "El Fasher is the capital of North Darfur state.",
+            "The Sudan Quad consists of the US, Saudi Arabia, the UAE and Egypt.",
+            "The US determined in January 2025 that RSF forces and allied militias committed genocide in Darfur."
+          ],
+          "mcq": {
+            "question": "Which of these states is NOT a member of the diplomatic Quad on Sudan?",
+            "options": [
+              "Saudi Arabia",
+              "Egypt",
+              "Qatar",
+              "United Arab Emirates"
+            ],
+            "answer": 2,
+            "explain": "The Quad is the US, Saudi Arabia, the UAE and Egypt; Qatar is not a member."
+          },
+          "essay": "If a Gulf partner is credibly accused of arming a party to the conflict, should the US sanction it or keep it in the mediation? Argue one side."
+        },
+        {
+          "story": 6,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "Washington's interest is cultural diplomacy and soft power, but its role is limited: the US announced in July 2025 that it would leave UNESCO, effective 31 December 2026, and has never joined the 2003 Convention. State's Bureau of International Organization Affairs handles UNESCO policy. Cultural property protection is pursued instead through bilateral agreements under the 1983 Cultural Property Implementation Act.",
+          "static": "UNESCO's 2003 Convention for the Safeguarding of the Intangible Cultural Heritage, its Representative List, and joint multinational nominations.",
+          "facts": [
+            "The 2003 Convention entered into force in 2006 and created the Representative List and the Urgent Safeguarding List.",
+            "The US is not a party to the 2003 Intangible Cultural Heritage Convention.",
+            "The US announced in July 2025 it would withdraw from UNESCO effective 31 December 2026.",
+            "Multinational nominations, such as the Christmas Eve tradition, let several states share one inscription."
+          ],
+          "mcq": {
+            "question": "Which UNESCO instrument created the Representative List of the Intangible Cultural Heritage of Humanity?",
+            "options": [
+              "1972 World Heritage Convention",
+              "1954 Hague Convention",
+              "2003 Convention for the Safeguarding of the Intangible Cultural Heritage",
+              "1970 Convention on Illicit Traffic in Cultural Property"
+            ],
+            "answer": 2,
+            "explain": "The 2003 Convention established the Representative List; the 1972 Convention covers tangible World Heritage sites."
+          },
+          "essay": "Does the US lose more than it gains by being outside UNESCO's cultural heritage system? Argue one side."
+        },
+        {
+          "story": 7,
+          "areas": [
+            "World History and Geography"
+          ],
+          "angle": "The US angle is modest: cultural heritage protection and archaeology partnerships. State's Cultural Heritage Center in the Bureau of Educational and Cultural Affairs runs the Ambassadors Fund for Cultural Preservation, and the Cultural Property Implementation Act of 1983 implements the 1970 UNESCO Convention. The link to Scipio is only a possibility, so avoid treating it as established.",
+          "static": "The Second Punic War (218-201 BC): Hannibal, Scipio Africanus, Carthaginian control of Iberia, and the war's end at Zama.",
+          "facts": [
+            "Scipio Africanus captured Carthago Nova (modern Cartagena) in 209 BC during the Second Punic War.",
+            "Carthago Nova was founded by the Carthaginian general Hasdrubal around 228 BC.",
+            "Rome defeated Hannibal at the Battle of Zama in 202 BC.",
+            "Carthage's Iberian holdings were valuable largely for silver mines."
+          ],
+          "mcq": {
+            "question": "During which conflict did Scipio capture Carthago Nova in 209 BC?",
+            "options": [
+              "First Punic War",
+              "Second Punic War",
+              "Third Punic War",
+              "Social War"
+            ],
+            "answer": 1,
+            "explain": "Scipio's 209 BC capture of Carthago Nova was a turning point in the Second Punic War (218-201 BC)."
+          },
+          "essay": "Should the US fund archaeological preservation abroad as a foreign policy tool, or is it a low priority? Argue one side."
+        }
+      ],
+      "desk": [
+        {
+          "headline": "Fed raises federal funds target range by 25 basis points to 4 to 4.25 percent in a unanimous vote",
+          "category": "Economy",
+          "areas": [
+            "Economics",
+            "Mathematics and Statistics"
+          ],
+          "summary": "On December 9, 2026 the FOMC raised the target range for the federal funds rate by one quarter percentage point, to 4 to 4-1/4 percent. The vote was 12-0. The statement says activity is expanding at a strong pace and inflation remains elevated.",
+          "why": "The FSOT economics section tests monetary policy tools, the Fed's dual mandate and how interest rates affect inflation and growth. Revise the FOMC's structure, the federal funds rate, and the link between a rate hike and aggregate demand.",
+          "facts": [
+            "FOMC raised the target range by 1/4 percentage point on December 9, 2026.",
+            "New target range is 4 to 4-1/4 percent.",
+            "The vote was 12-0 with no dissents.",
+            "The statement describes inflation as elevated and cites the Fed's 2 percent goal."
+          ],
+          "mcq": {
+            "question": "The FOMC raised its target range by 25 basis points from 3.75-4.00 percent. What is the new upper bound of the range?",
+            "options": [
+              "4.00 percent",
+              "4.25 percent",
+              "4.50 percent",
+              "4.75 percent"
+            ],
+            "answer": 1,
+            "explain": "25 basis points is 0.25 percentage points, so the upper bound rises from 4.00 to 4.25 percent, matching the announced 4 to 4-1/4 percent range."
+          },
+          "sources": [
+            {
+              "name": "Federal Reserve, FOMC statement, Dec. 9, 2026",
+              "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Congress races a Friday December 11 deadline to avert a fourth shutdown of this Congress",
+          "category": "Government",
+          "areas": [
+            "U.S. Government, History, and Society",
+            "Mathematics and Statistics"
+          ],
+          "summary": "Government funding was due to lapse at the end of Friday, December 11. The House passed a stopgap through March 19, 2027 by 344-74. Senate Republicans were pushing a broader package that would add the farm bill, the NDAA and a FISA 702 extension. Democrats sought an amendment barring offensive use of Pentagon funds in the Iran war. The final outcome was not confirmed at the time of writing.",
+          "why": "The FSOT tests the congressional appropriations process, continuing resolutions and the separation of powers over the power of the purse. Revise the Antideficiency Act, the Senate 60-vote cloture threshold, and the role of war powers.",
+          "facts": [
+            "The House stopgap funds the government through March 19, 2027.",
+            "The House passed the stopgap 344-74 with bipartisan support.",
+            "Last year's full shutdown lasted a record 43 days.",
+            "The Senate package would combine funding with the farm bill, the NDAA, extra FAA funding and FISA 702."
+          ],
+          "mcq": {
+            "question": "The House passed its stopgap 344-74. Roughly what share of the 418 votes cast were in favor?",
+            "options": [
+              "About 62 percent",
+              "About 72 percent",
+              "About 82 percent",
+              "About 92 percent"
+            ],
+            "answer": 2,
+            "explain": "344 divided by 418 is about 0.823, or about 82 percent."
+          },
+          "sources": [
+            {
+              "name": "GPB, Republicans on divergent paths to avoid another shutdown, Dec. 9, 2026",
+              "url": "https://www.gpb.org/news/2026/12/09/republicans-are-on-divergent-paths-they-try-avoid-another-government-shutdown"
+            }
+          ]
+        },
+        {
+          "headline": "Rubio's year-end press conference: Ukraine peace 'not on the verge of resolution'",
+          "category": "Foreign policy",
+          "areas": [
+            "U.S. Government, History, and Society",
+            "World History and Geography"
+          ],
+          "summary": "On December 9, 2026 Secretary of State Marco Rubio held his year-end news conference at the State Department. He rejected Zelenskyy's claim that the US does not want Ukraine to win, calling it 'an ungrateful statement', and said the war is not on the verge of a resolution. He also fielded questions on Iran, Cuba, Venezuela, NATO and the upcoming G20.",
+          "why": "Candidates should know the Secretary of State's role and the department's relationship with the National Security Council. Rubio holds both the State and national security adviser posts, so revise how the two roles interact and how the US frames its Ukraine and NATO policy.",
+          "facts": [
+            "Rubio held the briefing on Wednesday, December 9, 2026.",
+            "Rubio holds both secretary of state and national security adviser roles.",
+            "He called Zelenskyy's remark 'an ungrateful statement'.",
+            "He said the war is not 'on the verge of a resolution'."
+          ],
+          "mcq": {
+            "question": "Which two offices does Marco Rubio currently hold at the same time?",
+            "options": [
+              "Secretary of State and Secretary of Defense",
+              "Secretary of State and national security adviser",
+              "Secretary of State and UN ambassador",
+              "Secretary of State and Vice President"
+            ],
+            "answer": 1,
+            "explain": "The PBS report on the briefing says he holds both roles, secretary of state and national security adviser."
+          },
+          "sources": [
+            {
+              "name": "PBS NewsHour, Rubio holds year-end news conference",
+              "url": "https://www.pbs.org/newshour/world/watch-live-rubio-holds-year-end-news-conference"
+            }
+          ]
+        },
+        {
+          "headline": "US hosts G20 Leaders' Summit at Trump National Doral, December 14-15",
+          "category": "World",
+          "areas": [
+            "World History and Geography",
+            "Economics"
+          ],
+          "summary": "The 21st G20 Leaders' Summit opens December 14, 2026 at Trump National Doral Miami, the first in South Florida. The US presidency theme is 'Growth through Deregulation, Energy Abundance, and Innovation'. South Africa was excluded from ministerial meetings and not invited. The White House says the venue is hosting at cost.",
+          "why": "The G20 is a recurring exam topic in multilateral economics and diplomacy. Revise G20 membership and the rotating presidency, and how it differs from the G7.",
+          "facts": [
+            "The summit is scheduled for December 14-15, 2026.",
+            "It is the 21st annual G20 Leaders' Summit.",
+            "It is the first G20 summit held in South Florida.",
+            "The White House says Doral hosts at cost with no profit."
+          ],
+          "mcq": {
+            "question": "Where is the 2026 G20 Leaders' Summit being held?",
+            "options": [
+              "Washington, D.C.",
+              "Trump National Doral, Florida",
+              "Camp David, Maryland",
+              "New York City"
+            ],
+            "answer": 1,
+            "explain": "The City of Doral and CBS report the summit is at Trump National Doral Miami on December 14-15, 2026."
+          },
+          "sources": [
+            {
+              "name": "City of Doral, Doral at the Center of G20",
+              "url": "https://www.cityofdoral.com/Elected-officials/Christi-Fraga/Doral-at-the-Center-of-G20"
+            },
+            {
+              "name": "Council on Foreign Relations (Global Affairs), G20 leaders are headed to Miami",
+              "url": "https://globalaffairs.org/commentary/analysis/g20-leaders-are-headed-miami-what-expect-2026-summit"
+            }
+          ]
+        },
+        {
+          "headline": "Iran war: Rubio says economic pressure will continue as Hormuz stays contested",
+          "category": "World",
+          "areas": [
+            "World History and Geography",
+            "Economics"
+          ],
+          "summary": "Al Jazeera's December 10 live coverage reported Rubio saying economic pressure against Iran will continue. Treasury Secretary Bessent said on December 8 that the US sanctions campaign, called Operation Economic Outcast, had sharply cut Tehran's revenues. Iran's navy said the Strait of Hormuz will not be opened until its demands are met.",
+          "why": "Sanctions, chokepoints and war powers are all testable. Revise the Strait of Hormuz's role in oil shipping, how economic sanctions work, and Congress's war powers authority.",
+          "facts": [
+            "Rubio said economic pressure on Iran will continue (Dec. 10 report).",
+            "Bessent said Operation Economic Outcast sharply reduced Iran's revenues (Dec. 8).",
+            "Iran's navy said Hormuz stays closed until its demands are met.",
+            "Democrats seek to bar offensive use of Pentagon funds in the Iran war."
+          ],
+          "mcq": {
+            "question": "Which Cabinet official said Operation Economic Outcast had sharply reduced Iran's revenues?",
+            "options": [
+              "Treasury Secretary Scott Bessent",
+              "Defense Secretary Pete Hegseth",
+              "Commerce Secretary",
+              "Attorney General"
+            ],
+            "answer": 0,
+            "explain": "Al Jazeera's coverage attributes the December 8 statement to Treasury Secretary Scott Bessent."
+          },
+          "sources": [
+            {
+              "name": "Al Jazeera live blog, Dec. 10, 2026",
+              "url": "https://aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue"
+            }
+          ]
+        }
+      ],
+      "notes": "Five Washington items today; no Society or History item was verified in time. The funding-deadline outcome (December 11) was unconfirmed, so check it before relying on it. The Iran item rests on Al Jazeera live coverage rather than a full article, so treat its details as less firmly verified. No Supreme Court item was found. The G20 item draws on pre-event coverage."
+    }
+  },
+  "counsel": {
+    "overview": "Today's stories share one pattern: contested chokepoints and frontiers, where each side tests how much pressure the other will absorb. Hormuz, Riyadh's skyline and Estonia's border crossings are all places where cheap tools such as mines, drones and concrete blocks carry large strategic weight. Israel's change of prime minister adds a reckoning over 7 October just as its neighbours escalate. In Sudan, outside patrons are shaping a war while the mediation framework thins. Culture and history run through the same theme, since UNESCO's lists and the Cartagena skulls show that identity and old violence are still contested ground.",
+    "omens": [
+      {
+        "title": "Chokepoints are the new battlefield",
+        "detail": "Hormuz (story 2) and the Houthi strikes on Riyadh (story 3) show cheap weapons putting pressure on global energy and Gulf economic symbols. Muninn's 1980s Tanker War precedent shows how escorts and mines can slide into direct clashes."
+      },
+      {
+        "title": "Borders harden, mediators weaken",
+        "detail": "Estonia's closed crossings (story 4) and the reported UAE exit from the Sudan Quad (story 5) both show frameworks for contact and mediation losing ground. Muninn's Berlin Wall and Darfur precedents suggest 'temporary' ruptures can last."
+      },
+      {
+        "title": "A new Israeli government meets a regional crisis",
+        "detail": "Eisenkot's minority government (story 1) takes office as the Iran standoff (story 2) and the Houthi-Saudi exchange (story 3) escalate. His promised inquiry into 7 October echoes the Agranat Commission, where the political reckoning mattered as much as the findings."
+      },
+      {
+        "title": "The past is contested ground",
+        "detail": "UNESCO's heritage listings (story 6) and the Cartagena skulls (story 7) show how heritage and ancient violence are used to define identity. Both remain open to dating and attribution questions."
+      }
+    ],
+    "method": "Huginn searched today's news first. Muninn then flew one memory flight per story, in parallel, to find what led up to it, while the UPSC and FSOT researchers wrote exam lenses and desks. Odin's counsel combines both ravens' reports. The ravens use live web search, so check early figures against the linked sources."
+  }
+}
