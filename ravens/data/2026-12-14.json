@@ -1,0 +1,1103 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T00:34:59+00:00",
+  "huginn": {
+    "date": "2026-12-14",
+    "overview": "The world looks like it is bargaining while still fighting. Israel has changed prime minister, the US-brokered Russia-Ukraine talks are grinding on, and the Hormuz standoff with Iran is unresolved. Wars in eastern Congo and on the Thai-Cambodian border remain unsettled, and archaeology and culture supply a note of long-run perspective.",
+    "stories": [
+      {
+        "headline": "Eisenkot ousts Netanyahu as Israel's prime minister in a 58-50 Knesset vote",
+        "category": "geopolitics",
+        "region": "Middle East",
+        "summary": "On December 10, 2026 the Knesset approved Gadi Eisenkot's government 58-50, making him Israel's 15th prime minister and ending Netanyahu's latest term. Eisenkot took office after the inconclusive October 27 election. Reports say he won through abstentions by Arab members outside his coalition and by ultra-Orthodox lawmakers who had earlier backed Netanyahu. Accounts differ on whether the Joint List abstained or was absent.",
+        "analysis": "Eisenkot is a former army chief of staff, so this is a change of leader that does not clearly change security posture. Netanyahu has already attacked the new government as dependent on Arab lawmakers, and he urged it to hold Israel's positions in Gaza and southern Lebanon. The new government inherits the Gaza ceasefire, the Lebanon front and the Iran confrontation, with a thin and fragile base.",
+        "watch": "Whether Eisenkot keeps Israeli forces in Gaza and southern Lebanon, and whether his minority coalition survives its first budget and security tests.",
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+          },
+          {
+            "name": "Al-Monitor",
+            "url": "https://www.al-monitor.com/originals/2026/12/eisenkot-becomes-israels-prime-minister-ousting-netanyahu"
+          },
+          {
+            "name": "Ynetnews",
+            "url": "https://ynetnews.com/article/sy9fswug7e"
+          }
+        ]
+      },
+      {
+        "headline": "Ukraine, the US and Europe weigh next steps in talks with Russia",
+        "category": "geopolitics",
+        "region": "Europe",
+        "summary": "Al Jazeera reported on December 10 that Ukraine, the US and Europe are weighing further talks with Russia. US envoy Jared Kushner warned that efforts to end the war still face significant challenges. Russia and Ukraine held US-brokered talks in Abu Dhabi on November 10, their first since February.",
+        "analysis": "The pattern since February is repeated rounds of talks, each followed by a pause. Neither side has moved on the core issues of territory and security guarantees. Kyiv says it cannot trust Moscow to honour a deal without firm US backing. A weekly US-Ukraine-European coordination meeting shows Europe is trying to stay inside a process Washington leads.",
+        "watch": "Whether any frontline freeze or prisoner swap is formally agreed, and what security guarantees Washington will actually commit to.",
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+          },
+          {
+            "name": "Kathmandu Post (Reuters)",
+            "url": "https://kathmandupost.com/world/2026/11/10/russia-and-ukraine-hold-us-backed-talks-after-trump-says-broad-deal-is-possible"
+          }
+        ]
+      },
+      {
+        "headline": "Kabila-led rebels push toward Uvira as Congolese flee into Burundi",
+        "category": "geopolitics",
+        "region": "Africa",
+        "summary": "Africanews reported on December 2 that thousands of Congolese were crossing into Burundi amid renewed fighting in eastern DR Congo. The rebel Front for the Refoundation of the Nation, led by former president Joseph Kabila, has reportedly seized two key towns on its way toward Uvira. Reuters reported that the rebels paused their southward advance after the gains.",
+        "analysis": "A rebel movement led by a former head of state is a new element in a war previously defined by M23 and Rwanda. Uvira sits on Lake Tanganyika next to Burundi, so fighting there risks drawing in Burundian forces. The refugee flow strains Burundi, which is itself poor, and an Ebola outbreak in Ituri complicates the humanitarian picture.",
+        "watch": "Whether the rebels resume the advance on Uvira and whether Burundi moves troops to defend it.",
+        "sources": [
+          {
+            "name": "Africanews",
+            "url": "https://www.africanews.com/2026/12/02/thousands-of-congolese-flee-into-burundi-amid-renewed-fighting/"
+          },
+          {
+            "name": "ThePrint (Reuters)",
+            "url": "https://theprint.in/world/congo-rebels-pause-southern-advance-towards-strategic-city-after-key-gains/3114727/"
+          }
+        ]
+      },
+      {
+        "headline": "Strait of Hormuz remains the bargaining chip in US-Iran diplomacy",
+        "category": "geopolitics",
+        "region": "Middle East / Gulf",
+        "summary": "The most recent detailed reporting is from early November 2026. At that point Iran said it would reopen the strait two days after a deal with the US, and set conditions including oil-sanction waivers, unfrozen assets and an end to fighting on all fronts including Lebanon. Iran also wants the US to recognise an Iran-Oman arrangement for administering passage. Mediators in Tehran and Qatar were working to shorten the timeline.",
+        "analysis": "The strait has become leverage for both sides. Iran trades reopening for sanctions relief, and Washington keeps up economic pressure and a blockade. The Iran-Oman management proposal would give Tehran a legal claim over a waterway that carries a large share of the world's seaborne oil. Israel's change of government adds another variable to Washington's calculations.",
+        "watch": "Whether a phased US-Iran deal is signed and whether shipping through Hormuz actually resumes.",
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/1/iran-and-us-explore-diplomacy-amid-rising-threats-of-war"
+          },
+          {
+            "name": "Boston Globe",
+            "url": "https://www.bostonglobe.com/2026/11/02/world/iran-says-it-would-reopen-strait-hormuz-2-days-part-us-deal/"
+          },
+          {
+            "name": "Al-Monitor",
+            "url": "https://www.al-monitor.com/originals/2026/09/us-and-iran-discuss-phased-deal-reopen-hormuz-and-end-us-blockade-sources-say"
+          }
+        ]
+      },
+      {
+        "headline": "Thailand-Cambodia ceasefire holds, but the border dispute is unresolved",
+        "category": "geopolitics",
+        "region": "Southeast Asia",
+        "summary": "A December 8, 2026 report marks a year since the second round of Thai-Cambodian fighting. That round lasted 20 days and ended in a ceasefire on December 27, 2025. Tensions remain unresolved, and a bridge destroyed in airstrikes was reopened on December 7. An October 2026 Crisis Group report describes a thaw.",
+        "analysis": "The dispute rests on a colonial-era border demarcation and on ancient temple ruins on the frontier, which makes it a question of national identity as well as territory. Both governments have used it for domestic political ends, which makes compromise costly. ASEAN's role in convening talks shows both its use and its limits as a regional mediator.",
+        "watch": "Whether border committees make progress on demarcation, or the trade and fuel restrictions of the past year are eased.",
+        "sources": [
+          {
+            "name": "Asia News Network",
+            "url": "https://asianews.network/one-year-after-renewed-cambodia-thailand-fighting-questions-remain-over-ceasefire/"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2025/12/22/thailand-and-cambodia-agree-to-meet-amid-renewed-cross-border-fighting"
+          }
+        ]
+      },
+      {
+        "headline": "Archaeology magazine's top 10 of 2026 includes a possible world's oldest shipwreck off Kekova",
+        "category": "history",
+        "region": "Türkiye / Mediterranean",
+        "summary": "Archaeology magazine's Top 10 Discoveries of 2026 has two entries from Türkiye. One is a Bronze Age shipwreck off Kekova on the Antalya coast, whose amphorae are reported as about 4,500 to 4,700 years old; the magazine's feature is titled 'A Ship for the Ages'. The other is Neolithic architecture at Sefertepe in Şanlıurfa province near the Syrian border. The shipwreck was first reported in October 2026.",
+        "analysis": "If the dating holds, the wreck pushes back the evidence for organised seaborne trade in the eastern Mediterranean to the Early Bronze Age. Sefertepe belongs to the same upland region of southeast Anatolia as Göbekli Tepe, which reshaped the view that monumental building came before farming. Coverage hedges the 'oldest' claim.",
+        "watch": "Peer-reviewed dating of the Kekova wreck and further excavation reports from Sefertepe.",
+        "sources": [
+          {
+            "name": "Archaeology magazine",
+            "url": "https://archaeology.org/collection/top-10-discoveries-of-2026/"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://aljazeera.com/news/2026/10/14/worlds-oldest-shipwreck-found-off-coast-of-turkiye"
+          },
+          {
+            "name": "Türkiye Today",
+            "url": "https://www.turkiyetoday.com/culture/two-finds-from-turkiye-make-2026s-top-10-archaeology-list-3234229"
+          }
+        ]
+      },
+      {
+        "headline": "National Museum of Korea reports record visitor numbers in 2026",
+        "category": "culture",
+        "region": "East Asia",
+        "summary": "A Korea.net item dated November 20, 2026 says the National Museum of Korea has drawn 6,508,259 visitors so far this year, a record. The Gwangju Biennale opened in September under the theme 'You Must Change Your Life', and the DMZ documentary festival also ran in September.",
+        "analysis": "Record museum attendance fits a wider pattern in which South Korea treats culture as national policy and soft power, through museums, festivals and the Korean wave. State-backed institutions build visitor numbers that also serve diplomacy and tourism. Cultural capacity now sits alongside economic and military power in how middle powers present themselves.",
+        "watch": "Year-end attendance figures and the 2027 exhibition programmes of major Asian national museums.",
+        "sources": [
+          {
+            "name": "Korea.net",
+            "url": "https://www.korea.net/NewsFocus/Culture?id=9&pageIndex=45"
+          }
+        ]
+      }
+    ],
+    "threads_to_watch": [
+      "Eisenkot minority government stability",
+      "Russia-Ukraine frontline freeze and prisoner swap",
+      "Hormuz reopening and US-Iran phased deal",
+      "Kabila-led rebels and Uvira",
+      "Thailand-Cambodia border demarcation",
+      "Kekova shipwreck dating"
+    ],
+    "notes": "Coverage dated 14 December itself was thin, so most stories are developing items from roughly early November to 10 December. Only the Israel story has a firm recent date and well-corroborated reporting. The Iran story rests on reporting no later than early November. The culture story is dated 20 November. The Kekova shipwreck age is reported as both 4,500 and 4,700 years, and the 'oldest' claim is hedged. Coverage of Latin America, the Indo-Pacific (China, Taiwan, India) and Europe beyond Ukraine was limited."
+  },
+  "muninn": {
+    "date": "2026-12-13",
+    "overview": "Several of today's stories are late stages of longer arcs: coalition-built governments, rebel pushes in the Kivus, chokepoint diplomacy and unfinished border settlements. The recent past suggests fragile, multi-party arrangements rarely settle underlying disputes quickly.",
+    "on_this_day": {
+      "year": 1799,
+      "event": "George Washington died at Mount Vernon on December 14, 1799.",
+      "why_it_matters": "Washington's voluntary surrender of power set a template for peaceful transfers of authority, a theme that resonates with a parliamentary change of government like Israel's."
+    },
+    "memories": [
+      {
+        "story": 1,
+        "yesterday": "On Thursday 10 December the Knesset approved Gadi Eisenkot's government 58-50, ending Netanyahu's tenure. Arab members outside the coalition and ultra-Orthodox lawmakers who had previously backed Netanyahu enabled the vote; reports differ on whether Joint List members abstained or were absent. Netanyahu called it a 'fraud and cheat government' and vowed to lead the opposition and topple it.",
+        "backstory": "The October 27, 2026 election left neither Netanyahu nor Eisenkot with a majority in the 120-seat Knesset. Weeks of coalition arithmetic followed, with Likud's Nir Barkat criticising Netanyahu for failing to form a unity government with Eisenkot. Eisenkot, a former IDF chief of staff, became Israel's 15th prime minister at the head of a minority government of fewer than 61 seats.",
+        "precedent": "The June 2021 Bennett-Lapid 'change government' also ousted Netanyahu with a razor-thin, ideologically mixed majority and lasted barely a year. It shows that coalitions united chiefly by opposition to one man tend to be brittle.",
+        "timeline": [
+          {
+            "date": "2026-10-27",
+            "event": "Israeli election leaves neither Netanyahu nor Eisenkot with a majority"
+          },
+          {
+            "date": "2026-12-10",
+            "event": "Knesset approves Eisenkot government 58-50; Netanyahu ousted"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Axios",
+            "url": "https://axios.com/2026/12/10/israel-eisenkot-new-government-sworn-in"
+          },
+          {
+            "name": "Al-Monitor",
+            "url": "https://www.al-monitor.com/originals/2026/12/eisenkot-becomes-israels-prime-minister-ousting-netanyahu"
+          },
+          {
+            "name": "GV Wire",
+            "url": "https://gvwire.com/2026/12/10/israels-knesset-approves-eisenkot-government-in-58-50-vote-ending-netanyahus-tenure/"
+          }
+        ]
+      },
+      {
+        "story": 2,
+        "yesterday": "Coverage of the last few days is thin; the latest detailed reporting dates from mid-November. Around November 14 Kushner said Washington is now focused on brokering direct Russia-Europe engagement, and the Kremlin has resisted European participation in the next round.",
+        "backstory": "The first US-Russia-Ukraine trilateral talks were held in Abu Dhabi in January 2026. The November 10-11 Abu Dhabi round ended without a ceasefire or peace deal but produced a large prisoner exchange. Kushner and Steve Witkoff then met Zelensky and Putin separately. Europe agreed to name five representatives for future talks; Moscow says it has not agreed to their participation.",
+        "precedent": "The 1945 Yalta and Potsdam conferences, where great powers settled Europe's fate largely without the smaller states concerned, are the classic warning. Ukraine and Europe are insisting on a seat at the table to avoid that outcome.",
+        "timeline": [
+          {
+            "date": "2026-01-24",
+            "event": "First trilateral US-Russia-Ukraine talks in Abu Dhabi"
+          },
+          {
+            "date": "2026-11-10",
+            "event": "Abu Dhabi round ends without breakthrough but with a prisoner swap"
+          },
+          {
+            "date": "2026-11-14",
+            "event": "Kushner says he aims to broker Europe-Russia talks"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/14/us-envoy-kushner-says-he-aims-to-broker-europe-russia-talks-on-ukraine"
+          },
+          {
+            "name": "Kyiv Independent",
+            "url": "https://kyivindependent.com/us-now-focused-on-facilitating-direct-engagement-between-russia-europe-kushner-says-after-ukraine-peace-talks/"
+          },
+          {
+            "name": "Axios (Jan 2026)",
+            "url": "https://www.axios.com/2026/01/24/us-russia-ukraine-talks-abu-dhabi"
+          }
+        ]
+      },
+      {
+        "story": 3,
+        "yesterday": "Around December 7-10 the FRN took Luvungi, about 65 km north of Uvira, and pushed toward the city. The IRC said at least 1,725 Congolese crossed into Burundi in a few days. On December 8 the FRN said it held talks with Burundian President Ndayishimiye in Gitega.",
+        "backstory": "Joseph Kabila, the former president, launched the FRN in October 2026 as a new armed and political vehicle. The group is distinct from M23, which seized Uvira in December 2025 and sent tens of thousands of refugees into Burundi. Uvira is a strategic lakeside city on the Burundi border and a key hub in South Kivu.",
+        "precedent": "In 1996-97 Laurent-Désiré Kabila's AFDL swept across eastern Congo with Rwandan and Ugandan backing, beginning from the Uvira area, and toppled Mobutu. It shows how a rebel push from the Kivus can unravel a weak state and draw in neighbours.",
+        "timeline": [
+          {
+            "date": "2025-12",
+            "event": "M23 and allies take Uvira; tens of thousands flee to Burundi"
+          },
+          {
+            "date": "2026-10",
+            "event": "Kabila establishes the FRN"
+          },
+          {
+            "date": "2026-12-08",
+            "event": "FRN reports talks with Ndayishimiye in Gitega"
+          },
+          {
+            "date": "2026-12-10",
+            "event": "Civilians flee as FRN advances toward Uvira"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira"
+          },
+          {
+            "name": "Africanews",
+            "url": "https://www.africanews.com/2026/12/02/thousands-of-congolese-flee-into-burundi-amid-renewed-fighting/"
+          },
+          {
+            "name": "New Times",
+            "url": "https://www.newtimes.co.rw/article/41095/news/africa/kabilas-frn-holds-talks-with-ndayishimiye/amp"
+          },
+          {
+            "name": "Al Jazeera (Dec 2025)",
+            "url": "https://www.aljazeera.com/news/2025/12/19/tens-of-thousands-flee-dr-congo-to-burundi-after-rebel-takeover-of-key-city"
+          }
+        ]
+      },
+      {
+        "story": 4,
+        "yesterday": "Reporting from the last few days is thin. The latest coverage points to a stalemate: Iran's Persian Gulf Strait Authority has said the strait stays blocked until its conditions are met, and Iran says it talks to Oman, not directly to the US, about the strait.",
+        "backstory": "After the 2026 US-Iran confrontation, Iran emerged as the strait's gatekeeper by March. A US naval blockade of Iranian ports followed. A June 17 memorandum of understanding set out commitments, and Tehran is holding the strait largely shut until Washington delivers them. Iran demands the blockade be lifted, reparations and sanctions relief, and proposes Oman as a future co-manager. Talks were reported deadlocked in August.",
+        "precedent": "The 1973 Arab oil embargo showed how control of an energy chokepoint can force great powers to the table. It also showed the leverage fades once the flow resumes, which is why Tehran may be reluctant to reopen the strait.",
+        "timeline": [
+          {
+            "date": "2026-03",
+            "event": "Iran emerges as Hormuz gatekeeper despite Trump threats"
+          },
+          {
+            "date": "2026-06-17",
+            "event": "US-Iran memorandum of understanding"
+          },
+          {
+            "date": "2026-08",
+            "event": "Talks reported deadlocked; strait still largely closed"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera (Aug 13)",
+            "url": "https://aljazeera.com/news/2026/8/13/us-iran-talks-in-deadlock-whats-the-latest"
+          },
+          {
+            "name": "Al Jazeera (Mar 18)",
+            "url": "https://www.aljazeera.com/news/2026/3/18/how-iran-defied-trump-threats-to-emerge-as-strait-of-hormuz-gatekeeper"
+          },
+          {
+            "name": "CFR",
+            "url": "https://www.cfr.org/articles/an-open-for-open-hormuz-deal-could-break-the-iran-stalemate"
+          },
+          {
+            "name": "Gulf News",
+            "url": "https://gulfnews.com/world/mena/inside-irans-hormuz-strategy-keep-trump-from-walking-away-1.500635584"
+          }
+        ]
+      },
+      {
+        "story": 5,
+        "yesterday": "No major new events were reported in the last few days. Tensions on the frontier have persisted, with both sides trading accusations of truce violations and formal meetings yet to resume.",
+        "backstory": "The border dispute dates to colonial-era French-Siamese maps and the Preah Vihear dispute. Fighting flared in July 2025 and a Malaysia-brokered ceasefire followed. The Kuala Lumpur accord was signed on October 26, 2025. Fighting resumed, and defence ministers signed a new ceasefire on December 27, 2025, with ASEAN observers present. Demarcation remains unresolved.",
+        "precedent": "The 1962 ICJ ruling awarded Preah Vihear to Cambodia and the 2013 clarification reaffirmed it, yet the surrounding land stayed contested. Court rulings alone have not settled this border.",
+        "timeline": [
+          {
+            "date": "2025-07",
+            "event": "Border fighting; Malaysia-brokered ceasefire"
+          },
+          {
+            "date": "2025-10-26",
+            "event": "Kuala Lumpur accord signed"
+          },
+          {
+            "date": "2025-12-27",
+            "event": "New ceasefire signed by defence ministers"
+          },
+          {
+            "date": "2026-04",
+            "event": "Thai ceremony at disputed temple draws Cambodian rebuke"
+          }
+        ],
+        "sources": [
+          {
+            "name": "CSIS",
+            "url": "https://www.csis.org/blogs/latest-southeast-asia/latest-southeast-asia-thailand-cambodia-disputes-ongoing-one-year-after"
+          },
+          {
+            "name": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/world/thailand-and-cambodia-sign-new-ceasefire-agreement-to-end-fighting-over-border-disputes"
+          },
+          {
+            "name": "Nation Thailand",
+            "url": "https://www.nationthailand.com/news/asean/40069013"
+          },
+          {
+            "name": "Asia News Network",
+            "url": "https://asianews.network/one-year-after-renewed-cambodia-thailand-fighting-questions-remain-over-ceasefire/"
+          }
+        ]
+      },
+      {
+        "story": 6,
+        "yesterday": "The Top 10 Discoveries of 2026 appears in the January-February 2027 issue, which marks twenty years of the list. Türkiye Today highlighted two Turkish finds on it.",
+        "backstory": "Archaeology magazine has published an annual top-10 list for two decades. The 2026 list spans Saqqara, Herculaneum, KwaZulu-Natal (earliest poison arrows), the Maya site Xultun, Ashur in Iraq and the Kekova ship entry titled 'A Ship for the Ages'. Underwater archaeology off Türkiye's southern coast has long yielded Bronze Age wrecks, notably Uluburun and Cape Gelidonya.",
+        "precedent": "The Uluburun wreck, found in 1982 off Kaş and dated to about 1300 BCE, rewrote understanding of Bronze Age Mediterranean trade. A Kekova find would extend that picture if its age holds.",
+        "timeline": [
+          {
+            "date": "1982",
+            "event": "Uluburun wreck discovered off Türkiye"
+          },
+          {
+            "date": "2026",
+            "event": "Kekova ship named in Archaeology's Top 10"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Archaeology magazine",
+            "url": "https://archaeology.org/collection/top-10-discoveries-of-2026/"
+          },
+          {
+            "name": "Türkiye Today",
+            "url": "https://www.turkiyetoday.com/culture/two-finds-from-turkiye-make-2026s-top-10-archaeology-list-3234229"
+          }
+        ]
+      },
+      {
+        "story": 7,
+        "yesterday": "No distinct event in the last few days. The museum said its 2026 year-to-date visitors reached 6,508,259 as of November 18, passing 2025's total, and expects about 7 million by year-end.",
+        "backstory": "The National Museum of Korea ranked third worldwide in 2025 attendance behind the Louvre and the Vatican Museums, with 6,507,483 visitors. It logged record first-half attendance in 2026 and passed five million by August, about six weeks ahead of 2025's pace.",
+        "precedent": "The British Museum and Louvre grew into mass-tourism institutions through free or cheap entry and blockbuster shows. Museums often gain a cultural soft-power role as their country's profile rises.",
+        "timeline": [
+          {
+            "date": "2026-01-02",
+            "event": "2025 total of 6,507,483 announced"
+          },
+          {
+            "date": "2026-07",
+            "event": "Record first-half attendance"
+          },
+          {
+            "date": "2026-11-18",
+            "event": "2026 year-to-date reaches 6,508,259, passing 2025"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Korea.net",
+            "url": "https://www.korea.net/NewsFocus/Culture/view?articleId=303209"
+          },
+          {
+            "name": "Korea Times",
+            "url": "https://www.koreatimes.co.kr/lifestyle/arts-theater/20260715/national-museum-of-korea-logs-record-first-half-attendance"
+          },
+          {
+            "name": "Korea JoongAng Daily",
+            "url": "https://www.koreajoongangdaily.com/lifestyle/national-museum-of-korea-becomes-no-3-most-visited-museum-worldwide-in-2025/12602073"
+          }
+        ]
+      }
+    ],
+    "notes": "Recent-days coverage was thin for stories 2, 4, 5, 6 and 7. The Hormuz background draws on reporting up to August 2026. Several precedents (1962 ICJ ruling, Uluburun, 1996-97 AFDL, 1973 embargo, 2021 Bennett-Lapid) are drawn from general knowledge. The link between the Kekova entry and any Guinness oldest-shipwreck recognition is unconfirmed. Sefertepe was not found in the sources searched. The National Museum of Korea passed its 2025 total of 6,507,483 in November 2026. The Thailand-Cambodia ceasefire anniversary falls on 27 December 2026."
+  },
+  "exam": {
+    "upsc": {
+      "lenses": [
+        {
+          "story": 1,
+          "papers": [
+            "GS2"
+          ],
+          "topics": [
+            "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests",
+            "Effect of policies and politics of developed and developing countries on India's interests"
+          ],
+          "angle": "A change of PM in Israel matters to India mainly through defence trade, technology cooperation and West Asia diplomacy, not through any direct bilateral dispute. A fragile minority government may affect continuity on the IMEC corridor, I2U2 and Gaza/Lebanon policy. The link is indirect.",
+          "static": "India-Israel relations (recognition 1950, full ties 1992); India's two-state policy; IMEC and I2U2; West Asia policy.",
+          "facts": [
+            "India recognised Israel in September 1950 but established full diplomatic relations only in January 1992.",
+            "The Knesset has 120 members, so 61 seats form a majority.",
+            "Israel has no single codified constitution; it functions through Basic Laws.",
+            "IMEC (India-Middle East-Europe Economic Corridor) was announced at the G20 New Delhi summit in September 2023."
+          ],
+          "mcq": {
+            "question": "India established full diplomatic relations with Israel in which year?",
+            "options": [
+              "1950",
+              "1962",
+              "1992",
+              "2003"
+            ],
+            "answer": 2,
+            "explain": "India recognised Israel in 1950 but opened embassies and full diplomatic ties in January 1992 under the Narasimha Rao government."
+          },
+          "mains": "Examine how political instability in Israel could affect India's strategic, defence and connectivity interests in West Asia. Suggest how India should balance its relations in the region. (250 words)"
+        },
+        {
+          "story": 2,
+          "papers": [
+            "GS2"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Important International institutions, agencies and fora - their structure, mandate"
+          ],
+          "angle": "India has bought discounted Russian crude and defence equipment while refusing to condemn Russia, calling for dialogue and diplomacy. A US-brokered settlement could ease sanctions and energy-price pressure that touch India, but also reshape European security and Russia-China alignment. India's strategic autonomy is tested by how any deal is structured.",
+          "static": "Budapest Memorandum 1994; NPT; strategic autonomy; India's abstentions on Ukraine at UNSC and UNGA; sanctions and oil price cap.",
+          "facts": [
+            "Under the 1994 Budapest Memorandum, Ukraine gave up Soviet-era nuclear weapons and joined the NPT as a non-nuclear state.",
+            "Budapest Memorandum security assurances were given by the US, UK and Russia.",
+            "India has repeatedly stated that 'this is not an era of war' and favoured dialogue and diplomacy.",
+            "Russia is a leading supplier of India's crude oil imports and military hardware."
+          ],
+          "mcq": {
+            "question": "The 1994 Budapest Memorandum on Security Assurances is associated with Ukraine's accession to which treaty?",
+            "options": [
+              "Treaty on the Non-Proliferation of Nuclear Weapons",
+              "Comprehensive Nuclear-Test-Ban Treaty",
+              "Missile Technology Control Regime",
+              "Treaty on the Prohibition of Nuclear Weapons"
+            ],
+            "answer": 0,
+            "explain": "Ukraine acceded to the NPT as a non-nuclear-weapon state in December 1994, in exchange for assurances on its sovereignty and borders."
+          },
+          "mains": "The Russia-Ukraine conflict has tested India's policy of strategic autonomy. Discuss how a negotiated settlement could affect India's energy, defence and diplomatic interests. (250 words)"
+        },
+        {
+          "story": 3,
+          "papers": [
+            "GS2",
+            "Prelims"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Important International institutions, agencies and fora - their structure, mandate"
+          ],
+          "angle": "India's link is indirect: it has long been a major troop contributor to UN missions in DR Congo and has growing mineral, energy and trade interests in Africa. DRC holds cobalt, copper and coltan, which matter for India's critical-minerals and EV supply chains. Instability and refugee flows in the Great Lakes region also test the UN peacekeeping model India supports.",
+          "static": "UN peacekeeping and MONUSCO; Great Lakes region geography; India-Africa Forum Summit; critical minerals diplomacy.",
+          "facts": [
+            "Uvira lies at the northern end of Lake Tanganyika, close to the Burundi border.",
+            "In early 2025 M23 rebels captured Goma and then Bukavu in eastern DR Congo.",
+            "Lake Tanganyika is bordered by Burundi, DR Congo, Tanzania and Zambia.",
+            "India has contributed thousands of peacekeepers to UN missions in the DR Congo."
+          ],
+          "mcq": {
+            "question": "Which one of the following countries does NOT share a shoreline with Lake Tanganyika?",
+            "options": [
+              "Tanzania",
+              "Burundi",
+              "Rwanda",
+              "Zambia"
+            ],
+            "answer": 2,
+            "explain": "Lake Tanganyika is shared by Burundi, DR Congo, Tanzania and Zambia. Rwanda lies to the north without a Tanganyika shoreline."
+          },
+          "mains": "Eastern DR Congo's conflict is driven by both internal grievances and competition for minerals. Discuss its implications for India's Africa policy and UN peacekeeping role. (150 words)"
+        },
+        {
+          "story": 4,
+          "papers": [
+            "GS2",
+            "GS3",
+            "Prelims"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Indian Economy - issues relating to energy"
+          ],
+          "angle": "This is among the most directly relevant stories for India. A large share of India's crude oil, LNG (notably from Qatar) and LPG imports transits Hormuz, so any closure raises import bills, inflation and the current account deficit. It also affects Indian diaspora safety in the Gulf, shipping insurance and Chabahar-linked connectivity.",
+          "static": "Strategic chokepoints; India's energy import dependence and SPR; Chabahar port; Gulf diaspora and remittances.",
+          "facts": [
+            "The Strait of Hormuz links the Persian Gulf with the Gulf of Oman, lying between Iran and Oman.",
+            "Roughly one-fifth of global oil consumption passes through the Strait of Hormuz.",
+            "Qatar, a major LNG supplier to India, exports its LNG through Hormuz.",
+            "Chabahar port lies on the Gulf of Oman, outside the Strait of Hormuz."
+          ],
+          "mcq": {
+            "question": "Consider the following statements about the Strait of Hormuz:\n1. It connects the Persian Gulf with the Gulf of Oman.\n2. It is bordered by Iran and Oman.\n3. It connects the Red Sea with the Gulf of Aden.\nWhich of the statements given above are correct?",
+            "options": [
+              "1 only",
+              "1 and 2 only",
+              "2 and 3 only",
+              "1, 2 and 3"
+            ],
+            "answer": 1,
+            "explain": "Hormuz lies between Iran and Oman's Musandam peninsula and links the Persian Gulf to the Gulf of Oman. The Red Sea-Gulf of Aden link is Bab-el-Mandeb."
+          },
+          "mains": "A disruption in the Strait of Hormuz would expose India's energy security vulnerabilities. Analyse the impact and suggest a multi-pronged strategy to mitigate it. (250 words)"
+        },
+        {
+          "story": 5,
+          "papers": [
+            "GS2",
+            "Prelims"
+          ],
+          "topics": [
+            "India and its neighbourhood - relations",
+            "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests"
+          ],
+          "angle": "India has no direct stake in the dispute, but both states are partners in its Act East Policy and ASEAN-centred diplomacy. The dispute tests ASEAN's capacity for conflict management, relevant to India's interest in a stable Indo-Pacific. The link is indirect.",
+          "static": "ASEAN and its principles of non-interference and consensus; Act East Policy; ICJ and boundary adjudication; Mekong-Ganga Cooperation.",
+          "facts": [
+            "In 1962 the International Court of Justice ruled that the Preah Vihear temple lies in Cambodian territory.",
+            "The Temple of Preah Vihear was inscribed on the UNESCO World Heritage List in 2008.",
+            "Both Thailand and Cambodia are ASEAN members; Cambodia joined in 1999.",
+            "India, Thailand and Cambodia are all members of the Mekong-Ganga Cooperation."
+          ],
+          "mcq": {
+            "question": "In its 1962 judgment on the Temple of Preah Vihear, the International Court of Justice held that the temple was situated in the territory under the sovereignty of:",
+            "options": [
+              "Thailand",
+              "Cambodia",
+              "Laos",
+              "Vietnam"
+            ],
+            "answer": 1,
+            "explain": "The ICJ ruled in 1962 that the temple lies in Cambodian territory, and in 2013 clarified that the judgment covered the whole promontory."
+          },
+          "mains": "Border disputes among ASEAN members test the grouping's consensus-based approach. Discuss the lessons for India's Act East Policy. (150 words)"
+        },
+        {
+          "story": 6,
+          "papers": [
+            "GS1",
+            "Prelims"
+          ],
+          "topics": [
+            "Indian culture - salient aspects of art forms, literature and architecture from ancient to modern times",
+            "Ancient history of India and the world (Harappan maritime trade context)"
+          ],
+          "angle": "The story is not about India, but Bronze Age shipwrecks bear directly on the study of ancient trade networks, including Harappan maritime links with Mesopotamia and the Gulf. It is useful for GS1 and Prelims on archaeology and heritage.",
+          "static": "Harappan maritime trade (Lothal dockyard, Meluhha); underwater archaeology; UNESCO World Heritage sites; Neolithic sites in India.",
+          "facts": [
+            "Lothal in Gujarat is known for a Harappan dockyard and maritime trade links.",
+            "Dholavira, a Harappan city in Gujarat, was inscribed as a UNESCO World Heritage Site in 2021.",
+            "The Uluburun shipwreck off Türkiye's coast dates to roughly the 14th century BCE, the Late Bronze Age.",
+            "Mesopotamian texts refer to the land of Meluhha, usually identified with the Indus region."
+          ],
+          "mcq": {
+            "question": "Which one of the following Harappan sites in India is noted for a dockyard indicating maritime trade?",
+            "options": [
+              "Kalibangan",
+              "Lothal",
+              "Rakhigarhi",
+              "Banawali"
+            ],
+            "answer": 1,
+            "explain": "Lothal in Gujarat has a structure widely interpreted as a dockyard. Kalibangan is known for fire altars and Rakhigarhi for its large size."
+          },
+          "mains": "Discuss the evidence for maritime trade of the Harappan civilisation with Mesopotamia and the Persian Gulf. (150 words)"
+        },
+        {
+          "story": 7,
+          "papers": [
+            "GS1",
+            "Prelims"
+          ],
+          "topics": [
+            "Indian culture - salient aspects of art forms, literature and architecture from ancient to modern times"
+          ],
+          "angle": "The link to India is indirect. It is a useful benchmark for museum policy and cultural soft power, as Korea has invested in museum access and cultural exports. For India it frames questions on museum reform, heritage conservation and cultural diplomacy.",
+          "static": "Museums in India (Indian Museum Kolkata, National Museum Delhi); cultural diplomacy and soft power; Archaeological Survey of India.",
+          "facts": [
+            "The Indian Museum in Kolkata, founded in 1814, is the oldest and largest museum in India.",
+            "The Indian Museum was founded by the Asiatic Society of Bengal.",
+            "The National Museum in New Delhi functions under the Ministry of Culture.",
+            "A Korean legend says Princess Suriratna of Ayodhya married King Kim Suro of Gaya, linking India and Korea."
+          ],
+          "mcq": {
+            "question": "Which one of the following is the oldest and largest museum in India?",
+            "options": [
+              "National Museum, New Delhi",
+              "Salar Jung Museum, Hyderabad",
+              "Indian Museum, Kolkata",
+              "Prince of Wales Museum, Mumbai"
+            ],
+            "answer": 2,
+            "explain": "The Indian Museum in Kolkata, established in 1814 by the Asiatic Society of Bengal, is the oldest and largest museum in India."
+          },
+          "mains": "What role can museums play in cultural diplomacy and heritage education? Suggest reforms to make India's museums more accessible and visitor-friendly. (150 words)"
+        }
+      ],
+      "desk": [
+        {
+          "headline": "Parliament passes Constitution (132nd Amendment) Bill and delimitation package linking 33% women's quota to a larger Lok Sabha",
+          "category": "polity",
+          "papers": [
+            "Prelims",
+            "GS2"
+          ],
+          "summary": "The Lok Sabha passed the Constitution amendment package on 1 December 2026 by 363 votes to 166. The Rajya Sabha cleared it on 3 December by 177 to 65, above the two-thirds threshold. Reports say it enables a Lok Sabha of up to 850 seats and 33% reservation for women in the Lok Sabha and state assemblies from the 2029 elections, with new boundaries. The amendment still needs ratification by at least half of the state legislatures, then presidential assent.",
+          "why": "Delimitation, women's reservation and federal balance in representation are recurring GS2 and Prelims themes. Revise Article 368 (amendment procedure and special majority), Articles 81 and 82 (Lok Sabha composition and readjustment), Article 170 and the Delimitation Commission, and the 106th Amendment (2023).",
+          "facts": [
+            "Lok Sabha vote on the amendment: 363 in favour, 166 against (reported 1 December 2026).",
+            "Rajya Sabha vote: 177 in favour, 65 against (reported 3 December 2026).",
+            "Reports say Lok Sabha strength could rise to a maximum of 850.",
+            "Reports say the amendment needs ratification by at least half of state legislatures before assent."
+          ],
+          "mcq": {
+            "question": "Which procedure applies to a Constitution amendment that affects the representation of states in Parliament?",
+            "options": [
+              "Simple majority in each House only",
+              "Special majority in each House plus ratification by at least half of the state legislatures",
+              "Special majority in each House only",
+              "Two-thirds of state legislatures alone"
+            ],
+            "answer": 1,
+            "explain": "Under Article 368(2), amendments affecting the representation of states in Parliament require a special majority in each House plus ratification by at least half of the state legislatures."
+          },
+          "sources": [
+            {
+              "name": "Deccan Herald: Parliament passes 3 bills for 33% women quota",
+              "url": "https://www.deccanherald.com/india/parliament-passes-3-bills-for-implementation-of-33-women-quota-in-lok-sabha-assemblies-4240622"
+            },
+            {
+              "name": "The Week: Rajya Sabha passes landmark delimitation bills; 177 ayes to 65 noes",
+              "url": "https://www.theweek.in/news/india/2026/12/03/rajya-sabha-passes-landmark-delimitation-bills-177-ayes-to-65-noes.amp.html"
+            },
+            {
+              "name": "Deccan Chronicle: Rajya Sabha clears Delimitation Bill with 177-65 vote",
+              "url": "https://www.deccanchronicle.com/amp/nation/rajya-sabha-clears-delimitation-bill-with-17765-vote-2010587"
+            }
+          ]
+        },
+        {
+          "headline": "UNESCO inscribes henna rituals and practices on the Intangible Cultural Heritage list; India's tally reaches 17",
+          "category": "culture",
+          "papers": [
+            "Prelims",
+            "GS1"
+          ],
+          "summary": "UNESCO inscribed 'Henna: Rituals, Aesthetic and Social Practices' on the Representative List of the Intangible Cultural Heritage of Humanity. It is a multinational inscription that India joined. The Ministry of Culture says India now has 17 elements on UNESCO's intangible heritage lists. The decision came at the 21st session of the Intergovernmental Committee in Xiamen, China, on about 3 December 2026.",
+          "why": "UNESCO heritage listings are a staple Prelims question. Revise the 2003 Convention for the Safeguarding of the Intangible Cultural Heritage, its Representative List, and India's earlier inscriptions such as Deepavali (2025), Kumbh Mela and Durga Puja.",
+          "facts": [
+            "Henna was inscribed as a multinational element that India joined.",
+            "The Ministry of Culture says India now has 17 UNESCO intangible heritage elements.",
+            "The 21st ICH Committee session was held in Xiamen, China.",
+            "The 20th session was held at the Red Fort, New Delhi, in December 2025."
+          ],
+          "mcq": {
+            "question": "Henna rituals were inscribed on which UNESCO list in December 2026?",
+            "options": [
+              "World Heritage List",
+              "Representative List of the Intangible Cultural Heritage of Humanity",
+              "Memory of the World Register",
+              "List of Intangible Cultural Heritage in Need of Urgent Safeguarding"
+            ],
+            "answer": 1,
+            "explain": "Reports say henna was added to the Representative List of the Intangible Cultural Heritage of Humanity under the 2003 Convention."
+          },
+          "sources": [
+            {
+              "name": "Swarajya: UNESCO inscribes henna traditions, India's tally 17",
+              "url": "https://swarajyamag.com/news-brief/unesco-inscribes-henna-traditions-on-intangible-heritage-list-taking-indias-global-cultural-tally-to-17"
+            },
+            {
+              "name": "Newsonair: UNESCO inscribes henna rituals",
+              "url": "https://newsonair.gov.in/unesco-inscribes-henna-rituals-and-practices-on-representative-list-of-intangible-cultural-heritage-of-humanity/"
+            }
+          ]
+        }
+      ],
+      "notes": "Today's India desk has two items instead of five, and both date from 1-4 December rather than the last 48 hours, as coverage dated 12-14 December was thin. Sources conflict on the delimitation package: the bill numbering (131st or 132nd Amendment), exact vote dates, and the baseline Lok Sabha seat count. The Rajya Sabha figures were not confirmed on PRS or PIB, so verify them before memorising. The RBI policy outcome of 4 December is not included because early reports conflicted; check the Governor's statement on rbi.org.in."
+    },
+    "fsot": {
+      "lenses": [
+        {
+          "story": 1,
+          "areas": [
+            "U.S. Government, History, and Society",
+            "World History and Geography"
+          ],
+          "angle": "Washington's interests are the durability of the US-Israel security partnership, Gaza and Iran policy, and normalization diplomacy. The State Department, the Defense Department and Congress, which appropriates Foreign Military Financing, will all work with whatever government emerges. Expect the administration to stress continuity.",
+          "static": "Parliamentary systems and coalition formation. Israel has no single written constitution. It uses Basic Laws and a 120-seat Knesset elected by national proportional representation. Minority governments survive only through abstentions or outside support.",
+          "facts": [
+            "The Knesset has 120 members, so 61 seats is an outright majority.",
+            "Knesset seats are allocated by closed-list proportional representation with an electoral threshold of 3.25 percent.",
+            "Israel's governing framework rests on Basic Laws rather than one written constitution.",
+            "A 2016 US-Israel memorandum pledged $38 billion in military aid over fiscal years 2019 to 2028."
+          ],
+          "mcq": {
+            "question": "How many Knesset seats make up an absolute majority in Israel's 120-member parliament?",
+            "options": [
+              "51",
+              "60",
+              "61",
+              "67"
+            ],
+            "answer": 2,
+            "explain": "A majority of the 120 members is 61. Coalition builders aim for 61 seats, and governments with fewer rely on abstentions or outside support."
+          },
+          "essay": "Should the United States change how it engages with Israel's government when a minority coalition takes office? Argue for or against."
+        },
+        {
+          "story": 2,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "The US aims to end the war on terms that deter renewed Russian aggression, preserve Ukrainian sovereignty and maintain transatlantic unity. The White House and State Department lead diplomacy, the Pentagon and Congress shape military aid, and the Treasury enforces sanctions.",
+          "static": "European security architecture after the Cold War. Ukraine is not a NATO member, so Article 5 of the 1949 Washington Treaty does not cover it. Any settlement raises questions of security guarantees, territorial recognition and sanctions relief.",
+          "facts": [
+            "Russia launched its full-scale invasion of Ukraine on February 24, 2022.",
+            "Russia annexed Crimea in March 2014, a step most states and the UN General Assembly rejected.",
+            "Under the 1994 Budapest Memorandum, Ukraine gave up Soviet-era nuclear weapons in return for assurances on its sovereignty and borders.",
+            "NATO's Article 5 treats an armed attack on one member as an attack on all."
+          ],
+          "mcq": {
+            "question": "Why does NATO's Article 5 collective-defense commitment not currently apply to Ukraine?",
+            "options": [
+              "Ukraine is not a NATO member state",
+              "Article 5 only covers cyberattacks",
+              "Ukraine withdrew from the alliance in 2014",
+              "Article 5 applies only to attacks by nuclear powers"
+            ],
+            "answer": 0,
+            "explain": "Article 5 binds only NATO members. Ukraine has partnered with NATO but has never been admitted."
+          },
+          "essay": "Should the US offer Ukraine binding security guarantees as part of any ceasefire deal with Russia? Argue for or against."
+        },
+        {
+          "story": 3,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "The US interest is to contain a regional war in the Great Lakes, protect civilians and secure critical-mineral supply chains, including cobalt and coltan. State Department bureaus lead diplomacy and refugee assistance, and sanctions authorities can target armed-group leaders and backers.",
+          "static": "Eastern DRC conflict and refugee protection. Refugees fleeing across a border are protected by the 1951 Refugee Convention and its 1967 Protocol, including the non-refoulement principle.",
+          "facts": [
+            "Joseph Kabila was DRC president from 2001 to 2019, succeeding his assassinated father Laurent-Désiré Kabila.",
+            "Uvira lies in South Kivu on the northern shore of Lake Tanganyika, near the Burundi border.",
+            "The UN peacekeeping mission in the DRC, MONUSCO, has operated since 2010.",
+            "The 1951 Refugee Convention's non-refoulement principle bars returning refugees to places where they face persecution."
+          ],
+          "mcq": {
+            "question": "Which principle of international refugee law bars states from returning refugees to territories where their life or freedom would be threatened?",
+            "options": [
+              "Non-refoulement",
+              "Uti possidetis",
+              "Jus cogens reciprocity",
+              "Extradition"
+            ],
+            "answer": 0,
+            "explain": "Non-refoulement is the cornerstone of the 1951 Refugee Convention (Article 33) and is widely regarded as customary international law."
+          },
+          "essay": "Should the US use targeted sanctions or increased aid as its main tool to curb the conflict in eastern DRC? Argue for one."
+        },
+        {
+          "story": 4,
+          "areas": [
+            "Economics",
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "The US interest is freedom of navigation and stable energy flows, plus limiting Iran's nuclear program and regional proxy activity. The Treasury's OFAC administers Iran sanctions, the State Department leads diplomacy, and CENTCOM and the Fifth Fleet protect shipping. Iran's demands for sanctions waivers and unfrozen assets would require executive waiver decisions.",
+          "static": "Chokepoints and the law of the sea. Under UNCLOS, ships in straits used for international navigation enjoy transit passage, which coastal states cannot suspend. The US is not a party to UNCLOS but treats much of it as customary law.",
+          "facts": [
+            "The Strait of Hormuz links the Persian Gulf to the Gulf of Oman and is bordered by Iran and Oman.",
+            "Roughly a fifth of global oil consumption passes through the strait.",
+            "The strait is about 21 nautical miles wide at its narrowest point.",
+            "The US withdrew from the 2015 JCPOA nuclear deal in May 2018."
+          ],
+          "mcq": {
+            "question": "Under the UN Convention on the Law of the Sea, what passage regime applies to ships transiting a strait used for international navigation?",
+            "options": [
+              "Transit passage, which coastal states cannot suspend",
+              "Innocent passage, which coastal states may suspend at will",
+              "Archipelagic sea lanes passage only",
+              "Passage by prior permission of the coastal state"
+            ],
+            "answer": 0,
+            "explain": "UNCLOS Part III gives ships and aircraft transit passage through international straits, and it cannot be suspended."
+          },
+          "essay": "Should the US trade sanctions relief for guaranteed passage through the Strait of Hormuz? Argue for or against."
+        },
+        {
+          "story": 5,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "The US wants stability among Southeast Asian partners and a stronger ASEAN. Thailand is a US treaty ally under the 1954 Manila Pact, and Cambodia is a country where Washington competes with China for influence. Washington has used trade leverage and ASEAN-led mediation to press both sides.",
+          "static": "Border disputes and international adjudication. Colonial-era French-Siamese boundary treaties underlie the Thai-Cambodian dispute. ASEAN follows non-interference and consensus, which limits its enforcement role, while the ICJ has addressed the Preah Vihear temple.",
+          "facts": [
+            "In 1962 the ICJ ruled that Preah Vihear temple lies in Cambodian territory.",
+            "The Manila Pact of 1954 underpins the US treaty alliance with Thailand.",
+            "ASEAN was founded in Bangkok in 1967.",
+            "ASEAN decisions traditionally rest on consensus and non-interference in members' internal affairs."
+          ],
+          "mcq": {
+            "question": "In its 1962 judgment on the Temple of Preah Vihear, the International Court of Justice found that the temple was situated in the territory of which state?",
+            "options": [
+              "Thailand",
+              "Cambodia",
+              "Laos",
+              "It was held jointly by Thailand and Cambodia"
+            ],
+            "answer": 1,
+            "explain": "The ICJ ruled in 1962 that the temple was in Cambodian territory, and Thailand was obliged to withdraw its forces."
+          },
+          "essay": "Is ASEAN-led mediation or direct US pressure the better way to hold the Thai-Cambodian ceasefire? Argue for one."
+        },
+        {
+          "story": 6,
+          "areas": [
+            "World History and Geography"
+          ],
+          "angle": "The US angle is mostly indirect. It concerns cultural heritage diplomacy, US-Türkiye ties as NATO allies, and anti-trafficking of antiquities. The Cultural Property Implementation Act of 1983 implements the 1970 UNESCO Convention.",
+          "static": "Bronze Age Mediterranean trade and the Neolithic Revolution. The Uluburun wreck off southern Türkiye (c. 1300 BCE) shows long-distance exchange in copper, tin and luxury goods. The Neolithic shift to farming and settlement is documented at Anatolian sites such as Çatalhöyük and Göbekli Tepe.",
+          "facts": [
+            "The Uluburun shipwreck, off Kaş in Türkiye, dates to about 1300 BCE and carried copper and tin ingots.",
+            "Göbekli Tepe in southeastern Türkiye dates to roughly 9500 BCE and features monumental stone pillars.",
+            "The Neolithic period is defined by farming, animal domestication and settled village life.",
+            "The 1970 UNESCO Convention targets illicit import, export and transfer of cultural property."
+          ],
+          "mcq": {
+            "question": "Which development most defines the Neolithic Revolution?",
+            "options": [
+              "Shift from foraging to farming and animal domestication",
+              "Widespread iron smelting",
+              "Invention of cuneiform writing",
+              "Rise of maritime empires across the Mediterranean"
+            ],
+            "answer": 0,
+            "explain": "The Neolithic is marked by agriculture, domestication and settled life. Iron smelting and writing came much later."
+          },
+          "essay": "Should the US prioritize funding for overseas cultural heritage preservation in its public diplomacy? Argue for or against."
+        },
+        {
+          "story": 7,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "Record museum attendance illustrates South Korean soft power and cultural diplomacy, which matter to a close US ally. The State Department's Bureau of Educational and Cultural Affairs runs exchanges such as Fulbright, and the US-ROK alliance covers security, trade and technology.",
+          "static": "Soft power and cultural diplomacy. Joseph Nye defined soft power as the ability to attract and persuade rather than coerce. The Korean Wave (Hallyu) and institutions such as national museums extend a state's influence and tourism appeal.",
+          "facts": [
+            "The US-ROK Mutual Defense Treaty was signed on October 1, 1953, after the Korean War armistice.",
+            "The US-Korea Free Trade Agreement (KORUS) entered into force in March 2012.",
+            "The National Museum of Korea is in Seoul's Yongsan district and moved to its current building in 2005.",
+            "Joseph Nye coined the term soft power."
+          ],
+          "mcq": {
+            "question": "Which scholar coined the term soft power to describe a state's ability to attract and persuade rather than coerce?",
+            "options": [
+              "Joseph Nye",
+              "Hans Morgenthau",
+              "Kenneth Waltz",
+              "Samuel Huntington"
+            ],
+            "answer": 0,
+            "explain": "Joseph Nye introduced soft power in 1990. Morgenthau, Waltz and Huntington are associated with realism, neorealism and the clash of civilizations."
+          },
+          "essay": "Should the US invest more in cultural diplomacy with allies such as South Korea, or focus on security and trade? Argue for one."
+        }
+      ],
+      "desk": [
+        {
+          "headline": "Senate passes stopgap funding bill 82-14, averting a shutdown",
+          "category": "Government",
+          "areas": [
+            "U.S. Government, History, and Society"
+          ],
+          "summary": "On Dec. 11, 2026 the Senate approved a House-passed continuing resolution hours before the midnight deadline. It funds the government at current levels through March 19, 2027 and sends the bill to the President. Senate Democrats had blocked a broader package that was to include the NDAA and farm bill.",
+          "why": "Appropriations, continuing resolutions and shutdown dynamics are core to the Congress and power-of-the-purse material. Revise Article I, Section 9 (no money drawn without appropriation), the 12 annual appropriations bills, the Antideficiency Act and the Senate's 60-vote cloture threshold.",
+          "facts": [
+            "The Senate vote was 82-14, per NPR and Roll Call reporting.",
+            "The stopgap keeps funding at current levels through March 19, 2027.",
+            "Congress had passed none of its 12 annual appropriations bills at last report.",
+            "The House passed the stopgap 344-74 before the Senate acted (Bloomberg Government report)."
+          ],
+          "mcq": {
+            "question": "Which constitutional provision is the basis for Congress's control over federal spending that makes a funding lapse possible?",
+            "options": [
+              "Article I, Section 9, Clause 7 (Appropriations Clause)",
+              "Article II, Section 2 (Treaty power)",
+              "Article III, Section 1 (Judicial power)",
+              "Twenty-Seventh Amendment"
+            ],
+            "answer": 0,
+            "explain": "Article I, Section 9, Clause 7 says no money may be drawn from the Treasury except under appropriations made by law, so lapses in appropriations halt non-essential operations."
+          },
+          "sources": [
+            {
+              "name": "NPR: Senate passes stopgap bill, narrowly averting government shutdown",
+              "url": "https://www.npr.org/2026/12/12/nx-s1-6073177/senate-passes-stopgap-bill-narrowly-averting-government-shutdown"
+            },
+            {
+              "name": "Roll Call: Funding extension clears Senate",
+              "url": "http://www.rollcall.com/2026/12/11/funding-extension-clears-senate-avoiding-risk-of-shutdown"
+            },
+            {
+              "name": "Breaking Defense",
+              "url": "https://breakingdefense.com/2026/12/senate-averts-shutdown-passes-funding-stopgap-with-money-for-dod-ai-shipbuilding/"
+            }
+          ]
+        },
+        {
+          "headline": "Fed raises rates a quarter point to 4%-4.25% in unanimous vote",
+          "category": "Economy",
+          "areas": [
+            "Economics"
+          ],
+          "summary": "The FOMC voted 12-0 on Dec. 9, 2026 to raise the federal funds target range by 1/4 point to 4 to 4-1/4 percent. The statement says inflation remains elevated and that activity is expanding at a strong pace.",
+          "why": "Monetary policy tools and the Fed's dual mandate are staple economics topics. Revise how the federal funds rate transmits to borrowing costs, and the difference between tightening and easing.",
+          "facts": [
+            "The FOMC vote on Dec. 9, 2026 was 12-0, with no dissents.",
+            "The new federal funds target range is 4 to 4-1/4 percent.",
+            "The Committee's stated inflation goal is 2 percent."
+          ],
+          "mcq": {
+            "question": "If the federal funds target range is raised from 3.75%-4.00% to 4.00%-4.25%, by how many percentage points has the upper bound of the range risen?",
+            "options": [
+              "0.05",
+              "0.25",
+              "0.50",
+              "1.00"
+            ],
+            "answer": 1,
+            "explain": "The upper bound moves from 4.00% to 4.25%, a rise of 0.25 percentage points, or 25 basis points."
+          },
+          "sources": [
+            {
+              "name": "Federal Reserve press release, Dec. 9, 2026",
+              "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+            }
+          ]
+        },
+        {
+          "headline": "U.S. economy shed 6,000 jobs in November; unemployment fell to 4.0%",
+          "category": "Economy",
+          "areas": [
+            "Economics",
+            "Mathematics and Statistics"
+          ],
+          "summary": "BLS data released Dec. 4, 2026 showed payrolls fell by 6,000 against a consensus gain of about 90,000. Unemployment fell to 4.0% as labor force participation slipped to 61.8%. September and October were revised down by a combined 78,000.",
+          "why": "Reading labor statistics is tested in economics and statistics questions. Revise how the unemployment rate is computed and why it can fall when people leave the labor force, plus revisions to survey estimates.",
+          "facts": [
+            "November payrolls changed by -6,000, versus an LSEG-polled forecast of +90,000.",
+            "The unemployment rate was 4.0%, below the 4.1% forecast.",
+            "Labor force participation was 61.8%.",
+            "September was revised from +60,000 to +3,000, and October from +165,000 to +144,000."
+          ],
+          "mcq": {
+            "question": "Unemployment falls from 4.1% to 4.0% while the number of employed people does not rise. What is the most likely explanation?",
+            "options": [
+              "The labor force shrank as people stopped looking for work",
+              "Inflation fell",
+              "The labor force grew faster than employment",
+              "GDP deflator revisions"
+            ],
+            "answer": 0,
+            "explain": "Unemployment rate = unemployed / labor force. With no employment gain, a lower rate implies fewer people counted as unemployed because they left the labor force."
+          },
+          "sources": [
+            {
+              "name": "Fox Business (citing BLS), Dec. 4, 2026",
+              "url": "https://foxbusiness.com/economy/us-jobs-report-november-2026"
+            }
+          ]
+        },
+        {
+          "headline": "Rubio at NATO foreign ministers' meeting warns Ukraine war spillover risk has grown",
+          "category": "Foreign policy",
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "summary": "Secretary Rubio attended the NATO foreign ministers' meeting in Brussels on Dec. 2, 2026, focusing on burden-sharing and the transatlantic defense industrial base. Reports say he warned that the risk of the war spreading beyond Ukraine has grown, and allies stayed split on intercepting Russian missiles over Ukraine.",
+          "why": "US alliance management and NATO burden-sharing are recurring foreign policy themes. Revise NATO's structure, Article 5 and the 5% defense-spending commitment debate.",
+          "facts": [
+            "The meeting took place in Brussels on Dec. 2, 2026.",
+            "Press reports say Rutte put allies' Ukraine pledges for 2026 at about 67 billion of 70 billion.",
+            "Ministers left without agreement on shooting down Russian missiles over Ukraine, per press reports."
+          ],
+          "mcq": {
+            "question": "Which NATO treaty article contains the collective defense commitment?",
+            "options": [
+              "Article 1",
+              "Article 5",
+              "Article 9",
+              "Article 13"
+            ],
+            "answer": 1,
+            "explain": "Article 5 of the North Atlantic Treaty states that an armed attack against one ally is considered an attack against all."
+          },
+          "sources": [
+            {
+              "name": "Il Foglio: In Brussels, Rubio strikes a conciliatory tone",
+              "url": "https://www.ilfoglio.it/en/world/2026/12/03/news/a-bruxelles-rubio-usa-toni-concilianti-con-una-nato-divisa--415553"
+            },
+            {
+              "name": "EU Perspectives",
+              "url": "https://euperspectives.eu/2026/12/to-shoot-or-not-to-shoot-nato-allies-remain-split-over-intercepting-russian-missiles/"
+            }
+          ]
+        },
+        {
+          "headline": "Trump administration says 'era of globalism is over' ahead of G20 summit",
+          "category": "World",
+          "areas": [
+            "World History and Geography",
+            "Economics"
+          ],
+          "summary": "NPR reported on Dec. 13, 2026 that the administration set an assertive America First tone ahead of this week's G20 summit, which is being held at the president's own golf course.",
+          "why": "G20 diplomacy and US trade posture bear on questions about multilateral institutions. Revise the G20's membership and purpose versus the G7 and UN.",
+          "facts": [
+            "NPR published the story on Dec. 13, 2026.",
+            "NPR says the G20 summit is this week.",
+            "NPR says the venue is the president's own golf course."
+          ],
+          "mcq": {
+            "question": "The G20 is best described as a forum for which of the following?",
+            "options": [
+              "A UN Security Council body with binding resolutions",
+              "Major economies coordinating on global economic and financial issues",
+              "A military alliance",
+              "A WTO dispute settlement panel"
+            ],
+            "answer": 1,
+            "explain": "The G20 is an informal forum of major economies for economic and financial coordination, with no binding legal authority."
+          },
+          "sources": [
+            {
+              "name": "NPR: The era of globalism is over, says the Trump administration ahead of G20 summit",
+              "url": "https://www.npr.org/2026/12/13/nx-s1-6072193/the-era-of-globalism-is-over-says-the-trump-administration-ahead-of-g20-summit"
+            }
+          ]
+        }
+      ],
+      "notes": "Coverage dated 12-14 December was limited. The NATO item dates from 2 December and relies on secondary sources, so verify it against state.gov. The G20 item rests on a headline and summary only, so check the date and venue. The Senate stopgap relies on news reports rather than the bill text. No Society or History item was found in the window."
+    }
+  },
+  "counsel": {
+    "overview": "Today's stories share a common pattern: fragile arrangements that stop short of settling the underlying dispute. In Israel, Eisenkot's minority government took power on abstentions rather than a firm majority. Russia-Ukraine talks and the US-Iran bargaining over Hormuz both continue in rounds without agreement on the core issues, while the Thailand-Cambodia ceasefire holds with the border demarcation still open. In eastern Congo, a rebel force led by a former president is moving on Uvira and pushing refugees into Burundi. Beyond the conflicts, the Kekova shipwreck and record attendance at the National Museum of Korea show how the past and culture are used to build knowledge and national standing.",
+    "omens": [
+      {
+        "title": "Coalitions built on opposition to one figure",
+        "detail": "Eisenkot's 58-50 win (story 1) rests on abstentions, and Muninn recalls the 2021 Bennett-Lapid government, which also ousted Netanyahu and lasted barely a year. Fragile majorities may shape how Israel handles Iran and Hormuz (story 4)."
+      },
+      {
+        "title": "Talks continue, settlements do not",
+        "detail": "The Russia-Ukraine rounds (story 2), the US-Iran Hormuz bargaining (story 4) and the Thailand-Cambodia ceasefire (story 5) each show negotiation that holds a conflict in place without resolving territory or control."
+      },
+      {
+        "title": "Chokepoints and borderlands as leverage",
+        "detail": "Iran's hold on Hormuz (story 4) and the fight for Uvira on the Burundi border (story 3) both turn on control of strategic gateways, a lesson Muninn draws from the 1973 oil embargo and the 1996-97 Congo war."
+      },
+      {
+        "title": "The past as soft power",
+        "detail": "The Kekova wreck, the possible oldest known, and Sefertepe (story 6) and the record National Museum of Korea attendance (story 7) show states and institutions drawing standing from heritage, though the oldest-wreck claim awaits peer-reviewed dating."
+      }
+    ],
+    "method": "Huginn searched today's news first. Muninn then flew one memory flight per story, in parallel, to find what led up to it, while the UPSC and FSOT researchers wrote exam lenses and desks. Odin's counsel combines both ravens' reports. The ravens use live web search, so check early figures against the linked sources."
+  }
+}
