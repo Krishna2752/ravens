@@ -1,0 +1,1221 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T00:34:59Z",
+  "huginn": {
+    "date": "2026-12-16",
+    "overview": "The world is watching a prolonged Iran war and a Gulf shipping crisis settle into a grinding stalemate, while Israel has just swapped prime ministers and Ukraine's allies keep building air defences as peace talks stall. Culture and deep history offer a counterweight: UNESCO's new heritage lists and a Saudi find that may rewrite early human life in Arabia.",
+    "stories": [
+      {
+        "headline": "Gadi Eisenkot replaces Netanyahu as Israel's prime minister, 58-50",
+        "category": "geopolitics",
+        "region": "Middle East",
+        "summary": "The Knesset approved Gadi Eisenkot's minority government on 10 December by 58 votes to 50, with 11 abstentions including the Arab Joint List, ending Benjamin Netanyahu's tenure after the inconclusive 27 October election. Netanyahu has vowed to lead the opposition and topple the government. Trump welcomed the change and has spoken with Eisenkot about Iran, Hamas and expanding the Abraham Accords.",
+        "analysis": "A minority government that does not hold 61 seats depends on lawmakers who abstain or cross over, so it is fragile by design and any defection can force fresh elections. Eisenkot, a former army chief of staff, signals continuity on security but a reset in tone with Washington. His stated priority on Iran is the enriched uranium stockpile, and his pledge to remove Hamas from power within about 18 months has no published method.",
+        "watch": "Whether Eisenkot accepts Trump's reported Washington invitation and whether his coalition survives its first confidence tests.",
+        "sources": [
+          {
+            "name": "GV Wire",
+            "url": "https://gvwire.com/2026/12/10/israels-knesset-approves-eisenkot-government-in-58-50-vote-ending-netanyahus-tenure/"
+          },
+          {
+            "name": "Axios",
+            "url": "https://axios.com/2026/12/10/israel-eisenkot-new-government-sworn-in"
+          },
+          {
+            "name": "Jewish Insider",
+            "url": "https://jewishinsider.com/2026/12/trump-eisenkot-phone-call-iran-hamas-gaza-netanyahu/"
+          }
+        ]
+      },
+      {
+        "headline": "Iran war: Hormuz tanker explosions, Houthi strikes on Riyadh and energy shortages in Tehran",
+        "category": "geopolitics",
+        "region": "Middle East / Gulf",
+        "summary": "Al Jazeera's live coverage through 11 December reported tankers exploding in the Strait of Hormuz (the IRGC called them 'rogue' vessels and said five ships were on fire on 6 December; this is Iran's account and was not independently verified), a Qatari vessel hit, a Houthi missile strike on a Riyadh tower, and Tehran closing some schools to save energy. The US has tightened sanctions. Pakistan has offered to host fresh US-Iran talks in Islamabad.",
+        "analysis": "The conflict has become a war of attrition over chokepoints rather than territory: Iran uses mines and proxies to raise the cost of shipping, while Washington uses sanctions to squeeze Iran's economy. Energy shortages inside Iran show the pressure is real, but Tehran's public line is that the US has achieved none of its goals. Gulf states and regional mediators are pushing diplomacy because they absorb the collateral damage.",
+        "watch": "Whether an Islamabad round of US-Iran talks is scheduled and whether Hormuz incidents continue.",
+        "sources": [
+          {
+            "name": "Al Jazeera live, 11 Dec",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit"
+          },
+          {
+            "name": "Al Jazeera live, 9 Dec",
+            "url": "https://aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh"
+          },
+          {
+            "name": "Al Jazeera live, 6 Dec",
+            "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut"
+          }
+        ]
+      },
+      {
+        "headline": "Paris hosts Ukraine's anti-ballistic missile coalition meeting",
+        "category": "geopolitics",
+        "region": "Europe",
+        "summary": "Macron said he agreed with Zelensky to convene the Anti-Ballistic Missile Coalition in Paris on 16 December to help Ukraine expand its air defences. The coalition was founded in Paris on 13 July by Ukraine and nine European states (Denmark, France, Germany, Italy, the Netherlands, Norway, Spain, Sweden, the UK), and describes itself as purely defensive. The Kremlin has dismissed such groups as a 'coalition of warmongers'.",
+        "analysis": "Russian ballistic missiles are the hardest threat for Ukraine to counter because few Western systems can intercept them, and interceptor stocks are limited. A European-led coalition lets states pool money and production while the US role in the war remains uncertain. It also signals that Europe is planning for a long war even as talks continue.",
+        "watch": "Any funding or production pledges announced after the Paris meeting, and Russia's response.",
+        "sources": [
+          {
+            "name": "The Star (Reuters), 11 Dec",
+            "url": "https://www.thestar.com.my/news/world/2026/12/11/missile-defence-coalition-to-meet-in-paris-on-wednesday-macron-says"
+          },
+          {
+            "name": "Euronews, July founding",
+            "url": "https://www.euronews.com/my-europe/2026/07/13/nine-european-countries-and-ukraine-form-anti-ballistic-missile-coalition"
+          }
+        ]
+      },
+      {
+        "headline": "Ukraine peace diplomacy: allies align positions, no date for next round",
+        "category": "geopolitics",
+        "region": "Europe / Eurasia",
+        "summary": "On 9-10 December, officials from Ukraine, the US and Europe discussed how to advance a settlement, including security guarantees and reconstruction. Jared Kushner said significant challenges remain. No date has been set for the next negotiating round, and Abu Dhabi, which hosted the first US-Russia-Ukraine trilateral talks in January, is under consideration as a venue.",
+        "analysis": "Kyiv and its backers are trying to agree a common position before facing Moscow, because the Kremlin has historically exploited Western divisions. Core sticking points are territory and security guarantees, which determine whether any deal is durable. Europe is also developing sanctions-snapback ideas so that relief for Russia can be reversed if it violates terms.",
+        "watch": "Announcement of a date and venue for the next trilateral round, and any Russian reply to the allied position.",
+        "sources": [
+          {
+            "name": "Al Jazeera, 10 Dec",
+            "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+          },
+          {
+            "name": "The Star (Reuters), 10 Dec",
+            "url": "https://www.thestar.com.my/news/world/2026/12/10/ukraine-us-and-european-negotiators-discuss-further-peace-talks-security-guarantees"
+          }
+        ]
+      },
+      {
+        "headline": "Gaza in winter: storms batter shelters as Israeli strikes continue under a fragile ceasefire",
+        "category": "geopolitics",
+        "region": "Middle East",
+        "summary": "A severe storm last week tore through fragile shelters in Gaza, and strikes continued to kill civilians. Eisenkot's government has pledged to curb settler violence in the West Bank.",
+        "analysis": "The ceasefire framework has not stopped lethal strikes, and winter weather turns the lack of durable housing into a humanitarian emergency. The unresolved question of Hamas disarmament, which Trump and Eisenkot have put on their agenda, is what blocks the next phase of any settlement. A new Israeli government may shift West Bank policy faster than Gaza policy.",
+        "watch": "Whether the new government changes aid access or West Bank enforcement.",
+        "sources": [
+          {
+            "name": "Le Temps live blog",
+            "url": "https://www.letemps.ch/en/world/live-middle-east-as-the-eisenkot-government-vows-to-curb-settler-violence-in-the-west-bank-strikes-kill-four-more-people-in-gaza"
+          },
+          {
+            "name": "Le Temps, 2-6 Dec coverage",
+            "url": "https://www.letemps.ch/en/world/middle-east/middle-east-our-coverage-from-2-to-6-december-2026"
+          }
+        ]
+      },
+      {
+        "headline": "Chinese cuisine joins UNESCO's intangible heritage list as 60 traditions are added",
+        "category": "culture",
+        "region": "East Asia / Global",
+        "summary": "At the 21st session of UNESCO's Intergovernmental Committee in Xiamen (30 November to 5 December), Chinese cuisine was inscribed on the Representative List on 1 December, taking China to 46 items, the most of any country. The session inscribed 56 elements on the Representative List and three on the Urgent Safeguarding List, including Greek Cycladic cheesemaking, Hungarian pottery, Lesotho's Basotho hat and Mongolian ethno-veterinary knowledge. The lists now hold 903 elements from 161 countries.",
+        "analysis": "UNESCO's 2003 Convention protects living practice (skills, rituals, foodways), not monuments, and nominations are also a tool of cultural diplomacy. China hosting the session while topping the tally shows how heritage listing doubles as soft power. For exam purposes, note the distinction between the Representative List and the Urgent Safeguarding List.",
+        "watch": "Which countries announce their 2027 nominations, and debate over whether broad entries like national cuisines dilute the list.",
+        "sources": [
+          {
+            "name": "People's Daily",
+            "url": "https://en.people.cn/n3/2026/1202/c90000-20525085.html"
+          },
+          {
+            "name": "SCMP",
+            "url": "https://www.scmp.com/lifestyle/chinese-culture/article/3376592/chinese-cuisine-joins-unescos-top-table-intangible-cultural-heritage-list"
+          },
+          {
+            "name": "UNESCO ICH",
+            "url": "https://ich.unesco.org/en/21com-wrap-up-13625"
+          }
+        ]
+      },
+      {
+        "headline": "Saudi lakeshore site shows early humans may have used poisoned hunting weapons 125,000 years ago",
+        "category": "history",
+        "region": "Arabian Peninsula",
+        "summary": "A study in Science describes Uruq al-Julaybah beside the ancient Mundafan lake in southern Saudi Arabia, with megafauna remains including hippos, stone tools and rare plant material. The points may be the oldest poisoned hunting weapons on record.",
+        "analysis": "It supports the view that Arabia was repeatedly green during wetter climate phases, giving early Homo sapiens corridors for dispersal out of Africa. Researchers caution that the artifacts were surface finds, so the date belongs to the lake and the tools carry only a maximum age. The 'poison' claim is therefore potential evidence, not a settled first.",
+        "watch": "Follow-up chemical analysis of the residues and dating of the tools themselves.",
+        "sources": [
+          {
+            "name": "Archaeology Magazine",
+            "url": "https://archaeologymag.com/2026/11/125000-year-old-poisoned-points-in-arabian-desert/"
+          },
+          {
+            "name": "ScienceDaily",
+            "url": "https://sciencedaily.com/releases/2026/11/261115085537.htm"
+          },
+          {
+            "name": "History.com",
+            "url": "https://www.history.com/articles/archaeology-discoveries-2026"
+          }
+        ]
+      }
+    ],
+    "threads_to_watch": [
+      "Eisenkot minority government survival",
+      "Hormuz mining and tanker incidents",
+      "US-Iran talks in Islamabad",
+      "Outcome of Paris missile defence meeting",
+      "Next Ukraine-Russia-US round",
+      "Houthi attacks on Saudi Arabia",
+      "Hamas disarmament and Gaza ceasefire phase two",
+      "UNESCO heritage nominations and soft power"
+    ],
+    "notes": "Most stories are dated 1-11 December and are still developing rather than breaking today. The Paris meeting is scheduled for 16 December and its outcome was not yet reported. Coverage of Africa, Latin America, South Asia and the Indo-Pacific was thin. Details come from search summaries, so check figures against the linked articles."
+  },
+  "muninn": {
+    "date": "2026-12-15",
+    "overview": "Today's stories mostly continue 2026 trends: a Gulf war whose chokepoints keep closing, a Gaza ceasefire that has never fully held, and a Ukraine peace process that has struggled to move since January. Israel's change of leader after an election with no clear winner shows how fragile the region's politics are. The culture items, the UNESCO listing and the Arabian poisoned points, show how food and technology carry deep human continuity.",
+    "on_this_day": {
+      "year": 1773,
+      "event": "On 16 December 1773 the Boston Tea Party took place, when colonists threw East India Company tea into Boston harbour in protest at taxation without representation.",
+      "why_it_matters": "It is a case of a trade commodity, shipping and a dispute over legitimacy escalating into a wider conflict, an echo of today's Hormuz and Red Sea shipping crises and arguments over who has the right to govern."
+    },
+    "memories": [
+      {
+        "story": 1,
+        "yesterday": "On 6 Dec Eisenkot told President Herzog he had formed a government, setting up the confidence vote. On 10 Dec the Knesset approved it 58-50, with the 11 Arab Joint List members abstaining. Bennett and two Yisrael Beytenu/Yashar MKs voted against, and Netanyahu attacked a 'government of the Muslim Brotherhood'.",
+        "backstory": "Eisenkot, a former IDF chief of staff and war-cabinet member, left the cabinet and founded the Yashar party in September 2025. The Knesset dissolved in July 2026, and the 27 Oct election gave no bloc a majority, with roughly 53 seats for Netanyahu's bloc, 48 for Eisenkot's and 19 for Arab parties (approximate). Eisenkot failed to win ultra-Orthodox support, and Bennett refused to back a minority government relying on the Joint List. He then assembled a minority cabinet that survives only while more MKs vote for it than against.",
+        "precedent": "Yitzhak Rabin's 1992-95 government depended on outside Arab-party votes to pass the Oslo accords and was branded illegitimate by the right. It shows that a minority government resting on Arab abstentions can govern but invites delegitimisation campaigns.",
+        "timeline": [
+          {
+            "date": "2025-09",
+            "event": "Eisenkot founds the Yashar party after leaving the cabinet"
+          },
+          {
+            "date": "2026-07-17",
+            "event": "Knesset dissolves; election set for 27 October"
+          },
+          {
+            "date": "2026-10-27",
+            "event": "Election leaves no bloc with a majority"
+          },
+          {
+            "date": "2026-12-06",
+            "event": "Eisenkot tells Herzog he has formed a government"
+          },
+          {
+            "date": "2026-12-10",
+            "event": "Knesset confirms the 38th government 58-50, making Eisenkot the 15th PM"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera: Eisenkot wins confidence vote",
+            "url": "https://aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+          },
+          {
+            "name": "Ynet: 58-50 Knesset vote",
+            "url": "https://ynetnews.com/article/sy9fswug7e"
+          },
+          {
+            "name": "Times of Israel: Eisenkot tells Herzog he has formed a government",
+            "url": "https://www.timesofisrael.com/eisenkot-tells-herzog-he-has-formed-a-government-paving-way-for-netanyahus-ouster/"
+          },
+          {
+            "name": "Al Jazeera: Knesset dissolved, October election",
+            "url": "https://aljazeera.com/news/2026/7/17/israel-headed-for-october-election-as-parliament-dissolved"
+          }
+        ]
+      },
+      {
+        "story": 2,
+        "yesterday": "On about 5 Dec Iran's IRGC said five oil tankers exploded and caught fire trying to cross Hormuz on a route Tehran bars; the AP could not verify this independently. Iran's foreign minister met his Saudi counterpart around the same time. The Houthis have been attacking Saudi Arabia almost daily since their war with Riyadh reignited in July.",
+        "backstory": "The US-Israeli war on Iran began in early 2026, and Iran closed Hormuz, which sent oil prices up. Pakistan hosted the first direct US-Iran talks in decades in Islamabad in April and helped broker a June truce, which later collapsed. In July the Houthis claimed attacks on Saudi tankers in the Red Sea, opening a second chokepoint. In September an attack that Riyadh blamed on Iran-backed fighters in Iraq knocked out Saudi Arabia's east-west pipeline. Iran now faces a US naval blockade, tighter sanctions, a record-low currency and high inflation.",
+        "precedent": "The 1980s 'Tanker War' during the Iran-Iraq war saw both sides hit shipping in the Gulf. It ended only after the US reflagged and escorted Kuwaiti tankers and fought Iran directly in 1987-88. Attacks on shipping tend to escalate and internationalise before a ceasefire becomes possible.",
+        "timeline": [
+          {
+            "date": "2026-04",
+            "event": "First direct US-Iran talks in decades held in Islamabad"
+          },
+          {
+            "date": "2026-07",
+            "event": "Houthi-Saudi war reignites; Houthis claim attacks on Saudi tankers in the Red Sea"
+          },
+          {
+            "date": "2026-09",
+            "event": "Saudi east-west pipeline knocked out in an attack blamed on Iran-backed fighters in Iraq"
+          },
+          {
+            "date": "2026-12-05",
+            "event": "IRGC says five tankers exploded in Hormuz"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera: five tankers catch fire in Hormuz",
+            "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says"
+          },
+          {
+            "name": "Times of Israel: Iran claims five tankers exploded",
+            "url": "https://www.timesofisrael.com/iran-claims-5-oil-tankers-exploded-trying-to-cross-hormuz-as-araghchi-meets-saudi-fm/"
+          },
+          {
+            "name": "PBS: Houthis attack Saudi tankers",
+            "url": "https://pbs.org/newshour/world/yemens-houthis-attack-saudi-tankers-in-the-red-sea-threatening-to-widen-iran-war"
+          },
+          {
+            "name": "Al Jazeera: Can Pakistan keep US-Iran diplomacy alive",
+            "url": "https://aljazeera.com/news/2026/8/4/can-pakistan-keep-us-iran-diplomacy-alive-as-mistrust-deepens"
+          }
+        ]
+      },
+      {
+        "story": 3,
+        "yesterday": "The Paris meeting on 16 Dec is the coalition's follow-up to its July founding. Reporting on its lead-up was sparse.",
+        "backstory": "On 13 July 2026, on the sidelines of a Coalition of the Willing summit in Paris, Ukraine and nine European states launched the Anti-Ballistic Missile Coalition: Denmark, France, Germany, Italy, the Netherlands, Norway, Spain, Sweden and the UK. Zelensky said it launched the FREYJA Anti-Ballistic Missile Program. The declaration calls the effort purely defensive and meant to complement existing missile defence, with a stated aim of tying European defence industry to Ukraine's. The Kremlin's Peskov called it 'a coalition of warmongers'.",
+        "precedent": "Shared air-defence production efforts have historically been slow, costly and politically fragile. Industrial integration, as in the Eurofighter consortium, is what tends to make such commitments durable.",
+        "timeline": [
+          {
+            "date": "2026-07-13",
+            "event": "Coalition founded in Paris by Ukraine and nine European states"
+          },
+          {
+            "date": "2026-07-13",
+            "event": "FREYJA Anti-Ballistic Missile Program announced by Zelensky"
+          },
+          {
+            "date": "2026-12-16",
+            "event": "Coalition meets in Paris again"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Euronews: founding of the coalition",
+            "url": "https://www.euronews.com/my-europe/2026/07/13/nine-european-countries-and-ukraine-form-anti-ballistic-missile-coalition"
+          },
+          {
+            "name": "PBS: Ukraine and 9 countries form coalition",
+            "url": "https://pbs.org/newshour/world/ukraine-and-9-other-countries-form-coalition-to-protect-europe-from-ballistic-missiles"
+          },
+          {
+            "name": "Ukrainska Pravda: coalition launched",
+            "url": "https://www.pravda.com.ua/eng/news/2026/07/13/8043935/index.amp"
+          }
+        ]
+      },
+      {
+        "story": 4,
+        "yesterday": "Reporting on allied alignment over the last few days was sparse, and no date has been announced for the next round.",
+        "backstory": "The first US-Russia-Ukraine trilateral talks of the war were held in Abu Dhabi on 23-24 Jan 2026, after Witkoff and Kushner met Putin in Moscow. Zelensky called them 'constructive'. The Donbas question was the main stumbling block: the Kremlin demands that Kyiv withdraw from parts of the east it has not fully lost. Reports of a later Abu Dhabi round in November could not be confirmed.",
+        "precedent": "The 1972-73 Paris talks on Vietnam ran for years through shuttle diplomacy and stalled over territory and troop positions, concluding only once battlefield and domestic pressures aligned. Talks about talks can persist for a long time without a settlement.",
+        "timeline": [
+          {
+            "date": "2026-01",
+            "event": "Witkoff and Kushner meet Putin in Moscow"
+          },
+          {
+            "date": "2026-01-23",
+            "event": "First trilateral US-Russia-Ukraine talks begin in Abu Dhabi"
+          },
+          {
+            "date": "2026-12-09",
+            "event": "Ukraine, US and European officials discuss next steps"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Axios: trilateral talks in Abu Dhabi",
+            "url": "https://www.axios.com/2026/01/24/us-russia-ukraine-talks-abu-dhabi"
+          },
+          {
+            "name": "CBS: talks concluded constructively",
+            "url": "https://www.cbsnews.com/news/russia-ukraine-united-states-trilateral-peace-talks-zelenskyy"
+          },
+          {
+            "name": "Fortune: first three-way talks",
+            "url": "https://fortune.com/2026/01/24/three-way-talks-between-ukraine-russia-and-u-s-held-in-abu-dhabi-in-diplomatic-first/"
+          }
+        ]
+      },
+      {
+        "story": 5,
+        "yesterday": "A storm lasting about eight days flooded some 20,000 tents from 2 Dec. By 9-10 Dec Gaza officials had declared the camps disaster zones, a drone strike on a camp killed two people, and Nasser Hospital had suspended emergency and radiology services.",
+        "backstory": "The Gaza ceasefire dates from October 2025. More than a year later, over two million people are confined to roughly a third of the enclave, with many living in tents and shelters, and this is the fourth straight winter of flooding. Gaza officials say Israel has blocked entry of shelter materials; Israel and the Board of Peace say Hamas exploits civilian suffering. Eisenkot's pledge to curb settler violence marks a shift from the previous government.",
+        "precedent": "The 1949-50 winter in the Gaza Strip, when refugees from 1948 lived in tents and prompted the creation of UNRWA, shows that 'temporary' shelter for displaced populations tends to become permanent.",
+        "timeline": [
+          {
+            "date": "2025-10",
+            "event": "Gaza ceasefire takes effect"
+          },
+          {
+            "date": "2026-12-02",
+            "event": "Eight-day storm floods about 20,000 tents"
+          },
+          {
+            "date": "2026-12-09",
+            "event": "Drone strike on a camp kills two as storms continue"
+          },
+          {
+            "date": "2026-12-10",
+            "event": "Eisenkot government confirmed, pledging to curb settler violence"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera: Gaza storm floods 20,000 tents",
+            "url": "https://aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak"
+          },
+          {
+            "name": "Al Jazeera: Israeli drone attack kills two as storm floods camps",
+            "url": "https://www.aljazeera.com/amp/news/2026/12/9/israeli-drone-attack-kills-two-in-gaza-as-storm-floods-displacement-camps"
+          },
+          {
+            "name": "Al Jazeera: Storms claim more victims",
+            "url": "https://aljazeera.com/news/2026/12/10/storms-claim-more-victims-as-they-batter-gazas-displaced-population"
+          },
+          {
+            "name": "Times of Israel: fourth winter of floods",
+            "url": "https://www.timesofisrael.com/floods-hit-gaza-for-fourth-winter-straight-as-solutions-stall-along-with-reconstruction/"
+          }
+        ]
+      },
+      {
+        "story": 6,
+        "yesterday": "On 1 Dec, the 21st session of UNESCO's Intergovernmental Committee in Xiamen inscribed 'Chinese cuisine: knowledge and practices of the Chinese people regarding the preparation and enjoyment of food'. The session closed days later.",
+        "backstory": "The listing recognises the knowledge, techniques, customs and social practices around food, not just dishes. Chinese state media describe a roughly fifteen-year journey to the listing. It brings China to 46 UNESCO intangible heritage items, the most of any country.",
+        "precedent": "The 2010 inscription of the 'gastronomic meal of the French' showed that cuisine could be recognised as a living social practice rather than a recipe set. Mexican cuisine (2010) and Japanese washoku (2013) followed.",
+        "timeline": [
+          {
+            "date": "2003",
+            "event": "UNESCO adopts the Convention for the Safeguarding of the Intangible Cultural Heritage"
+          },
+          {
+            "date": "2010",
+            "event": "French gastronomic meal inscribed"
+          },
+          {
+            "date": "2026-12-01",
+            "event": "Chinese cuisine inscribed at Xiamen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "People's Daily: Chinese cuisine inscribed",
+            "url": "https://en.people.cn/n3/2026/1202/c90000-20525085.html"
+          },
+          {
+            "name": "SCMP: Chinese cuisine joins UNESCO list",
+            "url": "https://www.scmp.com/lifestyle/chinese-culture/article/3376592/chinese-cuisine-joins-unescos-top-table-intangible-cultural-heritage-list"
+          },
+          {
+            "name": "Global Times",
+            "url": "https://www.globaltimes.cn/page/202612/1375425.shtml"
+          }
+        ]
+      },
+      {
+        "story": 7,
+        "yesterday": "The Science paper appeared on 12 Nov, and follow-up coverage kept the story circulating. No new development has been reported in recent days.",
+        "backstory": "Chris Clarkson led the paper, 'Poisoned hunting weapons, megafauna, and plant use at a 125,000-year-old Arabian paleolakeshore'. Chemical analysis found markers of the arrow-poison tree Acokanthera schimperi on 84 percent of the examined stone points, and 49 percent showed signs of hafting. The site lay on the shore of the ancient Mundafan lake, from a time when Arabia was green. The authors are cautious: it is unclear whether the points were thrown or thrust, how the poison was prepared, or how effective it was.",
+        "precedent": "Poisoned arrows used by the San of southern Africa are documented in ethnography, and the oldest earlier evidence for poison use is far younger, on the order of tens of thousands of years.",
+        "timeline": [
+          {
+            "date": "c. 125,000 years ago",
+            "event": "Hunters occupy the Mundafan lakeshore during a wet phase in Arabia"
+          },
+          {
+            "date": "2026-11-12",
+            "event": "Science publishes the Clarkson et al. study"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Live Science: 125,000-year-old poisoned stone points",
+            "url": "https://www.livescience.com/archaeology/middle-east/125-000-year-old-poisoned-stone-points-discovered-on-shore-of-ancient-lake-in-saudi-arabia"
+          },
+          {
+            "name": "Archaeology magazine",
+            "url": "https://archaeology.org/news/2026/11/16/did-paleolithic-arabians-poison-their-weapons/"
+          },
+          {
+            "name": "IFLScience",
+            "url": "https://www.iflscience.com/poison-arrowheads-in-saudi-arabia-reveal-how-humans-survived-at-a-desert-oasis-125000-years-ago-85190"
+          }
+        ]
+      }
+    ],
+    "notes": "Precedents and the 'on this day' entry are drawn from general historical knowledge rather than fresh searches. Reports on the 5 December Hormuz tanker explosions rest on Iran's IRGC account, which the AP could not verify. Seat counts for the 27 October Israeli election are approximate. Reports of a November Abu Dhabi round on Ukraine could not be confirmed, so only the January trilateral talks are listed."
+  },
+  "exam": {
+    "upsc": {
+      "lenses": [
+        {
+          "story": 1,
+          "papers": [
+            "GS2"
+          ],
+          "topics": [
+            "India and its neighbourhood- relations",
+            "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests"
+          ],
+          "angle": "A change of government in Israel matters to India because of the strategic partnership in defence, technology, agriculture and water, and the IMEC corridor, which depends on a stable West Asia. A minority government with a thin mandate may find it hard to commit on Iran, Gaza or Saudi normalisation.",
+          "static": "India-Israel ties (full diplomatic relations 1992), Abraham Accords, I2U2, IMEC, Knesset's parliamentary system.",
+          "facts": [
+            "India and Israel established full diplomatic relations in January 1992.",
+            "The Knesset has 120 members; 61 is a majority for a full-strength coalition.",
+            "The Abraham Accords (2020) normalised Israel's ties with the UAE and Bahrain; Morocco and Sudan followed.",
+            "IMEC was announced at the G20 New Delhi summit in September 2023."
+          ],
+          "mcq": {
+            "question": "The 'Abraham Accords' of 2020 normalised Israel's diplomatic relations with which of the following initial signatories?",
+            "options": [
+              "UAE and Bahrain",
+              "Egypt and Jordan",
+              "Saudi Arabia and Oman",
+              "Turkey and Qatar"
+            ],
+            "answer": 0,
+            "explain": "The 2020 Accords were signed by the UAE and Bahrain. Egypt (1979) and Jordan (1994) had made peace with Israel earlier."
+          },
+          "mains": "Israel's domestic political churn and the Iran-Gaza conflict complicate India's West Asia policy. Examine how India can protect its strategic, energy and connectivity interests (IMEC, I2U2) while keeping its traditional balance. (150 words)"
+        },
+        {
+          "story": 2,
+          "papers": [
+            "GS2",
+            "GS3"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Infrastructure: Energy"
+          ],
+          "angle": "India imports about 85 percent of its crude oil, and much of the Gulf's crude and LNG passes through Hormuz. Disruption raises oil prices, the import bill, inflation, freight and insurance costs, and endangers Indians living in the Gulf. Pakistan's offer to host US-Iran talks also touches India's neighbourhood diplomacy.",
+          "static": "Strait of Hormuz geography, chokepoints (Bab-el-Mandeb, Malacca), India's Strategic Petroleum Reserves, Chabahar port, India's Gulf diaspora.",
+          "facts": [
+            "The Strait of Hormuz links the Persian Gulf with the Gulf of Oman; Iran lies to its north and Oman's Musandam to its south.",
+            "About one-fifth of global oil consumption transits Hormuz.",
+            "Bab-el-Mandeb connects the Red Sea with the Gulf of Aden.",
+            "India's strategic petroleum reserves are at Visakhapatnam, Mangaluru and Padur."
+          ],
+          "mcq": {
+            "question": "Consider the following statements:\n1. The Strait of Hormuz connects the Persian Gulf with the Gulf of Oman.\n2. Iran and Oman's Musandam peninsula lie on opposite sides of the Strait of Hormuz.\n3. The Strait of Hormuz connects the Red Sea with the Gulf of Aden.\nWhich of the statements given above are correct?",
+            "options": [
+              "1 and 2 only",
+              "2 and 3 only",
+              "1 and 3 only",
+              "1, 2 and 3"
+            ],
+            "answer": 0,
+            "explain": "Statements 1 and 2 are correct. Statement 3 describes Bab-el-Mandeb, not Hormuz."
+          },
+          "mains": "A prolonged disruption at the Strait of Hormuz is a direct threat to India's energy and economic security. Discuss the likely impact and the policy options India has. (250 words)"
+        },
+        {
+          "story": 3,
+          "papers": [
+            "GS3",
+            "GS2"
+          ],
+          "topics": [
+            "Awareness in the fields of Space (missiles) and Defence technology",
+            "Security challenges and their management"
+          ],
+          "angle": "The link to India is indirect, but the coalition is a model of collective air and missile defence. India is building its own layered missile defence, including the Prithvi Air Defence and Advanced Air Defence systems, and has announced 'Mission Sudarshan Chakra', a national air defence shield. It also shows how the Russia-Ukraine war is shaping global defence procurement.",
+          "static": "India's two-tier Ballistic Missile Defence (PAD and AAD), MTCR, Agni series, S-400 deployment, ballistic vs cruise missiles.",
+          "facts": [
+            "India's BMD programme is led by DRDO. Prithvi Air Defence (PAD) is an exo-atmospheric interceptor; Advanced Air Defence (AAD) is endo-atmospheric.",
+            "India became a member of the Missile Technology Control Regime in 2016.",
+            "A ballistic missile follows a ballistic trajectory after the boost phase; a cruise missile is powered and guided throughout its flight.",
+            "PM Modi announced Mission Sudarshan Chakra in his August 2025 Independence Day speech."
+          ],
+          "mcq": {
+            "question": "With reference to India's Ballistic Missile Defence (BMD) programme, which one of the following pairs is correctly matched?",
+            "options": [
+              "Prithvi Air Defence (PAD) - exo-atmospheric interception",
+              "Advanced Air Defence (AAD) - exo-atmospheric interception",
+              "Prithvi Air Defence (PAD) - endo-atmospheric interception",
+              "Both PAD and AAD - interception only in the terminal phase inside the atmosphere"
+            ],
+            "answer": 0,
+            "explain": "PAD intercepts above the atmosphere (exo-atmospheric), while AAD intercepts within it (endo-atmospheric), giving a two-tier shield."
+          },
+          "mains": "Ballistic missile defence is becoming a key part of modern deterrence. Examine India's present capabilities and the challenges in building a credible multi-layered missile shield. (150 words)"
+        },
+        {
+          "story": 4,
+          "papers": [
+            "GS2"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Important International institutions, agencies and fora"
+          ],
+          "angle": "India has kept a neutral position on the war, calling for dialogue and diplomacy, while buying discounted Russian oil and defence supplies. A settlement could ease energy and fertiliser prices, sanctions pressure and supply chains. India wants strategic autonomy and a role as a credible mediator.",
+          "static": "Budapest Memorandum 1994, Minsk agreements, India's abstentions at UNSC/UNGA, 'not an era of war' (SCO Samarkand 2022), strategic autonomy.",
+          "facts": [
+            "Under the 1994 Budapest Memorandum, Ukraine gave up Soviet-era nuclear weapons and joined the NPT as a non-nuclear state.",
+            "The Budapest Memorandum's security assurances were given by Russia, the UK and the US.",
+            "PM Modi told Putin at SCO Samarkand in September 2022 that 'today's era is not of war'.",
+            "NATO has 32 members after Sweden joined in March 2024."
+          ],
+          "mcq": {
+            "question": "The 1994 Budapest Memorandum is associated with which of the following?",
+            "options": [
+              "Security assurances to Ukraine in return for it giving up nuclear weapons and joining the NPT",
+              "A ceasefire agreement between Russia and Ukraine over Donbas",
+              "Ukraine's accession to NATO as a full member",
+              "Russia's recognition of Crimea as part of Russia"
+            ],
+            "answer": 0,
+            "explain": "Ukraine agreed to transfer its Soviet-era nuclear weapons and join the NPT as a non-nuclear state. Russia, the US and the UK gave it assurances in return."
+          },
+          "mains": "India has chosen to call for dialogue and diplomacy rather than take sides in the Russia-Ukraine war. Critically assess how far this has served its interest, and what role India can realistically play in a settlement. (250 words)"
+        },
+        {
+          "story": 5,
+          "papers": [
+            "GS2"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Important International institutions, agencies and fora, their structure, mandate"
+          ],
+          "angle": "India supports a negotiated two-state solution and has sent humanitarian aid to Gaza. Its interests are tied to West Asia's stability: energy, trade, the diaspora and connectivity corridors. Settler violence and a humanitarian crisis make it harder for India to balance ties with Israel against its support for Palestine.",
+          "static": "Oslo Accords and Areas A/B/C, India's Palestine policy (recognition 1988), UNRWA, two-state solution, UNGA observer status 2012.",
+          "facts": [
+            "India recognised the State of Palestine in 1988.",
+            "Under Oslo II (1995), the West Bank was divided into Areas A, B and C.",
+            "Area C, about 60 percent of the West Bank, is under full Israeli civil and security control.",
+            "In 2012 the UNGA upgraded Palestine to a non-member observer state; India voted in favour."
+          ],
+          "mcq": {
+            "question": "Under the Oslo II Accord (1995), which part of the West Bank is under full Israeli civil and security control?",
+            "options": [
+              "Area A",
+              "Area B",
+              "Area C",
+              "Area D"
+            ],
+            "answer": 2,
+            "explain": "Area C, about 60 percent of the West Bank, is under full Israeli control. Area A is under Palestinian civil and security control, and Area B has Palestinian civil and joint security control. There is no Area D."
+          },
+          "mains": "India has supported a two-state solution while deepening its strategic ties with Israel. Discuss how it can reconcile these two positions in the light of the humanitarian crisis in Gaza. (150 words)"
+        },
+        {
+          "story": 6,
+          "papers": [
+            "Prelims",
+            "GS1"
+          ],
+          "topics": [
+            "Indian culture will cover the salient aspects of Art Forms, Literature and Architecture from ancient to modern times",
+            "Important International institutions, agencies and fora"
+          ],
+          "angle": "The link to India is indirect, but it is useful for current affairs on UNESCO and cultural diplomacy. India has several elements on the Representative List, and nominations are part of soft power. A Chinese win also shows how food heritage is becoming a vehicle for national branding.",
+          "static": "2003 UNESCO Convention for Safeguarding of Intangible Cultural Heritage, Representative List vs Urgent Safeguarding List, Indian elements, difference from the World Heritage Convention 1972.",
+          "facts": [
+            "The 2003 Convention for the Safeguarding of the Intangible Cultural Heritage came into force in 2006.",
+            "Kumbh Mela was inscribed on the Representative List in 2017, Kolkata's Durga Puja in 2021 and Gujarat's Garba in 2023.",
+            "The World Heritage Convention (1972) covers tangible sites; the 2003 Convention covers living traditions."
+          ],
+          "mcq": {
+            "question": "Which one of the following is inscribed on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity?",
+            "options": [
+              "Kumbh Mela",
+              "Ramappa (Kakatiya Rudreswara) Temple",
+              "Dholavira",
+              "Santiniketan"
+            ],
+            "answer": 0,
+            "explain": "Kumbh Mela was inscribed in 2017 on the ICH list. Ramappa Temple, Dholavira and Santiniketan are World Heritage Sites, a tangible category."
+          },
+          "mains": "What is the difference between UNESCO's tangible and intangible heritage regimes? Discuss how India can use intangible heritage nominations for cultural diplomacy and safeguarding. (150 words)"
+        },
+        {
+          "story": 7,
+          "papers": [
+            "Prelims",
+            "GS1"
+          ],
+          "topics": [
+            "History of India (Prelims): Palaeolithic and Mesolithic cultures",
+            "Indian culture will cover the salient aspects of Art Forms, Literature and Architecture from ancient to modern times"
+          ],
+          "angle": "The link to India is indirect. The find bears on how early humans dispersed through Arabia, and India sat on the path of those dispersals. Prehistory is a Prelims staple, and the story helps revise tool types and dating methods. Surface finds are hard to date, which is a useful caution about reading evidence.",
+          "static": "Palaeolithic (Lower, Middle, Upper), Mesolithic microliths, Bhimbetka, Attirampakkam, dating methods (stratigraphy, OSL, radiocarbon).",
+          "facts": [
+            "Acheulean handaxes and cleavers are typical of the Lower Palaeolithic.",
+            "Microliths are characteristic of the Mesolithic, not the Neolithic.",
+            "Bhimbetka rock shelters in Madhya Pradesh were inscribed as a UNESCO World Heritage Site in 2003.",
+            "Surface finds lack a stratigraphic context, so a date from them is a maximum age."
+          ],
+          "mcq": {
+            "question": "Consider the following statements about prehistoric India:\n1. Acheulean handaxes are associated with the Lower Palaeolithic.\n2. Microliths are the characteristic tools of the Neolithic.\n3. Bhimbetka rock shelters are located in Madhya Pradesh.\nWhich of the statements given above are correct?",
+            "options": [
+              "1 and 3 only",
+              "1 and 2 only",
+              "2 and 3 only",
+              "1, 2 and 3"
+            ],
+            "answer": 0,
+            "explain": "Statements 1 and 3 are correct. Microliths characterise the Mesolithic, so statement 2 is wrong."
+          },
+          "mains": "Discuss the main features of the Palaeolithic cultures of India and what they tell us about early human adaptation and dispersal. (150 words)"
+        }
+      ],
+      "desk": [
+        {
+          "headline": "Parliament passes Constitution (132nd Amendment) and Delimitation bills, raising Lok Sabha ceiling to 850",
+          "category": "polity",
+          "papers": [
+            "Prelims",
+            "GS2"
+          ],
+          "summary": "The Lok Sabha passed the Constitution (132nd Amendment) Bill, 2026 with the Delimitation (Second) Bill and the Union Territories Laws (Amendment) Second Bill (reported 363-166). The Rajya Sabha then approved the package on 3 December (reported 177-65). The amendment raises the maximum Lok Sabha strength from 550 to 850 and ties women's reservation to the first delimitation after commencement. The opposition alleged 'vote theft' and questioned the basis of the 850 figure.",
+          "why": "This bears directly on federalism, representation and the women's reservation debate (GS2). Revise Articles 81, 82, 170, 330, 332, 368, the 106th Amendment and the delimitation freeze.",
+          "facts": [
+            "Max Lok Sabha seats rise from 550 to 850: up to 815 from states and 35 from UTs (PRS/Swarajya).",
+            "Constitutional amendments need an Article 368 special majority.",
+            "Women's reservation under the 106th Amendment has a 15-year period unless Parliament extends it.",
+            "The earlier Constitution (131st Amendment) Bill failed to get a two-thirds majority."
+          ],
+          "mcq": {
+            "question": "A Constitution amendment bill under Article 368 that does not require ratification by states must be passed in each House by:",
+            "options": [
+              "Simple majority of members present and voting",
+              "Majority of total membership plus two-thirds of members present and voting",
+              "Two-thirds of total membership of the House",
+              "Three-fourths of members present and voting"
+            ],
+            "answer": 1,
+            "explain": "Article 368 requires a majority of the total membership of each House and a two-thirds majority of members present and voting."
+          },
+          "sources": [
+            {
+              "name": "PRS Legislative Research - Delimitation Bill 2026",
+              "url": "https://prsindia.org/billtrack/the-delimitation-bill-2026"
+            },
+            {
+              "name": "PRS - Summary Constitution (132nd) Amendment Bill 2026",
+              "url": "https://prsindia.org/files/bills_acts/bills_parliament/2026/Summary_Constitution_(132nd)_Amendment_Bill_2026.pdf"
+            },
+            {
+              "name": "AIR News",
+              "url": "https://newsonair.gov.in/leaders-describe-passing-of-three-bills-as-a-landmark-moment-in-indias-democratic-journey/"
+            }
+          ]
+        },
+        {
+          "headline": "RBI hikes repo rate by 50 bps to 6.00%, retains calibrated tightening stance",
+          "category": "economy",
+          "papers": [
+            "Prelims",
+            "GS3"
+          ],
+          "summary": "The RBI's Monetary Policy Committee, meeting 2-4 December 2026 under Governor Sanjay Malhotra, raised the repo rate by 50 bps to 6.00% as inflation breached the upper tolerance limit. This follows a 25 bps hike to 5.50% in October. The FY27 GDP growth forecast was raised to 7.5% from 7.2%. The RBI release records one member voting for a 25 bps hike, so the decision was not unanimous.",
+          "why": "Monetary policy tools and the inflation-targeting framework are staple Prelims and GS3 topics. Revise the LAF corridor (SDF, repo, MSF), the MPC composition and the 4% +/-2% target.",
+          "facts": [
+            "SDF rate is now 5.75%; MSF and Bank Rate are 6.25%.",
+            "MPC minutes are due 18 December 2026; next meeting 3-5 February 2027.",
+            "Cumulative tightening this cycle is 75 bps.",
+            "FY27 GDP growth forecast raised to 7.5%."
+          ],
+          "mcq": {
+            "question": "In the RBI's liquidity corridor, with repo at 6.00%, the Standing Deposit Facility rate of 5.75% is:",
+            "options": [
+              "25 bps below repo",
+              "25 bps above repo",
+              "50 bps below repo",
+              "Equal to reverse repo"
+            ],
+            "answer": 0,
+            "explain": "The SDF rate is set 25 bps below the repo rate; the MSF is 25 bps above it (6.25%)."
+          },
+          "sources": [
+            {
+              "name": "RBI press release, Monetary Policy Statement",
+              "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116"
+            },
+            {
+              "name": "Moneylife",
+              "url": "https://www.moneylife.in/article/rbi-raises-repo-rate-by-50bps-to-6-percentage-retains-calibrated-tightening-stance/82355.html"
+            }
+          ]
+        },
+        {
+          "headline": "India and Canada conclude CEPA negotiations during Modi's Ottawa visit",
+          "category": "international",
+          "papers": [
+            "Prelims",
+            "GS2",
+            "GS3"
+          ],
+          "summary": "PM Modi and Canadian PM Mark Carney announced the conclusion of negotiations on the Comprehensive Economic Partnership Agreement in Ottawa on 12 December 2026, after seven rounds of talks that began on 2 March 2026. The two sides also concluded a Defence Cooperation Arrangement and an Agreement on Protection of Classified Information, and announced a migration and mobility partnership. Formal signing is targeted for 2027. The visit is part of Modi's 10-17 December tour of the Czech Republic, Canada, the US and Belgium; ties with the Czech Republic were upgraded to a Strategic Partnership.",
+          "why": "Trade agreements and the reset of ties after the 2023 diplomatic dispute are recurring GS2 themes. Revise FTA vs CEPA, India's FTA network and the Indian diaspora in Canada.",
+          "facts": [
+            "Talks were formally launched on 2 March 2026 and ran for seven rounds.",
+            "Signing is targeted for 2027, so the agreement is not yet in force.",
+            "India-Czech Republic ties were elevated to a Strategic Partnership; the trade target is USD 8 billion by 2030.",
+            "Reported tariff coverage and trade-target figures differ between outlets."
+          ],
+          "mcq": {
+            "question": "Compared with a basic Free Trade Agreement, a Comprehensive Economic Partnership Agreement typically:",
+            "options": [
+              "Covers only tariff reduction on goods",
+              "Covers goods plus services, investment and wider economic cooperation",
+              "Applies only among members of a customs union",
+              "Is concluded only under WTO auspices"
+            ],
+            "answer": 1,
+            "explain": "A CEPA goes beyond tariffs on goods to include services, investment and cooperation areas."
+          },
+          "sources": [
+            {
+              "name": "AIR News",
+              "url": "https://newsonair.gov.in/india-canada-conclude-negotiations-on-comprehensive-economic-partnership-agreement/"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain"
+            },
+            {
+              "name": "Morung Express (MEA tour announcement)",
+              "url": "https://www.morungexpress.com/pm-modi-s-dec-10-17-four-nation-tour-to-deepen-indias-bilateral-partnerships-mea"
+            }
+          ]
+        },
+        {
+          "headline": "Sarnath inscribed on UNESCO World Heritage List (July 2026, for revision)",
+          "category": "culture",
+          "papers": [
+            "Prelims",
+            "GS1"
+          ],
+          "summary": "The ancient Buddhist site of Sarnath was inscribed on the UNESCO World Heritage List in July 2026, reported by AIR on 25 July and described by Time Out as India's 45th World Heritage Site. This is older than the 48-hour window, and is included for exam revision. India also added five sites to its Tentative List in late September 2026, taking the count to 78 per Organiser.",
+          "why": "World Heritage Sites and Buddhist art are frequent Prelims and GS1 topics. Revise Buddhist sites and the Mauryan Ashokan pillar and lion capital.",
+          "facts": [
+            "Sarnath is where the Buddha gave his first sermon (Dhammachakra Pravartana).",
+            "The Lion Capital of Ashoka from Sarnath is India's national emblem.",
+            "Inscription is reported as at the 48th World Heritage Committee session."
+          ],
+          "mcq": {
+            "question": "Sarnath, recently inscribed as a World Heritage Site, is associated with which event in the Buddha's life?",
+            "options": [
+              "Birth",
+              "Enlightenment",
+              "First sermon",
+              "Mahaparinirvana"
+            ],
+            "answer": 2,
+            "explain": "The Buddha delivered his first sermon at Sarnath (Isipatana). Birth was at Lumbini, enlightenment at Bodh Gaya, and Mahaparinirvana at Kushinagar."
+          },
+          "sources": [
+            {
+              "name": "AIR News",
+              "url": "https://newsonair.gov.in/ancient-buddhist-site-of-sarnath-inscribed-on-unesco-world-heritage-list/"
+            },
+            {
+              "name": "Time Out India",
+              "url": "https://www.timeout.com/india/news/sarnath-is-now-indias-45th-unesco-world-heritage-site-072726"
+            },
+            {
+              "name": "Organiser",
+              "url": "https://organiser.org/2026/09/30/383590/bharat/indias-heritage-map-expands-5-new-sites-added-to-unesco-tentative-list-count-rises-to-78/"
+            }
+          ]
+        }
+      ],
+      "notes": "Only the India-Canada CEPA item falls inside the last 48 hours; the RBI and delimitation items are from early December, and the Sarnath item is from July, included for revision. Figures reported by outlets differ on the RBI vote (the RBI release records one dissent) and on CEPA tariff coverage, so check the primary sources. Outcomes of the G20 summit and Modi's Belgium leg were not yet reported."
+    },
+    "fsot": {
+      "lenses": [
+        {
+          "story": 1,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "Washington's core interests are Israel's security, Iran containment, Gaza ceasefire management and expanding the Abraham Accords. The State Department (Bureau of Near Eastern Affairs) and the White House lead, while Congress shapes aid through appropriations. Trump has spoken with Eisenkot on Iran, Hamas and the Accords.",
+          "static": "Parliamentary systems: Israel's unicameral 120-seat Knesset chooses the PM through coalition building. Minority governments survive on abstentions and outside support, unlike the US separation of powers.",
+          "facts": [
+            "Israel's Knesset has 120 seats; 61 is the usual benchmark for an outright majority.",
+            "The Abraham Accords were signed on 15 September 2020, first between Israel and the UAE and Bahrain.",
+            "A 2016 US-Israel memorandum of understanding pledged $38 billion in military aid over fiscal years 2019-2028.",
+            "Israel has no single written constitution; its Basic Laws serve a constitutional function."
+          ],
+          "mcq": {
+            "question": "Which countries were the first Arab states to sign the Abraham Accords with Israel in September 2020?",
+            "options": [
+              "Egypt and Jordan",
+              "United Arab Emirates and Bahrain",
+              "Saudi Arabia and Oman",
+              "Morocco and Sudan"
+            ],
+            "answer": 1,
+            "explain": "The UAE and Bahrain signed on 15 September 2020. Morocco and Sudan joined later, and Egypt and Jordan had earlier peace treaties (1979, 1994)."
+          },
+          "essay": "Should the US make continued security assistance to Israel conditional on policy steps by the new government, such as curbing settler violence? Argue for or against."
+        },
+        {
+          "story": 2,
+          "areas": [
+            "Economics",
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "Washington's interests are freedom of navigation, stable oil flows, protecting partners such as Saudi Arabia, and limiting Iran's military reach. CENTCOM handles military operations, and Treasury's OFAC enforces sanctions. Pakistan's offer to host talks shows diplomacy running in parallel with pressure.",
+          "static": "Oil chokepoints and supply shocks: disruption in the Strait of Hormuz raises shipping insurance and crude prices, because a supply shortfall shifts the supply curve left. Sanctions are an economic statecraft tool.",
+          "facts": [
+            "The Strait of Hormuz links the Persian Gulf to the Gulf of Oman and is about 21 miles wide at its narrowest.",
+            "Roughly a fifth of world oil consumption transits Hormuz in normal times.",
+            "US Central Command is headquartered at MacDill Air Force Base, Florida.",
+            "The US Fifth Fleet is based in Bahrain."
+          ],
+          "mcq": {
+            "question": "Which US government office primarily administers and enforces US economic sanctions programs against Iran?",
+            "options": [
+              "Office of Foreign Assets Control (Treasury)",
+              "Bureau of Industry and Security (Commerce)",
+              "Federal Reserve Board",
+              "US Trade Representative"
+            ],
+            "answer": 0,
+            "explain": "OFAC in the Treasury Department administers and enforces sanctions. BIS handles export controls, a related but different function."
+          },
+          "essay": "Is tightening sanctions on Iran while accepting Pakistan's offer to host talks a coherent strategy? Argue for or against."
+        },
+        {
+          "story": 3,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "A European-led air-defense coalition lets allies take more of the burden for Ukraine's defense, which fits long-standing US burden-sharing goals. The Defense and State Departments still matter for export licences and interceptor supply, and Congress controls US-funded assistance.",
+          "static": "Ballistic missile defense and burden-sharing: layered air defense relies on costly interceptors, so production capacity and allied coordination are the constraints. Ukraine's 1994 Budapest Memorandum is the historical backdrop to its security guarantees.",
+          "facts": [
+            "In the 1994 Budapest Memorandum, Ukraine gave up Soviet-era nuclear weapons and joined the NPT as a non-nuclear state.",
+            "The Ukraine Defense Contact Group (Ramstein format) was launched in April 2022 to coordinate military aid.",
+            "Patriot is a US-developed surface-to-air missile system, with PAC-3 interceptors designed against ballistic missiles.",
+            "NATO's Article 5 collective defense does not cover Ukraine, which is not a member."
+          ],
+          "mcq": {
+            "question": "In the 1994 Budapest Memorandum, Ukraine received security assurances in return for acceding to which treaty as a non-nuclear-weapon state?",
+            "options": [
+              "Treaty on the Non-Proliferation of Nuclear Weapons",
+              "Comprehensive Nuclear-Test-Ban Treaty",
+              "START I",
+              "Intermediate-Range Nuclear Forces Treaty"
+            ],
+            "answer": 0,
+            "explain": "Ukraine acceded to the NPT as a non-nuclear state. The memorandum assurances came from the US, UK and Russia."
+          },
+          "essay": "Should the US encourage European allies to lead Ukraine's air defense while it scales back its own role? Argue for or against."
+        },
+        {
+          "story": 4,
+          "areas": [
+            "U.S. Government, History, and Society",
+            "World History and Geography"
+          ],
+          "angle": "The administration is pursuing a negotiated end to the war through talks with Kyiv and European partners. The White House and State Department lead, with Congress holding leverage through sanctions and aid. Venue choices such as Abu Dhabi reflect reliance on Gulf intermediaries.",
+          "static": "Treaty powers: the President negotiates treaties, but the Senate must give advice and consent by a two-thirds vote (Article II). Many deals are instead executive agreements, and sanctions relief may require Congress under statutes such as CAATSA.",
+          "facts": [
+            "Russia annexed Crimea in March 2014 and launched its full-scale invasion of Ukraine on 24 February 2022.",
+            "The Minsk agreements of 2014 and 2015 tried and failed to end the war in Donbas.",
+            "Article II of the Constitution requires two-thirds of senators present to approve a treaty.",
+            "The UN General Assembly adopted a resolution in March 2022 deploring Russia's invasion by 141 votes."
+          ],
+          "mcq": {
+            "question": "Under the US Constitution, what Senate vote is required to give advice and consent to ratification of a treaty?",
+            "options": [
+              "Simple majority of senators present",
+              "Three-fifths of all senators",
+              "Two-thirds of senators present",
+              "Three-fourths of all senators"
+            ],
+            "answer": 2,
+            "explain": "Article II, Section 2 requires two-thirds of senators present. Three-fifths is the cloture threshold."
+          },
+          "essay": "Should a Ukraine settlement be submitted to the Senate as a treaty rather than concluded as an executive agreement? Argue for or against."
+        },
+        {
+          "story": 5,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "US interests are sustaining the ceasefire, humanitarian access and eventual Gaza governance and reconstruction. The State Department and the White House manage aid and diplomacy. Settler violence in the West Bank is a recurring point of US-Israel friction.",
+          "static": "International humanitarian law: the Fourth Geneva Convention (1949) protects civilians in wartime and under occupation. UNRWA, created in 1949, serves Palestinian refugees.",
+          "facts": [
+            "The Gaza Strip is about 365 square kilometres and borders Israel and Egypt.",
+            "The Fourth Geneva Convention (1949) covers the protection of civilians in armed conflict.",
+            "UNRWA was created by UN General Assembly Resolution 302 in December 1949.",
+            "Israel withdrew its settlers and troops from Gaza in 2005."
+          ],
+          "mcq": {
+            "question": "Which of the 1949 Geneva Conventions primarily protects civilians in wartime and occupied territory?",
+            "options": [
+              "First Convention",
+              "Second Convention",
+              "Third Convention",
+              "Fourth Convention"
+            ],
+            "answer": 3,
+            "explain": "The Fourth Convention protects civilians. The first covers wounded on land, the second wounded at sea, and the third prisoners of war."
+          },
+          "essay": "Should the US tie diplomatic or material support for Israel to action against West Bank settler violence? Argue for or against."
+        },
+        {
+          "story": 6,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "The listing is a soft-power and cultural-diplomacy milestone for China. For the US, the question is its engagement with UNESCO, since Washington has repeatedly left and rejoined it. The State Department's Bureau of International Organization Affairs handles such multilateral membership.",
+          "static": "UNESCO's cultural conventions: the 1972 World Heritage Convention covers sites, while the 2003 Convention for the Safeguarding of the Intangible Cultural Heritage underpins the Representative List.",
+          "facts": [
+            "UNESCO is the UN agency for education, science and culture, headquartered in Paris.",
+            "The 2003 Convention for the Safeguarding of the Intangible Cultural Heritage created the Representative List.",
+            "The 1972 World Heritage Convention protects cultural and natural sites, not living traditions.",
+            "The US withdrew from UNESCO in 1984, rejoined in 2003, left in 2018 and rejoined in 2023."
+          ],
+          "mcq": {
+            "question": "Which UNESCO treaty underpins the Representative List of the Intangible Cultural Heritage of Humanity?",
+            "options": [
+              "1972 Convention concerning World Heritage",
+              "2003 Convention for the Safeguarding of the Intangible Cultural Heritage",
+              "1954 Hague Convention on cultural property in armed conflict",
+              "1970 Convention on illicit trafficking of cultural property"
+            ],
+            "answer": 1,
+            "explain": "The 2003 Convention established the intangible heritage lists. The 1972 Convention covers sites such as World Heritage properties."
+          },
+          "essay": "Does US withdrawal from UNESCO help or harm American influence over global cultural and educational norms? Argue for or against."
+        },
+        {
+          "story": 7,
+          "areas": [
+            "World History and Geography"
+          ],
+          "angle": "This is mainly a science and heritage story, with limited direct policy stakes. It touches US-Saudi cultural and academic ties and feeds the wider debate on early human dispersal out of Africa.",
+          "static": "Archaeological dating and early human migration: Arabia alternated between arid and wetter green phases that opened corridors for Homo sapiens. Surface finds lack stratigraphic context, so their dates carry caveats.",
+          "facts": [
+            "Radiocarbon dating works only to roughly 50,000 years, so older sites need methods such as luminescence or uranium-series dating.",
+            "Homo sapiens evolved in Africa, with dispersals into Eurasia crossing or skirting the Arabian Peninsula.",
+            "Wetter Pleistocene phases created lakes and grasslands in the Arabian interior.",
+            "Saudi Arabia occupies most of the Arabian Peninsula."
+          ],
+          "mcq": {
+            "question": "Which dating method is generally limited to samples younger than about 50,000 years?",
+            "options": [
+              "Radiocarbon dating",
+              "Optically stimulated luminescence dating",
+              "Uranium-series dating",
+              "Potassium-argon dating"
+            ],
+            "answer": 0,
+            "explain": "Carbon-14 decays too far after about 50,000 years. The other methods can date much older material."
+          },
+          "essay": "Should governments fund archaeological research abroad as part of cultural diplomacy? Argue for or against."
+        }
+      ],
+      "desk": [
+        {
+          "headline": "Congress passes stopgap funding bill through March 19, averting a shutdown",
+          "category": "Government",
+          "areas": [
+            "U.S. Government, History, and Society",
+            "Mathematics and Statistics"
+          ],
+          "summary": "The House passed a stopgap spending bill 344-74 on Dec. 9, and the Senate followed on Dec. 11, reportedly 82-14, hours before the midnight deadline. The bill funds most of the government through March 19 and gives full-year funding to the VA, military construction and the legislative branch. It left out Senate leader Thune's broader package and Iran war restrictions.",
+          "why": "Appropriations, continuing resolutions and the Senate's 60-vote cloture threshold are core civics content. Revise the difference between authorization and appropriation bills, how a CR works, and what a lapse in appropriations does.",
+          "facts": [
+            "The House passed the stopgap 344-74.",
+            "A Senate test vote on Thune's broader package failed 45-50, short of the 60 votes needed.",
+            "Most agencies are funded through March 19, 2027.",
+            "Republicans are due to cede the majority to Democrats on Jan. 3."
+          ],
+          "mcq": {
+            "question": "The House passed the stopgap bill 344-74. Approximately what percentage of the members voting voted yes?",
+            "options": [
+              "72%",
+              "77%",
+              "82%",
+              "87%"
+            ],
+            "answer": 2,
+            "explain": "344 / (344 + 74) = 344/418, about 0.823, or roughly 82%."
+          },
+          "sources": [
+            {
+              "name": "KBTX (AP copy), House passes short-term funding bill",
+              "url": "https://www.kbtx.com/2026/12/09/house-passes-short-term-government-funding-bill-avoid-looming-shutdown/"
+            },
+            {
+              "name": "WUNC/NPR, Senate passes stopgap bill",
+              "url": "https://www.wunc.org/news/2026-12-11/senate-passes-stopgap-bill-to-extend-government-funding-averting-a-shutdown"
+            }
+          ]
+        },
+        {
+          "headline": "Fed raises rates a quarter point in unanimous vote at final 2026 meeting",
+          "category": "Economy",
+          "areas": [
+            "Economics",
+            "Mathematics and Statistics"
+          ],
+          "summary": "The FOMC raised the federal funds target range by 1/4 percentage point to 4 to 4-1/4 percent on Dec. 9, 2026, in a 12-0 vote. The statement says inflation remains elevated and that the action will support a timely return to the 2 percent goal.",
+          "why": "The Fed's dual mandate and its tools (policy rate, reserves, balance sheet) are standard FSOT economics. Revise how rate hikes affect inflation, borrowing, the dollar and exchange rates.",
+          "facts": [
+            "The target range is now 4 to 4-1/4 percent.",
+            "The FOMC vote was 12-0.",
+            "The statement says: 'Inflation remains elevated.'",
+            "The Fed's inflation goal is 2 percent."
+          ],
+          "mcq": {
+            "question": "The Fed raised the target range by 25 basis points to 4 to 4-1/4 percent. What was the range's upper bound before the hike?",
+            "options": [
+              "3.75%",
+              "4.00%",
+              "4.25%",
+              "4.50%"
+            ],
+            "answer": 1,
+            "explain": "A 25 bp hike moves the upper bound from 4.00% to 4.25%, so the previous range was 3.75 to 4.00 percent."
+          },
+          "sources": [
+            {
+              "name": "Federal Reserve press release, Dec. 9, 2026",
+              "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+            },
+            {
+              "name": "Central Banking, Fed delivers 25bp hike",
+              "url": "https://www.centralbanking.com/node/7978186"
+            }
+          ]
+        },
+        {
+          "headline": "Iran war continues: Hormuz shipping attacks, tightened US sanctions, Congress defers war-funding fight",
+          "category": "World",
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "summary": "Live coverage from Dec. 8-9 reports a Qatari vessel hit in the Strait of Hormuz, air strikes on Yemeni ports, a Houthi missile strike on a Riyadh tower and tighter US sanctions. Brent crude traded near $90.84 a barrel (Reuters, via Al Jazeera, Dec. 9). Congress's stopgap bill postponed a fight over Iran war restrictions.",
+          "why": "Maritime chokepoints, Gulf geography and energy markets are recurring World Geography themes. Revise the Strait of Hormuz's role in oil flows and the War Powers Resolution.",
+          "facts": [
+            "Brent crude futures were about $90.84 a barrel on Dec. 9.",
+            "A Qatari vessel was hit in the Strait of Hormuz.",
+            "The Dec. 11 stopgap excluded Iran war restrictions.",
+            "The Dec. 9 Al Jazeera headline reports tightened US sanctions."
+          ],
+          "mcq": {
+            "question": "Which waterway, between Iran and the Arabian Peninsula, is the chokepoint for much Gulf oil exports and the site of recent ship attacks?",
+            "options": [
+              "Strait of Malacca",
+              "Bab el-Mandeb",
+              "Strait of Hormuz",
+              "Bosporus"
+            ],
+            "answer": 2,
+            "explain": "The Strait of Hormuz links the Persian Gulf to the Gulf of Oman and Arabian Sea."
+          },
+          "sources": [
+            {
+              "name": "Al Jazeera live blog, Dec. 9",
+              "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh"
+            },
+            {
+              "name": "Bloomberg Government, Senate passes bill to avert shutdown, delaying Iran war fight",
+              "url": "https://news.bgov.com/bloomberg-government-news/senate-passes-bill-to-avert-shutdown-delaying-fight-on-iran-war"
+            }
+          ]
+        },
+        {
+          "headline": "Rubio promotes the expanding 'Shield of the Americas' hemispheric security alliance",
+          "category": "Foreign policy",
+          "areas": [
+            "U.S. Government, History, and Society",
+            "World History and Geography"
+          ],
+          "summary": "In press remarks around Dec. 9-10, Secretary Rubio said the Shield of the Americas, a Western Hemisphere alliance for defending hemispheric sovereignty, has grown to 15 countries. It launched at a March 7, 2026 summit at Doral, Miami as a 13-nation counter-cartel and security bloc. Membership counts vary across outlets.",
+          "why": "Hemispheric policy runs from the Monroe Doctrine to the OAS and Rio Treaty, and tests candidates on regional diplomacy. Revise how the US has framed security cooperation in Latin America.",
+          "facts": [
+            "The Shield of the Americas launched March 7, 2026 at Doral, Miami.",
+            "It launched with 13 countries.",
+            "Rubio's remarks around Dec. 9-10 cited 15 countries.",
+            "Other outlets cite higher counts, so treat the figure as unsettled."
+          ],
+          "mcq": {
+            "question": "The 'Shield of the Americas' is best described as an initiative to:",
+            "options": [
+              "Create a hemispheric free-trade area",
+              "Coordinate security cooperation against cartels in the Western Hemisphere",
+              "Replace the Organization of American States",
+              "Enforce NATO Article 5 in Latin America"
+            ],
+            "answer": 1,
+            "explain": "It was announced as a security bloc against cartels and for hemispheric defense, not a trade pact or treaty replacement."
+          },
+          "sources": [
+            {
+              "name": "DefconLevel, Rubio remarks to the press (Dec. 10)",
+              "url": "https://www.defconlevel.com/alert/2026-12-10-secretary-of-state-marco-rubio-remarks-to-the-press"
+            },
+            {
+              "name": "CS Monitor, Trump announces coalition to fight violent cartels",
+              "url": "https://www.csmonitor.com/World/2026/0307/trump-coalition-drug-cartels"
+            }
+          ]
+        },
+        {
+          "headline": "Administration makes third Supreme Court bid to end Venezuelan TPS",
+          "category": "Society",
+          "areas": [
+            "U.S. Government, History, and Society"
+          ],
+          "summary": "In November 2026 the Justice Department, through Solicitor General D. John Sauer, asked the Supreme Court to pause a lower-court ruling that officials lacked authority to end Temporary Protected Status for Venezuelans. It is the administration's third emergency appeal in this litigation, and the request was reported pending in December.",
+          "why": "Immigration law, executive power and the Supreme Court's emergency docket are frequent exam topics. Revise what TPS is and how emergency applications differ from merits cases.",
+          "facts": [
+            "It is the third administration emergency application on Venezuelan TPS.",
+            "In May 2025 the Court let the administration end the program for about 350,000 people.",
+            "Solicitor General D. John Sauer filed the November 2026 application.",
+            "No Court ruling on the new request had been reported."
+          ],
+          "mcq": {
+            "question": "Temporary Protected Status (TPS) is designated by which official, under the Immigration and Nationality Act?",
+            "options": [
+              "The Secretary of Homeland Security",
+              "The Secretary of State alone",
+              "The Attorney General alone",
+              "The Chief Justice"
+            ],
+            "answer": 0,
+            "explain": "Under INA section 244, the DHS Secretary (in consultation with other agencies) designates and terminates TPS countries."
+          },
+          "sources": [
+            {
+              "name": "Al Jazeera, Trump makes third Supreme Court bid",
+              "url": "https://www.aljazeera.com/news/2026/11/19/trump-makes-third-supreme-court-bid-to-end-venezuelan-migrant-protections"
+            },
+            {
+              "name": "SCOTUSblog, second half of the December sitting",
+              "url": "https://scotusblog.com/2026/12/the-second-half-of-the-december-sitting/"
+            }
+          ]
+        }
+      ],
+      "notes": "Several desk items are slightly older than 48 hours (the House vote and the Fed decision on 9 December, the Senate vote on 11 December). The Senate vote count and details of the Fed announcement come from secondary outlets. Whether the stopgap has been signed was not confirmed. Shield of the Americas membership counts conflict across sources (13 to 19). The TPS item relies on Al Jazeera and a search summary, and the TPS question rests on general knowledge of INA section 244."
+    }
+  },
+  "counsel": {
+    "overview": "Today's stories share a common pattern: fragile arrangements holding up under heavy pressure. Israel's new government survives on a 58-50 vote that rests on abstentions, the Iran war has settled into a fight over chokepoints and sanctions, and Ukraine's peace process has no date for its next round while Europe builds missile defence for a longer war. In Gaza, a ceasefire that has not stopped strikes meets a winter storm that exposes how temporary the shelter is. The culture and history stories point the other way, to practices and technologies, from Chinese cuisine to poisoned points on an Arabian lakeshore, that last far longer than any government.",
+    "omens": [
+      {
+        "title": "Thin majorities, uncertain truces",
+        "detail": "Stories 1, 4 and 5 turn on arrangements that are narrow or unfinished: Eisenkot's 58-50 vote, a Ukraine process with no date for its next round, and a Gaza ceasefire under storm and strike. Each buys time but leaves its core dispute open."
+      },
+      {
+        "title": "War by chokepoint",
+        "detail": "Stories 2 and 3 show conflict shifting to what moves and what defends: Hormuz tankers and Houthi strikes on Saudi Arabia, and a Paris coalition pooling money for anti-ballistic defence. Muninn's Tanker War precedent suggests shipping attacks tend to escalate before a ceasefire becomes possible."
+      },
+      {
+        "title": "A new Israeli government meets old fronts",
+        "detail": "Stories 1, 2 and 5 connect through Eisenkot's agenda: Iran's uranium stockpile, Hamas's removal from power and curbs on settler violence. His minority position limits how much he can promise on any of them."
+      },
+      {
+        "title": "Soft power and deep time",
+        "detail": "Stories 6 and 7 show how heritage and prehistory work as long-run counterweights: China's UNESCO listing is a soft-power gain, while the Saudi find, from a green Arabia, reminds readers that early dates rest on caveated evidence."
+      }
+    ],
+    "method": "Huginn searched today's news first. Muninn then flew one memory flight per story, in parallel, to find what led up to it, while the UPSC and FSOT researchers wrote exam lenses and desks. Odin's counsel combines both ravens' reports. The ravens use live web search, so check early figures against the linked sources."
+  }
+}
