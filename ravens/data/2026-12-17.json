@@ -1,0 +1,1233 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T00:34:33.334Z",
+  "huginn": {
+    "date": "2026-12-17",
+    "overview": "The world is in a mood of unsettled transition. Israel has a new prime minister, Europe is trying to write the rules for ending the Ukraine war, and the Gaza ceasefire is still waiting on its international force. Sudan's war grinds on, while heritage bodies and archaeologists supply the day's quieter, longer-view news.",
+    "stories": [
+      {
+        "headline": "Gadi Eisenkot ousts Netanyahu as Israel's prime minister in a 58-50 Knesset vote",
+        "category": "geopolitics",
+        "region": "Middle East",
+        "summary": "On 10 December the Knesset approved a minority government led by former army chief Gadi Eisenkot by 58 votes to 50, making him Israel's 15th prime minister. The 11 Arab Joint List members abstained, and reports say some members of his own bloc, including Naftali Bennett, voted against. Eisenkot promised a new conscription framework for those not studying Torah full-time, a state commission of inquiry into 7 October, and a stronger IDF. Netanyahu called the government one 'of fraud and lies' and vowed to bring it down.",
+        "analysis": "Israel's parliamentary system lets a government take office on a simple majority of votes cast, so abstentions can decide who governs. That is how a minority coalition replaced the country's longest-serving prime minister. The ultra-Orthodox draft exemption and the demand for an inquiry into 7 October are the two issues that broke the old coalition's cohesion. Eisenkot's military background gives him credibility on security, but he depends on parties that disagree on almost everything else. Reports of defections differ in detail, so the exact numbers are uncertain.",
+        "watch": "Watch whether the conscription bill and the commission of inquiry survive, and whether Netanyahu's bloc can assemble a no-confidence majority.",
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+          },
+          {
+            "name": "Times of Israel",
+            "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/"
+          },
+          {
+            "name": "Ynet News",
+            "url": "https://ynetnews.com/article/sy9fswug7e"
+          }
+        ]
+      },
+      {
+        "headline": "Europe drafts a staged sanctions-relief framework for Russia peace talks",
+        "category": "geopolitics",
+        "region": "Europe / Russia / Ukraine",
+        "summary": "Politico, as relayed by the Kyiv Independent, reports that Ukraine's European allies have agreed a negotiating framework. It would ease sanctions on Moscow in stages if Russia complies with a deal, and penalties would snap back if it violates the terms. Moscow has not accepted a multilateral format that includes European representatives. No date is set for the next round, though Abu Dhabi, which hosted earlier talks, is under consideration.",
+        "analysis": "The 'snapback' idea borrows from the 2015 Iran nuclear deal. It tries to give Russia an incentive to sign while reassuring Ukraine that relief can be reversed. Europe is trying to stop talks being settled over its head by Washington and Moscow, since it holds most of the frozen assets and the sanctions levers. Russia wants binding limits on NATO activity in Eastern Europe, which Europeans will discuss only in parallel and not as a precondition. The European Commission has said it has made no offer on easing sanctions at this stage, so this is a position paper and not a proposal on the table.",
+        "watch": "Watch whether Russia accepts any format with European seats at the table, and whether an Abu Dhabi round is scheduled.",
+        "sources": [
+          {
+            "name": "Kyiv Independent",
+            "url": "https://kyivindependent.com/europe-outlines-framework-for-russia-peace-talks-develops-sanctions-snapback-mechanism-politico-reports/"
+          },
+          {
+            "name": "Meduza",
+            "url": "https://meduza.io/en/news/2026/12/07/europe-ready-to-discuss-lifting-sanctions-on-russia-but-only-after-a-ceasefire"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+          }
+        ]
+      },
+      {
+        "headline": "Gaza's international stabilisation force edges toward deployment as US Central Command convenes planners in Doha",
+        "category": "geopolitics",
+        "region": "Middle East",
+        "summary": "Board of Peace director-general Nickolay Mladenov told the AP that the International Stabilization Force could enter Gaza within 30 to 60 days. Israel has cleared an initial pilot deployment, and Israel's foreign minister has said troops from Morocco and Uganda would be among those involved. US Central Command was due to host partner nations in Doha on 16 December. Mladenov has told the UN Security Council that both Israel and Hamas are to blame for delays, and he reportedly warned that the board could hand back its mandate if commitments are not met.",
+        "analysis": "The force is the hinge of the October 2025 ceasefire plan. Without it, Israeli troops have no one to hand territory to, and Hamas has no verified process for disarming. Reports say the force will not fight Hamas, which limits what it can do if disarmament stalls. Contributing states are cautious because they fear being drawn into combat or being seen as policing Palestinians for Israel. The timeline has already slipped from early 2026 to now. No reporting was found yet on what the Doha meeting produced.",
+        "watch": "Watch for the outcome of the Doha planning conference and a first deployment date.",
+        "sources": [
+          {
+            "name": "AP via AJC",
+            "url": "https://www.ajc.com/news/2026/12/international-force-could-enter-gaza-in-a-month-board-of-peace-head-tells-the-ap/"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/30/israel-clears-stabilisation-force-to-enter-gaza-what-happens-next"
+          }
+        ]
+      },
+      {
+        "headline": "Iran says no authorisation for nuclear talks as IAEA has no inspectors in the country",
+        "category": "geopolitics",
+        "region": "Middle East / Iran",
+        "summary": "On 8 December Iran's atomic energy chief Mohammad Eslami said the Supreme Leader, named in the report as Mojtaba Khamenei, has not authorised nuclear talks with the United States. He said there are no IAEA inspectors in Iran and that access to damaged sites is not under consideration. On 10 December IAEA chief Rafael Grossi said it had been 'some time' since he last spoke with Foreign Minister Abbas Araghchi.",
+        "analysis": "Without inspectors, the IAEA cannot verify the status of Iran's enriched uranium stockpile. That uncertainty is what makes the nuclear file dangerous. Tehran appears to be tying any talks to the Supreme Leader's personal approval, which signals that hardliners are controlling the pace. Iran also says its red lines remain, which means enrichment and access are still unresolved. Sourcing here is thin and mostly covers statements, so this is a partial picture.",
+        "watch": "Watch for any restored contact between Grossi and Araghchi, and for signs of a scheduled round of talks.",
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://aljazeera.com/news/2026/12/8/iran-reaffirms-nuclear-red-lines-amid-calls-for-diplomacy"
+          },
+          {
+            "name": "The National",
+            "url": "https://www.thenationalnews.com/news/us/2026/12/10/grossi-iran-nuclear/"
+          }
+        ]
+      },
+      {
+        "headline": "RSF raids in South Kordofan kill at least 14 civilians as Sudan's war shifts to the centre",
+        "category": "geopolitics",
+        "region": "Africa / Sudan",
+        "summary": "Al Jazeera reported on 8 December that Rapid Support Forces raids on villages in South Kordofan killed at least 14 civilians and drove thousands from their homes. The RSF took El Fasher in Darfur in October 2025 after an 18-month siege, and the fighting has since moved into Kordofan. Reporting in October described the Sudanese army trying to regain momentum there.",
+        "analysis": "Kordofan links the RSF's Darfur stronghold with the army-held east and the Nile valley, and it has oil infrastructure such as Heglig. Whoever holds it can threaten the other side's core areas. The RSF's use of drones and village raids hits civilians hardest, and displacement adds to one of the world's largest humanitarian crises. Outside backers on both sides and the lack of a working ceasefire process keep the war from settling.",
+        "watch": "Watch the sieges of Kadugli and Dilling, and any new mediation push.",
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://aljazeera.com/news/2026/12/8/rsf-raids-in-south-kordofan-kill-14-civilians-force-thousands-to-flee"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/10/1/the-battle-for-kordofan-the-corridor-linking-sudans-east-and-west"
+          }
+        ]
+      },
+      {
+        "headline": "Chinese cuisine is added to UNESCO's intangible heritage list at Xiamen",
+        "category": "culture",
+        "region": "East Asia",
+        "summary": "On 1 December the UNESCO Intergovernmental Committee, meeting in Xiamen from 30 November to 5 December, inscribed Chinese cuisine on the Representative List of the Intangible Cultural Heritage of Humanity. The session added 59 elements in total, including Barbados road tennis, the Spanish jota and Tanzania's Singeli. It also inscribed the Christmas Eve tradition shared by Ukraine, Lithuania and Poland. Chinese officials say the listing covers an entire system of food knowledge and not a single dish, and they count 46 Chinese elements across UNESCO's lists.",
+        "analysis": "UNESCO's intangible heritage lists protect living practices, not buildings, so a cuisine fits the convention's idea of knowledge passed between generations. China is the most-listed country, and the listing doubles as soft power, especially with the session hosted on Chinese soil. The joint Ukraine-Lithuania-Poland Christmas Eve entry shows how shared heritage can carry a political message. Coverage found was mostly from Chinese state media.",
+        "watch": "Watch for the next nomination cycle and how states use listings in cultural diplomacy.",
+        "sources": [
+          {
+            "name": "People's Daily",
+            "url": "https://en.people.cn/n3/2026/1202/c90000-20525085.html"
+          },
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/lifestyle/chinese-culture/article/3376592/chinese-cuisine-joins-unescos-top-table-intangible-cultural-heritage-list"
+          },
+          {
+            "name": "UNESCO ICH",
+            "url": "https://ich.unesco.org/en/news/21com-wrap-up-13625"
+          }
+        ]
+      },
+      {
+        "headline": "Intact tomb of Teti-Nefer, a 17th Dynasty governor, found near Hatshepsut's temple",
+        "category": "history",
+        "region": "Egypt",
+        "summary": "Egyptian authorities announced around 12-13 December that a joint mission of the Supreme Council of Antiquities and the Zahi Hawass Foundation found an intact tomb in the Eastern Asasif area near Hatshepsut's temple at Deir el-Bahari, Luxor. Inscriptions name the owner as Teti-Nefer, who held the title haty-a, meaning local governor or mayor. The finds include a coffin, a wooden chest with four canopic jars, a chair and a rare wooden bathing seat. The objects have gone to the newly opened Egyptian Museum in Cairo for conservation.",
+        "analysis": "The 17th Dynasty (c. 1580-1550 BCE) was the Theban line that fought the Hyksos rulers of the north and laid the ground for the New Kingdom. Tombs of this period are rarely found with their furnishings intact, because most were looted in antiquity. A complete assemblage of everyday furniture and funerary goods gives evidence on elite life in Thebes just before reunification. Reports differ on the coffin's condition, and the peer-reviewed publication is still pending, so details may change.",
+        "watch": "Watch for the museum exhibition and a scholarly publication on the tomb.",
+        "sources": [
+          {
+            "name": "The History Blog",
+            "url": "https://www.thehistoryblog.com/archives/date/2026/12/13"
+          },
+          {
+            "name": "Archaeology Magazine",
+            "url": "https://archaeologymag.com/2026/12/tomb-of-egyptian-governor-near-hatshepsuts-temple/"
+          },
+          {
+            "name": "Gizmodo",
+            "url": "https://gizmodo.com/archaeologists-found-a-3500-year-old-egyptian-governors-tomb-heres-whats-inside-2000852308"
+          }
+        ]
+      }
+    ],
+    "threads_to_watch": [
+      "Eisenkot minority government and no-confidence risk",
+      "Draft law and 7 October inquiry in Israel",
+      "European snapback sanctions framework for Russia",
+      "Abu Dhabi round of Ukraine talks",
+      "Gaza stabilisation force deployment after Doha",
+      "Iran-IAEA contact and inspector access",
+      "Sudan: Kordofan sieges of Kadugli and Dilling"
+    ],
+    "notes": "Several stories are developing from the past week and not strictly dated 17 December (Eisenkot vote 10 Dec; Sudan raids 8 Dec; Iran statements 8-10 Dec; UNESCO 1-5 Dec; tomb 12-13 Dec). The outcome of the 16 December Doha conference on Gaza was not yet reported. Coverage of East Asia and South Asia was thin and the Americas were not covered. The Iran story rests on two outlets and the Supreme Leader's name is as given in one report. Reports differ on some details of the Knesset vote. It was not confirmed whether any Indian element was inscribed at the UNESCO session."
+  },
+  "muninn": {
+    "date": "2026-12-16",
+    "overview": "Several of today's stories are transitions that rest on arrangements that are not yet settled: a minority government in Israel, a sanctions plan with no US-EU agreement behind it, a Gaza force with a disputed mandate, and an Iran dossier with no inspectors. Each repeats an older pattern, in which relief, verification or peacekeeping is promised before the underlying political agreement exists. Sudan's spread into Kordofan shows what happens when no such arrangement exists at all.",
+    "on_this_day": {
+      "year": 1903,
+      "event": "On 17 December 1903 Orville and Wilbur Wright made the first sustained, powered, controlled airplane flights at Kitty Hawk, North Carolina.",
+      "why_it_matters": "The Wrights' flight is a reminder that a technology can shift the balance of power long before anyone has written the rules for it. The drones now used in Sudan and the Middle East are a later chapter of the same story."
+    },
+    "memories": [
+      {
+        "story": 1,
+        "yesterday": "On 10 December the Knesset approved Gadi Eisenkot's minority government 58-50, with the 11 Joint List MPs abstaining. Reports differ on defections from his own bloc. Netanyahu called the government a 'fraud and cheat government' and vowed to topple it from the opposition.",
+        "backstory": "No party won a majority in the 27 October 2026 election, so President Herzog gave Eisenkot the first chance to form a coalition. Eisenkot is a former IDF chief of staff and war-cabinet member who left Netanyahu's emergency government in 2024 over how the Gaza war was run. He now holds office as the 15th prime minister on a narrow base. The 7 October inquiry bill and the draft law for ultra-Orthodox men remain the issues that could split a government held together by abstentions.",
+        "precedent": "Yitzhak Rabin's 1992-95 minority government survived only because Arab parties gave it outside support. It could still push through the Oslo process, but it stayed vulnerable to any defection. Eisenkot's government has the same weakness, and its fall would trigger new elections.",
+        "timeline": [
+          {
+            "date": "2023-10-07",
+            "event": "Hamas attack on Israel; Eisenkot joins the emergency war cabinet"
+          },
+          {
+            "date": "2024-06",
+            "event": "Eisenkot quits the government over the conduct of the war"
+          },
+          {
+            "date": "2026-10-27",
+            "event": "Election produces no majority"
+          },
+          {
+            "date": "2026-12-10",
+            "event": "Knesset approves Eisenkot government 58-50, ending Netanyahu's tenure"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Axios",
+            "url": "https://axios.com/2026/12/10/israel-eisenkot-new-government-sworn-in"
+          },
+          {
+            "name": "GV Wire",
+            "url": "https://gvwire.com/2026/12/10/israels-knesset-approves-eisenkot-government-in-58-50-vote-ending-netanyahus-tenure/"
+          },
+          {
+            "name": "Al-Monitor",
+            "url": "https://www.al-monitor.com/originals/2026/12/eisenkot-becomes-israels-prime-minister-ousting-netanyahu"
+          },
+          {
+            "name": "Times of Israel",
+            "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-blasts-coalition-for-advancing-contentious-oct-7-probe-bill-amid-iran-attacks/"
+          }
+        ]
+      },
+      {
+        "story": 2,
+        "yesterday": "Around 6-7 December, Politico reported that Europe had agreed a framework for peace talks with Russia. It would lift sanctions gradually in return for compliance, with a snapback mechanism to reinstate them if Moscow violated a deal. Europe says relief should be discussed only after fighting stops. No date is set for the next round, and Abu Dhabi is being considered as a venue.",
+        "backstory": "In March 2025 European leaders at the Paris summit rejected easing sanctions and wanted pressure increased until peace came. Washington has since moved the other way, and in March 2026 the US rolled back some Russian oil sanctions, which Ukraine and EU allies criticised. Europe's new position is a shift from a flat refusal to conditional, reversible relief. There is still no joint US-EU plan on sanctions.",
+        "precedent": "The 2015 Iran nuclear deal (JCPOA) paired phased sanctions relief with a snapback clause, which European states themselves triggered in 2025. It shows that snapback is only as credible as the political will to invoke it, and that relief is hard to reverse once trade resumes.",
+        "timeline": [
+          {
+            "date": "2025-03",
+            "event": "European leaders at the Paris summit reject sanctions relief for Russia"
+          },
+          {
+            "date": "2026-03-13",
+            "event": "US rolls back some Russia oil sanctions; Ukraine and EU allies object"
+          },
+          {
+            "date": "2026-12-06",
+            "event": "Politico reports the European framework with sanctions snapback"
+          },
+          {
+            "date": "2026-12-07",
+            "event": "Meduza: Europe ready to discuss lifting sanctions only after a ceasefire"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Kyiv Independent",
+            "url": "https://kyivindependent.com/europe-outlines-framework-for-russia-peace-talks-develops-sanctions-snapback-mechanism-politico-reports/"
+          },
+          {
+            "name": "Meduza",
+            "url": "https://meduza.io/en/news/2026/12/07/europe-ready-to-discuss-lifting-sanctions-on-russia-but-only-after-a-ceasefire"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://aljazeera.com/news/2026/3/13/ukraine-eu-allies-slam-us-decision-to-roll-back-russia-oil-sanctions"
+          }
+        ]
+      },
+      {
+        "story": 3,
+        "yesterday": "Israel's security cabinet voted on 30 November to let the International Stabilization Force into Gaza, though it objected to the plan's gradual pace. At the Doha Forum, Board of Peace High Representative Nickolay Mladenov told the AP the force could enter within 30-60 days. ISF commander Jasper Jeffers said about 500 troops could deploy within 60 days.",
+        "backstory": "The force comes from Trump's comprehensive Gaza plan and the ceasefire, and it is overseen by the Board of Peace. Morocco and Uganda have been named as contributors, Kosovo and Albania signed on, and Turkey will not take part. Its mandate is disputed: Mladenov describes support for the Palestinian technocratic committee and police in decommissioning weapons, while Jeffers describes securing sites, routes and Board of Peace infrastructure. Funding is thin, with under 2% of $17bn pledged received. A CENTCOM planning conference in Doha on 16 December 2025 had already tried to settle the mandate without agreement.",
+        "precedent": "UNIFIL in Lebanon (1978) and the 1982 Multinational Force in Beirut were deployed into unresolved conflicts with unclear mandates, and the Beirut force ended in casualties and withdrawal. A force that is asked to disarm a group which has not agreed to disarm faces the same risk.",
+        "timeline": [
+          {
+            "date": "2025-12-16",
+            "event": "CENTCOM hosts an ISF conference in Doha with over 25 governments; no agreement"
+          },
+          {
+            "date": "2026-08-28",
+            "event": "Mladenov warns the ceasefire risks collapse"
+          },
+          {
+            "date": "2026-11-30",
+            "event": "Israeli cabinet approves ISF entry; Board of Peace briefs Trump and the UN"
+          },
+          {
+            "date": "2026-12",
+            "event": "Mladenov says deployment in 30-60 days"
+          }
+        ],
+        "sources": [
+          {
+            "name": "AP via Boston 25",
+            "url": "https://www.boston25news.com/news/world/international-force/DDPLNE6NQQ44ZGLEDLHRAU56GM/"
+          },
+          {
+            "name": "Times of Israel",
+            "url": "https://www.timesofisrael.com/liveblog_entry/mladenov-multinational-gaza-peacekeeping-force-will-prepare-palestinian-technocrats-to-disarm-hamas/"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force"
+          },
+          {
+            "name": "Soufan Center",
+            "url": "https://thesoufancenter.org/intelbrief-2025-december-16/"
+          }
+        ]
+      },
+      {
+        "story": 4,
+        "yesterday": "Iranian officials said on 8-10 December that they had no authorisation for nuclear talks, and the IAEA reportedly has no inspectors in the country.",
+        "backstory": "After the June 2025 US-Israeli strikes, Iran hardened its stance against the IAEA and its chief Rafael Grossi. Inspectors returned in limited form in August 2025, and Tehran said this was not full cooperation. In June 2026 Grossi said inspections would happen, while Tehran said access would come only after a final deal. The enriched uranium stockpile remains unverified.",
+        "precedent": "Iraq in 1991-98 had a similar pattern of obstructed inspections, which ended with UNSCOM's withdrawal in 1998 and a lasting loss of verification. Without eyes on the ground, worst-case assumptions took over.",
+        "timeline": [
+          {
+            "date": "2025-06",
+            "event": "US-Israeli strikes on Iranian nuclear sites; Iran hardens stance on the IAEA"
+          },
+          {
+            "date": "2025-08",
+            "event": "IAEA inspectors return in limited form"
+          },
+          {
+            "date": "2026-06-24",
+            "event": "Grossi says inspections will happen; Tehran says only after a deal"
+          },
+          {
+            "date": "2026-12-08",
+            "event": "Iran says it has no authorisation for nuclear talks"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/amp/news/2026/6/24/un-nuclear-chief-says-iran-inspections-will-happen-tehran-says-after-deal"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2025/6/30/iran-hardens-stance-against-iaea-and-its-chief-in-wake-of-us-israel-attacks"
+          },
+          {
+            "name": "Dawn",
+            "url": "https://www.dawn.com/news/amp/2010239"
+          }
+        ]
+      },
+      {
+        "story": 5,
+        "yesterday": "On 8 December RSF raids on villages in South Kordofan killed at least 14 civilians and forced thousands to flee.",
+        "backstory": "After the RSF took El Fasher in Darfur in late 2025, with atrocities reported, the front moved east into Kordofan. Besieged Kadugli and Dilling and a drone strike on a kindergarten and hospital in Kalogi (December 2025, at least 114-116 dead) showed the pattern. In 2026 the fighting has become more complicated: in August the Sudan Doctors Network blamed SPLM-N rebels for a separate attack that killed 27. Both sides use drones, and civilians are caught between several armed groups.",
+        "precedent": "Darfur in 2003-04 saw the Janjaweed, the RSF's predecessor, attack villages and displace millions. It showed that attacks on villages, and a slow world response to them, tend to repeat on a larger scale.",
+        "timeline": [
+          {
+            "date": "2025-12-05",
+            "event": "Drone strike at Kalogi kills dozens, mostly children"
+          },
+          {
+            "date": "2025-12-17",
+            "event": "Drone attacks kill over 100 civilians across Kordofan"
+          },
+          {
+            "date": "2026-03-29",
+            "event": "RSF attack in South Kordofan kills at least 14"
+          },
+          {
+            "date": "2026-08-26",
+            "event": "Dozens killed in rebel attacks on Kordofan"
+          },
+          {
+            "date": "2026-12-08",
+            "event": "RSF raids kill at least 14 civilians"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://aljazeera.com/news/2026/12/8/rsf-raids-in-south-kordofan-kill-14-civilians-force-thousands-to-flee"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2025/12/17/drone-attacks-kill-over-100-civilians-across-war-torn-sudans-kordofan"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/8/26/dozens-killed-in-rebel-attacks-on-sudans-kordofan-medical-group-says"
+          }
+        ]
+      },
+      {
+        "story": 6,
+        "yesterday": "On 1 December the UNESCO Intergovernmental Committee, meeting in Xiamen, inscribed 'Chinese cuisine: knowledge and practices of the Chinese people regarding the preparation and enjoyment of food' on the Representative List. It covers a whole system of cooking and eating, not a single dish.",
+        "backstory": "China had sought this recognition since 2011 and hosted the committee for the first time this year. UNESCO already recognised tea-processing techniques in 2022 and the Spring Festival in 2024. China holds 46 elements across UNESCO's intangible heritage lists, more than any other country. Recognition of a whole cuisine is a form of cultural soft power, as with the French gastronomic meal (2010) and Mexican cuisine (2010).",
+        "precedent": "The 2010 listing of the 'gastronomic meal of the French' showed that UNESCO will recognise a food culture as a social practice rather than a recipe. It also led to rivalry among states for culinary prestige, which China's listing continues.",
+        "timeline": [
+          {
+            "date": "2011",
+            "event": "China begins pursuing cuisine recognition"
+          },
+          {
+            "date": "2022",
+            "event": "Tea-processing techniques inscribed"
+          },
+          {
+            "date": "2024",
+            "event": "Spring Festival inscribed"
+          },
+          {
+            "date": "2026-12-01",
+            "event": "Chinese cuisine inscribed at the 21st committee session in Xiamen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "SCMP",
+            "url": "https://www.scmp.com/lifestyle/chinese-culture/article/3376592/chinese-cuisine-joins-unescos-top-table-intangible-cultural-heritage-list"
+          },
+          {
+            "name": "People's Daily",
+            "url": "https://en.people.cn/n3/2026/1202/c90000-20525085.html"
+          },
+          {
+            "name": "Asia News Network",
+            "url": "https://asianews.network/chinese-cuisine-inscribed-on-unesco-intangible-cultural-heritage-list/"
+          }
+        ]
+      },
+      {
+        "story": 7,
+        "yesterday": "Egypt's Supreme Council of Antiquities and the Zahi Hawass Foundation announced on 12-13 December an intact tomb at East Asasif on Luxor's West Bank. Inscriptions name the owner as Teti-Nefer, a haty-a (local governor or mayor). It held a coffin, four canopic jars and furniture, including a rare wooden bathing seat and a chair.",
+        "backstory": "Teti-Nefer lived in the 17th Dynasty, the Theban dynasty of the Second Intermediate Period. Egypt was then divided between the Hyksos in the north and the Theban kings in the south. The Theban rulers began the war of liberation that Ahmose I completed, which founded the New Kingdom. Tombs of this period are seldom found intact. Asasif is near Deir el-Bahari, where Hatshepsut later built her temple.",
+        "precedent": "Tutankhamun's tomb (1922) is the classic case of an undisturbed burial changing what scholars could say about daily life. Teti-Nefer's is far more modest, but it also shows that intact contexts reveal domestic material culture that looted tombs cannot.",
+        "timeline": [
+          {
+            "date": "c. 1650 BCE",
+            "event": "Hyksos rule the north; Thebes holds the south (Second Intermediate Period)"
+          },
+          {
+            "date": "c. 1550 BCE",
+            "event": "Ahmose I expels the Hyksos, founding the New Kingdom"
+          },
+          {
+            "date": "c. 1470 BCE",
+            "event": "Hatshepsut builds her temple at Deir el-Bahari"
+          },
+          {
+            "date": "2026-12-12",
+            "event": "Teti-Nefer's tomb announced at East Asasif"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Archaeology Magazine",
+            "url": "https://archaeologymag.com/2026/12/tomb-of-egyptian-governor-near-hatshepsuts-temple/"
+          },
+          {
+            "name": "The History Blog",
+            "url": "https://www.thehistoryblog.com/archives/date/2026/12/13"
+          },
+          {
+            "name": "Gizmodo",
+            "url": "https://gizmodo.com/archaeologists-found-a-3500-year-old-egyptian-governors-tomb-heres-whats-inside-2000852308"
+          },
+          {
+            "name": "Daily Galaxy",
+            "url": "https://dailygalaxy.com/2026/12/3500-year-old-egyptian-tomb-ancient-furniture/"
+          }
+        ]
+      }
+    ],
+    "notes": "The December 2026 details come from secondary summaries. Some precedents (Rabin, JCPOA, UNIFIL, Iraq, the Hyksos and Ahmose dates) are from background knowledge. For the Iran story, little December 2026 reporting was found beyond the 8-10 December statements. The 16 December 2026 Doha planners' meeting on Gaza was not independently confirmed; the Doha conference in the timeline is the one of 16 December 2025."
+  },
+  "exam": {
+    "upsc": {
+      "lenses": [
+        {
+          "story": 1,
+          "papers": [
+            "GS2",
+            "Prelims"
+          ],
+          "topics": [
+            "India and its neighbourhood- relations",
+            "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests",
+            "Effect of policies and politics of developed and developing countries on India's interests"
+          ],
+          "angle": "A change of Israeli PM matters to India because the two have a strategic partnership spanning defence, agriculture, water and technology, and Israel is a node in IMEC. A new coalition could alter Gaza policy and West Asia stability, which affects India's energy, diaspora and shipping interests. Direct impact is limited, since India's ties are institutional and survive changes of government.",
+          "static": "India-Israel relations: recognition 1950, full diplomatic ties 1992, India's two-state position, IMEC, I2U2. Also Israel's parliamentary system (unicameral Knesset).",
+          "facts": [
+            "Israel's Knesset is unicameral with 120 members. A bloc needs 61 seats for an absolute majority.",
+            "India recognised Israel in 1950 but established full diplomatic relations only in January 1992.",
+            "IMEC (India-Middle East-Europe Economic Corridor) was announced at the G20 summit in New Delhi in September 2023.",
+            "India's declared policy backs a negotiated two-state solution with a sovereign, viable Palestine living alongside Israel."
+          ],
+          "mcq": {
+            "question": "Which one of the following statements about India-Israel relations and Israel's polity is correct?",
+            "options": [
+              "India established full diplomatic relations with Israel in 1992",
+              "India established full diplomatic relations with Israel in 1950",
+              "Israel's Knesset is a bicameral legislature with 120 members in each House",
+              "Israel has a presidential executive that is directly elected"
+            ],
+            "answer": 0,
+            "explain": "India recognised Israel in 1950 but full diplomatic ties began in 1992. The Knesset is unicameral, and the PM heads a parliamentary executive."
+          },
+          "mains": "West Asia's political churn directly affects India's energy security, diaspora and connectivity plans. Examine with reference to India's approach to Israel after a change of government there. (150 words)"
+        },
+        {
+          "story": 2,
+          "papers": [
+            "GS2",
+            "Prelims"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Important International institutions, agencies and fora, their structure, mandate",
+            "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests"
+          ],
+          "angle": "India buys discounted Russian crude and defence equipment and has avoided joining Western sanctions, so any sanctions-relief architecture changes its risk calculus. Easing could reduce secondary-sanctions exposure for Indian refiners and banks, while a snapback clause keeps uncertainty alive. Note that the framework is European and still a draft, so the effect on India is indirect.",
+          "static": "Sanctions: UN Charter Chapter VII (Art. 41), unilateral versus UN-mandated sanctions, secondary sanctions, and the JCPOA/UNSC Resolution 2231 snapback precedent.",
+          "facts": [
+            "Article 41 of the UN Charter lets the Security Council impose non-military measures, including economic sanctions, which bind all members.",
+            "Snapback was written into UNSC Resolution 2231 (2015), which endorsed the Iran nuclear deal (JCPOA).",
+            "The E3 triggered the Iran snapback in August 2025, and UN sanctions were reimposed in September 2025.",
+            "India does not recognise unilateral sanctions as binding. It follows only UN Security Council sanctions."
+          ],
+          "mcq": {
+            "question": "With reference to the UN Charter, consider the following statements.\n1. Article 41 empowers the Security Council to decide on measures not involving armed force, such as economic sanctions.\n2. Article 42 allows the Security Council to authorise military action if Article 41 measures prove inadequate.\n3. Sanctions imposed by the EU bind all UN member states.\nWhich of the statements given above are correct?",
+            "options": [
+              "1 only",
+              "1 and 2 only",
+              "2 and 3 only",
+              "1, 2 and 3"
+            ],
+            "answer": 1,
+            "explain": "Articles 41 and 42 under Chapter VII provide for non-military and military measures respectively. EU sanctions are regional and do not bind all UN members."
+          },
+          "mains": "Discuss how conditional sanctions-relief frameworks with snapback clauses could affect India's energy and strategic choices. How should India balance strategic autonomy with its exposure to secondary sanctions? (250 words)"
+        },
+        {
+          "story": 3,
+          "papers": [
+            "GS2",
+            "Prelims"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Important International institutions, agencies and fora, their structure, mandate",
+            "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests"
+          ],
+          "angle": "A stabilisation force in Gaza touches India's West Asia diplomacy, since India backs a two-state solution and has long supplied humanitarian aid to Palestinians. India is among the largest UN troop contributors, so participation or non-participation would be a policy question. The link is indirect: it concerns India's diplomatic positioning and the safety of its sea and energy routes, not any direct stake in Gaza.",
+          "static": "UN peacekeeping (consent, impartiality, minimum force) versus Council-authorised multinational forces. Also India's Palestine policy and its role as a UN troop contributor.",
+          "facts": [
+            "India recognised the State of Palestine in 1988. It opened a representative office in Gaza in 1996, later moved to Ramallah.",
+            "UNSC Resolution 2803 of November 2025 endorsed the Board of Peace and an International Stabilization Force for Gaza.",
+            "UN peacekeeping rests on three principles: consent of parties, impartiality, and non-use of force except in self-defence or mandate defence.",
+            "India has contributed over 290,000 personnel to UN peacekeeping operations since 1948, among the largest cumulative contributions."
+          ],
+          "mcq": {
+            "question": "With reference to India's engagement with Palestine, which one of the following is correct?",
+            "options": [
+              "India recognised the State of Palestine in 1988",
+              "India recognised the State of Palestine in 2003",
+              "India has never provided any development assistance to Palestine",
+              "India opened its representative office to Palestine in New Delhi in 1950"
+            ],
+            "answer": 0,
+            "explain": "India recognised Palestine in November 1988, one of the first non-Arab states to do so. India has also given regular budgetary and developmental aid."
+          },
+          "mains": "Compare UN peacekeeping with Security Council-authorised multinational stabilisation forces. What factors should guide India's decision to contribute troops to such a force in Gaza? (250 words)"
+        },
+        {
+          "story": 4,
+          "papers": [
+            "GS2",
+            "GS3",
+            "Prelims"
+          ],
+          "topics": [
+            "Important International institutions, agencies and fora, their structure, mandate",
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Awareness in the fields of Space, Nuclear technology"
+          ],
+          "angle": "Iran is central to India's energy imports, the Chabahar port and INSTC connectivity to Central Asia. Tension over its nuclear programme and the lack of IAEA access raise sanctions, shipping and oil price risks for India. India has historically supported Iran's right to peaceful nuclear energy while opposing proliferation, and has to balance ties with the US, Israel and Iran.",
+          "static": "NPT 1968 (nuclear weapon state means a state that tested before 1 Jan 1967), IAEA safeguards, Additional Protocol, India's non-signatory status, Chabahar, INSTC.",
+          "facts": [
+            "The IAEA was founded in 1957 and is headquartered in Vienna. It verifies safeguards compliance under the NPT.",
+            "Under the NPT, a nuclear-weapon state is one that detonated a device before 1 January 1967.",
+            "India has not signed the NPT. It calls the treaty discriminatory, as it divides states into haves and have-nots.",
+            "Chabahar is a port in Iran's Sistan-Baluchestan province. India developed it as an access route to Afghanistan and Central Asia."
+          ],
+          "mcq": {
+            "question": "With reference to the nuclear non-proliferation regime, consider the following statements.\n1. The NPT defines a nuclear-weapon state as one that manufactured and exploded a nuclear device before 1 January 1967.\n2. The International Atomic Energy Agency is headquartered in Vienna.\n3. India is a non-nuclear-weapon state party to the NPT.\nWhich of the statements given above are correct?",
+            "options": [
+              "1 only",
+              "1 and 2 only",
+              "2 and 3 only",
+              "1, 2 and 3"
+            ],
+            "answer": 1,
+            "explain": "Statements 1 and 2 are correct. India never signed the NPT, so statement 3 is wrong."
+          },
+          "mains": "The breakdown of IAEA oversight in Iran poses risks to India's energy and connectivity interests. Analyse, and suggest how India should respond diplomatically. (150 words)"
+        },
+        {
+          "story": 5,
+          "papers": [
+            "GS2",
+            "Prelims"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Indian diaspora and India's engagement with Africa"
+          ],
+          "angle": "India's link to Sudan is mostly humanitarian and diplomatic. It evacuated its nationals in Operation Kaveri in 2023 and has a stake in Africa outreach, UN peacekeeping and some trade, including gum arabic. The war carries risks for Red Sea security, refugees and food crises, but the direct impact on India is limited.",
+          "static": "Sudan's geography (Khartoum, Darfur, Kordofan), civil-war actors (SAF and RSF), Operation Kaveri, India-Africa Forum Summit, UN peacekeeping and humanitarian principles.",
+          "facts": [
+            "The Sudan war began in April 2023 between the Sudanese Armed Forces under Burhan and the Rapid Support Forces under Hemedti.",
+            "El Fasher is the capital of North Darfur. It fell to the RSF in October 2025 after a long siege.",
+            "India's Operation Kaveri in April 2023 evacuated Indians from Sudan through Port Sudan and Jeddah.",
+            "Kordofan is a region in south-central Sudan. South Kordofan borders South Sudan and has the Nuba Mountains."
+          ],
+          "mcq": {
+            "question": "Operation Kaveri, undertaken by the Government of India in 2023, was associated with the evacuation of Indian nationals from which one of the following?",
+            "options": [
+              "Ukraine",
+              "Sudan",
+              "Afghanistan",
+              "Yemen"
+            ],
+            "answer": 1,
+            "explain": "Operation Kaveri evacuated Indians from conflict-hit Sudan in April 2023. Ukraine was Operation Ganga, Afghanistan was Operation Devi Shakti, and Yemen was Operation Raahat."
+          },
+          "mains": "The Sudan conflict shows the limits of international humanitarian response in Africa. Examine how India can balance its Africa outreach with the evacuation and humanitarian challenges such crises pose. (150 words)"
+        },
+        {
+          "story": 6,
+          "papers": [
+            "Prelims",
+            "GS1"
+          ],
+          "topics": [
+            "Indian culture will cover the salient aspects of Art Forms, Literature and Architecture from ancient to modern times",
+            "Important International institutions, agencies and fora, their structure, mandate"
+          ],
+          "angle": "This is a Prelims current-affairs item, and its Mains use is indirect. India has many elements on the same UNESCO list, including Kumbh Mela, Durga Puja and Garba, so the inscription is a template for cultural soft power. It also shows how food, festivals and craft are claimed as cultural heritage.",
+          "static": "UNESCO 2003 Convention for the Safeguarding of the Intangible Cultural Heritage, with its Representative List and the List of Intangible Cultural Heritage in Need of Urgent Safeguarding. Contrast with the 1972 World Heritage Convention.",
+          "facts": [
+            "The UNESCO Convention for the Safeguarding of the Intangible Cultural Heritage was adopted in 2003 and came into force in 2006.",
+            "Kumbh Mela (2017), Durga Puja in Kolkata (2021) and Garba of Gujarat (2023) are on the Representative List.",
+            "The Taj Mahal is cultural World Heritage under the 1972 Convention, not an intangible heritage element.",
+            "India has Ramlila, Yoga, Vedic chanting and Chhau dance on the Representative List."
+          ],
+          "mcq": {
+            "question": "With reference to UNESCO heritage listings, consider the following statements.\n1. The Convention for the Safeguarding of the Intangible Cultural Heritage was adopted in 2003.\n2. Durga Puja in Kolkata was inscribed on the Representative List of Intangible Cultural Heritage of Humanity in 2021.\n3. The Taj Mahal is inscribed on the Representative List of Intangible Cultural Heritage.\nWhich of the statements given above are correct?",
+            "options": [
+              "1 only",
+              "1 and 2 only",
+              "2 and 3 only",
+              "1, 2 and 3"
+            ],
+            "answer": 1,
+            "explain": "Statements 1 and 2 are correct. The Taj Mahal is a tangible site under the 1972 World Heritage Convention."
+          },
+          "mains": "Intangible cultural heritage is both a cultural treasure and a diplomatic tool. Discuss with Indian examples. (150 words)"
+        },
+        {
+          "story": 7,
+          "papers": [
+            "Prelims",
+            "GS1"
+          ],
+          "topics": [
+            "Indian culture will cover the salient aspects of Art Forms, Literature and Architecture from ancient to modern times"
+          ],
+          "angle": "This is general knowledge with no direct India link, and it is most useful for Prelims. The discovery shows how archaeology builds knowledge of ancient societies, a method also used on the Harappan and Mesopotamian trade links. Ancient Thebes is a UNESCO World Heritage Site, which connects to the heritage-listing topic.",
+          "static": "Ancient Egyptian chronology (Old, Middle, New Kingdom, Intermediate Periods), the Rosetta Stone, and UNESCO World Heritage listing of Ancient Thebes with its Necropolis.",
+          "facts": [
+            "Deir el-Bahari is on the west bank of the Nile opposite Luxor. It holds Hatshepsut's mortuary temple of the 18th Dynasty.",
+            "Ancient Thebes with its Necropolis was inscribed as a UNESCO World Heritage Site in 1979.",
+            "The 17th Dynasty ruled Thebes in the Second Intermediate Period, before the 18th Dynasty began the New Kingdom.",
+            "The Rosetta Stone, from 196 BCE, carries one decree in hieroglyphic, Demotic and Greek. Champollion used it to decipher hieroglyphs in 1822."
+          ],
+          "mcq": {
+            "question": "The Rosetta Stone, which helped scholars decipher Egyptian hieroglyphs, carries the same decree in which set of scripts?",
+            "options": [
+              "Hieroglyphic, Demotic and Greek",
+              "Hieroglyphic, Cuneiform and Latin",
+              "Hieroglyphic, Aramaic and Greek",
+              "Hieratic, Brahmi and Latin"
+            ],
+            "answer": 0,
+            "explain": "The Rosetta Stone has the same decree in Egyptian hieroglyphic, Demotic and Ancient Greek. Jean-Francois Champollion used it for decipherment in 1822."
+          },
+          "mains": "Archaeological discoveries do more than add to knowledge of the past. Discuss their contribution to heritage conservation and national identity with examples. (150 words)"
+        }
+      ],
+      "desk": [
+        {
+          "headline": "Parliament passes Constitution (132nd Amendment) Bill, 2026: Lok Sabha to expand to up to 850 seats, linked to delimitation and women's quota",
+          "category": "polity",
+          "papers": [
+            "Prelims",
+            "GS2"
+          ],
+          "summary": "The Lok Sabha passed the Constitution (132nd Amendment) Bill, 2026 on 1 December (363 for, 166 against) and the Rajya Sabha on 3 December by 177 to 65. It raises the maximum Lok Sabha strength from 550 to 850 and is passed with the Delimitation (Second) Bill and a Union Territories Laws (Amendment) Bill. Reports say it freezes inter-state seat shares until 2051 and ties one-third women's reservation to the first delimitation after commencement.",
+          "why": "Delimitation, federal representation and women's reservation are recurring Mains themes, and the amendment procedure is a standard Prelims question. Revise Articles 81, 82, 170 and 368 (special majority and state ratification) and the delimitation commission framework.",
+          "facts": [
+            "Lok Sabha passed the bill on 1 December 2026 with 363 votes in favour and 166 against.",
+            "Rajya Sabha passed it on 3 December 2026 by 177 votes to 65.",
+            "Bill raises the maximum Lok Sabha strength to 850.",
+            "Reports say it needs ratification by at least half of the state legislatures before Presidential assent."
+          ],
+          "mcq": {
+            "question": "As per the Constitution (132nd Amendment) Bill, 2026 passed by Parliament in December 2026, what is the proposed maximum strength of the Lok Sabha?",
+            "options": [
+              "550",
+              "650",
+              "850",
+              "1000"
+            ],
+            "answer": 2,
+            "explain": "The bill raises the maximum Lok Sabha strength from 550 to 850. The bill also needs ratification by at least half of the states under Article 368(2)."
+          },
+          "sources": [
+            {
+              "name": "LiveLaw: 132nd Amendment Bill crosses Rajya Sabha by 177-65",
+              "url": "https://www.livelaw.in/top-stories/constitution-132nd-amendment-bill-on-delimitation-crosses-rajya-sabha-by-177-65-561083"
+            },
+            {
+              "name": "The Week: Rajya Sabha passes delimitation bills",
+              "url": "https://www.theweek.in/news/india/2026/12/03/rajya-sabha-passes-landmark-delimitation-bills-177-ayes-to-65-noes.amp.html"
+            },
+            {
+              "name": "PRS: Constitution 131st Amendment Bill 2026 (predecessor bill)",
+              "url": "https://prsindia.org/billtrack/the-constitution-131st-amendment-bill-2026"
+            }
+          ]
+        },
+        {
+          "headline": "RBI hikes repo rate by 50 bps to 6.00% as CPI inflation breaches 6% tolerance limit",
+          "category": "economy",
+          "papers": [
+            "Prelims",
+            "GS3"
+          ],
+          "summary": "The Monetary Policy Committee, meeting 2-4 December 2026 under Governor Sanjay Malhotra, raised the repo rate by 50 bps to 6.00% and kept a calibrated tightening stance. Five members voted for a 50 bp hike and one for 25 bp. Reports say CPI inflation was 6.1% in October 2026 and the FY27 GDP growth forecast was raised to 7.5%.",
+          "why": "Monetary policy tools, the inflation-targeting framework and the repo, SDF and MSF corridor are core GS3 and Prelims topics. Revise the MPC's composition, the 4% (+/-2%) target and how a rate hike transmits to credit and growth.",
+          "facts": [
+            "Repo rate raised by 50 bps to 6.00% on 4 December 2026.",
+            "The MPC retained a calibrated tightening stance.",
+            "Reported CPI inflation for October 2026 was 6.1%, above the 6% upper tolerance band.",
+            "Previous hike was 25 bps in October 2026, to 5.50%."
+          ],
+          "mcq": {
+            "question": "In its December 2026 review, the RBI's MPC took which of the following decisions?",
+            "options": [
+              "Cut the repo rate by 25 bps to 5.25%",
+              "Kept the repo rate unchanged at 5.50%",
+              "Raised the repo rate by 50 bps to 6.00%",
+              "Raised the repo rate by 25 bps to 5.75%"
+            ],
+            "answer": 2,
+            "explain": "The RBI release reports a 50 bp hike to 6.00%, with the previous repo rate at 5.50%."
+          },
+          "sources": [
+            {
+              "name": "RBI press release (MPC resolution)",
+              "url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116"
+            },
+            {
+              "name": "Moneylife: RBI raises repo rate by 50bps to 6%",
+              "url": "https://www.moneylife.in/article/rbi-raises-repo-rate-by-50bps-to-6-percentage-retains-calibrated-tightening-stance/82355.html"
+            },
+            {
+              "name": "Swarajya: RBI hikes key lending rate by 50 bps",
+              "url": "https://swarajyamag.com/economy/rbi-hikes-key-lending-rate-by-50-basis-points-to-6-per-cent-after-inflation-breaches-upper-tolerance-limit"
+            }
+          ]
+        },
+        {
+          "headline": "India and Canada conclude CEPA negotiations during PM Modi's Ottawa visit",
+          "category": "international",
+          "papers": [
+            "Prelims",
+            "GS2",
+            "GS3"
+          ],
+          "summary": "Modi and Canadian PM Mark Carney announced the conclusion of CEPA talks on 12 December 2026 and exchanged a political declaration in Ottawa on 13 December. Reports say talks began on 2 March 2026 and ran seven rounds, and cover goods, services, investment, digital trade and professionals' mobility. The visit was part of a 10-17 December four-nation tour (Czech Republic, Canada, US, Belgium), and the deal is not yet in force.",
+          "why": "Bilateral trade agreements and the India-Canada reset are frequent GS2 themes, and CEPA versus FTA is a possible Prelims distinction. Revise India's FTA network, the stages from negotiation to entry into force, and the Indian diaspora in Canada.",
+          "facts": [
+            "CEPA negotiations concluded after seven rounds, begun in March 2026.",
+            "Reports cite 20-21 outcomes spanning defence, nuclear, space, critical minerals and education.",
+            "Sources give different trade targets: India's PMO cites USD 50 billion by 2030.",
+            "Entry into force is expected in 2027, after formalities."
+          ],
+          "mcq": {
+            "question": "Which of the following is correct about the India-Canada CEPA announced in December 2026?",
+            "options": [
+              "It came into force immediately on 13 December 2026",
+              "Negotiations were concluded, but the agreement is not yet in force",
+              "It covers only trade in goods",
+              "It was concluded during Carney's visit to New Delhi"
+            ],
+            "answer": 1,
+            "explain": "Talks were concluded in Ottawa during Modi's visit, and the agreement still needs formalities before it takes effect, expected in 2027. It also covers services, investment and digital trade."
+          },
+          "sources": [
+            {
+              "name": "Business Today: Modi's Ottawa visit, CEPA and 21 pacts",
+              "url": "https://www.businesstoday.in/india/story/modis-ottawa-visit-india-canada-seal-landmark-cepa-trade-deal-21-bilateral-pacts-572942-2026-12-13"
+            },
+            {
+              "name": "All India Radio: 21 agreements signed",
+              "url": "https://newsonair.gov.in/21-agreements-signed-in-trade-investment-energy-critical-minerals-defence-and-technology/"
+            },
+            {
+              "name": "Al Jazeera: India, Canada announce trade deal",
+              "url": "https://aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain"
+            }
+          ]
+        },
+        {
+          "headline": "UNESCO inscribes 'Henna: Rituals, Aesthetic and Social Practices' on ICH list, taking India's count to 17",
+          "category": "culture",
+          "papers": [
+            "Prelims",
+            "GS1"
+          ],
+          "summary": "The UNESCO Intergovernmental Committee for the Safeguarding of the Intangible Cultural Heritage, meeting in Xiamen, China, inscribed henna practices on the Representative List on 3 December 2026. Reports say India is among the countries on this multinational element, led by the UAE and first inscribed in 2024. Reports put India's tally of ICH elements at 17.",
+          "why": "UNESCO heritage lists and India's inscriptions are regular Prelims questions. Revise the 2003 Convention for the Safeguarding of the Intangible Cultural Heritage and the difference between ICH and World Heritage Sites.",
+          "facts": [
+            "Inscription adopted on 3 December 2026 at the 21st Committee session in Xiamen, China.",
+            "India's tally of ICH elements is reported as 17.",
+            "Deepavali was inscribed at the 20th session in New Delhi in December 2025."
+          ],
+          "mcq": {
+            "question": "Intangible cultural heritage elements such as 'Henna: Rituals, Aesthetic and Social Practices' are inscribed under which UNESCO instrument?",
+            "options": [
+              "1972 World Heritage Convention",
+              "2003 Convention for the Safeguarding of the Intangible Cultural Heritage",
+              "2005 Convention on the Diversity of Cultural Expressions",
+              "1954 Hague Convention"
+            ],
+            "answer": 1,
+            "explain": "The Representative List of ICH of Humanity is maintained under the 2003 Convention. The 1972 Convention covers World Heritage Sites."
+          },
+          "sources": [
+            {
+              "name": "All India Radio: UNESCO inscribes henna rituals",
+              "url": "https://newsonair.gov.in/unesco-inscribes-henna-rituals-and-practices-on-representative-list-of-intangible-cultural-heritage-of-humanity/"
+            },
+            {
+              "name": "Swarajya: Henna on UNESCO list, India's tally 17",
+              "url": "https://swarajyamag.com/news-brief/unesco-inscribes-henna-traditions-on-intangible-heritage-list-taking-indias-global-cultural-tally-to-17"
+            }
+          ]
+        }
+      ],
+      "notes": "Four India items were verified this run; the environment and science slot is empty because no dated item from the last 48 hours was found. Most items date from 1-13 December, the most recent substantive news available. Sources differ on some figures (the Canada trade target, the number of agreements signed, and India's UNESCO tally of 17), so check the linked pages. The 132nd Amendment's state-ratification requirement and seat-freeze details come from news summaries; check them against the PRS bill page."
+    },
+    "fsot": {
+      "lenses": [
+        {
+          "story": 1,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "Washington's interests in Israel run through the 2016 ten-year defense MOU, regional security coordination and the Abraham Accords. State's Bureau of Near Eastern Affairs and DoD manage the relationship, and any aid change needs Congress. The US usually says it works with whichever government Israelis choose, so expect a stance of continuity on security and open questions on Gaza and the Palestinian track.",
+          "static": "Israel's parliamentary system. The unicameral 120-seat Knesset is elected by closed-list proportional representation. Basic Laws serve in place of a written constitution. Governments need Knesset confidence, and coalition arithmetic decides who governs.",
+          "facts": [
+            "The Knesset has 120 members, so 61 seats is a majority of the full house.",
+            "Israel has no single written constitution; entrenched Basic Laws fill that role.",
+            "The electoral threshold for Knesset seats has been 3.25% since 2014.",
+            "The 2016 US-Israel MOU provides $38 billion in military aid over FY2019-2028."
+          ],
+          "mcq": {
+            "question": "How many members sit in Israel's Knesset?",
+            "options": [
+              "90",
+              "120",
+              "150",
+              "200"
+            ],
+            "answer": 1,
+            "explain": "The Knesset is a unicameral parliament of 120 members, so a bare majority of the whole house is 61."
+          },
+          "essay": "Should the US publicly engage a new Israeli government on its first weeks in office, or wait to see whether the coalition holds? Argue one side."
+        },
+        {
+          "story": 2,
+          "areas": [
+            "Economics",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "Sanctions relief is a bargaining chip, and the US and EU hold different tools. The US acts through Treasury's OFAC under IEEPA, while CAATSA (2017) limits the president's freedom to lift some Russia sanctions without congressional review. Washington's stated position here was not reported, so its coordination with Europe on sequencing is the open question.",
+          "static": "Sanctions design and legal authority. Know the difference between targeted and sectoral sanctions, and what a snapback clause does. Know that EU sanctions need unanimity in the Council, while US sanctions rest on executive orders, IEEPA and statutes.",
+          "facts": [
+            "EU restrictive measures under the common foreign and security policy require unanimity among member states in the Council.",
+            "CAATSA was signed on 2 August 2017 and includes a congressional review mechanism for Russia sanctions relief.",
+            "OFAC, part of Treasury, administers and enforces most US economic sanctions.",
+            "IEEPA (1977) lets the president regulate commerce after declaring a national emergency over an unusual and extraordinary foreign threat."
+          ],
+          "mcq": {
+            "question": "Which 2017 US law gives Congress a review role before the president can terminate or waive certain Russia sanctions?",
+            "options": [
+              "Countering America's Adversaries Through Sanctions Act (CAATSA)",
+              "Magnitsky Act of 2012",
+              "Jackson-Vanik Amendment",
+              "Helms-Burton Act"
+            ],
+            "answer": 0,
+            "explain": "CAATSA, enacted in August 2017, lets Congress review and potentially block presidential action to ease specified Russia sanctions."
+          },
+          "essay": "Should sanctions relief on Russia be phased with automatic snapback, or held back until a final settlement is signed? Argue for or against phasing."
+        },
+        {
+          "story": 3,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "US interests are a durable Gaza ceasefire, Israeli security and keeping US troops out of Gaza while partners carry the force. CENTCOM is the lead military command, and State and the NSC handle diplomacy with troop contributors. UN Security Council Resolution 2803 (Nov 2025) endorsed the Board of Peace and the stabilization force.",
+          "static": "Peacekeeping versus stabilization forces. UN peacekeeping missions need Security Council mandates and host or party consent. A coalition stabilization force with a Security Council endorsement works under different command and rules of engagement. Know the combatant command map and where Israel falls.",
+          "facts": [
+            "Israel has been in CENTCOM's area of responsibility since 2021, after moving from EUCOM.",
+            "Al Udeid Air Base in Qatar is the largest US military facility in the Middle East.",
+            "The US designated Qatar a major non-NATO ally in 2022.",
+            "UN Security Council Resolution 2803 (17 November 2025) endorsed the Board of Peace and an International Stabilization Force for Gaza."
+          ],
+          "mcq": {
+            "question": "Which US geographic combatant command has Israel in its area of responsibility?",
+            "options": [
+              "US European Command",
+              "US Africa Command",
+              "US Central Command",
+              "US Indo-Pacific Command"
+            ],
+            "answer": 2,
+            "explain": "Israel moved from EUCOM to CENTCOM in 2021, aligning it with its Arab neighbours and Gulf partners."
+          },
+          "essay": "Should the US commit its own troops to a Gaza stabilization force if partner states hesitate? Argue for or against."
+        },
+        {
+          "story": 4,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "US aims are to prevent an Iranian nuclear weapon and restore verification through IAEA access. Washington uses sanctions (Treasury), diplomacy (State) and, as in June 2025, force. Iran's denial of talks authorisation reflects the Supreme Leader's final say on nuclear policy, so the question is whether back channels exist.",
+          "static": "The nonproliferation regime. Iran is an NPT party with a comprehensive IAEA safeguards agreement, and the IAEA verifies declared material. The JCPOA (2015) traded sanctions relief for limits, and the US withdrew in 2018. Know the snapback mechanism in UNSC Resolution 2231.",
+          "facts": [
+            "The NPT entered into force in 1970 and Iran is a non-nuclear-weapon state party.",
+            "The IAEA, headquartered in Vienna, verifies safeguards compliance; it is not a UN Security Council organ.",
+            "The US withdrew from the JCPOA in May 2018.",
+            "Article 110 of Iran's constitution gives the Supreme Leader command of the armed forces and sets general state policy."
+          ],
+          "mcq": {
+            "question": "In which year did the United States withdraw from the Joint Comprehensive Plan of Action (JCPOA) with Iran?",
+            "options": [
+              "2015",
+              "2018",
+              "2020",
+              "2022"
+            ],
+            "answer": 1,
+            "explain": "President Trump announced US withdrawal from the JCPOA in May 2018 and reimposed sanctions."
+          },
+          "essay": "Should the US pursue talks with Iran without IAEA access in place, or make inspector return a precondition? Argue one side."
+        },
+        {
+          "story": 5,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "US interests include civilian protection, regional stability around the Red Sea and Sahel, and humanitarian access, working with Saudi Arabia, the UAE and Egypt in the Quad. State's Bureau of African Affairs and USAID's successor functions at State handle diplomacy and relief. The US has sanctioned RSF leaders and determined in January 2025 that the RSF committed genocide.",
+          "static": "Sudan's conflict and state fragility. The war between the Sudanese Armed Forces and the RSF began on 15 April 2023. Know the Genocide Convention (1948), the responsibility to protect and how humanitarian access works under international law.",
+          "facts": [
+            "The SAF-RSF war began on 15 April 2023 in Khartoum.",
+            "South Sudan became independent from Sudan in July 2011.",
+            "The US determined in January 2025 that the RSF and allied militias committed genocide in Darfur.",
+            "The Genocide Convention was adopted in 1948 and entered into force in 1951."
+          ],
+          "mcq": {
+            "question": "In what year did South Sudan become an independent state, separating from Sudan?",
+            "options": [
+              "2005",
+              "2008",
+              "2011",
+              "2013"
+            ],
+            "answer": 2,
+            "explain": "South Sudan became independent on 9 July 2011 after a January 2011 referendum under the 2005 Comprehensive Peace Agreement."
+          },
+          "essay": "Should the US use secondary sanctions on RSF's external backers, even if that strains ties with Gulf partners? Argue for or against."
+        },
+        {
+          "story": 6,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "This is mostly cultural diplomacy, but it touches US-UNESCO ties. The US announced in July 2025 that it would withdraw from UNESCO, effective 31 December 2026. State's Bureau of International Organization Affairs oversees UN agency engagement, and the US has not joined the 2003 intangible heritage convention.",
+          "static": "UNESCO heritage regimes. The 1972 World Heritage Convention covers tangible sites. The 2003 Convention for the Safeguarding of the Intangible Cultural Heritage runs the Representative List. Know the US history of withdrawing from and rejoining UNESCO.",
+          "facts": [
+            "The 2003 Intangible Cultural Heritage Convention entered into force in 2006.",
+            "The US is a party to the 1972 World Heritage Convention but not the 2003 Convention.",
+            "The US first left UNESCO in 1984, under President Reagan, and rejoined in 2003.",
+            "The US announced in July 2025 that it would withdraw from UNESCO effective 31 December 2026."
+          ],
+          "mcq": {
+            "question": "Under which US president did the United States first withdraw from UNESCO, in 1984?",
+            "options": [
+              "Jimmy Carter",
+              "Ronald Reagan",
+              "George H. W. Bush",
+              "Bill Clinton"
+            ],
+            "answer": 1,
+            "explain": "The Reagan administration withdrew in 1984 over concerns about politicisation and management; the US rejoined in 2003 under George W. Bush."
+          },
+          "essay": "Does leaving UNESCO cost the US influence over global cultural and educational norms, or is exit justified? Argue one side."
+        },
+        {
+          "story": 7,
+          "areas": [
+            "World History and Geography"
+          ],
+          "angle": "US interest is cultural diplomacy and antiquities protection, not security. The State Department's Cultural Heritage Center, the Ambassadors Fund for Cultural Preservation and US-Egypt cultural property agreements under the 1983 Cultural Property Implementation Act support Egypt's heritage and restrict looted imports. Washington has no stated position on this find.",
+          "static": "Ancient Egyptian periodisation. The Old, Middle and New Kingdoms were separated by intermediate periods. The 17th Dynasty ruled Thebes during the Second Intermediate Period, and Ahmose I, who began the 18th Dynasty, reunified Egypt and started the New Kingdom.",
+          "facts": [
+            "Deir el-Bahari on Luxor's west bank holds Hatshepsut's mortuary temple, built in the 18th Dynasty.",
+            "The 17th Dynasty ruled Thebes during the Second Intermediate Period, when the Hyksos held northern Egypt.",
+            "Ahmose I founded the 18th Dynasty, expelling the Hyksos and beginning the New Kingdom.",
+            "The 1970 UNESCO Convention targets illicit trafficking in cultural property; the US implemented it through the 1983 CPIA."
+          ],
+          "mcq": {
+            "question": "Which dynasty began the New Kingdom of ancient Egypt, following the Second Intermediate Period?",
+            "options": [
+              "The 12th Dynasty",
+              "The 17th Dynasty",
+              "The 18th Dynasty",
+              "The 26th Dynasty"
+            ],
+            "answer": 2,
+            "explain": "Ahmose I founded the 18th Dynasty after expelling the Hyksos, beginning the New Kingdom; the 17th Dynasty belongs to the Second Intermediate Period."
+          },
+          "essay": "Should the US prioritise funding cultural preservation abroad, or treat it as a lower priority than security and development aid? Argue one side."
+        }
+      ],
+      "desk": [
+        {
+          "headline": "Fed raises federal funds rate a quarter point to 4-4.25% in unanimous 12-0 vote",
+          "category": "Economy",
+          "areas": [
+            "Economics",
+            "Mathematics and Statistics"
+          ],
+          "summary": "The FOMC raised the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent on December 9, 2026, by a 12-0 vote. The statement says economic activity is expanding at a strong pace and inflation remains elevated. Secondary coverage reports November CPI inflation of 3.7% year over year.",
+          "why": "The FSOT economics section tests how monetary policy tools (the federal funds target, interest on reserves) respond to inflation under the Fed's dual mandate. Revise real versus nominal interest rates and how to compute a real rate from a policy rate and inflation.",
+          "facts": [
+            "FOMC statement dated December 9, 2026 raised the target range by 1/4 percentage point.",
+            "The vote was 12-0.",
+            "New target range: 4 to 4-1/4 percent.",
+            "Statement: 'Inflation remains elevated.'"
+          ],
+          "mcq": {
+            "question": "The FOMC target range is 4% to 4.25% and annual CPI inflation is 3.7%. Using the range midpoint, the approximate real policy rate is:",
+            "options": [
+              "About 0.4 percentage points",
+              "About 7.8 percentage points",
+              "About -0.4 percentage points",
+              "About 4.1 percentage points"
+            ],
+            "answer": 0,
+            "explain": "Midpoint is 4.125%. Real rate is roughly nominal minus inflation, so 4.125 - 3.7 = about 0.4 points."
+          },
+          "sources": [
+            {
+              "name": "Federal Reserve FOMC statement, Dec 9, 2026",
+              "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+            },
+            {
+              "name": "StockAnalysis, November 2026 CPI (secondary)",
+              "url": "https://stockanalysis.com/news/cpi-inflation-november-2026/"
+            }
+          ]
+        },
+        {
+          "headline": "US extends $20 billion currency swap with Argentina through its next presidential election",
+          "category": "Foreign policy",
+          "areas": [
+            "Economics",
+            "U.S. Government, History, and Society"
+          ],
+          "summary": "The Trump administration extended a $20 billion currency swap line with Argentina through next year's presidential election. Argentine Economy Minister Luis Caputo announced it, and AP reported it. It continues US financial backing for President Milei's government.",
+          "why": "Economic statecraft and financial support for partners are recurring themes in foreign policy questions. Revise how central bank and Treasury swap lines work, and the debate over US financial support for Latin American allies.",
+          "facts": [
+            "The swap is worth $20 billion.",
+            "It now runs through Argentina's presidential election next year (2027).",
+            "Argentine Economy Minister Luis Caputo announced the extension."
+          ],
+          "mcq": {
+            "question": "A bilateral currency swap line is best described as:",
+            "options": [
+              "A temporary exchange of currencies with an agreement to reverse the exchange later",
+              "A permanent transfer of gold reserves between two governments",
+              "A tariff reduction on goods traded between two countries",
+              "A loan from the IMF to a private bank"
+            ],
+            "answer": 0,
+            "explain": "A swap involves exchanging currencies now and unwinding later at an agreed rate, giving the recipient access to dollars."
+          },
+          "sources": [
+            {
+              "name": "Just Security Early Edition, Dec 16, 2026 (cites AP)",
+              "url": "https://www.justsecurity.org/179053/early-edition-december-16-2026/"
+            }
+          ]
+        },
+        {
+          "headline": "Supreme Court rejects wrestler's bid to avoid matches against transgender girls, 7-2",
+          "category": "Government",
+          "areas": [
+            "U.S. Government, History, and Society"
+          ],
+          "summary": "The Supreme Court rejected a high-school wrestler's bid to avoid competing against transgender girls. The vote was 7-2, with Justices Thomas and Alito dissenting. Details of the procedural posture were not confirmed.",
+          "why": "The FSOT tests the judiciary's role and how Court decisions are structured, including majorities and dissents. Revise Title IX, the Equal Protection Clause and the difference between merits rulings and orders on applications.",
+          "facts": [
+            "The vote was reported as 7-2.",
+            "Justices Thomas and Alito dissented.",
+            "The Court has nine justices, so five make a majority."
+          ],
+          "mcq": {
+            "question": "In a 7-2 Supreme Court vote, how many justices form the majority?",
+            "options": [
+              "Five",
+              "Six",
+              "Seven",
+              "Nine"
+            ],
+            "answer": 2,
+            "explain": "A 7-2 vote means seven justices are in the majority and two dissent, out of nine."
+          },
+          "sources": [
+            {
+              "name": "Just Security Early Edition, Dec 16, 2026 (cites WSJ)",
+              "url": "https://www.justsecurity.org/179053/early-edition-december-16-2026/"
+            }
+          ]
+        },
+        {
+          "headline": "Ukraine and Russia swap about 1,000 prisoners in Belarus as US envoys Witkoff and Kushner arrive",
+          "category": "World",
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "summary": "Ukraine and Russia exchanged about 1,000 prisoners of war in Belarus, with more than 3,000 expected in total. US envoys Steve Witkoff and Jared Kushner arrived in Belarus. A UN Commission of Inquiry also found Russia forced hundreds of thousands of Ukrainian children into its education system, in violation of international law.",
+          "why": "Questions on the Russia-Ukraine war and US mediation are likely. Revise the Geneva Conventions on prisoners of war and the Geneva rules on protecting civilians and children.",
+          "facts": [
+            "About 1,000 POWs were swapped in Belarus.",
+            "More than 3,000 exchanges are expected in total.",
+            "Witkoff and Kushner arrived in Belarus.",
+            "A UN Commission of Inquiry found a violation of international law over Ukrainian children."
+          ],
+          "mcq": {
+            "question": "Which pair of US envoys was reported to have arrived in Belarus around the POW swap?",
+            "options": [
+              "Witkoff and Kushner",
+              "Rubio and Vance",
+              "Bessent and Lutnick",
+              "Greer and Rollins"
+            ],
+            "answer": 0,
+            "explain": "Just Security, citing BBC and Reuters, reported Steve Witkoff and Jared Kushner arrived in Belarus."
+          },
+          "sources": [
+            {
+              "name": "Just Security Early Edition, Dec 16, 2026 (cites Reuters, BBC)",
+              "url": "https://www.justsecurity.org/179053/early-edition-december-16-2026/"
+            }
+          ]
+        },
+        {
+          "headline": "Rubio year-end press conference: Ukraine, Iran, China and a record 25.3 million passports issued",
+          "category": "Foreign policy",
+          "areas": [
+            "U.S. Government, History, and Society",
+            "World History and Geography"
+          ],
+          "summary": "Secretary of State Rubio held his year-end press conference on December 10, 2026, taking questions for about two and a half hours on Ukraine, Iran and China. He said he has 'no plans' to leave State. The State Department reportedly issued 25.3 million passports this year.",
+          "why": "The Secretary of State leads US diplomacy and consular operations, a core FSOT topic. Revise the State Department's role, consular functions such as passport issuance, and the Secretary's place in the presidential line of succession.",
+          "facts": [
+            "Press conference was reported as December 10, 2026.",
+            "It ran about 2.5 hours.",
+            "Rubio said he has 'no plans' to leave State.",
+            "Reported passports issued this year: 25.3 million."
+          ],
+          "mcq": {
+            "question": "Which cabinet department is responsible for issuing US passports?",
+            "options": [
+              "Department of State",
+              "Department of Homeland Security",
+              "Department of Justice",
+              "Department of the Treasury"
+            ],
+            "answer": 0,
+            "explain": "The State Department's Bureau of Consular Affairs issues US passports."
+          },
+          "sources": [
+            {
+              "name": "KJZZ, Rubio year-end press conference",
+              "url": "https://kjzz.org/2026-12-10/marco-rubio-addresses-ukraine-iran-and-china-in-end-of-year-press-conference"
+            },
+            {
+              "name": "RealClearPolitics, Rubio previews 2027 priorities",
+              "url": "https://realclearpolitics.com/foreign-policy-national-security/articles/rubio-previews-foreign-policy-priorities-for-2027-2026-12-10"
+            }
+          ]
+        }
+      ],
+      "notes": "Four of five Washington items rest on aggregator coverage (Just Security Early Edition of 16 December) or fall outside the 48-hour window (the Fed decision of 9 December and Rubio's press conference of 10 December). Verify figures before memorising them; only the Fed statement was confirmed from the Federal Reserve site, and the 3.7% CPI figure is secondary."
+    }
+  },
+  "counsel": {
+    "overview": "Today's stories share one pattern: arrangements that are announced before the hard questions under them are settled. Israel has a new prime minister on a 58-50 vote that rests on abstentions, and Europe has a sanctions-relief plan that Moscow has not accepted. Gaza's stabilisation force is close to deployment while its mandate is still disputed, and Iran says it has no authority to talk while the IAEA has no inspectors on the ground. In Sudan, by contrast, there is no framework at all, and civilians in Kordofan pay for it. The two quieter stories, Chinese cuisine on UNESCO's list and an intact Theban tomb, show how states and scholars claim and read the past.",
+    "omens": [
+      {
+        "title": "Thin majorities, unfinished deals",
+        "detail": "Stories 1, 2 and 3 turn on arrangements that are narrow or incomplete: Eisenkot's 58-50 vote, a European sanctions framework with no date for the next round, and a Gaza force with an unsettled mandate. Each buys time but leaves its core dispute open."
+      },
+      {
+        "title": "Verification gaps",
+        "detail": "Stories 3 and 4 depend on someone being able to check what the other side does. A Gaza force that does not fight Hamas and an Iran with no IAEA inspectors both leave the key question, who is disarmed or enriched, unverified."
+      },
+      {
+        "title": "War with no framework",
+        "detail": "Story 5 sets Sudan's Kordofan raids against the talk of frameworks in stories 2 and 3. Where no process exists, the cost falls directly on civilians and on displaced families."
+      },
+      {
+        "title": "Heritage as influence and evidence",
+        "detail": "Stories 6 and 7 show the past in two roles: China's cuisine listing as cultural soft power, and Teti-Nefer's tomb as evidence about elite life in Thebes before the New Kingdom."
+      }
+    ],
+    "method": "Huginn searched today's news first. Muninn then flew one memory flight per story, in parallel, to find what led up to it, while the UPSC and FSOT researchers wrote exam lenses and desks. Odin's counsel combines both ravens' reports. The ravens use live web search, so check early figures against the linked sources."
+  }
+}
