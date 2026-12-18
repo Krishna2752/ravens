@@ -1,0 +1,657 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T00:45:00Z",
+  "huginn": {
+    "date": "2026-12-18",
+    "overview": "The mood is tense but transactional. The US-Iran naval standoff in the Gulf is escalating, while Ukraine and Russia haggle over holiday truces and the EU tries to lock in Kyiv's path to membership. Beyond the headline wars, great-power signalling over Taiwan and a worsening Sudan crisis show how many fronts are open at once. Culture and archaeology offer a quieter counterpoint, with UNESCO's new heritage lists and fresh finds from Europe.",
+    "stories": [
+      {
+        "headline": "Iran says it has begun breaking the US naval blockade, threatens US warships",
+        "category": "geopolitics",
+        "region": "Middle East / Persian Gulf",
+        "summary": "On 15 December Iran's Supreme National Security Council secretary Mohsen Rezaei said efforts to break the US naval blockade had begun, and warned Iranian forces would target US warships that come within a stated distance. An Iranian general also raised the possibility of pre-emptive strikes on US vessels. The US reinstated the blockade on 14 July after an interim ceasefire collapsed on 8 July following Iranian attacks on commercial ships, and CENTCOM says it has redirected about 170 vessels since.",
+        "analysis": "The blockade has cut Iran's seaborne oil exports from roughly 1.8 million barrels a day before the war to near zero (IMF), pushing Tehran toward economic collapse and giving it an incentive to escalate. Iran's price for reopening the Strait of Hormuz is an end to hostilities, a lifted blockade and sanctions relief, which Washington has not offered. Analysts quoted by CNBC expect more attacks on shipping, while Al Jazeera's experts doubt Iran can break the blockade by force alone. For exam purposes, this is a live case of coercive economic warfare and of chokepoint leverage (Hormuz carries a large share of seaborne oil).",
+        "watch": "Whether Iranian fast boats, missiles or mines actually engage a US warship, and any renewed ceasefire mediation by Gulf states.",
+        "sources": [
+          {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options"},
+          {"name": "Al Arabiya", "url": "https://english.alarabiya.net/News/middle-east/2026/12/16/iranian-general-warns-of-possible-preemptive-strikes-on-us-vessels-over-blockade"},
+          {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html"}
+        ]
+      },
+      {
+        "headline": "Russia and Ukraine agree short holiday truces and a large prisoner swap, but no wider peace",
+        "category": "geopolitics",
+        "region": "Eastern Europe",
+        "summary": "Moscow and Kyiv have agreed to three 48-hour ceasefires spread across this month and January, and a prisoner exchange reported at 3,404 people, after Trump spoke to both Putin and Zelensky. Ukrainian negotiators have been reviewing US-mediated proposals, and US envoy Jared Kushner says significant challenges remain. Zelensky has ruled out meeting Putin in Ukraine, Belarus or Russia, and floated Switzerland, Qatar or Turkey.",
+        "analysis": "Short truces and swaps are low-cost confidence measures that let both sides show flexibility without conceding territory or security guarantees, which remain the real sticking points. Reports conflict on whether the Kremlin has ruled out new talks before 2027, so the diplomatic track is better described as fitful than dead. Kyiv's claim, citing Reuters, that Russia made no successful offensives on the front in 2026 would, if accurate, strengthen its bargaining hand. The choice of venue is itself a geopolitical signal about which middle powers (Turkey, Qatar, Switzerland) gain mediator prestige.",
+        "watch": "Whether the first 48-hour truce holds and whether it leads to any scheduled leader-level or delegation talks.",
+        "sources": [
+          {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"},
+          {"name": "Kyiv Post", "url": "https://kyivpost.com/post/93184"}
+        ]
+      },
+      {
+        "headline": "European Council backs opening Ukraine's and Moldova's remaining accession clusters by year-end",
+        "category": "geopolitics",
+        "region": "Europe",
+        "summary": "At the 16 December summit EU leaders backed opening all remaining negotiating clusters with Ukraine and Moldova by the end of 2026, and accession conferences were scheduled for 18 December. Leaders welcomed a 22nd sanctions package on Russia, but deferred the decision on a EUR 90 billion support package for Ukraine to January. Reporting says objections from Hungary and Slovakia were overcome on the clusters.",
+        "analysis": "Opening clusters is a procedural step, not membership, but it commits the EU politically at a time when US support for Kyiv is uncertain. The financing delay shows the limit of that commitment: money is harder to agree than process because it needs unanimity and national budgets. Hungary and Slovakia illustrate how unanimity rules let single states extract concessions in enlargement. Note that financing details come from secondary outlets, while the clusters decision is confirmed by the Council itself.",
+        "watch": "The January European Council decision on the EUR 90 billion package and any renewed Hungarian veto threats.",
+        "sources": [
+          {"name": "Council of the EU", "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/european-council-conclusions-16-december-2026/"},
+          {"name": "Kyiv Independent", "url": "https://kyivindependent.com/european-leaders-agree-to-open-ukraines-final-accession-clusters-by-end-of-year-eu-council-says/"},
+          {"name": "New Union Post", "url": "https://newunionpost.eu/2026/12/17/eu-summit-ukraine-moldova-accession/"}
+        ]
+      },
+      {
+        "headline": "After the US-China summit, Beijing claims Trump said Washington 'does not support' Taiwan leader's views",
+        "category": "geopolitics",
+        "region": "East Asia",
+        "summary": "A Diplomat analysis dated 17 December says that after a 15 December dinner, Beijing publicly claimed Trump told Xi the US does not support the Taiwan leader's views and actions. This follows Taiwan's 28 November local elections, in which the ruling DPP reportedly doubled the number of cities and counties it controls, and a US State Department call for Beijing to end pressure on Taipei.",
+        "analysis": "Beijing is using its own readout of a summit to shape the narrative, a familiar tactic that puts Washington in the position of having to correct or tolerate it. The DPP's election result undercuts the idea that Taiwanese voters are drifting toward Beijing's preferred line, so China is leaning on diplomacy and messaging. AEI assesses that PLA sorties around Taiwan have declined during 2026, likely a shift in coercion strategy rather than reduced intent, while also noting preparations to use civilian vessels in a possible invasion. The core issue for students is strategic ambiguity: what the US says in private versus what China says it said.",
+        "watch": "Any White House or State Department clarification of the 15 December remarks, and PLA activity around Taiwan in the new year.",
+        "sources": [
+          {"name": "The Diplomat", "url": "https://thediplomat.com/2026/12/after-china-us-summit-beijing-speaks-for-trump-on-taiwan/"},
+          {"name": "AEI", "url": "https://www.aei.org/commentary/china-taiwan-update-december-1-2026/"}
+        ]
+      },
+      {
+        "headline": "Sudan: RSF buildup near Ethiopian border, drone strikes and a rejected peace deal",
+        "category": "geopolitics",
+        "region": "Africa / Horn of Africa",
+        "summary": "Sudan's government has voiced grave concern over an RSF troop buildup along its eastern border with Ethiopia and asked the UN and African Union to press Addis Ababa. A drone strike reportedly hit a facility housing UN and aid staff in Nyala, and an army strike on an RSF camp in Darfur reportedly killed about 160 fighters. The army chief has rejected a deal with the RSF, saying it must surrender or be defeated, while over 19 million people face acute food insecurity.",
+        "analysis": "The war is regionalising: border buildups, arms and funding flowing through the Sudan-Chad-Libya corridor, and outside patrons such as the UAE (accused of backing the RSF, which it denies) all deepen the conflict. The army's maximalist stance undercuts US calls for a 90-day ceasefire and aid access. Attacks on aid facilities make humanitarian delivery harder just as famine risk rises. Elsewhere in the region, South Sudan has postponed its elections from 22 December 2026 to 11 February 2027, another sign of fragile transitions.",
+        "watch": "Whether Ethiopia is drawn in directly, and whether any 90-day ceasefire proposal gets a response from the army.",
+        "sources": [
+          {"name": "Council on Foreign Relations", "url": "https://www.cfr.org/global-conflict-tracker/conflict/power-struggle-sudan/alerts"},
+          {"name": "EEPA Horn of Africa Situation Report", "url": "https://martinplaut.com/2026/12/17/eepa-situation-report-horn-of-africa-no-789-17-december-2026/"},
+          {"name": "Africa Center for Strategic Studies", "url": "https://africacenter.org/in-focus/the-sahel/"}
+        ]
+      },
+      {
+        "headline": "UNESCO adds 60 living traditions to its intangible heritage lists at a record session in Xiamen",
+        "category": "culture",
+        "region": "East Asia / Global",
+        "summary": "The 21st session of UNESCO's Intergovernmental Committee for Intangible Cultural Heritage met in Xiamen, China, from 30 November to 5 December and inscribed 60 elements, including Chinese cuisine. Of these, 56 went to the Representative List and three to the Urgent Safeguarding List. Additions include Cambodia's traditional Khmer wedding, a Guatemala-Panama pilgrimage to the Black Christ of Esquipulas, Laos' larb and Oman's harees, and India's henna entry was extended to additional countries. The lists now hold 903 elements across 161 countries.",
+        "analysis": "Intangible heritage listings are soft power: states compete to have food, rituals and crafts recognised as national identity. Multinational nominations, like the henna and Esquipulas entries, show heritage being used for cooperation as well as prestige. Hosting a record session of over 2,000 participants from 128 countries also lets China showcase cultural diplomacy. Counts vary slightly between outlets, with one source citing 64 practices examined, so use 60 inscriptions as the figure confirmed by several reports.",
+        "watch": "Which countries announce domestic follow-up, such as tourism campaigns or safeguarding plans, for newly listed elements.",
+        "sources": [
+          {"name": "CCTV", "url": "https://english.cctv.com/2026/12/06/ARTIn0LiFDXvEg0HGNtam6Rh261206.shtml"},
+          {"name": "Qazinform", "url": "https://qazinform.com/news/unesco-adds-60-new-elements-to-intangible-cultural-heritage-list-a6a99d"},
+          {"name": "UNESCO", "url": "https://www.unesco.org/en/articles/traditional-khmer-wedding-inscribed-unescos-representative-list-intangible-cultural-heritage"}
+        ]
+      },
+      {
+        "headline": "Czech hillfort excavation links monumental fortifications to the age of Charlemagne",
+        "category": "history",
+        "region": "Central Europe",
+        "summary": "Archaeology Magazine reported on 14 December on excavations at the Cesov Hillfort in the Czech Republic, where researchers found two military camps nearby. Radiocarbon dates show the monumental fortifications were built as one project in the late 8th or 9th century, which may tie them to defence against Charlemagne's forces. Researcher Tomas Mangel said the dating results clearly demonstrate this single building phase. Mid-December reports also mention a Pompeii latrine deposit being studied for ancient diet, and a 5,700-year-old potter's grave in China.",
+        "analysis": "Charlemagne's campaigns pushed the Frankish empire east against Slavic and Avar polities, and a coordinated fortification project suggests organised local authority that written Frankish sources barely describe. Archaeology is therefore correcting a record written mostly by the winners. Radiocarbon and similar science-led methods are increasingly the story, as the Pompeii work shows. These are details from secondary summaries of the Archaeology Magazine item, so treat the Charlemagne link as the researchers' interpretation, not settled fact.",
+        "watch": "Publication of the full dating study and whether other Moravian or Bohemian hillforts are re-dated.",
+        "sources": [
+          {"name": "Archaeology Magazine", "url": "https://archaeology.org/news/2026/12/14/medieval-hillfort-excavated-in-the-czech-republic/"},
+          {"name": "Euronews", "url": "https://www.euronews.com/2026/12/17/waste-worth-having-pompeii-poo-pile-discovery-may-reveal-secrets-of-ancient-mediterranean-"},
+          {"name": "Greek Reporter", "url": "https://greekreporter.com/2026/12/17/grave-pottery-tools-china/"}
+        ]
+      }
+    ],
+    "threads_to_watch": [
+      "US blockade of Iran and Hormuz shipping",
+      "Holiday truces in Ukraine",
+      "EU Ukraine financing in January",
+      "Taiwan after the US-China summit",
+      "RSF-Ethiopia border tension",
+      "Gaza winter flooding and humanitarian access",
+      "South Sudan election delay to February 2027",
+      "Sahel juntas and ECOWAS"
+    ],
+    "notes": "Most stories draw on reports dated roughly 10 to 17 December 2026 rather than strictly 18 December, and details rest largely on search summaries rather than full articles. The Ukraine truce and swap figures and the EU financing and sanctions details come partly from secondary outlets and differ between them. No Reuters, AP or BBC item for today was confirmed. Latin America, South Asia (including India) and Gaza are not covered in depth, and the culture and history stories are developing items from earlier in the month."
+  },
+  "muninn": {
+    "date": "2026-12-17",
+    "overview": "Most of today's stories are the latest turn in conflicts that have run for months or years. Pauses and diplomatic wording, such as holiday truces, the Taiwan formula and EU clusters, are being used to manage conflicts without resolving them. Meanwhile pressure at sea and on the Sudanese border is building.",
+    "on_this_day": {
+      "year": 1865,
+      "event": "US Secretary of State William Seward proclaimed the Thirteenth Amendment ratified, abolishing slavery.",
+      "why_it_matters": "It is a reminder that formal declarations only matter when enforcement follows, which echoes today's truces, contested readouts and blockades."
+    },
+    "memories": [
+      {
+        "story": 1,
+        "yesterday": "Iranian military officials, Rezaei among them, said on 15 Dec that Tehran has begun breaking the US blockade and warned US warships. This follows weeks of rising attacks around Hormuz that Al Jazeera described on 4 Dec as Iran's attempt to break the blockade without triggering full-scale war. An IRGC Navy official had already spoken of 'specific plans and measures' to counter it.",
+        "backstory": "The US first announced a blockade of Iranian ports in April 2026 after failed talks, and Iran's army called it 'piracy'. A June memorandum would have lifted the blockade in return for Iran reopening the strait. It broke down, and CENTCOM resumed the blockade on 14-15 July (Gulf time), after the ceasefire collapsed on 8 July. Washington says the aim is to deny Iran oil revenue and curb its ability to threaten shipping. Analysts note the blockade is costly for Iran's economy but has not softened Tehran's maximalist stance on Hormuz.",
+        "precedent": "The 1987-88 Tanker War, when the US reflagged and escorted Gulf shipping and clashed with Iran, ending in Operation Praying Mantis in April 1988. It shows that Iran tends to contest sea lanes with calibrated, deniable harassment, and that a single miscalculation, such as the mining of USS Samuel B. Roberts, can turn it into direct naval combat.",
+        "timeline": [
+          {"date": "2026-04-13", "event": "US announces blockade of Iranian ports; Iran calls it piracy"},
+          {"date": "2026-06", "event": "Memorandum on lifting the blockade in exchange for reopening Hormuz agreed, then fails"},
+          {"date": "2026-07-08", "event": "Ceasefire collapses"},
+          {"date": "2026-07-14", "event": "US reinstates blockade (CENTCOM enforcement from 14-15 July)"},
+          {"date": "2026-12-04", "event": "Attacks around Hormuz intensify, read as Iranian attempts to break the blockade"},
+          {"date": "2026-12-15", "event": "Rezaei says Iran has begun breaking the blockade and threatens US warships"}
+        ],
+        "sources": [
+          {"name": "Al Jazeera: Why are attacks intensifying in the Strait of Hormuz", "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next"},
+          {"name": "Gulf News: US blockade of Iran explained", "url": "https://gulfnews.com/world/mena/us-blockade-of-iran-what-it-means-how-it-works-and-what-could-happen-next-1.500609446"},
+          {"name": "Al Jazeera: Iran's army says blockade amounts to piracy", "url": "https://www.aljazeera.com/news/2026/4/13/irans-army-says-us-plans-to-blockade-hormuz-amounts-to-piracy"}
+        ]
+      },
+      {
+        "story": 2,
+        "yesterday": "Trump announced on 11 Dec that Putin had agreed to holiday ceasefires and a 3,404-person prisoner exchange (1,702 from each side) negotiated in Abu Dhabi. Zelensky backed the idea, and the Kremlin's Ushakov put the swap at 15-16 Dec. Reports describe the truces as running 31 Dec-2 Jan and 6-8 Jan, which skips 25 Dec. Moscow's and Washington's accounts differ in detail.",
+        "backstory": "Russia rejected a Christmas truce in December 2025 and hit Ukraine's energy system on 25 Dec that year. A short Orthodox Easter truce in April 2026, preceded by a small exchange of about 175 detainees, saw many violations reported by both sides. Since then Washington has pushed for a deal through intermediaries and Abu Dhabi talks, with Trump positioning himself as broker. Short, symbolic pauses and humanitarian exchanges have been the one reliably achievable form of cooperation, while territory, security guarantees and sanctions remain unresolved.",
+        "precedent": "The 1914 Christmas Truce was spontaneous and soldier-driven, whereas these truces are top-down and time-limited. The better parallel is the repeated short Minsk-era pauses, which show that brief truces and swaps can coexist with an unchanged strategic aim.",
+        "timeline": [
+          {"date": "2025-12-25", "event": "Russia rejects a Christmas truce and launches a large attack on Ukrainian energy"},
+          {"date": "2026-04", "event": "Orthodox Easter truce with a small prisoner exchange; violations reported"},
+          {"date": "2026-12-11", "event": "Trump says Putin agreed to two holiday ceasefires and a 3,404-prisoner swap; Putin and Zelensky back the proposal"},
+          {"date": "2026-12-15", "event": "Prisoner exchange tentatively scheduled for 15-16 Dec"}
+        ],
+        "sources": [
+          {"name": "Al Jazeera: Russia, Ukraine agree holiday ceasefire", "url": "https://aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"},
+          {"name": "Khaleej Times: 3,404 prisoners to be exchanged", "url": "https://www.khaleejtimes.com/trump-putin-holiday-ceasefire-russia-ukraine-prisoner-exchange"},
+          {"name": "Euronews: Trump says Putin agreed to festive truces", "url": "https://euronews.com/2026/12/11/trump-says-putin-has-agreed-to-festive-truces-in-ukraine-and-a-prisoner-swap"}
+        ]
+      },
+      {
+        "story": 3,
+        "yesterday": "Ahead of the 16 Dec European Council, Kyiv Independent reported that opening the remaining clusters for Ukraine and Moldova was held up at a meeting of national delegates by bilateral complaints, and EU states had informally agreed the two should move together. The Council's enlargement conclusions say it looks forward to further progress as soon as possible. The summit then backed opening the remaining clusters by year-end and deferred the EUR 90bn package to January.",
+        "backstory": "Ukraine and Moldova were made candidates in June 2022. Accession talks were formally launched in June 2024, then stalled on Hungarian objections. The first Moldovan cluster opened in June 2026, and in July 2026 a further cluster was agreed for both. The EU has been decoupling Moldova's path from Ukraine's, but members keep raising bilateral issues. An Il Foglio analysis argues the 2026 targets will be missed even as the Commission claims progress.",
+        "precedent": "The 1999 Helsinki European Council turned a long list of candidates into formal negotiations and helped lead to the 2004 big-bang enlargement. It shows that political momentum, not technical readiness alone, drives expansion, and that vetoes are overcome by packaging.",
+        "timeline": [
+          {"date": "2022-06", "event": "Ukraine and Moldova granted candidate status"},
+          {"date": "2024-06", "event": "Accession negotiations formally opened"},
+          {"date": "2026-06-15", "event": "First negotiation cluster opened for Moldova"},
+          {"date": "2026-07-10", "event": "EU agrees to open a new cluster with Ukraine and Moldova"},
+          {"date": "2026-12-15", "event": "Planned opening of remaining clusters blocked at delegate level; Council enlargement conclusions approved"},
+          {"date": "2026-12-16", "event": "European Council backs opening remaining clusters by year-end"}
+        ],
+        "sources": [
+          {"name": "Kyiv Independent: Path delayed by bilateral complaints", "url": "https://kyivindependent.com/eu-membership-path-for-ukraine-moldova-montenegro-delayed-by-flurry-of-bilateral-complaints/"},
+          {"name": "Euronews: EU agrees to open new cluster", "url": "https://euronews.com/my-europe/2026/07/10/eu-agrees-to-open-a-new-accession-cluster-with-ukraine-and-moldova"},
+          {"name": "Il Foglio: The EU promises enlargement but erects new barriers", "url": "https://www.ilfoglio.it/en/world/2026/12/15/news/lobiettivo-europeo-2026-era-storico-piu-ladesione-si-avvicina-piu-gli-stati-membri-alzano-ostacoli--416795"}
+        ]
+      },
+      {
+        "story": 4,
+        "yesterday": "After the 15 Dec summit, Chinese readouts said Trump told Xi the US 'does not support' the Taiwan leader's views. No full White House readout confirmed the wording, which Taipei has contested in the past. The claim lands weeks after the DPP's good showing in the 28 Nov local elections.",
+        "backstory": "Earlier Trump-Xi meetings in 2026 produced a similar pattern. Xi pressed Trump to move from 'does not support' Taiwan independence to 'opposes' it. Analysts concluded Trump kept the traditional distinction, and Taiwan's government welcomed that. Chinese state media, however, tend to present US language as concessions. Arms sales to Taiwan and trade truces have been tied together in the background. Beijing's aim is to shift US declaratory policy and to sap Taiwanese confidence.",
+        "precedent": "The 1982 Six Assurances: after the 1982 communique with Beijing, Reagan privately assured Taipei the US would not set an end date for arms sales or consult Beijing on them. It shows that what Washington says to Beijing and what it tells Taipei can diverge, and that wording is policy.",
+        "timeline": [
+          {"date": "1972-02", "event": "Shanghai Communique sets the US formula on Taiwan"},
+          {"date": "1982-08", "event": "Third communique and Six Assurances to Taiwan"},
+          {"date": "2026-05", "event": "Trump-Xi summit; Taiwan questions loom afterward"},
+          {"date": "2026-11-28", "event": "Taiwan local elections; DPP does well"},
+          {"date": "2026-12-15", "event": "US-China summit; Beijing claims Trump said US 'does not support' the Taiwan leader's views"}
+        ],
+        "sources": [
+          {"name": "Fox News: Taiwan analysts say summit produced no policy shift", "url": "https://www.foxnews.com/world/taiwan-analysts-say-trump-xi-summit-produced-no-policy-shift-real-test-lies-ahead"},
+          {"name": "CNAS: The Trump-Xi summit leaves Taiwan in limbo", "url": "https://www.cnas.org/publications/commentary/the-trump-xi-summit-leaves-taiwan-in-limbo"},
+          {"name": "IBTimes: Trump says US does not support Taiwan independence, Chinese state media reports", "url": "https://www.ibtimes.co.uk/trump-xi-taiwan-independence-us-china-relations-1833401"}
+        ]
+      },
+      {
+        "story": 5,
+        "yesterday": "Reports in recent days describe an RSF buildup near the Ethiopian border, with continued drone strikes, while the army has rejected the latest peace proposal. Roughly 19 million Sudanese are acutely food insecure.",
+        "backstory": "The war began in April 2023 as a power struggle between army chief Burhan and RSF leader Hemedti. Burhan has repeatedly ruled out reconciliation, and in late 2025 the army rejected a US-backed Quad plan as the 'worst yet'. The RSF responded by declaring a unilateral truce that did not stop fighting. Army-aligned officials have accused Ethiopia of supporting RSF fighters in border areas such as Kurmuk, which would widen the conflict regionally. Famine, displacement and drone warfare have become defining features.",
+        "precedent": "The 1990s Sudan-Ethiopia-Eritrea cycle of backing each other's rebels, which shows that border proxy support can turn a civil war into a regional one and that peace deals tend to fail while neighbours keep arming factions.",
+        "timeline": [
+          {"date": "2023-04", "event": "War breaks out between army and RSF"},
+          {"date": "2025-09", "event": "Army-aligned government rejects Quad plan that would exclude both forces from post-war politics"},
+          {"date": "2025-11-24", "event": "Burhan rejects US-led ceasefire proposal; RSF declares a truce"},
+          {"date": "2026-12", "event": "RSF buildup near Ethiopian border; army rejects new peace deal"}
+        ],
+        "sources": [
+          {"name": "Al-Monitor: Sudan's RSF declares truce after army rejects US plan", "url": "https://www.al-monitor.com/originals/2025/11/sudans-rsf-declares-truce-after-army-rejects-us-plan"},
+          {"name": "Africanews: Army chief rejects US-led ceasefire proposal", "url": "https://www.africanews.com/2025/11/24/sudans-army-chief-rejects-us-led-ceasefire-proposal-as-the-worst-yet/"}
+        ]
+      },
+      {
+        "story": 6,
+        "yesterday": "The 21st session of the UNESCO intangible heritage committee, held in Xiamen from 30 Nov to 5 Dec, closed with 60 elements added. The lists now stand at 903 elements across 161 countries.",
+        "backstory": "The 2003 Convention for the Safeguarding of the Intangible Cultural Heritage came into force in 2006 and created representative and urgent-safeguarding lists. It was meant to rebalance a heritage regime that had favoured monuments, which skewed toward Europe. Each year the committee adds practices such as crafts, festivals, foodways and oral traditions. Host countries use the sessions for cultural diplomacy, and China, with one of the largest inscribed totals, hosted this one.",
+        "precedent": "The 1972 World Heritage Convention, which began as a way to protect monuments and became a stage for national prestige. It suggests that intangible heritage lists will likewise be used for soft power as well as safeguarding.",
+        "timeline": [
+          {"date": "2003-10", "event": "UNESCO adopts the Convention for the Safeguarding of the Intangible Cultural Heritage"},
+          {"date": "2006-04", "event": "Convention enters into force"},
+          {"date": "2026-11-30", "event": "21st committee session opens in Xiamen"},
+          {"date": "2026-12-05", "event": "Session closes with 60 new elements"}
+        ],
+        "sources": []
+      },
+      {
+        "story": 7,
+        "yesterday": "Archaeology Magazine reported on 14 Dec on work at the Cesov hillfort in the Jicin district. Two fortified camps near the site are tentatively tied to Charlemagne's 805-806 campaigns into Bohemia.",
+        "backstory": "The Cesovske valy ramparts are among the highest in Bohemia. A 2024-26 project led by Jan Marik of the Institute of Archaeology of the Czech Academy of Sciences used geophysics, fieldwalking, metal-detector surveys and geochemistry, plus test excavations. The camps date to the late 8th or 9th century. Researchers read the hillfort as a refuge built in response to an immediate threat, not a permanent settlement. Written sources record Frankish expeditions against the Bohemians in 805 and 806.",
+        "precedent": "The Frankish-Avar wars of the 790s, which ended the Avar khaganate and left ring fortifications across the Danube basin. They show that the Carolingian frontier shaped local fortification and political centralisation in Central Europe.",
+        "timeline": [
+          {"date": "791-796", "event": "Charlemagne's campaigns against the Avars"},
+          {"date": "805", "event": "Frankish campaign into Bohemia recorded"},
+          {"date": "806", "event": "Second Frankish campaign into Bohemia"},
+          {"date": "2024-2026", "event": "Research project at Cesov"},
+          {"date": "2026-12-14", "event": "Archaeology Magazine reports findings"}
+        ],
+        "sources": [
+          {"name": "Archaeology Magazine: Medieval Hillfort Excavated in the Czech Republic", "url": "https://archaeology.org/news/2026/12/14/medieval-hillfort-excavated-in-the-czech-republic/"},
+          {"name": "Medievalists.net: Military camps may be linked to Charlemagne's invasions of Bohemia", "url": "https://www.medievalists.net/2026/12/medieval-military-camps-may-be-linked-to-charlemagnes-invasions-of-bohemia/"},
+          {"name": "Ancient Origins: Two camps near Bohemia's highest ramparts", "url": "https://www.ancient-origins.net/news-history-archaeology/cesov-charlemagne-army-camps-bohemia-00128513"}
+        ]
+      }
+    ],
+    "notes": "Background for stories 1, 2 and 7 was checked against searches; story 3 only partly. The 15 December Iranian statement, the 16 December summit outcome and the EUR 90 billion deferral, the Taiwan summit claim, the Sudan December events and the UNESCO figures rest on Huginn's reporting and were not independently re-confirmed. Cluster counts for Ukraine and Moldova differ between sources. Story 6 has no linked sources and relies on general knowledge of the 2003 Convention. Historical precedents and the 'on this day' entry come from general knowledge."
+  },
+  "exam": {
+    "upsc": {
+      "lenses": [
+        {
+          "story": 1,
+          "papers": ["Prelims", "GS2", "GS3"],
+          "topics": ["Effect of policies and politics of developed and developing countries on India's interests", "Indian diaspora and India's relations with the Gulf", "Infrastructure: Energy"],
+          "angle": "India imports about 85% of its crude oil, and a large share of that and of its LNG comes from the Gulf through Hormuz. A prolonged blockade raises freight and insurance costs and oil prices, and it puts at risk the Indian diaspora in the Gulf and the safety of Indian-crewed ships. India's response will test its strategic autonomy in dealing with both Washington and Tehran.",
+          "static": "UNCLOS Part III transit passage and straits used for international navigation; India's energy security tools (Strategic Petroleum Reserves, supplier diversification); Chabahar.",
+          "facts": [
+            "The Strait of Hormuz links the Persian Gulf with the Gulf of Oman; Iran lies on its north and Oman on its south.",
+            "About one-fifth of global oil consumption passes through Hormuz.",
+            "UNCLOS Part III gives ships and aircraft the right of transit passage through straits used for international navigation.",
+            "Iran has signed but not ratified UNCLOS, and the US is not a party to it."
+          ],
+          "mcq": {
+            "question": "Consider the following statements about the Strait of Hormuz:\n1. It connects the Persian Gulf with the Gulf of Oman.\n2. Iran and Oman are the countries on its two shores.\n3. It connects the Persian Gulf directly with the Red Sea.\nWhich of the statements given above are correct?",
+            "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
+            "answer": 0,
+            "explain": "Hormuz links the Persian Gulf to the Gulf of Oman and the Arabian Sea, with Iran to the north and Oman's Musandam to the south. It has no direct link to the Red Sea, so statement 3 is wrong."
+          },
+          "mains": "A blockade of the Strait of Hormuz is a direct threat to India's energy and economic security. Examine the vulnerabilities and suggest a medium-term strategy. (150 words)"
+        },
+        {
+          "story": 2,
+          "papers": ["Prelims", "GS2"],
+          "topics": ["Effect of policies and politics of developed and developing countries on India's interests", "Important International institutions, agencies and fora, their structure, mandate"],
+          "angle": "India has not condemned Russia by name and has called for dialogue and diplomacy. Short truces and prisoner swaps help India's stated position, but they do not end the war's effects on its fertiliser, energy and defence-supply interests. India's own role as a mediator is limited, and the link here is indirect.",
+          "static": "Geneva Conventions 1949, especially Convention III on prisoners of war; India's abstentions on UNGA resolutions on Ukraine; the 1994 Budapest Memorandum.",
+          "facts": [
+            "The Third Geneva Convention (1949) governs the treatment of prisoners of war.",
+            "The 1994 Budapest Memorandum gave Ukraine security assurances in return for giving up Soviet-era nuclear weapons.",
+            "In 2022 at the Samarkand SCO summit, Modi told Putin that 'today's era is not an era of war'.",
+            "India has abstained on most UNGA and UNSC votes on the Ukraine war."
+          ],
+          "mcq": {
+            "question": "The treatment of prisoners of war in international armed conflicts is specifically regulated by which one of the following?",
+            "options": ["First Geneva Convention, 1949", "Second Geneva Convention, 1949", "Third Geneva Convention, 1949", "Fourth Geneva Convention, 1949"],
+            "answer": 2,
+            "explain": "The Third Geneva Convention deals with POWs. The First covers wounded and sick on land, the Second covers those at sea, and the Fourth protects civilians."
+          },
+          "mains": "Despite repeated ceasefire announcements, the Russia-Ukraine war persists. Discuss how India has balanced its strategic interests in this conflict. (150 words)"
+        },
+        {
+          "story": 3,
+          "papers": ["Prelims", "GS2"],
+          "topics": ["Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests", "Important International institutions, agencies and fora, their structure, mandate"],
+          "angle": "The link to India is indirect. A larger EU affects the bloc's trade, defence spending and agricultural politics, and so the context for India-EU trade and technology engagement. The case also shows how enlargement works as a geopolitical tool, which is a useful comparison for India's neighbourhood diplomacy.",
+          "static": "EU enlargement procedure under Article 49 of the Treaty on European Union; the Copenhagen criteria (1993); the cluster-based negotiation methodology (2020).",
+          "facts": [
+            "Ukraine and Moldova were granted EU candidate status in June 2022; accession negotiations opened in June 2024.",
+            "The Copenhagen criteria (1993) cover stable democratic institutions, a functioning market economy and the ability to adopt EU law.",
+            "Under the revised 2020 methodology, negotiating chapters are grouped into six thematic clusters.",
+            "Accession needs unanimity in the Council and the European Parliament's consent."
+          ],
+          "mcq": {
+            "question": "Consider the following statements about EU enlargement:\n1. The Copenhagen criteria were laid down by the European Council in 1993.\n2. They include a functioning market economy.\n3. They require a candidate country to be a member of NATO.\nWhich of the statements given above are correct?",
+            "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
+            "answer": 0,
+            "explain": "The 1993 Copenhagen criteria cover democratic institutions, a functioning market economy and the capacity to take on EU law. NATO membership is not required."
+          },
+          "mains": "What lessons does the EU's enlargement towards Ukraine and Moldova hold for regional integration and neighbourhood diplomacy? Comment from India's perspective. (150 words)"
+        },
+        {
+          "story": 4,
+          "papers": ["GS2"],
+          "topics": ["Effect of policies and politics of developed and developing countries on India's interests", "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests"],
+          "angle": "Any US-China shift on Taiwan affects the Indo-Pacific balance that India's Quad and Act East policies rely on. Taiwan is also a key source of semiconductors and electronics investment for India. India has no diplomatic ties with Taiwan but runs a trade and technology relationship. Note that the story rests on Beijing's account of the summit.",
+          "static": "One China policy versus One China principle; the Shanghai Communique (1972); the Taiwan Relations Act (1979); the Six Assurances (1982).",
+          "facts": [
+            "The US Taiwan Relations Act (1979) provides the framework for unofficial US-Taiwan relations, including arms sales for Taiwan's defence.",
+            "The Shanghai Communique (1972) said the US 'acknowledges' the Chinese position that Taiwan is part of China.",
+            "India recognised the PRC in 1950 and does not maintain formal diplomatic relations with Taiwan.",
+            "The Taiwan Strait lies between Taiwan and mainland China and links the East and South China Seas."
+          ],
+          "mcq": {
+            "question": "Which of the following US laws provides the framework for unofficial US relations with Taiwan after Washington recognised the PRC?",
+            "options": ["Mutual Defense Treaty Act, 1954", "Taiwan Relations Act, 1979", "Shanghai Communique Act, 1972", "Taiwan Independence Prevention Act, 1982"],
+            "answer": 1,
+            "explain": "The Taiwan Relations Act (1979) governs unofficial US-Taiwan ties. The 1954 Mutual Defense Treaty ended in 1979. The Shanghai Communique is a joint statement, not US legislation."
+          },
+          "mains": "Shifts in the US position on Taiwan can reshape Indo-Pacific geopolitics. Analyse the implications for India's strategic and economic interests. (150 words)"
+        },
+        {
+          "story": 5,
+          "papers": ["Prelims", "GS2"],
+          "topics": ["Effect of policies and politics of developed and developing countries on India's interests", "Indian diaspora", "Important International institutions, agencies and fora, their structure, mandate"],
+          "angle": "India's direct stake is limited, but it evacuated more than 3,800 nationals from Sudan in 2023 under Operation Kaveri. It also has trade links across the Horn of Africa and the Red Sea, and it contributes to UN peacekeeping. The crisis is a case study in humanitarian response and in the African Union's limits. The link to India is indirect.",
+          "static": "IPC (Integrated Food Security Phase Classification) and its five phases; Operation Kaveri (2023); the African Union's role; India's UN peacekeeping contribution.",
+          "facts": [
+            "The Sudan war between the army (SAF) and the RSF began in April 2023.",
+            "India's Operation Kaveri (April 2023) evacuated its nationals from Sudan through Port Sudan and Jeddah.",
+            "IPC Phase 5 denotes Catastrophe or Famine, the most severe level of acute food insecurity.",
+            "Sudan has a Red Sea coastline and borders Egypt, Libya, Chad, CAR, South Sudan, Ethiopia and Eritrea."
+          ],
+          "mcq": {
+            "question": "Which one of the following countries does NOT share a land border with Sudan?",
+            "options": ["Chad", "Eritrea", "Ethiopia", "Somalia"],
+            "answer": 3,
+            "explain": "Sudan borders Chad, Eritrea and Ethiopia, among others. Somalia does not border Sudan."
+          },
+          "mains": "The Sudan conflict shows the limits of regional and global conflict-management mechanisms in Africa. Discuss, and outline India's possible role. (150 words)"
+        },
+        {
+          "story": 6,
+          "papers": ["Prelims", "GS1"],
+          "topics": ["Indian culture - salient aspects of Art Forms, Literature and Architecture from ancient to modern times", "Important International institutions, agencies and fora, their structure, mandate"],
+          "angle": "India has many inscribed elements, such as Kumbh Mela, Durga Puja in Kolkata and Garba of Gujarat. These feed soft power and the case for protecting living traditions. The session is also a venue where India competes for cultural recognition. Questions on UNESCO lists and their Indian entries are common in Prelims.",
+          "static": "The 2003 UNESCO Convention for the Safeguarding of the Intangible Cultural Heritage; its lists; Indian elements such as Yoga (2016), Kumbh Mela (2017), Durga Puja (2021) and Garba (2023).",
+          "facts": [
+            "The UNESCO Convention for the Safeguarding of the Intangible Cultural Heritage was adopted in 2003 and entered into force in 2006.",
+            "India ratified the 2003 Convention in 2005.",
+            "The 2003 Convention maintains a Representative List and an Urgent Safeguarding List, and also a Register of Good Safeguarding Practices.",
+            "Kumbh Mela was inscribed in 2017, Durga Puja in Kolkata in 2021 and Garba of Gujarat in 2023."
+          ],
+          "mcq": {
+            "question": "The UNESCO Convention for the Safeguarding of the Intangible Cultural Heritage was adopted in which year?",
+            "options": ["1972", "2001", "2003", "2005"],
+            "answer": 2,
+            "explain": "The ICH Convention was adopted in 2003 and came into force in 2006. The World Heritage Convention dates from 1972, and 2005 is the year India ratified the ICH Convention."
+          },
+          "mains": "Intangible cultural heritage is a living resource and not just a relic. Discuss the challenges of safeguarding it, with Indian examples. (150 words)"
+        },
+        {
+          "story": 7,
+          "papers": ["GS1"],
+          "topics": ["Indian culture - salient aspects of Art Forms, Literature and Architecture from ancient to modern times"],
+          "angle": "The link to India is indirect, since this is European medieval archaeology and not on the syllabus as such. It is useful as a comparison with Indian fortification archaeology, such as Dholavira and Rajasthan's hill forts, and for how scientific dating revises political narratives. Treat it as low priority.",
+          "static": "Carolingian Empire and Charlemagne; archaeological dating methods such as radiocarbon dating; Indian fortification sites such as Dholavira (UNESCO World Heritage Site, 2021) and the Hill Forts of Rajasthan (2013).",
+          "facts": [
+            "Charlemagne was crowned Emperor of the Romans by Pope Leo III in Rome in 800 CE.",
+            "The Carolingian Empire was divided among Charlemagne's grandsons by the Treaty of Verdun in 843.",
+            "Dholavira, a Harappan city with massive fortifications, was inscribed as a UNESCO World Heritage Site in 2021.",
+            "Radiocarbon dating measures the decay of carbon-14 in organic material to estimate age."
+          ],
+          "mcq": {
+            "question": "In which year was Charlemagne crowned Emperor in Rome by Pope Leo III?",
+            "options": ["768 CE", "800 CE", "843 CE", "962 CE"],
+            "answer": 1,
+            "explain": "Charlemagne was crowned on Christmas Day, 800 CE. He became King of the Franks in 768, the Treaty of Verdun was in 843, and Otto I was crowned in 962."
+          },
+          "mains": "How do archaeological excavations of fortifications help reconstruct political and social organisation in the past? Illustrate with Indian examples. (150 words)"
+        }
+      ],
+      "desk": [
+        {
+          "headline": "Parliament clears Constitution (132nd Amendment) Bill: delimitation and 33% women's reservation, now with states for ratification",
+          "category": "polity",
+          "papers": ["Prelims", "GS2"],
+          "summary": "Lok Sabha passed the Constitution (132nd Amendment) Bill, 2026 by 363 votes to 166, and Rajya Sabha passed it on 3 December 2026 by 177 to 65, clearing the special majority. The Delimitation (Second) Bill and a Union Territories Laws (Amendment) Bill passed alongside it. The aim is to implement 33% reservation for women in the Lok Sabha and state assemblies before the 2029 general election.",
+          "why": "This is a major constitutional amendment on representation, and the next steps are ratification by states and Presidential assent. Revise Article 368 (amendment procedure, special majority, state ratification), Article 82 (readjustment after each Census), Article 81 and the 106th Amendment (Nari Shakti Vandan Adhiniyam).",
+          "facts": [
+            "Lok Sabha vote on the amendment: 363 in favour, 166 against.",
+            "Rajya Sabha vote on 3 December 2026: 177 in favour, 65 against.",
+            "Reported target: 33% women's quota in Lok Sabha and assemblies by the 2029 election.",
+            "Reports say Congress leader P. Chidambaram plans a legal challenge."
+          ],
+          "mcq": {
+            "question": "Which Article of the Constitution lays down the procedure for amending it, including when ratification by half of the state legislatures is required?",
+            "options": ["Article 356", "Article 368", "Article 370", "Article 312"],
+            "answer": 1,
+            "explain": "Article 368 governs constitutional amendment. Amendments affecting federal features, such as representation of states in Parliament, need ratification by at least half of the state legislatures."
+          },
+          "sources": [
+            {"name": "Deccan Herald: Delimitation Bill now moves to states", "url": "https://www.deccanherald.com/india/delimitation-bill-now-moves-to-states-advantage-nda-4240528"},
+            {"name": "Swarajya: Rajya Sabha clears delimitation package 177-65", "url": "https://swarajyamag.com/news-brief/rajya-sabha-clears-delimitation-package-177-65-opening-way-for-850-seat-lok-sabha-and-womens-quota-by-2029"},
+            {"name": "Deccan Chronicle: Rajya Sabha clears Delimitation Bill", "url": "https://www.deccanchronicle.com/amp/nation/rajya-sabha-clears-delimitation-bill-with-17765-vote-2010587"}
+          ]
+        },
+        {
+          "headline": "PM Modi's four-nation tour: India-Czech strategic partnership and India-Canada CEPA negotiations concluded",
+          "category": "international",
+          "papers": ["GS2", "Prelims"],
+          "summary": "The MEA announced a 10-17 December 2026 tour covering the Czech Republic, Canada, the United States and Belgium. India and the Czech Republic upgraded ties to a strategic partnership and plan to double trade from USD 4 billion to USD 8 billion by 2030. In Canada, CEPA negotiations were concluded alongside a package of 21 agreements, including a Defence Cooperation Arrangement. The Belgium leg (16-17 December) was meant to review India-EU ties; its outcome was not yet reported at the time of writing.",
+          "why": "Bilateral groupings, trade agreements and strategic partnerships are staple GS2 topics, and CEPA-type deals link to GS3 external-sector questions. Revise the difference between FTA, CEPA and CECA, and India's India-EU FTA timeline.",
+          "facts": [
+            "Tour dates: 10-17 December 2026; four nations.",
+            "Czech trade target: USD 4 billion to USD 8 billion by 2030.",
+            "Canada: CEPA negotiations concluded, with 21 agreements, arrangements and initiatives.",
+            "India-EU FTA negotiations were politically concluded on 27 January 2026 in New Delhi."
+          ],
+          "mcq": {
+            "question": "Which of the following best describes a Comprehensive Economic Partnership Agreement (CEPA)?",
+            "options": ["A pact limited to tariff cuts on goods", "A pact covering trade in goods and services, investment and wider economic cooperation", "A military alliance with economic clauses", "A multilateral WTO agreement binding all members"],
+            "answer": 1,
+            "explain": "A CEPA goes beyond tariff reduction on goods to cover services, investment and other economic cooperation areas."
+          },
+          "sources": [
+            {"name": "Morung Express: PM Modi's Dec 10-17 four-nation tour (MEA)", "url": "https://www.morungexpress.com/pm-modis-dec-10-17-four-nation-tour-to-deepen-indias-bilateral-partnerships-mea"},
+            {"name": "AIR News: India, Canada agree to expand strategic engagement", "url": "https://newsonair.gov.in/mea-india-canada-agree-to-expand-strategic-engagement/"},
+            {"name": "Asianet Newsable: India and Czech Republic elevate ties to strategic level", "url": "https://newsable.asianetnews.com/world/india-and-czech-republic-elevate-bilateral-ties-to-strategic-level-articleshow-icfh5c2"},
+            {"name": "AIR News: PM Modi to visit Brussels on December 16-17", "url": "https://newsonair.gov.in/pm-modi-to-visit-brussels-on-december-16-17-in-final-leg-of-four-nation-tour/"}
+          ]
+        },
+        {
+          "headline": "UNESCO inscribes henna rituals and practices on Representative List of Intangible Cultural Heritage; India's 17th element",
+          "category": "culture",
+          "papers": ["Prelims", "GS1"],
+          "summary": "UNESCO inscribed 'Henna: Rituals, Aesthetic and Social Practices' on the Representative List of the Intangible Cultural Heritage of Humanity, decided on 3 December 2026 at the 21st session of the Intergovernmental Committee in Xiamen, China. India joined as a co-nominating state through an extension of a multinational inscription led by the UAE. This takes India's tally of ICH elements to 17.",
+          "why": "Heritage listings are frequent Prelims questions. Revise the 2003 UNESCO Convention for Safeguarding Intangible Cultural Heritage, the Representative List versus the Urgent Safeguarding List, and India's earlier inscriptions such as Deepavali (2025).",
+          "facts": [
+            "Henna was inscribed at the 21st ICH Committee session in Xiamen, China.",
+            "India now has 17 elements on UNESCO's ICH lists.",
+            "The inscription is a multinational extension led by the UAE.",
+            "Deepavali was inscribed in December 2025 at the 20th session, held at Red Fort, Delhi."
+          ],
+          "mcq": {
+            "question": "Under which UNESCO instrument are elements such as Deepavali and henna rituals inscribed on the Representative List?",
+            "options": ["1972 World Heritage Convention", "2003 Convention for the Safeguarding of the Intangible Cultural Heritage", "2005 Convention on Cultural Diversity", "1954 Hague Convention"],
+            "answer": 1,
+            "explain": "The Representative List of the Intangible Cultural Heritage of Humanity is created under the 2003 Convention. The 1972 Convention covers World Heritage Sites."
+          },
+          "sources": [
+            {"name": "AIR News: UNESCO inscribes henna rituals", "url": "https://newsonair.gov.in/unesco-inscribes-henna-rituals-and-practices-on-representative-list-of-intangible-cultural-heritage-of-humanity/"},
+            {"name": "Swarajya: henna takes India's tally to 17", "url": "https://swarajyamag.com/news-brief/unesco-inscribes-henna-traditions-on-intangible-heritage-list-taking-indias-global-cultural-tally-to-17"},
+            {"name": "Asianet Newsable: henna, India's 17th element", "url": "https://newsable.asianetnews.com/world/henna-rituals-inscribed-on-unesco-list-marking-indias-17th-element-articleshow-p52ewoh"}
+          ]
+        }
+      ],
+      "notes": "Today's India desk has three items rather than five, and the polity and culture items date from 3 December, outside the usual 48-hour window. No economy, environment or science item could be verified, and the Belgium leg of the PM's tour and state ratification of the amendment were not yet confirmed. Details come from news reports, so check them against PIB, MEA and The Hindu."
+    },
+    "fsot": {
+      "lenses": [
+        {
+          "story": 1,
+          "areas": ["U.S. Government, History, and Society", "World History and Geography", "Economics"],
+          "angle": "Washington's core interests are freedom of navigation and protecting energy flows through Hormuz. Operations fall to the Department of Defense (Navy, CENTCOM, Fifth Fleet) under the President's Commander-in-Chief powers, while Congress's War Powers Resolution reporting and 60-day provisions are the legal pressure point. State and Treasury (OFAC sanctions) support the effort diplomatically and economically. The Administration's stated position is not covered here, so check it before using.",
+          "static": "Chokepoints, freedom of navigation, and the division of war powers between President and Congress (Article II vs Article I; War Powers Resolution 1973).",
+          "facts": [
+            "The Strait of Hormuz lies between Iran and Oman.",
+            "Roughly one-fifth of global oil consumption normally transits Hormuz, according to US Energy Information Administration estimates.",
+            "The US Navy's Fifth Fleet is headquartered in Bahrain and operates under US Central Command.",
+            "The United States has signed but not ratified the UN Convention on the Law of the Sea."
+          ],
+          "mcq": {
+            "question": "Which 1973 statute requires the President to notify Congress within 48 hours of introducing US forces into hostilities?",
+            "options": ["Authorization for Use of Military Force of 2001", "War Powers Resolution", "Goldwater-Nichols Act", "National Security Act of 1947"],
+            "answer": 1,
+            "explain": "The War Powers Resolution (1973) requires 48-hour notification and sets a 60-day limit, with a possible 30-day withdrawal period, absent congressional authorization."
+          },
+          "essay": "Should Congress have to authorize a sustained US naval blockade, or is it within the President's Article II powers?"
+        },
+        {
+          "story": 2,
+          "areas": ["World History and Geography", "U.S. Government, History, and Society"],
+          "angle": "The US interest is a durable end to the war on terms that preserve Ukrainian sovereignty and European security. Relevant actors include the State Department, the Department of Defense and the White House envoy channel. Prisoner exchanges and short truces are humanitarian steps and are not a settlement. Washington's stated position on these truces is not covered here.",
+          "static": "Laws of armed conflict: POW protections under the Third Geneva Convention, the role of the ICRC, and the difference between a truce, a ceasefire and a peace agreement.",
+          "facts": [
+            "Russia launched its full-scale invasion of Ukraine on 24 February 2022, after annexing Crimea in 2014.",
+            "The Third Geneva Convention (1949) governs treatment of prisoners of war, who must be protected and humanely treated.",
+            "Under the 1994 Budapest Memorandum, Ukraine gave up Soviet-era nuclear weapons in return for security assurances from Russia, the US and UK.",
+            "The International Committee of the Red Cross has a recognised mandate to visit POWs under the Geneva Conventions."
+          ],
+          "mcq": {
+            "question": "Which of the 1949 Geneva Conventions specifically governs the treatment of prisoners of war?",
+            "options": ["First Geneva Convention", "Second Geneva Convention", "Third Geneva Convention", "Fourth Geneva Convention"],
+            "answer": 2,
+            "explain": "The Third Geneva Convention covers POWs. The First covers wounded on land, the Second wounded at sea, and the Fourth civilians."
+          },
+          "essay": "Do short holiday truces and prisoner swaps help or hinder the path to a lasting settlement in Ukraine?"
+        },
+        {
+          "story": 3,
+          "areas": ["World History and Geography", "Economics", "U.S. Government, History, and Society"],
+          "angle": "The US has long backed EU and NATO enlargement as a way to stabilise Europe's eastern flank, and State's Bureau of European and Eurasian Affairs engages EU partners on Ukraine's financing and reconstruction. Burden-sharing is the key issue, since European funding lowers pressure on US appropriations. The current US stance on the January package is not covered here.",
+          "static": "EU accession: Article 49 TEU, the Copenhagen criteria (1993), the negotiating chapters and clusters, and the unanimity rule at each stage.",
+          "facts": [
+            "Ukraine and Moldova were granted EU candidate status in June 2022, shortly after applying in 2022.",
+            "Accession negotiations with Ukraine and Moldova formally opened in June 2024.",
+            "Article 49 of the Treaty on European Union governs applications for EU membership.",
+            "Opening or closing negotiating clusters requires unanimity among all EU member states."
+          ],
+          "mcq": {
+            "question": "What voting rule applies among EU member states to open a negotiating cluster with a candidate country?",
+            "options": ["Simple majority in the European Parliament", "Qualified majority in the Council", "Unanimity of member states", "Decision by the European Commission alone"],
+            "answer": 2,
+            "explain": "Enlargement steps, including opening clusters, need unanimity in the Council, which gives any single member state a veto."
+          },
+          "essay": "Should the US press the EU to speed up Ukraine's accession, or leave the pace to Europeans?"
+        },
+        {
+          "story": 4,
+          "areas": ["U.S. Government, History, and Society", "World History and Geography"],
+          "angle": "US policy rests on the Taiwan Relations Act, the Three Communiqués and the Six Assurances, which together set out a one China policy with unofficial ties and defensive arms supply. State's Bureau of East Asian and Pacific Affairs and the American Institute in Taiwan carry it out, while Congress has a statutory role under the TRA. Any shift in wording would matter, so check the official readout against Beijing's claim.",
+          "static": "The architecture of US-China-Taiwan policy: 1972 Shanghai Communique, 1979 normalisation and Taiwan Relations Act, 1982 Communique and Six Assurances; strategic ambiguity.",
+          "facts": [
+            "The Taiwan Relations Act, enacted in 1979, provides for US supply of defensive arms to Taiwan and unofficial relations.",
+            "The 1972 Shanghai Communique says the US 'acknowledges' the Chinese position that Taiwan is part of China.",
+            "The United States switched diplomatic recognition from Taipei to Beijing on 1 January 1979.",
+            "The American Institute in Taiwan serves as the US's de facto embassy in Taipei."
+          ],
+          "mcq": {
+            "question": "Which 1979 US law governs unofficial relations with Taiwan and the provision of defensive arms?",
+            "options": ["Taiwan Travel Act", "Taiwan Relations Act", "Shanghai Communique", "Six Assurances"],
+            "answer": 1,
+            "explain": "The Taiwan Relations Act (1979) is the statute. The Shanghai Communique and Six Assurances are policy statements, and the Taiwan Travel Act dates from 2018."
+          },
+          "essay": "Would a US statement that it 'does not support' Taiwan independence change the balance of deterrence, and should Washington make one?"
+        },
+        {
+          "story": 5,
+          "areas": ["World History and Geography", "Economics", "U.S. Government, History, and Society"],
+          "angle": "US interests include humanitarian relief, regional stability around the Red Sea and Horn of Africa, and limiting outside arms flows. State (including its Bureau of Population, Refugees, and Migration and the Bureau of African Affairs) now leads aid delivery, since USAID was folded into State in 2025. Sanctions are a Treasury (OFAC) tool. The current US position on the peace deal is not covered here.",
+          "static": "Famine measurement (IPC phases), the Sudan conflict's origins, and the tools of humanitarian diplomacy: sanctions, access negotiations, UN mechanisms.",
+          "facts": [
+            "Fighting between the Sudanese Armed Forces and the Rapid Support Forces began on 15 April 2023.",
+            "South Sudan became independent from Sudan in July 2011.",
+            "The Integrated Food Security Phase Classification (IPC) has five phases, with Phase 5 meaning Catastrophe or Famine.",
+            "USAID was merged into the State Department in 2025."
+          ],
+          "mcq": {
+            "question": "In the IPC acute food insecurity scale, which phase denotes Catastrophe or Famine?",
+            "options": ["Phase 2", "Phase 3", "Phase 4", "Phase 5"],
+            "answer": 3,
+            "explain": "The IPC runs from Phase 1 (Minimal) to Phase 5 (Catastrophe/Famine). Phase 4 is Emergency."
+          },
+          "essay": "Should the US prioritise pressure on outside backers of the warring parties or humanitarian access in Sudan?"
+        },
+        {
+          "story": 6,
+          "areas": ["World History and Geography", "U.S. Government, History, and Society"],
+          "angle": "The US has an interest in cultural diplomacy and soft power, handled by State's Bureau of Educational and Cultural Affairs and the US Mission to UNESCO. The US is not party to the 2003 Intangible Heritage Convention. It announced in July 2025 that it would again leave UNESCO, effective 31 December 2026, so the timing is relevant.",
+          "static": "UNESCO heritage instruments: 1972 World Heritage Convention (sites) versus 2003 Convention (intangible heritage lists), and the US's on-off membership in UNESCO.",
+          "facts": [
+            "The Convention for the Safeguarding of the Intangible Cultural Heritage was adopted in 2003 and entered into force in 2006.",
+            "The 1972 World Heritage Convention covers cultural and natural sites, and is distinct from the 2003 convention.",
+            "The US left UNESCO at the end of 2018 and rejoined in July 2023.",
+            "In July 2025 the US announced a further withdrawal from UNESCO, effective 31 December 2026."
+          ],
+          "mcq": {
+            "question": "Which UNESCO instrument established the Representative List of the Intangible Cultural Heritage of Humanity?",
+            "options": ["1972 World Heritage Convention", "1954 Hague Convention", "1970 Convention on illicit trafficking of cultural property", "2003 Convention for the Safeguarding of the Intangible Cultural Heritage"],
+            "answer": 3,
+            "explain": "The 2003 Convention created the intangible heritage lists. The 1972 Convention covers World Heritage Sites."
+          },
+          "essay": "Is US membership in UNESCO worth its cost in influence and funding?"
+        },
+        {
+          "story": 7,
+          "areas": ["World History and Geography"],
+          "angle": "There is little direct US policy angle. It touches cultural heritage protection and public diplomacy, including State's Ambassadors Fund for Cultural Preservation and US cultural property law implementing the 1970 UNESCO Convention. It also gives background on Central European state formation, which is useful for Czech and Central Europe posts.",
+          "static": "Carolingian Europe: Charlemagne's conquests and the 800 imperial coronation, the Avar campaigns, the Treaty of Verdun (843), and the rise of Slavic polities in Bohemia and Moravia.",
+          "facts": [
+            "Charlemagne was crowned emperor by Pope Leo III in Rome on Christmas Day, 800.",
+            "Charlemagne died in 814; his Carolingian empire was divided by the Treaty of Verdun in 843.",
+            "Great Moravia was a ninth-century Slavic polity that included parts of today's Czech Republic.",
+            "Charlemagne's campaigns against the Avars in the 790s expanded Frankish power into Central Europe."
+          ],
+          "mcq": {
+            "question": "Who crowned Charlemagne emperor in Rome in the year 800?",
+            "options": ["Pope Gregory I", "Pope Leo III", "Pope Urban II", "Pope Stephen II"],
+            "answer": 1,
+            "explain": "Pope Leo III crowned Charlemagne on Christmas Day 800. Urban II launched the First Crusade in 1095, and Gregory I was pope around 600."
+          },
+          "essay": "Should the US government fund heritage preservation abroad as a tool of public diplomacy?"
+        }
+      ],
+      "desk": [
+        {
+          "headline": "Fed raises federal funds target range by 25 basis points to 4 to 4-1/4 percent in a unanimous vote",
+          "category": "Economy",
+          "areas": ["Economics", "Mathematics and Statistics"],
+          "summary": "On December 9, 2026 the FOMC voted 12-0 to raise the federal funds target range by 1/4 percentage point, to 4 to 4-1/4 percent. The statement says inflation remains high and that the increase will help return it to the 2 percent goal in a timely way. It describes economic activity as growing quickly and the labor market as steady.",
+          "why": "The FSOT Economics section tests the Fed's dual mandate and how monetary policy tools affect inflation and employment. Revise the federal funds rate, open market operations, and the link between rate changes and aggregate demand.",
+          "facts": [
+            "The FOMC statement was issued December 9, 2026.",
+            "The vote was 12-0.",
+            "The target range was raised by 1/4 percentage point, to 4 to 4-1/4 percent.",
+            "The Fed's stated inflation goal is 2 percent."
+          ],
+          "mcq": {
+            "question": "The FOMC raised its target range by 0.25 percentage points to 4.00-4.25 percent. What was the lower bound of the range before the increase?",
+            "options": ["3.50 percent", "3.75 percent", "4.00 percent", "4.25 percent"],
+            "answer": 1,
+            "explain": "4.00 minus 0.25 equals 3.75 percent, the lower bound before the hike."
+          },
+          "sources": [
+            {"name": "Federal Reserve, FOMC statement, December 9, 2026", "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"}
+          ]
+        },
+        {
+          "headline": "Senate moves to pass House-passed stopgap bill to avert a government shutdown",
+          "category": "Government",
+          "areas": ["U.S. Government, History, and Society"],
+          "summary": "AP reported on December 11, 2026 that the Senate expected to pass a House-passed bill to prevent a shutdown before the midnight Friday funding deadline. Republicans dropped a larger package of year-end priorities. Sen. Rick Scott held up a final vote while pressing for a vote on making daylight saving time permanent.",
+          "why": "The FSOT tests Congress's constitutional power of the purse and the legislative process. Revise appropriations, continuing resolutions, and Senate procedure, including how a single senator can delay action.",
+          "facts": [
+            "AP's report is dated December 11, 2026.",
+            "The funding deadline was midnight Friday.",
+            "The bill had already passed the House."
+          ],
+          "mcq": {
+            "question": "Which constitutional provision gives Congress the power to decide how federal money is spent, the power at stake in a shutdown fight?",
+            "options": ["Article I, Section 9, clause 7 (appropriations)", "Article II, Section 2 (treaty power)", "Article III, Section 1 (judicial power)", "Twenty-second Amendment"],
+            "answer": 0,
+            "explain": "Article I, Section 9, clause 7 states that no money is drawn from the Treasury but in consequence of appropriations made by law."
+          },
+          "sources": [
+            {"name": "AP via WPXI, The Latest: Senate expects to pass bill to avoid shutdown", "url": "https://www.wpxi.com/news/latest-senate/X4RHUELWCI5PRL5V7MVDQBNJMA/"}
+          ]
+        }
+      ],
+      "notes": "Today's Washington desk has two items rather than five, and both fall outside the usual 48-hour window (the Fed decision is from 9 December and the Senate report from 11 December). No verifiable foreign policy, society or world item for 16-18 December was found, so those categories are left out."
+    }
+  },
+  "counsel": {
+    "overview": "Today's stories share a pattern of pressure being applied without resolution. At sea in the Gulf, the US blockade and Iran's threats to break it are edging toward direct confrontation, while in Ukraine the parties settle for 48-hour truces and a large prisoner swap rather than a settlement. The EU's decision to open the remaining accession clusters, and Beijing's claimed readout of the US-China summit, show that wording and process are being used as instruments of policy. In Sudan, the army's rejection of a peace deal and the RSF buildup near Ethiopia point to a war widening rather than closing. UNESCO's heritage listings and the Czech hillfort find are quieter reminders that states and scholars alike use the past to frame present identity and power.",
+    "omens": [
+      {"title": "Pauses are not peace", "detail": "The Ukraine holiday truces and prisoner swap (story 2), the interim ceasefires that failed in the Gulf (story 1) and Sudan's rejected peace deal (story 5) show that short pauses and exchanges are achievable while core disputes remain open."},
+      {"title": "Words as policy", "detail": "Beijing's claim about Trump's Taiwan remarks (story 4) and the European Council's conclusions on Ukraine and Moldova (story 3) both turn on exact wording. Process and declarations signal commitment, but money and enforcement come later, as the deferred EUR 90 billion package shows."},
+      {"title": "Chokepoints and borders widen wars", "detail": "The Hormuz blockade (story 1) and the RSF buildup on the Ethiopian border (story 5) show conflicts spreading to sea lanes and neighbours, with Muninn's precedents of the 1987-88 Tanker War and the 1990s Horn of Africa proxy cycles."},
+      {"title": "The past as soft power", "detail": "UNESCO's 60 new inscriptions in Xiamen (story 6) and the Cesov hillfort reading of Charlemagne's frontier (story 7) show heritage being used to build national identity and prestige, with scientific dating revising older narratives."}
+    ],
+    "method": "Huginn searched today's news first. Muninn then flew one memory flight per story, in parallel, to find what led up to it, while the UPSC and FSOT researchers wrote exam lenses and desks. Odin's counsel combines both ravens' reports. The ravens use live web search, so check early figures against the linked sources."
+  }
+}
