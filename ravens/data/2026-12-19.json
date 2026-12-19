@@ -1,0 +1,1229 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T00:36:35.891Z",
+  "huginn": {
+    "date": "2026-12-19",
+    "overview": "The world is in a mood of power being rearranged rather than settled. Israel has a new prime minister after years of Netanyahu, Iraq is testing whether its state can discipline Iran-backed militias, and Beijing is drawing Pyongyang closer while India redraws its own electoral map. Underneath, the Gulf shipping lanes remain edgy. Today's brief leans on developing events of the past one to three weeks, because little was datelined 19 December itself.",
+    "stories": [
+      {
+        "headline": "Eisenkot minority government ends Netanyahu's tenure in Israel",
+        "category": "geopolitics",
+        "region": "Middle East",
+        "summary": "On 10 December 2026 the Knesset approved Gadi Eisenkot's government by 58 votes to 50, with 11 abstentions, and he and his ministers were sworn in immediately. It is a minority government from the outset, carried by abstentions and outside support from Arab and ultra-Orthodox lawmakers. Netanyahu has vowed to campaign to bring it down.",
+        "analysis": "Israel's constructive no-confidence mechanism lets the Knesset replace a prime minister by installing a named successor, and this vote shows how it works in practice. A government needing only more votes for than against is fragile, since any bloc that withdraws its abstention can sink it and force elections. The key fault line is conscription: Eisenkot says anyone not studying Torah full-time must serve in the IDF, which risks alienating the ultra-Orthodox parties whose abstentions he relies on. A former army chief now leads a state still dealing with the Gaza war, Lebanon and Iran, so his security posture will matter as much as his coalition arithmetic.",
+        "watch": "Whether the conscription framework survives its first Knesset votes without the ultra-Orthodox bloc turning against the government.",
+        "sources": [
+          {
+            "name": "JNS",
+            "url": "https://www.jns.org/news/israel-news/knesset-approves-eisenkot-government-ousting-netanyahu"
+          },
+          {
+            "name": "Anadolu via ANews",
+            "url": "https://www.anews.com.tr/middle-east/2026/12/11/israeli-knesset-approves-eisenkots-government-ending-netanyahus-rule"
+          },
+          {
+            "name": "Jewish Insider",
+            "url": "https://jewishinsider.com/2026/12/gadi-eisenkot-yashar-israeli-government-knesset-confirmation-vote/"
+          }
+        ]
+      },
+      {
+        "headline": "Iraq orders three Kataib Hezbollah-linked brigades disbanded",
+        "category": "geopolitics",
+        "region": "Middle East",
+        "summary": "Prime Minister Ali al-Zaidi ordered the 45th, 46th and 47th brigades of the Popular Mobilization Forces, and the operations command over them, dissolved around 15-16 December. Fighters were given 72 hours to register at camps designated by the PMF Commission and hand over weapons. Security officials say the order followed the group's refusal to leave its Jurf al-Sakhar stronghold south of Baghdad; Kataib Hezbollah called the move impulsive and its political wing asked for a review.",
+        "analysis": "The PMF was formed in 2014 to fight ISIS and was later folded into the state, but its Iran-aligned factions kept their own command loyalties. Baghdad is now trying to turn that nominal integration into real control, reportedly under US pressure. The risk is that an order the government cannot enforce exposes its weakness. Iran loses a key buffer and proxy network if the order sticks, and Iraqi politics, where allied parties sit in the governing system, makes confrontation costly.",
+        "watch": "Whether fighters actually leave Jurf al-Sakhar once the 72-hour window closes, or whether it leads to an armed standoff or a negotiated carve-out.",
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband"
+          },
+          {
+            "name": "Al-Monitor",
+            "url": "https://www.al-monitor.com/originals/2026/12/iraq-pm-orders-disbandment-three-kataib-hezbollah-linked-brigades"
+          },
+          {
+            "name": "Iraqi News",
+            "url": "https://www.iraqinews.com/iraq/iraq-dissolves-three-pmf-brigades-linked-to-iran-backed-kataib-hezbollah/"
+          }
+        ]
+      },
+      {
+        "headline": "Kim Jong Un's first state visit to China deepens Beijing-Pyongyang ties",
+        "category": "geopolitics",
+        "region": "East Asia",
+        "summary": "Kim Jong Un visited Beijing on 1-2 December 2026, the first state visit to China by a North Korean leader since Kim Il Sung in 1982. Kim called ties with China his country's 'first strategic task' and promised the 'most special' relationship, while Xi said China's support for his leadership 'remains unchanged'. Official readouts did not mention denuclearization or the Korean Peninsula.",
+        "analysis": "Dropping denuclearization from the language signals that China is treating North Korea's nuclear status as a fact rather than a problem to be solved. For Pyongyang, closer Chinese economic ties lessen its dependence on Russia, which grew during the Ukraine war. For Beijing, Kim is both a buffer and a card to play against Washington. Analysts also see the visit as possibly paving the way for renewed Trump-Kim contact, with China positioned as broker.",
+        "watch": "Any announced Trump-Kim contact, and signs of expanded Chinese trade or aid that loosen UN sanctions in practice.",
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://aljazeera.com/news/2026/12/2/n-koreas-kim-pledges-most-special-ties-with-china-in-talks-with-xi"
+          },
+          {
+            "name": "Radio Free Asia",
+            "url": "https://rfa.org/english/korea/2026/12/02/north-korea-china-xi-kim-jong-un-state-visit/"
+          },
+          {
+            "name": "Korea JoongAng Daily",
+            "url": "https://koreajoongangdaily.com/korea/no-mention-of-denuclearization-korean-peninsula-in-kims-state-visit-to-china/13001464"
+          }
+        ]
+      },
+      {
+        "headline": "India's Lok Sabha passes delimitation package expanding Parliament by half",
+        "category": "geopolitics",
+        "region": "South Asia",
+        "summary": "On 1 December 2026 the Lok Sabha passed a package comprising the Constitution (132nd Amendment) Bill, the Delimitation (Second) Bill and a related Union Territories bill, with 363 votes reported for the amendment. It would raise Lok Sabha and assembly seats by about 50 per cent, redraw constituencies using 2011 Census shares ahead of the 2029 elections, and tie in women's reservation. Reports on whether the Rajya Sabha has cleared it differ, and only one outlet's account was found.",
+        "analysis": "Seat numbers have been frozen on 1971 Census data so that states that controlled population growth, mainly in the south, would not lose weight. Moving to 2011 figures and expanding the house raises the fear that northern states gain share, which southern opposition parties call unconstitutional. Defenders say expansion lets every state keep its seats while adding new ones and makes space for the women's quota. The design of the Delimitation Commission and the opposition's gerrymandering charge will define the federal debate.",
+        "watch": "Rajya Sabha passage, state ratification questions, and whether southern states move to the Supreme Court.",
+        "sources": [
+          {
+            "name": "Business Day (Reuters report)",
+            "url": "https://www.businessday.co.za/world/asia/2026-12-01-modi-scores-win-as-lower-house-passes-expansion-bill/"
+          },
+          {
+            "name": "PRS Legislative Research",
+            "url": "https://prsindia.org/billtrack/the-delimitation-bill-2026"
+          },
+          {
+            "name": "NPR via KUOW",
+            "url": "https://www.kuow.org/npr-news/2026-12-02/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india"
+          }
+        ]
+      },
+      {
+        "headline": "Hormuz mine incidents keep Gulf shipping on edge",
+        "category": "geopolitics",
+        "region": "Gulf / Middle East",
+        "summary": "Iran's Revolutionary Guards have repeatedly said oil tankers hit naval mines in the Strait of Hormuz, with claims of several vessels on fire or abandoned after using routes Tehran had not approved. US Central Command has publicly called at least one such claim false. Most details come from IRGC statements and remain independently unconfirmed.",
+        "analysis": "Tehran's line is that ships cannot transit Hormuz safely without coordinating with it, which turns mine warnings into a claim of authority over a waterway through which a large share of seaborne oil moves. Whether or not each incident is real, the message raises insurance costs and tests US naval resolve. The disputed facts are themselves part of the contest, since each side shapes the narrative of who controls the strait.",
+        "watch": "Independent confirmation of any hull damage and insurers' war-risk premiums for Gulf transits.",
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/10/18/iran-says-two-tankers-catch-fire-after-hitting-mines-in-strait-of-hormuz"
+          },
+          {
+            "name": "Ahram Online",
+            "url": "https://english.ahram.org.eg/News/580456.aspx"
+          },
+          {
+            "name": "Gulf News",
+            "url": "https://gulfnews.com/world/mena/irans-hormuz-trap-what-to-know-about-irgcs-naval-mines-deployment-1.500484573"
+          }
+        ]
+      },
+      {
+        "headline": "UNESCO adds Chinese cuisine and dozens more traditions to its intangible heritage lists",
+        "category": "culture",
+        "region": "Global (session in Xiamen, China)",
+        "summary": "The 21st session of UNESCO's Intergovernmental Committee for intangible heritage met in Xiamen from 30 November to 5 December 2026. It added three elements to the Urgent Safeguarding List and 56 to the Representative List, bringing the lists to 903 elements from 161 countries. Additions reported include Chinese cuisine, Barbadian road tennis, Laos's larb, Spain's jota and Tanzania's Singeli.",
+        "analysis": "Intangible heritage listings protect living practice, such as food, music and craft, rather than monuments, and have become a form of cultural diplomacy. Chinese cuisine winning inscription at a session hosted in China shows how states use the process for soft power. The Urgent Safeguarding List, by contrast, signals practices at risk of disappearing and can attract support. For exam purposes, the 2003 Convention is the framework to remember.",
+        "watch": "Which nominations for 2027 are submitted, including from India, and how states handle shared traditions claimed by more than one country.",
+        "sources": [
+          {
+            "name": "UNESCO ICH",
+            "url": "https://ich.unesco.org/en/news/21com-wrap-up-13625"
+          },
+          {
+            "name": "Time Out",
+            "url": "https://www.timeout.com/news/these-cultural-traditions-are-now-unesco-protected-from-henna-to-chinese-food-120926"
+          },
+          {
+            "name": "Wanderlust",
+            "url": "https://www.wanderlustmagazine.com/news/from-chinese-cuisine-to-barbadian-road-tennis-unesco-adds-60-living-traditions-to-its-intangible-cultural-heritage-lists/"
+          }
+        ]
+      },
+      {
+        "headline": "Intact 17th Dynasty tomb of governor Teti-Nefer found at Luxor",
+        "category": "history",
+        "region": "Egypt / North Africa",
+        "summary": "Egypt announced in mid-December 2026 the discovery of the intact tomb of Teti-Nefer, a haty-a (local governor) of the 17th Dynasty, in the Eastern Asasif area near Hatshepsut's temple at Deir el-Bahari. A joint mission of the Supreme Council of Antiquities and the Zahi Hawass Foundation found his mummy in a feather-patterned rishi coffin, with a wooden chest holding four canopic jars and a carved wooden seat. Plans are reported to display the finds at the Egyptian Museum in Tahrir Square.",
+        "analysis": "The 17th Dynasty is the Theban line that fought the Hyksos rulers of the Delta and set the stage for the New Kingdom, yet little survives with a full archaeological context, which makes an undisturbed burial valuable. Rishi coffins are characteristic of this period and show how Theban elites expressed identity before imperial expansion. Such announcements also serve Egypt's heritage tourism strategy.",
+        "watch": "Publication of inscriptions identifying which king Teti-Nefer served, and the date of the museum display.",
+        "sources": [
+          {
+            "name": "Greek Reporter",
+            "url": "https://greekreporter.com/2026/12/15/tomb-teti-nefer-rare-egyptian-burial-treasures/"
+          },
+          {
+            "name": "The History Blog",
+            "url": "https://www.thehistoryblog.com/archives/date/2026/12/13"
+          },
+          {
+            "name": "Archaeology Magazine",
+            "url": "https://archaeologymag.com/2026/12/tomb-of-egyptian-governor-near-hatshepsuts-temple/"
+          }
+        ]
+      }
+    ],
+    "threads_to_watch": [
+      "Eisenkot minority government survival and conscription law",
+      "Jurf al-Sakhar standoff after Iraq's brigade dissolution order",
+      "Iran-US contest over Hormuz transit and mine claims",
+      "North Korea-China ties and possible Trump-Kim talks",
+      "India delimitation: Rajya Sabha vote and southern-state opposition"
+    ],
+    "notes": "Little news was datelined 19 December itself, so every story is a developing item from earlier in December (the Hormuz item draws on claims running from October). Hormuz details rest largely on unverified IRGC statements, and reports differ on whether India's Rajya Sabha has passed the delimitation package. There is no story today from Africa, Latin America or Europe, and no reliable dated Ukraine update was found."
+  },
+  "muninn": {
+    "date": "2026-12-18",
+    "overview": "Several of today's stories are about leaders and institutions testing old bargains: Israel's conscription settlement, Iraq's tolerated militias, India's 1970s seat freeze, and the Gulf's contested sea lanes. The past suggests that decrees and votes are usually the start of the struggle, and enforcement decides the outcome. Kim's visit and the Xiamen listing show China using ritual and culture, both state visits and heritage, to build influence.",
+    "on_this_day": {
+      "year": 1984,
+      "event": "On 19 December 1984 Margaret Thatcher and Zhao Ziyang signed the Sino-British Joint Declaration in Beijing, setting Hong Kong's return to China in 1997 under 'one country, two systems'.",
+      "why_it_matters": "It is an early example of Beijing's way of using formal diplomatic settlements and sovereignty rituals to extend its reach, which echoes today's Xi-Kim summit and the Xiamen heritage session."
+    },
+    "memories": [
+      {
+        "story": 1,
+        "yesterday": "On 9 Dec the Eisenkot bloc secured a pivotal agreement with United Torah Judaism, and Likud MK Nir Barkat publicly urged Netanyahu to resign. On 10 Dec the Knesset approved the minority government 58-50, with 11 abstentions and one absence, and Netanyahu denounced it as 'a government of fraud and lies' and vowed to bring it down.",
+        "backstory": "The war that began on 7 October 2023 broke the wartime unity of Israel's centre and right. Gadi Eisenkot, a former chief of staff, rebuilt himself as a rival leader after leaving the war cabinet. The 27 Oct 2026 election was indecisive: Netanyahu's bloc won 53 seats and Eisenkot's 48, including 21 for his Yashar party. The decisive fault line was ultra-Orthodox conscription, which the High Court pushed in 2024 by ordering the state to draft Haredi men. That pressure loosened the Haredi parties' automatic loyalty to Likud and made a deal with them possible.",
+        "precedent": "In 1977 Menachem Begin ended three decades of Labor dominance after a coalition built on religious and Mizrahi grievances, as the Haredi conscription revolt ended Netanyahu's era. Both show that a long-dominant leader falls when a core partner decides its sectoral interests lie elsewhere. A minority government that depends on abstentions, though, lasts only as long as each bargain holds.",
+        "timeline": [
+          {
+            "date": "2023-10-07",
+            "event": "Hamas attack starts the war and reshapes Israeli politics."
+          },
+          {
+            "date": "2024-06-25",
+            "event": "High Court rules the state must draft ultra-Orthodox men, opening the conscription fault line."
+          },
+          {
+            "date": "2026-10-27",
+            "event": "Inconclusive election: 53 seats for Netanyahu's bloc, 48 for Eisenkot's."
+          },
+          {
+            "date": "2026-12-09",
+            "event": "Eisenkot's bloc strikes a deal with United Torah Judaism."
+          },
+          {
+            "date": "2026-12-10",
+            "event": "Knesset approves the Eisenkot government 58-50."
+          }
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+          },
+          {
+            "name": "OPB",
+            "url": "https://www.opb.org/article/2026/12/10/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu/"
+          },
+          {
+            "name": "Times of Israel",
+            "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/"
+          }
+        ]
+      },
+      {
+        "story": 2,
+        "yesterday": "Kataib Hezbollah missed a deadline to leave Jurf al-Sakhar. On 15-16 Dec PM Ali al-Zaidi then ordered Brigades 45, 46 and 47 and the PMF's Al-Jazeera Operations Command dissolved. The PMF was given 72 hours to name camps in Balad, Al-Khalis and Karbala where the fighters must register.",
+        "backstory": "The Popular Mobilization Forces were formed in 2014 against ISIS and legalised as a state body in 2016. Iran-aligned factions such as Kataib Hezbollah kept their own command loyalties inside it, and Kataib Hezbollah long held Jurf al-Sakhar as a closed zone. Pressure to rein them in rose after a July 2025 clash in Baghdad. In August 2025 Prime Minister Sudani removed Kataib Hezbollah members from Brigades 45 and 46 after an investigation. Al-Zaidi's order goes much further, because it dissolves whole units.",
+        "precedent": "In 2008 Nouri al-Maliki's 'Charge of the Knights' offensive in Basra confronted the Mahdi Army and showed that an Iraqi premier can move against a militia when he has outside backing and a pretext. Whether it lasts depends on enforcement, not the decree. Paper dissolutions of militias, such as Lebanon's after Taif in 1989, often leave the strongest armed group intact.",
+        "timeline": [
+          {
+            "date": "2014-06",
+            "event": "PMF formed after the fall of Mosul."
+          },
+          {
+            "date": "2016-11",
+            "event": "PMF law makes it a state security body."
+          },
+          {
+            "date": "2025-08",
+            "event": "Sudani removes Kataib Hezbollah members from Brigades 45 and 46."
+          },
+          {
+            "date": "2026-12-15",
+            "event": "Al-Zaidi orders Brigades 45, 46, 47 dissolved (some outlets date it 16 Dec)."
+          }
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband"
+          },
+          {
+            "name": "Al-Monitor",
+            "url": "https://www.al-monitor.com/originals/2026/12/iraq-pm-orders-disbandment-three-kataib-hezbollah-linked-brigades"
+          },
+          {
+            "name": "Arab News",
+            "url": "https://www.arabnews.pk/world/iraq-pm-orders-disbandment-of-three-kataeb-hezbollah-linked-brigades-3010060"
+          },
+          {
+            "name": "Shafaq News",
+            "url": "https://shafaq.com/en/Iraq/PM-ousts-Kataib-Hezbollah-linked-PMF-fighters-after-probe"
+          }
+        ]
+      },
+      {
+        "story": 3,
+        "yesterday": "Kim arrived in Beijing by private train on 1 Dec and received a lavish welcome from Xi. He called ties with China the 'primary strategic task' of North Korean foreign policy. The Chinese readout again left out denuclearization, as the September 2025 and June 2026 summits had.",
+        "backstory": "China and North Korea signed a mutual defence treaty in 1961. Kim Jong Un's 2018-19 visits to Beijing preceded his summits with Trump. Relations then cooled before warming sharply after Russia's war in Ukraine gave Pyongyang a new patron. Kim attended the Beijing parade in September 2025, and Xi visited Pyongyang in June 2026. A formal state visit, the first by a North Korean leader since Kim Il Sung in 1982, marks Beijing's shift from sanctions enforcer to open sponsor.",
+        "precedent": "Kim Il Sung's skilful use of the Sino-Soviet split in the 1960s and 70s to extract aid from both Moscow and Beijing is the closest parallel to today's hedging between China and Russia. The lesson is that a small state gains most when its patrons compete for it.",
+        "timeline": [
+          {
+            "date": "1961-07",
+            "event": "Sino-North Korean mutual defence treaty."
+          },
+          {
+            "date": "1982-09",
+            "event": "Kim Il Sung's last state visit to China."
+          },
+          {
+            "date": "2018-03",
+            "event": "Kim's first trip to Beijing as leader."
+          },
+          {
+            "date": "2026-06",
+            "event": "Xi visits Pyongyang."
+          },
+          {
+            "date": "2026-12-01",
+            "event": "Kim's first state visit to China."
+          }
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://aljazeera.com/news/2026/12/2/n-koreas-kim-pledges-most-special-ties-with-china-in-talks-with-xi"
+          },
+          {
+            "name": "Korea JoongAng Daily",
+            "url": "https://koreajoongangdaily.com/korea/no-mention-of-denuclearization-korean-peninsula-in-kims-state-visit-to-china/13001464"
+          },
+          {
+            "name": "RFA",
+            "url": "https://rfa.org/english/korea/2026/12/02/north-korea-china-xi-kim-jong-un-state-visit/"
+          }
+        ]
+      },
+      {
+        "story": 4,
+        "yesterday": "On 1 Dec the Lok Sabha passed the Constitution (132nd Amendment) Bill 363-166, clearing the two-thirds threshold by about ten votes. The Delimitation (Second) Bill passed by voice vote. The opposition alleged 'vote theft'.",
+        "backstory": "The 42nd Amendment froze seat allocation on the 1971 Census to reward states that had curbed population growth, and a 2001 amendment extended the freeze until the first census after 2026. Southern states fear losing relative weight to the more populous north. The government's first attempt, the 131st Amendment in April 2026, failed at 298-230, short of two-thirds. The revised package raises every state's and territory's seat count by 50%, to up to 850 Lok Sabha seats, and was paired with the 33% women's reservation, which was legislated in 2023 but tied to delimitation.",
+        "precedent": "The US Reapportionment Act of 1929 capped the House at 435 seats rather than let it grow indefinitely. Growing the chamber while keeping regional shares intact is a classic way to dodge a zero-sum fight over representation, but it delays the conflict rather than ending it.",
+        "timeline": [
+          {
+            "date": "1976",
+            "event": "42nd Amendment freezes seat allocation on 1971 Census."
+          },
+          {
+            "date": "2001",
+            "event": "Freeze extended until the first census after 2026."
+          },
+          {
+            "date": "2023",
+            "event": "Women's Reservation Act passed."
+          },
+          {
+            "date": "2026-04",
+            "event": "131st Amendment Bill defeated in the Lok Sabha, 298-230."
+          },
+          {
+            "date": "2026-12-01",
+            "event": "Lok Sabha passes the 132nd Amendment Bill, 363-166."
+          }
+        ],
+        "sources": [
+          {
+            "name": "LiveLaw",
+            "url": "https://www.livelaw.in/top-stories/delimitation-lok-sabha-passes-constitution-132nd-amendment-bill-by-363-166-560828"
+          },
+          {
+            "name": "Bar and Bench",
+            "url": "https://www.barandbench.com/news/lok-sabha-passes-delimitation-bill-constitutional-amendment-to-raise-lok-sabha-strength-to-850"
+          },
+          {
+            "name": "Business Today",
+            "url": "https://www.businesstoday.in/india/story/delimitation-bill-passed-in-lok-sabha-with-363-votes-in-favour-166-mps-vote-in-against-570585-2026-12-01"
+          },
+          {
+            "name": "PRS India",
+            "url": "https://prsindia.org/billtrack/the-delimitation-bill-2026"
+          }
+        ]
+      },
+      {
+        "story": 5,
+        "yesterday": "On 13 Dec the IRGC Navy said five tankers had struck mines and caught fire. CENTCOM called the claim 'false' and said the main transit routes were clear. Earlier in the month, on 3 Dec, US forces destroyed a second IRGC mine-laying sea drone within a week. UKMTO said traffic was down about 80% from pre-war levels.",
+        "backstory": "After the 2026 conflict with Iran, CENTCOM began a mine-clearance operation in April. Shipping has stayed far below normal levels. The IRGC has previously blamed mines for strikes on ships that the US attributes to Iranian missiles and drones. The dispute is partly about narrative: a mine claim lets Iran suggest the US cannot secure the strait, and a denial protects insurers' and shippers' confidence.",
+        "precedent": "The 1987-88 Tanker War saw Iran lay mines in the Gulf. The USS Samuel B. Roberts struck one in April 1988, and the US retaliated with Operation Praying Mantis. It shows that even a small number of mines, or merely the credible threat of them, can choke traffic out of proportion to the physical damage.",
+        "timeline": [
+          {
+            "date": "1987-07",
+            "event": "Operation Earnest Will: US begins escorting Kuwaiti tankers."
+          },
+          {
+            "date": "1988-04-14",
+            "event": "USS Samuel B. Roberts hits an Iranian mine."
+          },
+          {
+            "date": "2026-04",
+            "event": "CENTCOM starts a mine-clearance operation."
+          },
+          {
+            "date": "2026-12-03",
+            "event": "US destroys second IRGC mine-laying drone in a week."
+          },
+          {
+            "date": "2026-12-13",
+            "event": "IRGC claims five tankers hit mines; CENTCOM calls it false."
+          }
+        ],
+        "sources": [
+          {
+            "name": "IBTimes",
+            "url": "https://www.ibtimes.com/irgc-claims-tankers-hit-mines-strait-hormuz-3810825"
+          },
+          {
+            "name": "Maritime Executive",
+            "url": "https://maritime-executive.com/article/u-s-destroys-second-iranian-mine-laying-sea-drone-this-week"
+          },
+          {
+            "name": "Defense Post",
+            "url": "https://thedefensepost.com/2026/12/13/irans-guards-say-us-escorted-tankers-struck-sea-mines-in-hormuz/"
+          },
+          {
+            "name": "gCaptain",
+            "url": "https://gcaptain.com/u-s-rejects-irans-mine-claim-as-hormuz-shipping-threat-remains-severe/"
+          }
+        ]
+      },
+      {
+        "story": 6,
+        "yesterday": "On 1 Dec, at the opening of the 21st committee session in Xiamen, 'Chinese cuisine' was inscribed on the Representative List. The session ran to 5 Dec and ended with 56 representative and 3 urgent safeguarding inscriptions. UNESCO's lists now hold 903 elements from 161 countries.",
+        "backstory": "The 2003 UNESCO Convention created the intangible heritage lists, and food entered them in 2010 with the French gastronomic meal and the Mediterranean diet. Japan's washoku (2013), Korea's kimjang (2013), Neapolitan pizza-making (2017) and the French baguette (2022) followed. China, which already had many inscriptions, now has 46 across the lists, and it hosted this session itself.",
+        "precedent": "The French gastronomic meal of 2010 was a state-backed bid to turn a national identity marker into a global one, much as this one is. It showed that food listings work as soft power as well as preservation.",
+        "timeline": [
+          {
+            "date": "2003",
+            "event": "UNESCO Intangible Heritage Convention adopted."
+          },
+          {
+            "date": "2010",
+            "event": "French gastronomic meal and Mediterranean diet inscribed."
+          },
+          {
+            "date": "2013",
+            "event": "Washoku and kimjang inscribed."
+          },
+          {
+            "date": "2026-12-01",
+            "event": "Chinese cuisine inscribed in Xiamen."
+          }
+        ],
+        "sources": [
+          {
+            "name": "UNESCO ICH, 21.COM wrap-up",
+            "url": "https://ich.unesco.org/en/news/21com-wrap-up-13625"
+          },
+          {
+            "name": "People's Daily",
+            "url": "https://en.people.cn/n3/2026/1202/c90000-20525085.html"
+          },
+          {
+            "name": "SCMP",
+            "url": "https://www.scmp.com/lifestyle/chinese-culture/article/3376592/chinese-cuisine-joins-unescos-top-table-intangible-cultural-heritage-list"
+          }
+        ]
+      },
+      {
+        "story": 7,
+        "yesterday": "Egyptian authorities announced the intact tomb of Teti-Nefer, a haty-a (local governor), around 12-13 Dec. Reports include a probable rishi-feather coffin, a canopic box and rare furniture such as a washing seat and a carved chair. The artifacts are expected to go to the Egyptian Museum in Tahrir.",
+        "backstory": "Eastern Asasif lies on Luxor's west bank near Hatshepsut's temple. A Supreme Council of Antiquities mission with the Zahi Hawass Foundation has worked there since October 2022. The 17th Dynasty (about 1650-1550 BC) was the Theban line that fought the Hyksos, who ruled the north. Few grave goods from this period survive undisturbed, and fewer still have been found in situ. Nothing published yet ties Teti-Nefer to a specific king.",
+        "precedent": "Howard Carter's 1922 discovery of Tutankhamun showed how much an unplundered tomb can reveal about daily life and not only about kings. Teti-Nefer's modest governor's burial matters for the same reason, because it shows ordinary elite material culture at the moment Thebes was preparing the reconquest.",
+        "timeline": [
+          {
+            "date": "c. 1650 BC",
+            "event": "Start of the Theban 17th Dynasty, in a period of Hyksos rule in the north."
+          },
+          {
+            "date": "c. 1550 BC",
+            "event": "Ahmose expels the Hyksos and founds the 18th Dynasty."
+          },
+          {
+            "date": "1922-11",
+            "event": "Carter finds Tutankhamun's tomb."
+          },
+          {
+            "date": "2022-10",
+            "event": "Mission starts excavating at Eastern Asasif."
+          },
+          {
+            "date": "2026-12",
+            "event": "Teti-Nefer's tomb announced."
+          }
+        ],
+        "sources": [
+          {
+            "name": "The History Blog",
+            "url": "https://www.thehistoryblog.com/archives/date/2026/12/13"
+          },
+          {
+            "name": "Archaeology Magazine",
+            "url": "https://archaeologymag.com/2026/12/tomb-of-egyptian-governor-near-hatshepsuts-temple/"
+          },
+          {
+            "name": "Greek Reporter",
+            "url": "https://greekreporter.com/2026/12/15/tomb-teti-nefer-rare-egyptian-burial-treasures/"
+          },
+          {
+            "name": "Gizmodo",
+            "url": "https://gizmodo.com/archaeologists-found-a-3500-year-old-egyptian-governors-tomb-heres-whats-inside-2000852308"
+          }
+        ]
+      }
+    ],
+    "notes": "Dates for the Iraq order (15 or 16 December) and the Teti-Nefer announcement (12-13 December) vary between outlets. Rajya Sabha passage of the delimitation package is reported by only one source, and one outlet gives a different Lok Sabha tally (316-148) from the 363-166 reported by most. IRGC mine claims remain unverified, and outlets differ on whether three or five tankers were involved. Several historical background items are from general knowledge rather than fresh lookups."
+  },
+  "exam": {
+    "upsc": {
+      "lenses": [
+        {
+          "story": 1,
+          "papers": [
+            "Prelims",
+            "GS2"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Comparison of the Indian constitutional scheme with that of other countries",
+            "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests"
+          ],
+          "angle": "India has a strategic partnership with Israel (defence, agriculture, technology) that has survived changes of government, so the change of PM is unlikely to alter ties much. The link is indirect: West Asia stability affects IMEC, energy security and the Indian diaspora. The Knesset's constructive no-confidence mechanism is also a useful comparison with India's no-confidence motion.",
+          "static": "Constructive vote of no confidence (Germany, Basic Law Art. 67) vs India's collective responsibility of the Council of Ministers to the Lok Sabha (Art. 75); Israel's Basic Laws; India-Israel relations (full diplomatic ties 1992).",
+          "facts": [
+            "Israel's Knesset has 120 members, so a majority is 61.",
+            "Israel has no single codified constitution; it works through Basic Laws passed by the Knesset.",
+            "Constructive no-confidence means the legislature can remove a government only by agreeing on a named replacement; Germany introduced it in 1949.",
+            "India and Israel established full diplomatic relations in January 1992; ties were upgraded to a strategic partnership in 2017."
+          ],
+          "mcq": {
+            "question": "The 'constructive vote of no confidence', under which a government can be removed only if a successor is simultaneously chosen, was first introduced in the constitution of which country?",
+            "options": [
+              "Germany",
+              "Israel",
+              "United Kingdom",
+              "France"
+            ],
+            "answer": 0,
+            "explain": "Article 67 of Germany's Basic Law (1949) introduced it to prevent Weimar-style instability. Israel adopted a version later, and the UK and France do not use the mechanism in this form."
+          },
+          "mains": "Compare the constructive vote of no confidence with the no-confidence mechanism in India's parliamentary system. Does it ensure stability without weakening accountability? (150 words)"
+        },
+        {
+          "story": 2,
+          "papers": [
+            "GS2"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests"
+          ],
+          "angle": "Iraq is one of India's largest crude suppliers and hosts Indian workers and pilgrims, so militia-versus-state tensions there bear on India's energy and citizen-safety interests. The link is indirect, through West Asian stability and the US-Iran rivalry. Whether a government can bring armed groups under state control is also a case study in state capacity.",
+          "static": "Popular Mobilisation Forces (PMF): formed 2014 after Grand Ayatollah Sistani's fatwa against ISIS; legalised in 2016 as part of Iraq's security forces under the PM as commander-in-chief. India's West Asia policy and energy security.",
+          "facts": [
+            "The PMF (Hashd al-Shaabi) emerged in 2014 after Grand Ayatollah Ali al-Sistani's fatwa calling for volunteers against ISIS.",
+            "Iraq's 2016 PMF Law made the PMF a state security body under the prime minister, though many factions retain Iran links.",
+            "Kataib Hezbollah is a Shia militia that the United States designates as a Foreign Terrorist Organization.",
+            "Jurf al-Sakhar, in Babil governorate south of Baghdad, has long been a Kataib Hezbollah stronghold."
+          ],
+          "mcq": {
+            "question": "The Popular Mobilisation Forces (PMF) of Iraq were formed in 2014 mainly in response to a call by which of the following?",
+            "options": [
+              "Grand Ayatollah Ali al-Sistani",
+              "Ayatollah Ali Khamenei",
+              "Muqtada al-Sadr",
+              "Ayatollah Ruhollah Khomeini"
+            ],
+            "answer": 0,
+            "explain": "Sistani's June 2014 fatwa urged Iraqis to take up arms against ISIS after the fall of Mosul, and the PMF grew from this. Khomeini died in 1989, so he is ruled out."
+          },
+          "mains": "Armed non-state groups integrated into state forces can weaken state authority. Using Iraq's Popular Mobilisation Forces as an example, discuss the implications for West Asian stability and India's interests. (150 words)"
+        },
+        {
+          "story": 3,
+          "papers": [
+            "GS2"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests"
+          ],
+          "angle": "A Kim-Xi reset strengthens China's leverage over the Korean Peninsula and reduces the pressure for denuclearisation. That complicates India's Indo-Pacific calculus and its concerns about Chinese influence in the neighbourhood. India has long raised the DPRK-Pakistan nuclear and missile links, so a less isolated Pyongyang is a security concern for India.",
+          "static": "Six-Party Talks (2003-2009); NPT and North Korea's 2003 withdrawal announcement; 1961 Sino-DPRK Treaty of Friendship, Cooperation and Mutual Assistance; India's Act East policy.",
+          "facts": [
+            "The Six-Party Talks (2003-09), hosted by Beijing, included China, the two Koreas, the US, Russia and Japan. India was not a participant.",
+            "North Korea announced its withdrawal from the NPT in January 2003 and has conducted nuclear tests since 2006.",
+            "China and North Korea signed a Treaty of Friendship, Cooperation and Mutual Assistance in 1961.",
+            "China is North Korea's largest trading partner and main economic lifeline."
+          ],
+          "mcq": {
+            "question": "Which of the following was NOT a participant in the Six-Party Talks on North Korea's nuclear programme?",
+            "options": [
+              "Japan",
+              "Russia",
+              "India",
+              "South Korea"
+            ],
+            "answer": 2,
+            "explain": "The six parties were China, North Korea, South Korea, the US, Russia and Japan. India was not part of the talks."
+          },
+          "mains": "Examine how closer China-North Korea ties could affect the security architecture of East Asia and India's strategic interests. (150 words)"
+        },
+        {
+          "story": 4,
+          "papers": [
+            "Prelims",
+            "GS2"
+          ],
+          "topics": [
+            "Indian Constitution - historical underpinnings, evolution, features, amendments, significant provisions and basic structure",
+            "Salient features of the Representation of the People's Act",
+            "Structure, organization and functioning of Parliament and State Legislatures"
+          ],
+          "angle": "Delimitation touches federal balance. Southern states that controlled population growth fear losing their share of seats to the more populous north, so the base year for the exercise (2011 Census here) and the seat-expansion formula are politically sensitive. It also tests Article 368 procedure, because changes affecting the representation of States in Parliament may need ratification by half the State legislatures. Treat the Rajya Sabha status as unconfirmed.",
+          "static": "Articles 81, 82, 170, 330, 332 and 368; the 42nd, 84th and 87th Amendments; the Delimitation Act; the Delimitation Commission and the finality of its orders.",
+          "facts": [
+            "Article 82 provides for readjustment of Lok Sabha seats after each Census, and Article 81 caps Lok Sabha membership at 550.",
+            "The 42nd Amendment (1976) froze seat allocation on 1971 Census figures. The 84th Amendment (2001) extended the freeze until the first Census after 2026.",
+            "The 87th Amendment (2003) allowed delimitation of constituencies within States on 2001 Census population instead of 1991.",
+            "Delimitation Commission orders have the force of law and cannot be questioned in any court."
+          ],
+          "mcq": {
+            "question": "Which Constitutional Amendment Act extended the freeze on readjustment of Lok Sabha seat allocation among States, based on the 1971 Census, until the first Census after 2026?",
+            "options": [
+              "42nd Amendment Act",
+              "84th Amendment Act",
+              "87th Amendment Act",
+              "91st Amendment Act"
+            ],
+            "answer": 1,
+            "explain": "The 42nd Amendment imposed the freeze, which would have lapsed after the 2001 Census, and the 84th Amendment (2001) extended it. The 87th Amendment changed the population base for delimitation within States to 2001, and the 91st concerned the size of Councils of Ministers and anti-defection."
+          },
+          "mains": "Delimitation of constituencies after the freeze ends could alter the federal balance. Discuss the concerns of States that have achieved population control and suggest a way forward. (250 words)"
+        },
+        {
+          "story": 5,
+          "papers": [
+            "Prelims",
+            "GS2",
+            "GS3"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Security challenges and their management in border areas / Indian Ocean security",
+            "Infrastructure: Energy"
+          ],
+          "angle": "India imports about 85 percent of its crude, and a large share of its oil and LNG comes from the Gulf via Hormuz. Any credible mining threat raises freight and insurance costs and the risk of supply disruption. Reports here are contested and largely unverified (the IRGC claims, CENTCOM disputes), so treat the facts of the incident with caution. The Indian Navy has previously escorted shipping in the region (Operation Sankalp, 2019).",
+          "static": "Strait of Hormuz geography; UNCLOS transit passage (Part III); India's energy security and strategic petroleum reserves; Operation Sankalp.",
+          "facts": [
+            "The Strait of Hormuz links the Persian Gulf with the Gulf of Oman. Iran lies on its north and Oman's Musandam peninsula on its south.",
+            "Roughly one-fifth of global oil consumption passes through Hormuz, and Qatar's LNG exports also transit it.",
+            "Under UNCLOS Part III, ships and aircraft enjoy the right of transit passage through international straits, which is not suspendable.",
+            "Operation Sankalp (June 2019) was the Indian Navy's deployment to ensure safe passage of Indian-flagged vessels in the Gulf of Oman."
+          ],
+          "mcq": {
+            "question": "The Strait of Hormuz lies between which of the following pairs of countries?",
+            "options": [
+              "Iran and Oman",
+              "Iran and Saudi Arabia",
+              "Oman and Yemen",
+              "Qatar and the UAE"
+            ],
+            "answer": 0,
+            "explain": "The strait separates Iran on the north from Oman's Musandam exclave on the south, and connects the Persian Gulf with the Gulf of Oman."
+          },
+          "mains": "Discuss the vulnerability of India's energy security to chokepoints such as the Strait of Hormuz and suggest measures to mitigate it. (150 words)"
+        },
+        {
+          "story": 6,
+          "papers": [
+            "Prelims",
+            "GS1"
+          ],
+          "topics": [
+            "Indian culture - salient aspects of art forms, literature and architecture from ancient to modern times",
+            "Preservation and conservation of heritage"
+          ],
+          "angle": "India has multiple elements on UNESCO's intangible heritage lists (for example Kumbh Mela, Yoga and Durga Puja), so the process and criteria matter for aspirants. The link to this story is indirect, since the inscriptions are mostly Chinese and other countries' elements. It also shows UNESCO listing as a form of cultural soft power, a theme in India's own nominations.",
+          "static": "2003 UNESCO Convention for the Safeguarding of the Intangible Cultural Heritage; Representative List vs List in Need of Urgent Safeguarding; Sangeet Natak Akademi as India's nodal agency; difference from the 1972 World Heritage Convention.",
+          "facts": [
+            "The Convention for the Safeguarding of the Intangible Cultural Heritage was adopted in 2003 and entered into force in 2006.",
+            "Its two main lists are the Representative List and the List in Need of Urgent Safeguarding.",
+            "Indian inscriptions include Kutiyattam (2008), Yoga (2016), Kumbh Mela (2017) and Durga Puja in Kolkata (2021).",
+            "Tangible sites such as the Taj Mahal come under the separate 1972 World Heritage Convention."
+          ],
+          "mcq": {
+            "question": "Which of the following is inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity?",
+            "options": [
+              "Kumbh Mela",
+              "Konark Sun Temple",
+              "Hampi group of monuments",
+              "Sanchi stupas"
+            ],
+            "answer": 0,
+            "explain": "Kumbh Mela was inscribed in 2017 under the 2003 Convention. The others are tangible World Heritage Sites under the 1972 Convention."
+          },
+          "mains": "Distinguish between tangible and intangible cultural heritage. How can India better document and safeguard its intangible heritage? (150 words)"
+        },
+        {
+          "story": 7,
+          "papers": [
+            "Prelims",
+            "GS1"
+          ],
+          "topics": [
+            "Indian culture - salient aspects of art forms, literature and architecture from ancient to modern times",
+            "Preservation and conservation of heritage"
+          ],
+          "angle": "The link to India is indirect. The discovery is a reminder of how archaeological finds in Egypt feed world-history questions and heritage diplomacy. It is mainly useful for Prelims facts on ancient Egypt, and for Mains it offers a comparison on protecting and presenting heritage sites.",
+          "static": "Ancient Egyptian chronology: Second Intermediate Period, Hyksos, the 17th Dynasty at Thebes and the start of the New Kingdom; Thebes as a World Heritage Site.",
+          "facts": [
+            "The 17th Dynasty ruled from Thebes (modern Luxor) in the Second Intermediate Period, when Hyksos rulers held the Nile Delta.",
+            "Ahmose I, who expelled the Hyksos, founded the 18th Dynasty and the New Kingdom around 1550 BCE.",
+            "Luxor stands on the site of ancient Thebes, and its necropolis was inscribed as a UNESCO World Heritage Site in 1979.",
+            "Eastern Asasif is part of the Theban necropolis on the west bank of the Nile at Luxor."
+          ],
+          "mcq": {
+            "question": "Modern Luxor, where an intact 17th Dynasty tomb was reported, stands on the site of which ancient Egyptian city?",
+            "options": [
+              "Memphis",
+              "Thebes",
+              "Alexandria",
+              "Amarna"
+            ],
+            "answer": 1,
+            "explain": "Luxor occupies the site of ancient Thebes, capital in the Middle and New Kingdom periods. Memphis was the Old Kingdom capital, and Amarna was Akhenaten's short-lived capital."
+          },
+          "mains": "Why is the protection of archaeological heritage important for national identity and international cooperation? Illustrate with examples. (150 words)"
+        }
+      ],
+      "desk": [
+        {
+          "headline": "Lok Sabha passes Constitution (132nd Amendment), Delimitation and UT Laws bills: 33% women's quota and 850 seats",
+          "category": "polity",
+          "papers": [
+            "Prelims",
+            "GS2"
+          ],
+          "summary": "The Lok Sabha passed the Constitution (132nd Amendment) Bill, 2026, the Delimitation Bill, 2026 and the Union Territories Laws (Amendment) Second Bill, 2026 on 1 December 2026, with 363 votes in favour of 530 voting. Lok Sabha strength rises from 543 to 850, with 33% of seats in the Lok Sabha and state/UT assemblies reserved for women. Delimitation uses the 2011 Census. One report says the Rajya Sabha cleared the package on 3 December (177-65), but this was not confirmed by a second source.",
+          "why": "Delimitation, federal representation and women's reservation are recurring GS2 themes, and a constitutional amendment's special-majority requirement is a favourite Prelims point. Revise Articles 81, 82, 170, 330, 332, 368 and the 42nd and 84th Amendment freezes.",
+          "facts": [
+            "Lok Sabha passed the bills on 1 December 2026 with 363 votes in favour.",
+            "Of 530 members voting, 354 votes (two-thirds) were needed.",
+            "Lok Sabha strength rises from 543 to 850.",
+            "Delimitation is based on the 2011 Census."
+          ],
+          "mcq": {
+            "question": "A Constitution amendment bill that changes representation of states in Parliament must be passed in each House by which majority?",
+            "options": [
+              "Simple majority of members present and voting",
+              "Majority of total membership plus two-thirds of members present and voting",
+              "Two-thirds of total membership only",
+              "Three-fourths of members present and voting"
+            ],
+            "answer": 1,
+            "explain": "Under Article 368 such a bill needs a majority of the total membership of each House and two-thirds of members present and voting. Matters affecting state representation in Parliament also need ratification by half the state legislatures."
+          },
+          "sources": [
+            {
+              "name": "Khaleej Times (explainer)",
+              "url": "https://www.khaleejtimes.com/asia/indias-lok-sabha-passes-delimitation-womens-reservation-bills-key-details-explained"
+            },
+            {
+              "name": "Khaleej Times (Parliament approval)",
+              "url": "https://www.khaleejtimes.com/world/asia/indias-parliament-approves-landmark-bill-to-expand-legislatures"
+            },
+            {
+              "name": "PRS Legislative Research bill track",
+              "url": "https://prsindia.org/billtrack"
+            }
+          ]
+        },
+        {
+          "headline": "India and Canada conclude CEPA negotiations during PM Modi's Ottawa visit",
+          "category": "international",
+          "papers": [
+            "Prelims",
+            "GS2"
+          ],
+          "summary": "India and Canada concluded negotiations on a Comprehensive Economic Partnership Agreement during PM Modi's visit to Ottawa around 12-13 December 2026. A package of agreements and initiatives was announced, including a Defence Cooperation Arrangement and an Agreement on the Protection of Classified Information. Canada's PM Carney said tariffs would be cut or eliminated on over 95% of bilateral trade. Signing is expected in 2027.",
+          "why": "Bilateral trade deals and the India-Canada reset after the earlier diplomatic strain are standard GS2 material. Revise the difference between FTA, CEPA and CECA, and India's recent trade agreements.",
+          "facts": [
+            "Negotiations on the India-Canada CEPA concluded during the Ottawa visit in mid-December 2026.",
+            "Carney said tariffs would fall or be eliminated on over 95% of bilateral trade.",
+            "A Defence Cooperation Arrangement and a Classified Information agreement were announced.",
+            "The CEPA is expected to be signed in 2027 after legal scrutiny."
+          ],
+          "mcq": {
+            "question": "Which statement best describes the status of the India-Canada CEPA after the December 2026 Ottawa visit?",
+            "options": [
+              "It entered into force immediately",
+              "Negotiations concluded; signing and ratification are expected later",
+              "Talks were suspended",
+              "It was rejected by Canada's Parliament"
+            ],
+            "answer": 1,
+            "explain": "Reports say talks were concluded, with signing and implementation expected in 2027 after legal scrutiny and ratification."
+          },
+          "sources": [
+            {
+              "name": "Business Today",
+              "url": "https://www.businesstoday.in/india/story/modis-ottawa-visit-india-canada-seal-landmark-cepa-trade-deal-21-bilateral-pacts-572942-2026-12-13"
+            },
+            {
+              "name": "PMO list of outcomes",
+              "url": "https://www.pmindia.gov.in/en/news_updates/list-of-outcomes-pms-visit-to-canada/?comment=disable"
+            }
+          ]
+        },
+        {
+          "headline": "Supreme Court judgment on Jojari river pollution in Rajasthan (10 December 2026)",
+          "category": "environment",
+          "papers": [
+            "Prelims",
+            "GS3"
+          ],
+          "summary": "The Supreme Court delivered a judgment on 10 December 2026 (2026 INSC 1342) in a suo motu case on contamination of the Jojari-Bandi-Luni river system in Rajasthan. The amicus curiae told the Court on 27 November that the State's compliance information was incomplete or ineffective. The case is titled In Re: 2 Million Lives at Risk, Contamination in Jojari River, Rajasthan.",
+          "why": "Judicial activism on pollution and the right to a clean environment under Article 21 is a staple of GS3 and GS2. Revise Article 48A, Article 51A(g), the polluter pays and precautionary principles, and river-pollution regulation under the Water Act, 1974.",
+          "facts": [
+            "The judgment is dated 10 December 2026 and numbered 2026 INSC 1342.",
+            "It arises from Suo Motu Writ Petition (Civil) No. 8 of 2025.",
+            "The amicus curiae placed a note before the Court on 27 November 2026.",
+            "The matter concerns the Jojari-Bandi-Luni river ecosystem in Rajasthan."
+          ],
+          "mcq": {
+            "question": "Which Constitutional provision directs the State to protect and improve the environment?",
+            "options": [
+              "Article 21A",
+              "Article 48A",
+              "Article 44",
+              "Article 40"
+            ],
+            "answer": 1,
+            "explain": "Article 48A, a Directive Principle added by the 42nd Amendment, directs the State to protect and improve the environment and safeguard forests and wildlife."
+          },
+          "sources": [
+            {
+              "name": "Supreme Court judgment PDF",
+              "url": "https://api.sci.gov.in/supremecourt/2025/53967/53967_2025_2_301_77181_Judgement_10-Dec-2026.pdf"
+            }
+          ]
+        },
+        {
+          "headline": "UNESCO inscribes henna rituals on Intangible Cultural Heritage list; India's tally reported at 17",
+          "category": "culture",
+          "papers": [
+            "Prelims",
+            "GS1"
+          ],
+          "summary": "UNESCO inscribed 'Henna: Rituals, Aesthetic and Social Practices' on the Representative List of the Intangible Cultural Heritage of Humanity on 3 December 2026 at the 21st session of its Intergovernmental Committee in Xiamen, China. It is a multinational listing led by the UAE, and India is among the countries on it. Indian media report that India now has 17 elements on UNESCO's ICH lists.",
+          "why": "UNESCO heritage listings are frequent Prelims questions on art and culture. Revise the Representative List versus Urgent Safeguarding List, the 2003 Convention, and India's earlier entries such as Deepavali (2025), Kumbh Mela and Yoga.",
+          "facts": [
+            "Henna was inscribed on 3 December 2026 at the 21st Intergovernmental Committee session in Xiamen, China.",
+            "The multinational inscription was led by the UAE.",
+            "Indian media put India's count of UNESCO ICH elements at 17.",
+            "Deepavali was inscribed in December 2025 at the 20th session at Red Fort, New Delhi."
+          ],
+          "mcq": {
+            "question": "Henna was inscribed in December 2026 under which UNESCO list?",
+            "options": [
+              "World Heritage List",
+              "Representative List of the Intangible Cultural Heritage of Humanity",
+              "Memory of the World Register",
+              "List of Intangible Cultural Heritage in Need of Urgent Safeguarding"
+            ],
+            "answer": 1,
+            "explain": "Reports describe the inscription as being on the Representative List of the Intangible Cultural Heritage of Humanity under the 2003 Convention."
+          },
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/unesco-inscribes-henna-rituals-and-practices-on-representative-list-of-intangible-cultural-heritage-of-humanity/"
+            },
+            {
+              "name": "Swarajya",
+              "url": "https://swarajyamag.com/news-brief/unesco-inscribes-henna-traditions-on-intangible-heritage-list-taking-indias-global-cultural-tally-to-17"
+            }
+          ]
+        }
+      ],
+      "notes": "Most India desk items are from 1-14 December 2026 rather than the last 48 hours, because nothing suitable dated 17-19 December turned up. Rajya Sabha passage of the delimitation package rests on a single report and is not confirmed. A WPI inflation item was left out because its reported figures could not be checked against the official release. Check details against official sources before memorising."
+    },
+    "fsot": {
+      "lenses": [
+        {
+          "story": 1,
+          "areas": [
+            "U.S. Government, History, and Society",
+            "World History and Geography"
+          ],
+          "angle": "Washington's core interests are Israel's security, regional stability and the alliance's continuity. The key tools are the 2016 aid MOU and the Qualitative Military Edge commitment, with Congress holding the Foreign Military Financing and Arms Export Control Act levers. A change of government does not alter these statutory ties, but it may shift US-Israel talks on Gaza, Iran and normalization.",
+          "static": "Parliamentary systems and coalition/minority government: Israel has no single written constitution, only Basic Laws, and a 120-seat unicameral Knesset. Governments rest on legislative confidence rather than a fixed term, unlike the US separation of powers.",
+          "facts": [
+            "The Knesset has 120 members, elected nationally by proportional representation with an electoral threshold of 3.25 percent.",
+            "The 2016 US-Israel MOU provides $38 billion over FY2019-2028: $3.3 billion Foreign Military Financing and $500 million missile defense yearly.",
+            "Israel has no single written constitution; its Basic Laws serve as constitutional building blocks.",
+            "In June 2024 Israel's High Court ruled that ultra-Orthodox seminary students are subject to the military draft."
+          ],
+          "mcq": {
+            "question": "Under the 2016 US-Israel Memorandum of Understanding, roughly how much US military assistance was pledged over the ten fiscal years 2019-2028?",
+            "options": [
+              "$18 billion",
+              "$30 billion",
+              "$38 billion",
+              "$50 billion"
+            ],
+            "answer": 2,
+            "explain": "The 2016 MOU, signed under the Obama administration, pledged $38 billion over ten years."
+          },
+          "essay": "Should the US condition any part of its military assistance to Israel on political or policy outcomes such as military conscription reform or the conduct of a war? Argue for or against."
+        },
+        {
+          "story": 2,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "The US aims to strengthen the Iraqi state's monopoly on force, reduce Iran-aligned militia influence and protect US personnel, working through State, CENTCOM and Treasury sanctions. Kataib Hezbollah is a US-designated Foreign Terrorist Organization, so disbanding its brigades fits Washington's stated goals. Reported US pressure should be treated as unconfirmed unless officially stated.",
+          "static": "The Popular Mobilization Forces (PMF) formed in 2014 after Grand Ayatollah Sistani's fatwa against ISIS. A 2016 law placed them within Iraq's state security structure under the prime minister as commander-in-chief. Some factions stay closely tied to Iran's IRGC-Quds Force.",
+          "facts": [
+            "The PMF was formed in June 2014 after Grand Ayatollah Ali al-Sistani's fatwa calling for volunteers against ISIS.",
+            "Iraq's 2016 PMF law made the force part of the state security forces under the prime minister's command.",
+            "The US designated Kataib Hezbollah a Foreign Terrorist Organization in 2009.",
+            "A January 2020 US strike near Baghdad airport killed Qassem Soleimani and PMF deputy chief Abu Mahdi al-Muhandis."
+          ],
+          "mcq": {
+            "question": "The Popular Mobilization Forces (PMF) in Iraq were originally mobilized in 2014 following a religious call by which figure?",
+            "options": [
+              "Ayatollah Ali Khamenei",
+              "Grand Ayatollah Ali al-Sistani",
+              "Muqtada al-Sadr",
+              "Abu Bakr al-Baghdadi"
+            ],
+            "answer": 1,
+            "explain": "Sistani's June 2014 fatwa urged Iraqis to take up arms against ISIS after Mosul fell, leading to the PMF's formation. Khamenei and Sadr did not issue it, and Baghdadi led ISIS."
+          },
+          "essay": "Should the US push Baghdad to dismantle Iran-aligned militias even at the risk of destabilizing Iraq's government and its own troop presence? Argue for or against."
+        },
+        {
+          "story": 3,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "A Kim visit to Beijing, with no reported mention of denuclearization, signals deeper China-DPRK alignment that weakens the leverage of UN sanctions the US has led. US goals are complete denuclearization, sanctions enforcement and alliance reassurance for South Korea and Japan. Any Trump-Kim contact would build on the 2018-2019 summits, which produced no deal.",
+          "static": "The Korean War armistice (1953) never became a peace treaty. China and North Korea are bound by the 1961 Treaty of Friendship, Cooperation and Mutual Assistance. The UN Security Council has sanctioned the DPRK since Resolution 1718 (2006), and the Six-Party Talks (2003-2009) failed to deliver denuclearization.",
+          "facts": [
+            "The Korean War armistice was signed on 27 July 1953; no peace treaty has replaced it.",
+            "China and North Korea signed a mutual-assistance treaty in 1961.",
+            "UN Security Council Resolution 1718 (2006) imposed the first sanctions after North Korea's first nuclear test.",
+            "Trump and Kim met in Singapore (2018), Hanoi (2019) and the DMZ (2019)."
+          ],
+          "mcq": {
+            "question": "Which of the following countries was NOT a participant in the Six-Party Talks on North Korea's nuclear program?",
+            "options": [
+              "Japan",
+              "Russia",
+              "South Korea",
+              "Australia"
+            ],
+            "answer": 3,
+            "explain": "The six parties were North Korea, South Korea, the US, China, Japan and Russia. Australia did not take part."
+          },
+          "essay": "Should the US pursue arms-control or sanctions-relief talks with North Korea that stop short of complete denuclearization as a stated precondition? Argue for or against."
+        },
+        {
+          "story": 4,
+          "areas": [
+            "U.S. Government, History, and Society",
+            "Mathematics and Statistics",
+            "World History and Geography"
+          ],
+          "angle": "This is mainly a domestic Indian matter, but India is a key US partner (Quad, defense and technology cooperation). The US has no role in the outcome, and officials would avoid comment beyond general support for democratic processes. The census and apportionment mechanics also offer a useful comparison with the US House.",
+          "static": "Delimitation is the redrawing of constituency boundaries and seat counts after a census. Seat counts were frozen by amendments in 1976 and 2001 so that states that controlled population growth were not penalized. By comparison, the US House has been fixed at 435 seats by statute since 1929 and is reapportioned after each decennial census (Article I, Section 2).",
+          "facts": [
+            "India froze Lok Sabha seat allocation by state in 1976 (42nd Amendment), later extended to the first census after 2026 (84th Amendment, 2001).",
+            "The Lok Sabha currently has 543 elected seats.",
+            "The US House has been capped at 435 voting seats since the Reapportionment Act of 1929, with temporary exceptions.",
+            "The US Constitution requires apportionment of House seats among states by census but does not fix the House's size."
+          ],
+          "mcq": {
+            "question": "In the United States, what fixes the number of voting seats in the House of Representatives at 435?",
+            "options": [
+              "A federal statute",
+              "The text of the US Constitution",
+              "A Supreme Court ruling in Baker v. Carr",
+              "A Senate rule"
+            ],
+            "answer": 0,
+            "explain": "The Constitution requires apportionment by census but sets no House size. The size is set by statute, the Reapportionment Act of 1929, building on an Act of 1911."
+          },
+          "essay": "Should population-based seat reallocation be balanced against protections for regions that succeeded in controlling population growth? Argue for or against, drawing on India or the US."
+        },
+        {
+          "story": 5,
+          "areas": [
+            "World History and Geography",
+            "Economics",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "The US interest is freedom of navigation and energy-market stability. The Navy's Fifth Fleet and Combined Maritime Forces in Bahrain, under CENTCOM, lead the response, with State, Treasury and DoD involved in diplomacy and sanctions. CENTCOM has publicly disputed at least one IRGC claim, and most of these incidents are unverified.",
+          "static": "The Strait of Hormuz links the Persian Gulf to the Gulf of Oman and carries roughly one-fifth of global oil consumption. UNCLOS Part III grants ships and aircraft the right of transit passage through straits used for international navigation. The US has not ratified UNCLOS but treats its navigation provisions as customary law. The 1980s Tanker War led to the US Operation Earnest Will escorts.",
+          "facts": [
+            "Roughly one-fifth of global petroleum liquids consumption passes through the Strait of Hormuz, per US EIA estimates.",
+            "The US Fifth Fleet is headquartered in Bahrain; CENTCOM is headquartered in Tampa, Florida.",
+            "UNCLOS Part III establishes the right of transit passage through straits used for international navigation.",
+            "Operation Earnest Will (1987-88) escorted reflagged Kuwaiti tankers during the Iran-Iraq War's Tanker War."
+          ],
+          "mcq": {
+            "question": "Under the UN Convention on the Law of the Sea, which right do ships enjoy when passing through a strait used for international navigation, such as Hormuz?",
+            "options": [
+              "Innocent passage that can be suspended by the coastal state",
+              "Transit passage",
+              "Archipelagic sea lanes passage",
+              "Exclusive economic zone fishing rights"
+            ],
+            "answer": 1,
+            "explain": "UNCLOS Part III provides non-suspendable transit passage in straits used for international navigation. Innocent passage applies in territorial seas generally and can be suspended, which is the key contrast."
+          },
+          "essay": "Should the US respond to unverified claims of mining in Hormuz with a military escort operation, or prioritize diplomacy and verification first? Argue for or against."
+        },
+        {
+          "story": 6,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "The US interest is cultural diplomacy and multilateral engagement, but UNESCO is politically fraught: the US left in 2018 and rejoined in 2023. The US has not joined the 2003 Convention, so it has no vote in these decisions.",
+          "static": "The 2003 UNESCO Convention for the Safeguarding of the Intangible Cultural Heritage (in force 2006) maintains a Representative List and a List of Intangible Cultural Heritage in Need of Urgent Safeguarding. Intangible heritage covers practices, traditions and knowledge rather than monuments, which fall under the 1972 World Heritage Convention.",
+          "facts": [
+            "The 2003 Convention on Intangible Cultural Heritage entered into force in 2006.",
+            "Its two main lists are the Representative List and the Urgent Safeguarding List.",
+            "The 1972 World Heritage Convention covers sites and monuments, not living traditions.",
+            "The US withdrew from UNESCO at the end of 2018 and rejoined in July 2023."
+          ],
+          "mcq": {
+            "question": "Which UNESCO instrument is the basis for inscriptions on the Representative List of the Intangible Cultural Heritage of Humanity?",
+            "options": [
+              "1972 World Heritage Convention",
+              "1954 Hague Convention for the Protection of Cultural Property",
+              "2003 Convention for the Safeguarding of the Intangible Cultural Heritage",
+              "2005 Convention on the Diversity of Cultural Expressions"
+            ],
+            "answer": 2,
+            "explain": "The Representative List is established under the 2003 Convention. The 1972 Convention covers World Heritage sites, the 1954 Convention covers armed conflict, and the 2005 Convention covers cultural expressions and industries."
+          },
+          "essay": "Should the US remain a member of UNESCO despite its political disputes, or is its influence better exercised from outside? Argue for or against."
+        },
+        {
+          "story": 7,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "The US supports Egypt's heritage preservation through the Ambassadors Fund for Cultural Preservation, and State's Cultural Heritage Center enforces import restrictions under the Convention on Cultural Property Implementation Act (CPIA). The discovery supports soft-power ties with Egypt, a key regional partner.",
+          "static": "The 17th Dynasty (about 1650-1550 BCE) ruled Thebes during the Second Intermediate Period while the Hyksos held the Delta. Ahmose I expelled the Hyksos and founded the 18th Dynasty and the New Kingdom. The Theban necropolis on Luxor's west bank is a World Heritage site (1979).",
+          "facts": [
+            "The 17th Dynasty ruled from Thebes during Egypt's Second Intermediate Period, roughly 1650-1550 BCE.",
+            "Ahmose I expelled the Hyksos and founded the 18th Dynasty.",
+            "Ancient Thebes and its Necropolis were inscribed as a UNESCO World Heritage Site in 1979.",
+            "The US implements the 1970 UNESCO Convention on illicit trafficking through the 1983 Cultural Property Implementation Act."
+          ],
+          "mcq": {
+            "question": "Which pharaoh drove the Hyksos from Egypt and founded the 18th Dynasty, beginning the New Kingdom?",
+            "options": [
+              "Ahmose I",
+              "Thutmose III",
+              "Akhenaten",
+              "Ramesses II"
+            ],
+            "answer": 0,
+            "explain": "Ahmose I, ruling from Thebes around 1550 BCE, expelled the Hyksos and reunified Egypt. The others ruled later."
+          },
+          "essay": "Should the US expand import restrictions on cultural property from countries like Egypt even if this burdens legitimate art dealers and collectors? Argue for or against."
+        }
+      ],
+      "desk": [
+        {
+          "headline": "Fed raises rates a quarter point to 4%-4.25% in unanimous vote",
+          "category": "Economy",
+          "areas": [
+            "Economics",
+            "Mathematics and Statistics"
+          ],
+          "summary": "On December 9, 2026 the FOMC raised the federal funds target range by 1/4 percentage point to 4 to 4-1/4 percent. The vote was 12-0, with no dissents. The statement said the increase will help return inflation to the 2 percent goal in a timely way. Press coverage says the move came despite White House pressure to cut.",
+          "why": "The FSOT economics section tests monetary policy tools, the Fed's dual mandate and how interest rate changes affect inflation and employment. Revise the federal funds rate, open market operations, and the difference between percentage points and percent.",
+          "facts": [
+            "The FOMC raised the target range by 0.25 percentage points on December 9, 2026.",
+            "The new federal funds target range is 4 to 4.25 percent.",
+            "The FOMC vote was 12-0, with no dissents.",
+            "The Fed's long-run inflation goal is 2 percent."
+          ],
+          "mcq": {
+            "question": "The FOMC set the federal funds target range at 4 to 4.25 percent. What is the midpoint of that range?",
+            "options": [
+              "4.00 percent",
+              "4.125 percent",
+              "4.25 percent",
+              "4.50 percent"
+            ],
+            "answer": 1,
+            "explain": "The midpoint is (4.00 + 4.25) / 2 = 4.125 percent."
+          },
+          "sources": [
+            {
+              "name": "Federal Reserve FOMC statement, Dec 9, 2026",
+              "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+            },
+            {
+              "name": "OPB: Fed raises key interest rate despite Trump pressure to cut",
+              "url": "https://www.opb.org/article/2026/12/09/federal-reserve-raises-interest-rate-despite-trump-pressure/"
+            }
+          ]
+        },
+        {
+          "headline": "House passes five-year farm bill 376-43; Senate advanced it 83-6 on a procedural vote",
+          "category": "Government",
+          "areas": [
+            "U.S. Government, History, and Society",
+            "Mathematics and Statistics"
+          ],
+          "summary": "The House passed the Farm, Food, and National Security Act of 2026 (H.R. 11270) 376-43 on December 11, and all 43 no votes were Republican. The Senate invoked cloture on the motion to proceed 83-6 on December 14. Final Senate passage and a presidential signature were not confirmed. The bill covers programs through fiscal 2031, delays SNAP state cost-sharing penalties to fiscal 2030, and codifies year-round E15 sales.",
+          "why": "Tests the legislative process: bicameral passage, cloture and the 60-vote Senate threshold, and presidential signature. Farm bills are a recurring example of Congress's spending power and of agriculture's role in trade and food policy.",
+          "facts": [
+            "The House vote on December 11, 2026 was 376-43.",
+            "The bill reauthorizes farm programs for five years, through fiscal 2031.",
+            "The Senate invoked cloture on the motion to proceed 83-6 on December 14.",
+            "The bill codifies year-round sales of E15 gasoline, which is 15 percent ethanol."
+          ],
+          "mcq": {
+            "question": "The House passed the farm bill 376-43. Roughly what percentage of members voting supported it?",
+            "options": [
+              "About 90 percent",
+              "About 76 percent",
+              "About 64 percent",
+              "About 50 percent"
+            ],
+            "answer": 0,
+            "explain": "376 / (376 + 43) = 376 / 419, which is about 89.7 percent."
+          },
+          "sources": [
+            {
+              "name": "Roll Call: Overwhelming bipartisan support powers farm bill through House",
+              "url": "https://rollcall.com/2026/12/11/overwhelming-bipartisan-support-powers-farm-bill-through-house"
+            },
+            {
+              "name": "Spokesman-Review: US Senate advances farm bill toward passage",
+              "url": "https://spokesman.com/stories/2026/dec/14/us-senate-advances-farm-bill-toward-passage"
+            }
+          ]
+        },
+        {
+          "headline": "G20 summit at Trump's Doral resort splits leaders on Ukraine, trade and AI; South Africa barred",
+          "category": "Foreign policy",
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "summary": "The US hosted the G20 leaders' summit at Trump National Doral near Miami on December 14-15, 2026. South Africa, a G20 member, was barred by the US, which accused Pretoria without evidence of allowing violence against white farmers. Putin addressed the summit only by video, and EU, Canadian and French leaders clashed with his account of the Ukraine war. Whether a joint communique was issued is not confirmed.",
+          "why": "The FSOT tests the structure of multilateral forums and US relations with allies and rivals. Revise the G20's membership, including the African Union as a member, and how the host sets the agenda.",
+          "facts": [
+            "The 2026 G20 summit was held at Trump National Doral near Miami.",
+            "Day 1 was Monday, December 14, 2026.",
+            "South Africa was barred from attending by the US.",
+            "Russia was represented by Sergey Lavrov, with Putin appearing by video."
+          ],
+          "mcq": {
+            "question": "Which G20 member was barred by the US host from the December 2026 Miami summit?",
+            "options": [
+              "Brazil",
+              "Mexico",
+              "South Africa",
+              "Turkey"
+            ],
+            "answer": 2,
+            "explain": "Al Jazeera reports South Africa was kept out. Brazil, Mexico and Turkey were represented."
+          },
+          "sources": [
+            {
+              "name": "Al Jazeera: Key takeaways from Day 1 of G20",
+              "url": "https://www.aljazeera.com/news/2026/12/15/rebuke-over-absences-clashes-over-ukraine-key-takeaways-from-day-1-of-g20"
+            },
+            {
+              "name": "Al-Monitor: World leaders chart own course, expose rifts with Trump at G20",
+              "url": "https://al-monitor.com/originals/2026/12/world-leaders-chart-own-course-expose-rifts-trump-g20"
+            }
+          ]
+        },
+        {
+          "headline": "Supreme Court heard RNC v. Mi Familia Vota on Arizona proof-of-citizenship voting laws",
+          "category": "Government",
+          "areas": [
+            "U.S. Government, History, and Society"
+          ],
+          "summary": "The Court heard argument on December 8, 2026 in Republican National Committee v. Mi Familia Vota (No. 25-1017). The case asks whether two Arizona laws violate the National Voter Registration Act. One requires documentary proof of citizenship to register for federal elections, and the other requires removal of suspected noncitizens from voter rolls. No decision had been issued as far as could be found.",
+          "why": "Elections law mixes federalism, the Elections Clause and federal statutes. Revise the NVRA (1993), the Elections Clause, and how the Court takes cases by certiorari.",
+          "facts": [
+            "The Court granted review on June 29, 2026, according to Ballotpedia.",
+            "Oral argument was on December 8, 2026.",
+            "The statute at issue is the National Voter Registration Act.",
+            "The case concerns Arizona's documentary proof of citizenship requirement and voter roll removals."
+          ],
+          "mcq": {
+            "question": "Which federal statute is at issue in RNC v. Mi Familia Vota?",
+            "options": [
+              "Voting Rights Act of 1965",
+              "National Voter Registration Act",
+              "Twenty-Fourth Amendment",
+              "Civil Rights Act of 1957"
+            ],
+            "answer": 1,
+            "explain": "Reporting on the case states the claim is that Arizona's laws violate the National Voter Registration Act, not the Voting Rights Act."
+          },
+          "sources": [
+            {
+              "name": "Supreme Court docket 25-1017",
+              "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-1017.html"
+            },
+            {
+              "name": "Ballotpedia News: Court agrees to review Arizona laws",
+              "url": "https://news.ballotpedia.org/2026/07/02/u-s-supreme-court-agrees-to-review-arizonas-documentary-proof-of-citizenship-and-noncitizen-voter-removal-laws/"
+            }
+          ]
+        }
+      ],
+      "notes": "The Washington desk items run from 8 to 15 December 2026, as nothing dated 17-19 December was found. The farm bill's final Senate outcome and the G20 communique status are unconfirmed, and no State Department or Society item was found. A Ukraine item whose year could not be confirmed was left out."
+    }
+  },
+  "counsel": {
+    "overview": "Today's stories share a pattern: formal decisions that rearrange power but do not by themselves settle it. Israel's Knesset swapped its prime minister yet depends on abstentions, Iraq ordered militia brigades disbanded without proof it can enforce the order, and India's Lok Sabha voted to redraw its seat map while the federal argument has only started. Beijing, meanwhile, is using a state visit and a heritage listing to build influence, and the Gulf contest over Hormuz is being fought as much through disputed claims as through events. Muninn's memories point to the same lesson across eras: decrees and votes open a struggle, and enforcement decides who wins it.",
+    "omens": [
+      {
+        "title": "Paper power versus enforcement",
+        "detail": "Stories 1, 2 and 4: Eisenkot's 58-50 vote, al-Zaidi's 72-hour order on the PMF brigades and the Lok Sabha's 363-vote delimitation package are all decisions whose real test comes next, in coalition votes, at Jurf al-Sakhar and in state-level opposition."
+      },
+      {
+        "title": "Conscription and population: old settlements unravelling",
+        "detail": "Stories 1 and 4: Israel's ultra-Orthodox draft exemption and India's 1971-Census seat freeze were bargains meant to protect a group, and both are now being reopened by those who feel they paid for them."
+      },
+      {
+        "title": "China's quiet influence-building",
+        "detail": "Stories 3 and 6: Kim's first state visit since 1982 with no mention of denuclearization, and 'Chinese cuisine' inscribed at a UNESCO session hosted in Xiamen, show Beijing using ritual and culture as well as diplomacy."
+      },
+      {
+        "title": "Contested narratives at sea and on land",
+        "detail": "Stories 2, 5 and 7: IRGC mine claims that CENTCOM calls false, Iraq's militia order and the interpretation of an unusual tomb all depend on who controls the account; wait for independent confirmation."
+      }
+    ],
+    "method": "Huginn searched today's news first. Muninn then flew one memory flight per story, in parallel, to find what led up to it, while the UPSC and FSOT researchers wrote exam lenses and desks. Odin's counsel combines both ravens' reports. The ravens use live web search, so check early figures against the linked sources."
+  }
+}
