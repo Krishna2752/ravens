@@ -1,0 +1,745 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T00:45:00.000Z",
+  "huginn": {
+    "date": "2026-12-20",
+    "overview": "The world on 20 December 2026 is dominated by unfinished wars and fragile diplomacy: the US-Iran confrontation around Hormuz, a new minority government in Israel, grinding Ukraine peace talks, and a Sudan war that rejects ceasefires. Against this, culture and archaeology supply quieter reminders of continuity, from a 3,500-year-old Egyptian tomb to UNESCO's new intangible heritage entries.",
+    "stories": [
+      {
+        "headline": "US-Iran standoff over Hormuz drags on as Pakistan keeps mediating",
+        "category": "geopolitics",
+        "region": "Middle East / Gulf",
+        "summary": "The war that began with US and Israeli strikes on Iran on 28 February 2026 is still unresolved. In early December Iranian forces said tankers had hit mines and caught fire in the Strait of Hormuz, and CENTCOM said it destroyed an Iranian mine-laying drone on 3 December. Pakistan's prime minister renewed his mediation pledge in Tehran around 4 December, and Iran's nuclear chief said the supreme leader has not authorised nuclear talks.",
+        "analysis": "Hormuz carries a large share of the world's seaborne oil and LNG, so a standoff here is a global economic problem, not only a regional one. The US blockade of Iranian ports (first imposed in April, reimposed in July) and Iranian mining and closure threats are a contest of coercion in which each side hopes the other's economy cracks first. Pakistan's role as broker, through the April Islamabad talks and the interim 'Islamabad MoU' framework, shows how middle powers gain standing when Washington and Tehran have no direct channel. Iran's refusal to authorise nuclear talks is the core obstacle.",
+        "watch": "Whether a new Islamabad round is scheduled, and whether any further tanker or mine incidents occur in Hormuz.",
+        "sources": [
+          {"name": "Al Jazeera, Iran war live (10 Dec)", "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue"},
+          {"name": "Anadolu, Pakistan renews mediation", "url": "https://www.aa.com.tr/en/asia-pacific/pakistani-premier-renews-commitment-to-mediation-between-us-iran/4148104"},
+          {"name": "NPR, US back to blockading Iran (July)", "url": "https://www.npr.org/2026/07/14/nx-s1-5893257/us-iran-updates"}
+        ]
+      },
+      {
+        "headline": "Eisenkot's minority government takes over in Israel, ending the Netanyahu era",
+        "category": "geopolitics",
+        "region": "Middle East / Israel",
+        "summary": "The Knesset approved Gadi Eisenkot's government 58-50 with 11 abstentions on 10 December, making him Israel's 15th prime minister, at the head of a minority government. Yair Lapid became foreign minister on 13 December and said a Palestinian state will not be established in the coming years. The new government has pledged to curb settler violence in the West Bank, while Israeli strikes in Gaza continue.",
+        "analysis": "A minority government that survives on abstentions is structurally weak, so its room to shift policy on Gaza, the West Bank or Iran depends on fragile parliamentary arithmetic. Lapid's statement shows that a change of faces does not mean a change on statehood. The focus on settler violence and on mending ties with the West suggests the government is chasing international legitimacy, particularly with Europe and the UK.",
+        "watch": "Whether the minority coalition survives its first budget and confidence tests, and whether the Gaza ceasefire framework holds.",
+        "sources": [
+          {"name": "Al Jazeera, Who's who in Eisenkot's cabinet", "url": "https://www.aljazeera.com/news/2026/12/11/whos-who-in-israeli-prime-minister-gadi-eisenkots-new-cabinet"},
+          {"name": "Latin Times, Lapid diplomatic reset", "url": "https://www.latintimes.com/lapid-israel-diplomatic-reset-palestinian-state-602685"}
+        ]
+      },
+      {
+        "headline": "Ukraine, US and Europeans coordinate on peace talks and security guarantees",
+        "category": "geopolitics",
+        "region": "Europe / Eastern Europe",
+        "summary": "Ukrainian, US and European officials held coordination meetings in December on how to advance talks with Russia, security guarantees and reconstruction. Jared Kushner warned that significant challenges remain. A Kyiv Independent report describes US envoys on the Belarusian border for a prisoner exchange and a preliminary deal on swapping about 700 people by the end of December.",
+        "analysis": "The process is built on the idea that any settlement needs credible Western guarantees, since Ukraine and Europe fear a pause that lets Russia regroup. Europe is trying to shape the terms, including a sanctions snapback mechanism reported by Politico. Prisoner exchanges are the one area where Moscow and Kyiv keep reaching practical agreements. Russia's willingness to resume three-way talks has been announced before without producing a breakthrough.",
+        "watch": "Whether the roughly 700-person prisoner exchange happens before year end and whether a three-way round is scheduled.",
+        "sources": [
+          {"name": "Al Jazeera, Ukraine, US and Europe weigh peace talks", "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"},
+          {"name": "The Star (Reuters), negotiators discuss talks and guarantees", "url": "https://www.thestar.com.my/news/world/2026/12/10/ukraine-us-and-european-negotiators-discuss-further-peace-talks-security-guarantees"},
+          {"name": "Kyiv Independent", "url": "https://kyivindependent.com/ukrainian-russian-us-officials-hold-talks-on-belarusian-border-amid-pow-exchange/"}
+        ]
+      },
+      {
+        "headline": "Sudan's army chief rejects ceasefire unless the RSF disarms first",
+        "category": "geopolitics",
+        "region": "Africa / Sudan",
+        "summary": "On 10 December Sudan's army chief Abdel Fattah al-Burhan rejected international ceasefire proposals unless the Rapid Support Forces disarm first. Al Jazeera reported RSF raids in South Kordofan killing 14 civilians on 8 December, and the army reportedly prepared a large operation in West Kordofan. Drone strikes continue on both sides, with a reported strike on a Darfur camp killing at least 160 RSF fighters, per Sudanese officials.",
+        "analysis": "Both sides still believe they can win militarily, so a ceasefire is read as a threat rather than a relief. The war has shifted towards Kordofan and Darfur and relies heavily on drones, which lowers the cost of escalation. Figures come from the warring parties and are unverified. External backers and donor fatigue, with the UN having halved its 2026 appeal, worsen the humanitarian crisis.",
+        "watch": "The West Kordofan offensive and any shift in the position of the Gulf and other external backers of each side.",
+        "sources": [
+          {"name": "Al Jazeera, RSF raids in South Kordofan", "url": "https://aljazeera.com/news/2026/12/8/rsf-raids-in-south-kordofan-kill-14-civilians-force-thousands-to-flee"},
+          {"name": "War History maps, Burhan rejects ceasefire", "url": "https://warhistory.org/maps/sudan/2026-12-10/in-omdurman-army-chief-burhan-rejects-ceasefire-proposals-unless-the-rsf-disarms-first"},
+          {"name": "Al-Ahram, army drone strike in Darfur", "url": "https://english.ahram.org.eg/News/586032.aspx"}
+        ]
+      },
+      {
+        "headline": "Houthis cut Taiz's last access route as Yemen fighting widens",
+        "category": "geopolitics",
+        "region": "Middle East / Yemen",
+        "summary": "In December the Houthis closed the al-Hanjar checkpoint, which Yemen's government calls Taiz's last remaining access route, and cut the city's telecommunications and internet. Saudi Arabia and Houthi forces have been fighting, and Saudi Crown Prince Mohammed bin Salman skipped the G20 gathering near Miami on 14-15 December because of the war. Details are provisional, as coverage is thin.",
+        "analysis": "Besieging Taiz, a city of strategic and symbolic weight, tightens the humanitarian squeeze and gives the Houthis leverage in any negotiation. The Yemen front is now entangled with the wider Iran war, since Iranian-aligned groups can pressure Saudi Arabia while Tehran is under blockade. The Crown Prince's absence from the G20 shows how the conflict is pulling Gulf leaders away from diplomacy.",
+        "watch": "Whether Saudi-Iranian contacts, such as the Doha talks between their foreign ministers, produce any de-escalation in Yemen.",
+        "sources": [
+          {"name": "Geopolitical Monitor, G20 opens in Miami", "url": "https://www.geopoliticalmonitor.com/g20-summit-opens-in-miami-without-putin-mbs-or-south-africa-geopolitics-weekly/"},
+          {"name": "Al Jazeera, Iran war live (6 Dec)", "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut"}
+        ]
+      },
+      {
+        "headline": "UNESCO adds new cultural practices to its intangible heritage lists",
+        "category": "culture",
+        "region": "Global / China",
+        "summary": "UNESCO's Intergovernmental Committee, meeting in Xiamen, China from 30 November to 5 December, added cultural traditions from several countries to its Intangible Cultural Heritage lists. Entries include the pilgrimage to the Black Christ of Esquipulas, nominated by Guatemala and Panama, and henna rituals. This is a week-old story, included because the listings continue to be discussed.",
+        "analysis": "Intangible heritage covers living practices such as rituals, crafts and cuisine, and lists are partly a form of soft power: states use inscription to assert cultural identity and tourism appeal. Joint nominations such as Guatemala and Panama's show heritage diplomacy across borders. Hosting the session in China also fits Beijing's wish to be seen as a steward of global culture. For exam purposes, note the distinction between the Intangible Heritage Lists and the World Heritage List, which is a separate 1972 Convention process.",
+        "watch": "Follow-up national celebrations and the next World Heritage Committee cycle.",
+        "sources": [
+          {"name": "Time Out, cultural traditions now UNESCO protected", "url": "https://www.timeout.com/news/these-cultural-traditions-are-now-unesco-protected-from-henna-to-chinese-food-120926"},
+          {"name": "GKToday, UNESCO adds traditions", "url": "https://www.gktoday.in/unesco-adds-cultural-traditions-to-its-intangible-heritage-lists/"}
+        ]
+      },
+      {
+        "headline": "Intact tomb of 17th Dynasty governor Teti-Nefer found at Luxor",
+        "category": "history",
+        "region": "Egypt / North Africa",
+        "summary": "Egypt's Ministry of Tourism and Antiquities announced around 12 December the discovery of an intact rock-cut tomb in the Eastern Asasif necropolis near Hatshepsut's temple at Deir el-Bahari. Inscriptions name the occupant as 'Haty-a Teti Nefer', a local governor of the 17th Dynasty (about 1580-1550 BCE). Finds include a coffin, four canopic jars and rare wooden furniture, including a bathing seat; the dig was a joint mission of the Supreme Council of Antiquities and the Zahi Hawass Foundation.",
+        "analysis": "The 17th Dynasty belongs to the Second Intermediate Period, when Egypt was split and the Theban rulers fought the Hyksos, a campaign that led to reunification under the 18th Dynasty and the New Kingdom. Intact tombs of the period are rare, so the furniture gives evidence of daily life and elite burial practice. Hatshepsut's temple was built about a century later, so the tomb predates the monument it now sits beside.",
+        "watch": "Publication of detailed inscriptions and the transfer of objects to the Egyptian Museum in Tahrir Square.",
+        "sources": [
+          {"name": "Archaeology Magazine", "url": "https://archaeologymag.com/2026/12/tomb-of-egyptian-governor-near-hatshepsuts-temple/"},
+          {"name": "Greek Reporter", "url": "https://greekreporter.com/2026/12/15/tomb-teti-nefer-rare-egyptian-burial-treasures/"},
+          {"name": "The History Blog", "url": "https://www.thehistoryblog.com/archives/date/2026/12/13"}
+        ]
+      }
+    ],
+    "threads_to_watch": [
+      "Hormuz mines and US blockade",
+      "Islamabad Process US-Iran talks",
+      "Eisenkot minority coalition stability",
+      "Ukraine prisoner exchange of about 700",
+      "Kordofan offensive in Sudan",
+      "Taiz siege and Saudi-Houthi fighting"
+    ],
+    "notes": "Few items were dated exactly 20 December 2026, so most stories are developments from 4 to 15 December. Sudan casualty figures and the Hormuz tanker claims come from the warring parties and are unverified. The Yemen story rests on thin coverage and the UNESCO story is about a week old. Coverage of East and South Asia, Latin America and the Sahel was limited today."
+  },
+  "muninn": {
+    "date": "2026-12-19",
+    "overview": "Several of today's stories are about attempts to freeze fighting without settling the underlying question. The Iran MoU collapsed within weeks, Ukraine's talks yield prisoner swaps but not territory, and Burhan's 'disarm first' stance echoes how wars are fought to a finish. Yemen's blocked roads show that siege logistics decide humanitarian outcomes. In Israel, a government resting on abstentions faces a test of whether a minority can govern through a war.",
+    "on_this_day": {
+      "year": "1860",
+      "event": "On 20 December 1860 South Carolina became the first state to vote to secede from the United States, weeks after Lincoln's election.",
+      "why_it_matters": "A breakaway that begins with a procedural vote and is followed by years of war is a reminder of how quickly political ruptures harden, which resonates with the contested sovereignty and unmet disarmament demands in today's stories."
+    },
+    "memories": [
+      {
+        "story": 1,
+        "yesterday": "No new breakthrough has been reported in recent days. The pattern since late summer is Pakistani shuttle diplomacy, in which Field Marshal Asim Munir has reportedly carried US proposals to Tehran. The core trade stays the same: Iran reopens Hormuz, and the US lifts its naval blockade and eases sanctions.",
+        "backstory": "The war began on 28 Feb 2026. After an April ceasefire collapsed within days, Pakistan hosted the first direct US-Iran talks in Islamabad. Vance left after 21 hours, saying Iran had rejected a 'final and best offer'. Washington then imposed a naval blockade on Iranian southern ports. Iran insisted on settling Hormuz and the blockade first and the nuclear file later. A Pakistan-brokered MoU (reported as agreed around June, with Qatar's help) promised a cessation of hostilities, reopened shipping and an end to the blockade. It lasted barely a month before attacks resumed and the blockade returned. By July-August Islamabad was pleading for a return to talks while analysts questioned how much leverage it has.",
+        "precedent": "The 1987-88 Tanker War in the Gulf, when mines and attacks on shipping drew in US naval escorts and ended only when Iran accepted a ceasefire in July 1988. It shows that chokepoint wars tend to end through exhaustion and face-saving mediation rather than decisive victory, and that an interim deal without enforcement tends to unravel.",
+        "timeline": [
+          {"date": "2026-02-28", "event": "War begins"},
+          {"date": "2026-04", "event": "Direct US-Iran talks in Islamabad; Vance departs after 21 hours without a deal; ceasefire collapses and US blockade of Iranian ports follows"},
+          {"date": "2026-05", "event": "Debate over Iran's demand to settle Hormuz first and the nuclear issue later"},
+          {"date": "2026-06", "event": "Pakistan-brokered MoU reported (exact signing date disputed in sources)"},
+          {"date": "2026-07", "event": "MoU breaks down; attacks resume and blockade is reimposed; Pakistan urges talks to resume"},
+          {"date": "2026-08", "event": "Pakistan reports 'significant progress' after Munir carries a US proposal to Tehran"}
+        ],
+        "sources": [
+          {"name": "Al Jazeera, Can Pakistan keep US-Iran diplomacy alive", "url": "https://aljazeera.com/news/2026/8/4/can-pakistan-keep-us-iran-diplomacy-alive-as-mistrust-deepens"},
+          {"name": "Al Jazeera, US-Iran trust broken again", "url": "https://www.aljazeera.com/news/2026/7/14/with-us-iran-trust-broken-again-can-pakistan-bring-them-back-to-talks"},
+          {"name": "Dawn, Vance says Iran rejected final offer", "url": "https://www.dawn.com/news/1991175"},
+          {"name": "Al Jazeera, Hormuz first, nuclear later", "url": "https://aljazeera.com/news/2026/5/6/has-the-us-accepted-irans-demand-to-settle-hormuz-first-nuclear-later"}
+        ]
+      },
+      {
+        "story": 2,
+        "yesterday": "On 10 Dec the Knesset confirmed Gadi Eisenkot's government 58-50, and he was sworn in as Israel's 15th prime minister. The 11 Joint List members abstained, which let the vote pass. Yair Lapid is foreign minister and Avigdor Lieberman is reported as defence minister. The coalition has no majority of its own.",
+        "backstory": "Eisenkot, a former IDF chief of staff and war-cabinet member, left the Netanyahu orbit and built a centrist profile on the criticism that the government failed on 7 October 2023 and its aftermath. Netanyahu had led Israel almost continuously since 2009, a long run broken only briefly in 2021-22 by a Bennett-Lapid coalition. The new government is a minority one, so it depends on abstentions and will fall to new elections if it loses them. Details of the coalition negotiations before 10 December are not confirmed.",
+        "precedent": "Yitzhak Rabin's 1992-95 minority government, which depended on Arab-party outside support to push through the Oslo Accords. It shows that a government resting on abstentions can still make historic moves, but only while its tacit backers stay on side, and that it is exposed to street and coalition backlash.",
+        "timeline": [
+          {"date": "2021-06", "event": "Bennett-Lapid coalition ends Netanyahu's 12-year run"},
+          {"date": "2022-12", "event": "Netanyahu returns with a right-wing coalition"},
+          {"date": "2023-10-07", "event": "Hamas attack triggers war and long-running challenges to Netanyahu's leadership"},
+          {"date": "2026-12-10", "event": "Knesset approves the Eisenkot government 58-50; Joint List abstains; Eisenkot sworn in"}
+        ],
+        "sources": [
+          {"name": "Al Jazeera", "url": "https://aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"},
+          {"name": "Times of Israel", "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/"},
+          {"name": "Ynet", "url": "https://ynetnews.com/article/sy9fswug7e"},
+          {"name": "Al-Monitor", "url": "https://www.al-monitor.com/originals/2026/12/eisenkot-becomes-israels-prime-minister-ousting-netanyahu"}
+        ]
+      },
+      {
+        "story": 3,
+        "yesterday": "Ukrainian, US and European officials met around 9-10 Dec to discuss next steps toward a settlement, security guarantees and reconstruction. On 16 Dec US envoys oversaw a prisoner exchange on the Belarusian border, and a further swap of about 700 people is preliminarily agreed for the end of December.",
+        "backstory": "US-mediated Russia-Ukraine talks in Abu Dhabi in November produced a large prisoner exchange as their only tangible result, with territory still the main sticking point. Kyiv seeks NATO-like guarantees, since membership is opposed by Washington and others. Europeans are offering a multinational force through the 'Coalition of the Willing', with US backing. The talks have repeatedly yielded humanitarian steps (swaps) rather than political settlement.",
+        "precedent": "The 1951-53 Korean armistice talks, which ran for two years amid fighting and where prisoner repatriation was one of the last and hardest issues. They show that POW swaps can build working trust while the territorial and guarantee questions stay open, and that security guarantees (there, a US garrison) ultimately underpinned a ceasefire.",
+        "timeline": [
+          {"date": "2026-11-11", "event": "Abu Dhabi talks end with a prisoner-exchange agreement, no ceasefire"},
+          {"date": "2026-12-09", "event": "Ukraine, US and European officials discuss advancing a settlement and guarantees"},
+          {"date": "2026-12-16", "event": "US-observed prisoner exchange on the Belarus border; around 700 more agreed for end of December"}
+        ],
+        "sources": [
+          {"name": "The Star/Reuters, negotiators discuss talks and guarantees", "url": "https://www.thestar.com.my/news/world/2026/12/10/ukraine-us-and-european-negotiators-discuss-further-peace-talks-security-guarantees"},
+          {"name": "Kyiv Independent, talks on Belarusian border amid POW exchange", "url": "https://kyivindependent.com/ukrainian-russian-us-officials-hold-talks-on-belarusian-border-amid-pow-exchange/"},
+          {"name": "Euronews, Abu Dhabi talks", "url": "https://euronews.com/2026/11/11/abu-dhabi-peace-talks-end-with-prisoner-exchange-agreement-as-us-envoys-prepare-to-meet-pu"}
+        ]
+      },
+      {
+        "story": 4,
+        "yesterday": "Around 9 Dec Rubio called for an immediate 90-day humanitarian ceasefire. On 10 Dec Burhan rejected it unless the RSF first disarms. He had said on 7 Dec that there would be no reconciliation and that RSF fighters must assemble in designated zones and the UAE must end its alleged backing of the RSF. The army says it will advance into Darfur and Kordofan.",
+        "backstory": "The war began in April 2023 as a power struggle between the army and the RSF. In November 2025 Burhan rejected the Quad's truce proposal citing the UAE's role, and the following month he insisted the RSF be dismantled. In October 2026 he rejected talks and vowed to retake all RSF-held territory. The front has shifted to Kordofan, where the army has gained in the north while the RSF masses in West Kordofan, with En Nahud and Al Khuway as the next prizes.",
+        "precedent": "Sri Lanka in 2009, when the government refused a ceasefire until the LTTE disarmed and pressed on to military victory at huge civilian cost. It shows that a 'disarm first' demand is often a bid to win on the battlefield, and that outside truce pressure has little purchase while a side believes it is advancing.",
+        "timeline": [
+          {"date": "2023-04", "event": "War between army and RSF begins"},
+          {"date": "2025-11-24", "event": "Burhan rejects the Quad truce proposal, citing the UAE role"},
+          {"date": "2025-12-02", "event": "Burhan insists the RSF must be dismantled"},
+          {"date": "2026-10-07", "event": "Burhan rejects talks and vows to retake all territory"},
+          {"date": "2026-12-10", "event": "Rejects ceasefire unless RSF disarms first"}
+        ],
+        "sources": [
+          {"name": "Sudan Tribune", "url": "https://sudantribune.com/article/322211"},
+          {"name": "Al Jazeera, Oct 2026", "url": "https://www.aljazeera.com/news/2026/10/7/sudans-al-burhan-rejects-talks-vows-to-retake-all-territory-from-rsf"},
+          {"name": "Al Jazeera, Nov 2025", "url": "https://www.aljazeera.com/news/2025/11/24/sudan-army-chief-rejects-truce-proposal-citing-uae-role"}
+        ]
+      },
+      {
+        "story": 5,
+        "yesterday": "Houthi forces closed the al-Hanjar checkpoint, Taiz's last access route, turning back about 300 vehicles carrying families, patients and travellers, and cut telecommunications and internet. The exact date of the closure was not independently confirmed.",
+        "backstory": "Taiz has been contested and partly besieged since 2015. A truce in 2022 failed to reopen its roads fully, as HRW and MEI documented. In autumn 2026 the Houthis took al-Turbah by about 4 Oct, severing the main road to other government-held areas, and on 18 Oct they blew up part of the Hayjat al-Abd road. Food and fuel prices rose, and one report says the siege had lasted nearly 70 days.",
+        "precedent": "The siege of Sarajevo (1992-96), where a city was strangled by control of its few access routes and relief depended on negotiated corridors. It shows how choke points over civilian movement become the main bargaining chip and humanitarian crisis the main pressure.",
+        "timeline": [
+          {"date": "2015", "event": "Taiz siege begins"},
+          {"date": "2022-08", "event": "HRW and others urge Houthis to open Taiz roads; truce fails in Taiz"},
+          {"date": "2026-10-04", "event": "Houthis capture al-Turbah, cutting the main road"},
+          {"date": "2026-10-18", "event": "Houthis blow up part of the Hayjat al-Abd road"}
+        ],
+        "sources": [
+          {"name": "Al Jazeera, Taiz under siege again", "url": "https://www.aljazeera.com/news/2026/10/10/yemens-taiz-under-siege-again-as-food-and-fuel-prices-rise"},
+          {"name": "HRW, Houthi attack on Taizz road", "url": "https://www.hrw.org/news/2026/10/26/yemen-houthi-attack-on-taizz-road-threatens-lives-welfare"},
+          {"name": "Outlook India, Taiz communications cut", "url": "https://www.outlookindia.com/international/houthis-cut-taiz-communications-yemen-besieged-city-siege-explained-internet-blackout"},
+          {"name": "Ahram/AFP, Houthis cut vital supply road", "url": "https://english.ahram.org.eg/News/578167.aspx"}
+        ]
+      },
+      {
+        "story": 6,
+        "yesterday": "The 21st session of the Intergovernmental Committee ended on 5 Dec in Xiamen with 60 new inscriptions, bringing the lists to 903 elements across 161 countries. Eswatini, Lesotho, South Sudan and Tanzania received their first-ever inscriptions.",
+        "backstory": "The 2003 Convention for the Safeguarding of the Intangible Cultural Heritage was a response to a heritage regime that favoured monuments. The lists have since grown steadily. This session was the largest in the committee's history, and China, which hosted it, now has 46 items, the most of any country, including Chinese cuisine. Other entries reported include Barbadian road tennis, Kazakhstan's Salburyn and Jerusalem sesame bread.",
+        "precedent": "The Taliban's destruction of the Bamiyan Buddhas in 2001 spurred the 2003 Convention, because it showed that heritage also lives in practices and communities. It teaches that recognition is increasingly also a vehicle for national prestige and soft power.",
+        "timeline": [
+          {"date": "2001-03", "event": "Bamiyan Buddhas destroyed"},
+          {"date": "2003-10", "event": "UNESCO adopts the Intangible Heritage Convention"},
+          {"date": "2025-12", "event": "India hosts the 20th session; China named host for 2026"},
+          {"date": "2026-11-30", "event": "Xiamen session opens"},
+          {"date": "2026-12-05", "event": "Session closes with 60 inscriptions"}
+        ],
+        "sources": [
+          {"name": "The Star, UNESCO adds 60 elements", "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/05/unesco-adds-60-elements-to-intangible-cultural-heritage-lists"},
+          {"name": "UNESCO ICH, 21COM wrap-up", "url": "https://ich.unesco.org/en/news/21com-wrap-up-13625"},
+          {"name": "Wanderlust, 60 living traditions", "url": "https://www.wanderlustmagazine.com/news/from-chinese-cuisine-to-barbadian-road-tennis-unesco-adds-60-living-traditions-to-its-intangible-cultural-heritage-lists/"}
+        ]
+      },
+      {
+        "story": 7,
+        "yesterday": "On 12 Dec Egypt's Ministry of Tourism and Antiquities announced an intact tomb of Teti-Nefer, a local governor of the 17th Dynasty, in the Eastern Asasif necropolis near Hatshepsut's temple at Deir el-Bahari, found by a mission led by Zahi Hawass. The finds include a mummy in a feather-pattern (rishi) coffin, four canopic jars and a rare wooden washing seat. The aim is to display them at the Egyptian Museum in Tahrir Square.",
+        "backstory": "Excavation at the site began in October 2022. The 17th Dynasty (c. 1580-1550 BCE) ruled Thebes while the Hyksos held the north, and its kings began the war of reunification that Ahmose I completed, founding the New Kingdom. Few 17th Dynasty objects survive in museums, so a find in its original context is rare. The mummy's identification is not fully confirmed, and no link to a particular king has been published.",
+        "precedent": "Howard Carter's 1922 discovery of Tutankhamun's tomb showed that intact tombs transform knowledge more than plundered ones. A governor's tomb will not rival it in glamour, but undisturbed context can fill an obscure period.",
+        "timeline": [
+          {"date": "c. 1580-1550 BCE", "event": "17th Dynasty rules Thebes"},
+          {"date": "c. 1550 BCE", "event": "Ahmose I completes expulsion of the Hyksos"},
+          {"date": "2022-10", "event": "Excavations begin at the site"},
+          {"date": "2026-12-12", "event": "Tomb announced"}
+        ],
+        "sources": [
+          {"name": "History Blog", "url": "https://www.thehistoryblog.com/archives/date/2026/12/13"},
+          {"name": "Greek Reporter", "url": "https://greekreporter.com/2026/12/15/tomb-teti-nefer-rare-egyptian-burial-treasures/"},
+          {"name": "Archaeology Magazine", "url": "https://archaeologymag.com/2026/12/tomb-of-egyptian-governor-near-hatshepsuts-temple/"},
+          {"name": "Gizmodo", "url": "https://gizmodo.com/archaeologists-found-a-3500-year-old-egyptian-governors-tomb-heres-whats-inside-2000852308"}
+        ]
+      }
+    ],
+    "notes": "Coverage of the Iran standoff from December was thin, so story 1's backstory rests on reporting through August 2026, and sources differ on when the MoU was signed. The date of the al-Hanjar closure is unconfirmed. The date of the Ukraine-US-Europe meeting rests on a single Reuters report. The historical precedents are editorial judgement, not sourced claims."
+  },
+  "exam": {
+    "upsc": {
+      "lenses": [
+        {
+          "story": 1,
+          "papers": ["Prelims", "GS2", "GS3"],
+          "topics": ["Effect of policies and politics of developed and developing countries on India's interests", "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests", "Energy security (Infrastructure: Energy)"],
+          "angle": "India is among the largest importers of crude oil and LNG, and a large share of its West Asian supply (Iraq, Saudi Arabia, UAE, Qatar) passes through Hormuz, so any closure or mining hits prices, inflation and the current account. About 9 million Indians live in the Gulf, and Chabahar and the INSTC depend on a stable Iran. Pakistan's mediator role also affects India's diplomatic positioning.",
+          "static": "UNCLOS regime of straits (transit passage, Part III), NPT and JCPOA, India's energy import dependence, Chabahar port and INSTC",
+          "facts": [
+            "Strait of Hormuz is about 33 km wide at its narrowest and links the Persian Gulf to the Gulf of Oman.",
+            "Roughly one-fifth of global oil consumption normally transits Hormuz, making it the world's most important oil chokepoint.",
+            "JCPOA was concluded in 2015 between Iran and P5+1; the US withdrew from it in 2018.",
+            "Under UNCLOS Article 44, states bordering straits cannot suspend transit passage; India ratified UNCLOS in 1995."
+          ],
+          "mcq": {
+            "question": "Consider the following statements about straits used for international navigation under UNCLOS 1982:\n1. Transit passage applies to straits connecting one part of the high seas or an EEZ with another part of the high seas or an EEZ.\n2. A State bordering the strait may suspend transit passage temporarily for security reasons.\n3. India has ratified UNCLOS.\nWhich of the statements given above are correct?",
+            "options": ["1 only", "1 and 3 only", "2 and 3 only", "1, 2 and 3"],
+            "answer": 1,
+            "explain": "Statements 1 and 3 are correct (India ratified in 1995). Article 44 says there shall be no suspension of transit passage, unlike innocent passage, so statement 2 is wrong."
+          },
+          "mains": "The Hormuz crisis shows the vulnerability of India's energy security to chokepoints. Examine the options available to India to reduce this vulnerability while balancing ties with the US, Iran and the Gulf states. (250 words)"
+        },
+        {
+          "story": 2,
+          "papers": ["Prelims", "GS2"],
+          "topics": ["Effect of policies and politics of developed and developing countries on India's interests", "India and its neighbourhood - relations", "Important International institutions, agencies and fora"],
+          "angle": "India has a de-hyphenated policy: strategic ties with Israel (defence, technology, agriculture) alongside a stated support for a negotiated two-state solution. A government that rules out Palestinian statehood tests that balance, and it affects IMEC and India's standing in the Global South. The link is indirect but real for West Asia policy.",
+          "static": "Israel-Palestine conflict timeline (UNGA 181, Oslo Accords 1993), India's Palestine policy, India-Israel relations, IMEC corridor",
+          "facts": [
+            "India recognised Israel in 1950 but established full diplomatic relations only in January 1992.",
+            "India recognised the State of Palestine in 1988 and has long backed a negotiated two-state solution.",
+            "The Knesset has 120 members; a government needs the Knesset's confidence vote to take office.",
+            "IMEC (India-Middle East-Europe Economic Corridor) was announced at the G20 summit in New Delhi in September 2023."
+          ],
+          "mcq": {
+            "question": "India established full diplomatic relations with Israel in which year?",
+            "options": ["1950", "1974", "1992", "1999"],
+            "answer": 2,
+            "explain": "India recognised Israel in 1950, but full diplomatic relations and embassies came only in 1992 under the Narasimha Rao government."
+          },
+          "mains": "India's West Asia policy has moved from principled support for Palestine to de-hyphenation. Critically analyse how a hard-line Israeli stance on statehood challenges this approach. (150 words)"
+        },
+        {
+          "story": 3,
+          "papers": ["Prelims", "GS2"],
+          "topics": ["Effect of policies and politics of developed and developing countries on India's interests", "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests"],
+          "angle": "India has stayed neutral, backing dialogue and diplomacy and abstaining on key UN votes, while buying discounted Russian oil. A settlement would ease energy, fertiliser and food price pressures and reduce sanctions risk for Indian trade, but the guarantees debate also shows the limits of the Budapest-type assurance model, which matters for nuclear-deterrence arguments.",
+          "static": "Budapest Memorandum 1994, NATO Article 5, Minsk agreements, India's strategic autonomy and stand on the Russia-Ukraine war",
+          "facts": [
+            "Budapest Memorandum (1994) gave Ukraine security assurances from the US, UK and Russia when it joined the NPT as a non-nuclear state.",
+            "NATO's Article 5 treats an armed attack on one member as an attack on all members.",
+            "Minsk agreements (2014 and 2015) aimed to end fighting in the Donbas region of eastern Ukraine.",
+            "India has repeatedly said that the conflict cannot be solved on the battlefield and has favoured dialogue and diplomacy."
+          ],
+          "mcq": {
+            "question": "The Budapest Memorandum of 1994 is associated with which of the following?",
+            "options": ["Ukraine's accession to the NPT as a non-nuclear-weapon state in return for security assurances", "Ukraine's association agreement with the European Union", "Basing arrangements for the Russian Black Sea Fleet in Crimea", "Ukraine's membership of NATO's Partnership for Peace"],
+            "answer": 0,
+            "explain": "Ukraine gave up the Soviet nuclear weapons on its soil and joined the NPT, receiving assurances on territorial integrity from the US, UK and Russia."
+          },
+          "mains": "Security guarantees for Ukraine are central to any settlement. Discuss what this means for India's strategic autonomy and its stand on sovereignty and territorial integrity. (150 words)"
+        },
+        {
+          "story": 4,
+          "papers": ["Prelims", "GS2"],
+          "topics": ["Effect of policies and politics of developed and developing countries on India's interests", "Indian diaspora and protection of Indian nationals abroad"],
+          "angle": "India's link is indirect but concrete: it evacuated nationals from Sudan in 2023 under Operation Kaveri, contributes troops to UN peacekeeping, and has growing African engagement (India-Africa Forum Summit, African Union G20 membership). The humanitarian collapse and refugee flows also test the UN system India wants reformed.",
+          "static": "Sudan civil war since April 2023 (SAF vs RSF), Operation Kaveri, UN peacekeeping, India-Africa relations",
+          "facts": [
+            "The war between the Sudanese Armed Forces (led by Burhan) and the RSF (led by Hemedti) began in April 2023.",
+            "The RSF evolved from the Janjaweed militias used in Darfur in the early 2000s.",
+            "India's Operation Kaveri (April 2023) evacuated Indian nationals from Sudan via Jeddah.",
+            "South Sudan separated from Sudan in 2011; Sudan became independent in 1956."
+          ],
+          "mcq": {
+            "question": "Operation Kaveri, launched by India in 2023, was an operation to evacuate Indian nationals from which country?",
+            "options": ["Sudan", "Ukraine", "Afghanistan", "Yemen"],
+            "answer": 0,
+            "explain": "Operation Kaveri evacuated Indians from Sudan in April 2023. Ganga was for Ukraine, Devi Shakti for Afghanistan and Raahat for Yemen."
+          },
+          "mains": "Africa's internal conflicts increasingly affect Indian interests. Using the example of Sudan, discuss India's options for protecting its diaspora and promoting peace in Africa. (150 words)"
+        },
+        {
+          "story": 5,
+          "papers": ["Prelims", "GS2"],
+          "topics": ["Effect of policies and politics of developed and developing countries on India's interests", "Indian diaspora and protection of Indian nationals abroad"],
+          "angle": "The Taiz fighting is a local humanitarian crisis, so the link to India is indirect. The wider Yemen conflict matters because Houthi activity near Bab-el-Mandeb threatens Red Sea shipping that carries Indian trade with Europe, and India evacuated thousands from Yemen in 2015.",
+          "static": "Yemen conflict (Houthis, Saudi-led coalition since 2015, UNSC Res 2216), Bab-el-Mandeb, Operation Raahat",
+          "facts": [
+            "Houthis (Ansar Allah) took control of Sanaa in September 2014; a Saudi-led coalition intervened in March 2015.",
+            "Bab-el-Mandeb strait connects the Red Sea to the Gulf of Aden and is a key route to the Suez Canal.",
+            "India's Operation Raahat (2015) evacuated over 4,000 Indians and several hundred foreign nationals from Yemen.",
+            "Taiz is a city in south-western Yemen that has been under partial siege for years."
+          ],
+          "mcq": {
+            "question": "The Bab-el-Mandeb strait connects which of the following water bodies?",
+            "options": ["Red Sea and Gulf of Aden", "Persian Gulf and Gulf of Oman", "Mediterranean Sea and Red Sea", "Arabian Sea and Persian Gulf"],
+            "answer": 0,
+            "explain": "Bab-el-Mandeb lies between Yemen and Djibouti/Eritrea, linking the Red Sea with the Gulf of Aden. Hormuz links the Persian Gulf and Gulf of Oman."
+          },
+          "mains": "Instability in Yemen and the Red Sea affects the security of Indian trade routes. Discuss how India can safeguard its maritime interests in the region. (150 words)"
+        },
+        {
+          "story": 6,
+          "papers": ["Prelims", "GS1"],
+          "topics": ["Indian culture - salient aspects of Art Forms, Literature and Architecture from ancient to modern times"],
+          "angle": "India is a party to the 2003 UNESCO Convention and regularly uses its lists to showcase living traditions such as Durga Puja, Garba and Kumbh Mela. Inscription decisions also bring diplomatic soft power and funding for safeguarding. Questions on UNESCO lists appear nearly every year in Prelims.",
+          "static": "UNESCO 2003 Convention for the Safeguarding of Intangible Cultural Heritage; Representative List, Urgent Safeguarding List, Register of Good Practices; Indian inscribed elements",
+          "facts": [
+            "The UNESCO Convention for the Safeguarding of the Intangible Cultural Heritage was adopted in 2003 and entered into force in 2006.",
+            "India ratified the Convention in 2005.",
+            "Durga Puja in Kolkata was inscribed on the Representative List in 2021; Garba of Gujarat in 2023.",
+            "Kumbh Mela (2017) and Yoga (2016) are also on India's list of inscribed elements."
+          ],
+          "mcq": {
+            "question": "Which one of the following Indian cultural elements was inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity in 2021?",
+            "options": ["Kumbh Mela", "Yoga", "Durga Puja in Kolkata", "Kutiyattam"],
+            "answer": 2,
+            "explain": "Durga Puja in Kolkata was inscribed in 2021. Kumbh Mela was inscribed in 2017, Yoga in 2016 and Kutiyattam in 2008."
+          },
+          "mains": "What is intangible cultural heritage? Discuss the role of UNESCO listing in conserving India's living traditions and the limitations of this approach. (150 words)"
+        },
+        {
+          "story": 7,
+          "papers": ["Prelims", "GS1"],
+          "topics": ["Indian culture - salient aspects of Art Forms, Literature and Architecture from ancient to modern times", "Prelims: History of India (archaeology, ancient world context)"],
+          "angle": "There is no direct India link. It is useful as comparative background on archaeology and heritage, since the period (c. 1580-1550 BCE) is contemporary with the late Harappan and early Vedic phase in India. It is a low-priority story for the exam, mainly a Prelims fact.",
+          "static": "Ancient Egypt chronology (Second Intermediate Period, New Kingdom), mummification, comparison with Harappan civilisation",
+          "facts": [
+            "The 17th Dynasty ruled Thebes during the Second Intermediate Period, when the Hyksos controlled northern Egypt.",
+            "Ahmose I, who expelled the Hyksos around 1550 BCE, founded the 18th Dynasty and the New Kingdom.",
+            "Canopic jars held mummified internal organs such as the liver, lungs, stomach and intestines.",
+            "The heart was normally left inside the body during Egyptian mummification."
+          ],
+          "mcq": {
+            "question": "In ancient Egyptian mummification, canopic jars were used to store which of the following?",
+            "options": ["Embalmed internal organs such as the liver and lungs", "Grain and food offerings for the afterlife", "Papyrus scrolls of the Book of the Dead", "Oils and perfumes used in burial rituals"],
+            "answer": 0,
+            "explain": "Canopic jars held the embalmed viscera (liver, lungs, stomach, intestines), which were removed during mummification."
+          },
+          "mains": "Compare the importance given to funerary practices in the Egyptian civilisation and the Harappan civilisation as evidence of social and religious life. (150 words)"
+        }
+      ],
+      "desk": [
+        {
+          "headline": "Parliament passes Constitution (132nd Amendment) and Delimitation (Second) Bills to expand legislatures and women's seats",
+          "category": "polity",
+          "papers": ["Prelims", "GS2"],
+          "summary": "The Lok Sabha passed the electoral package on 1 December 2026 (363-166) and the Rajya Sabha on 3 December (177-65), clearing the two-thirds special majority. The package comprises the Constitution (132nd Amendment) Bill, the Delimitation (Second) Bill and the Union Territories Laws (Amendment) Second Bill, all 2026. Reports say it raises the maximum strength of the Lok Sabha to 850 and of state assemblies to 650. The Opposition objected to the haste and to reliance on the 2011 Census.",
+          "why": "Delimitation, women's reservation and the amending procedure are recurring Prelims and GS2 themes, and the federal-representation debate suits Mains. Revise Articles 81, 82, 170 and 368, the Delimitation Commission and the 42nd, 84th and 87th Amendments.",
+          "facts": [
+            "Lok Sabha passed the package on 1 December 2026 by 363 votes to 166 (press reports).",
+            "Rajya Sabha passed it on 3 December 2026 by 177 votes to 65 (press reports).",
+            "Reported ceilings: 850 Lok Sabha seats and 650 for state assemblies (press reports, not checked against the Bill text).",
+            "Constitutional amendments need a majority of total membership and two-thirds of members present and voting (Article 368)."
+          ],
+          "mcq": {
+            "question": "Which Article of the Constitution provides for readjustment of Lok Sabha seat allocation and territorial constituencies after each Census?",
+            "options": ["Article 81", "Article 82", "Article 170", "Article 330"],
+            "answer": 1,
+            "explain": "Article 82 provides for readjustment after each Census. Article 81 covers composition of the House, Article 170 covers state assemblies, and Article 330 covers SC/ST reservation in the Lok Sabha."
+          },
+          "sources": [
+            {"name": "Khaleej Times (wire)", "url": "https://www.khaleejtimes.com/asia/indias-lok-sabha-passes-delimitation-womens-reservation-bills-key-details-explained"},
+            {"name": "PRS Legislative Research", "url": "https://prsindia.org/billtrack"}
+          ]
+        },
+        {
+          "headline": "RBI MPC raises repo rate by 50 bps to 6.00% as CPI inflation breaches the upper tolerance band",
+          "category": "economy",
+          "papers": ["Prelims", "GS3"],
+          "summary": "On 4 December 2026 the Monetary Policy Committee voted 5-1 to raise the repo rate by 50 basis points to 6.00% and kept the 'calibrated tightening' stance. One member preferred a 25 bps rise. Headline CPI inflation was reported at 6.1% in October 2026, above the 6% upper tolerance limit. The next MPC meeting is scheduled for 3 to 5 February 2027.",
+          "why": "Monetary policy tools, the inflation-targeting framework and the transmission of rate changes to growth are core GS3 topics. Revise the RBI Act 1934 (as amended 2016), the MPC's composition and the LAF corridor.",
+          "facts": [
+            "MPC voted 5-1 on 4 December 2026 for a 50 bps hike, taking the repo rate to 6.00%.",
+            "Reported cumulative tightening in this cycle is 75 bps.",
+            "Stance retained: calibrated tightening.",
+            "Next MPC meeting: 3 to 5 February 2027."
+          ],
+          "mcq": {
+            "question": "Under India's flexible inflation targeting framework, what is the tolerance band around the 4% CPI target?",
+            "options": ["1% to 5%", "2% to 6%", "3% to 5%", "4% to 6%"],
+            "answer": 1,
+            "explain": "The target is 4% CPI with a tolerance band of plus or minus 2 percentage points, i.e. 2% to 6%."
+          },
+          "sources": [
+            {"name": "RBI press release", "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116"}
+          ]
+        },
+        {
+          "headline": "NGT issues notices over luxury hotel near Kaziranga wildlife corridors",
+          "category": "environment",
+          "papers": ["Prelims", "GS3"],
+          "summary": "Down To Earth reported on 15 December 2026 that local farmers complained to the National Green Tribunal about a luxury hotel near the Kaziranga World Heritage Site, saying it threatens wildlife corridors. The NGT issued notices to the Assam government and a Hyatt joint venture.",
+          "why": "Questions on protected areas, eco-sensitive zones and the NGT's role recur in Prelims and GS3. Revise the Wildlife (Protection) Act 1972, NGT Act 2010, Kaziranga's UNESCO natural-site status and the concept of wildlife corridors.",
+          "facts": [
+            "The NGT issued notices to the Assam government and a Hyatt joint venture (Down To Earth, 15 Dec 2026).",
+            "The complainants are local farmers, who cite threats to wildlife corridors.",
+            "Kaziranga is a UNESCO World Heritage Site (natural)."
+          ],
+          "mcq": {
+            "question": "The National Green Tribunal was established under which Act?",
+            "options": ["Environment (Protection) Act, 1986", "National Green Tribunal Act, 2010", "Wildlife (Protection) Act, 1972", "Forest Rights Act, 2006"],
+            "answer": 1,
+            "explain": "The NGT was set up under the National Green Tribunal Act, 2010."
+          },
+          "sources": [
+            {"name": "Down To Earth, environment news (index page)", "url": "https://www.downtoearth.org.in/environment-news"}
+          ]
+        },
+        {
+          "headline": "India and Canada conclude CEPA negotiations after Modi's visit",
+          "category": "international",
+          "papers": ["Prelims", "GS2"],
+          "summary": "All India Radio reported on 13 December 2026 that India and Canada concluded negotiations on a Comprehensive Economic Partnership Agreement, with a target of bilateral trade of 70 billion Canadian dollars by 2030. During the visit on 11 to 12 December, agreements were reported on students and skilled-worker mobility, customs assistance, food safety and defence cooperation.",
+          "why": "Bilateral relations with Canada, the diaspora and trade agreements are standard GS2 content. Revise the difference between FTA, CEPA and CECA, and the Indo-Pacific context.",
+          "facts": [
+            "CEPA negotiations concluded, per a report dated 13 December 2026.",
+            "Trade target: 70 billion Canadian dollars by 2030.",
+            "Defence cooperation and mobility arrangements were reported signed on 11 to 12 December 2026."
+          ],
+          "mcq": {
+            "question": "A Comprehensive Economic Partnership Agreement (CEPA) differs from a basic free trade agreement mainly because it:",
+            "options": ["Only reduces tariffs on goods", "Also covers services, investment and economic cooperation", "Is signed only between members of a customs union", "Requires WTO approval before signing"],
+            "answer": 1,
+            "explain": "A CEPA is broader than a goods-only FTA and typically covers services, investment and cooperation."
+          },
+          "sources": [
+            {"name": "All India Radio (13 Dec 2026)", "url": "https://newsonair.gov.in/india-and-canada-conclude-negotiations-on-comprehensive-economic-partnership-agreement-with-aim-of-taking-bilateral-trade-to-70-billion-canadian-dollars-by-2030/"},
+            {"name": "All India Radio (12 Dec 2026)", "url": "https://newsonair.gov.in/india-canada-sign-several-agreements-to-strengthen-bilateral-cooperation-in-key-areas/"}
+          ]
+        },
+        {
+          "headline": "UNESCO inscribes Henna rituals on the Intangible Cultural Heritage list, taking India to 17 elements",
+          "category": "culture",
+          "papers": ["Prelims", "GS1"],
+          "summary": "At the 21st session of the Intergovernmental Committee in Xiamen, China, UNESCO inscribed 'Henna: Rituals, Aesthetic and Social Practices' on 3 December 2026 as an extension of a UAE-led multinational nomination. The Ministry of Culture says this takes India's inscriptions on the Representative List to 17, after Deepavali in December 2025.",
+          "why": "Heritage listings, UNESCO conventions and India's ICH elements are frequent Prelims questions and feed GS1 Indian culture. Revise the 2003 ICH Convention and the Representative List versus the Urgent Safeguarding List.",
+          "facts": [
+            "Henna was inscribed on 3 December 2026 at the 21st session, held in Xiamen, China.",
+            "It is a multinational extension nomination led by the UAE.",
+            "India's total on the Representative List is 17 (Ministry of Culture).",
+            "Deepavali was inscribed in December 2025 at the New Delhi session."
+          ],
+          "mcq": {
+            "question": "The UNESCO Representative List of the Intangible Cultural Heritage of Humanity operates under which instrument?",
+            "options": ["1972 World Heritage Convention", "2003 Convention for the Safeguarding of the Intangible Cultural Heritage", "1954 Hague Convention", "2005 Convention on Cultural Diversity"],
+            "answer": 1,
+            "explain": "The ICH lists are maintained under the 2003 Convention. The 1972 Convention covers World Heritage Sites."
+          },
+          "sources": [
+            {"name": "All India Radio (4 Dec 2026)", "url": "https://newsonair.gov.in/unesco-inscribes-henna-rituals-and-practices-on-representative-list-of-intangible-cultural-heritage-of-humanity/"},
+            {"name": "Swarajya", "url": "https://swarajyamag.com/news-brief/unesco-inscribes-henna-traditions-on-intangible-heritage-list-taking-indias-global-cultural-tally-to-17"}
+          ]
+        }
+      ],
+      "notes": "Few items were dated 18 to 20 December, so the five desk items come from 1 to 15 December: recent, but not within the last 48 hours. Facts come from news summaries, so check the delimitation figures (850 and 650 seats, vote counts) and the Kaziranga details against primary sources before memorising. The Down To Earth link is an index page, not the article. No science item was included because nothing solid surfaced."
+    },
+    "fsot": {
+      "lenses": [
+        {
+          "story": 1,
+          "areas": ["World History and Geography", "U.S. Government, History, and Society", "Economics"],
+          "angle": "Washington's interests are freedom of navigation, energy-price stability, Gulf partner security and preventing an Iranian nuclear weapon. State (diplomacy and sanctions), Treasury (OFAC sanctions), Defense (CENTCOM, Navy) and the NSC lead, while Congress's War Powers Resolution and sanctions statutes frame the legal debate. Pakistan's role as intermediary reflects its ties with both Washington and Tehran. Check Washington's stated position in current reporting.",
+          "static": "Strait of Hormuz as a chokepoint; UNCLOS transit passage; War Powers Resolution; sanctions and blockade as tools of coercion; oil-price transmission to the global economy.",
+          "facts": [
+            "The Strait of Hormuz links the Persian Gulf to the Gulf of Oman and is about 21 nautical miles wide at its narrowest.",
+            "Roughly one fifth of world oil consumption passes through Hormuz, according to US Energy Information Administration estimates.",
+            "The United States signed but has not ratified UNCLOS, though it generally treats its navigation provisions as customary law.",
+            "The 1973 War Powers Resolution requires a report to Congress within 48 hours of introducing forces into hostilities."
+          ],
+          "mcq": {
+            "question": "Under the 1973 War Powers Resolution, within how many hours of committing US armed forces to hostilities must the President submit a written report to Congress?",
+            "options": ["24 hours", "48 hours", "72 hours", "96 hours"],
+            "answer": 1,
+            "explain": "The WPR requires a written report within 48 hours of introducing forces into hostilities. It also sets a 60-day limit, extendable by 30 days, absent congressional authorization."
+          },
+          "essay": "Should the US prioritize a negotiated maritime de-escalation in Hormuz over keeping its blockade of Iranian ports as leverage? Argue for or against."
+        },
+        {
+          "story": 2,
+          "areas": ["World History and Geography", "U.S. Government, History, and Society"],
+          "angle": "US interests include Israel's security, regional normalization, Gaza and West Bank stability, and countering Iran. The State Department (Near Eastern Affairs), the NSC and the Pentagon manage the relationship, and Congress shapes it through appropriations and the Leahy Law. A new government that rules out a Palestinian state in the near term tests the long-standing US two-state framework. Check the administration's stated reaction in current reporting.",
+          "static": "Israel's parliamentary system (120-seat Knesset, coalition and minority governments, confidence votes); Oslo II Areas A, B and C; US aid and the Leahy Law; two-state framework.",
+          "facts": [
+            "The Knesset has 120 seats, and Israel has no single written constitution, relying instead on Basic Laws.",
+            "A new Israeli government needs a majority of those voting, not necessarily 61; the 2021 Bennett-Lapid government won 60-59.",
+            "Oslo II (1995) divided the West Bank into Areas A, B and C; Area C is under full Israeli control.",
+            "The Leahy Law bars US assistance to foreign security units credibly implicated in gross human rights violations."
+          ],
+          "mcq": {
+            "question": "Under the 1995 Oslo II Interim Agreement, which West Bank category is under full Israeli civil and security control?",
+            "options": ["Area A", "Area B", "Area C", "Area D"],
+            "answer": 2,
+            "explain": "Area C, about 60 percent of the West Bank, is under full Israeli control. Area A is Palestinian civil and security control, and Area B is Palestinian civil control with Israeli security control."
+          },
+          "essay": "Should the US make continued security assistance to Israel conditional on measurable action against settler violence? Argue for or against."
+        },
+        {
+          "story": 3,
+          "areas": ["World History and Geography", "U.S. Government, History, and Society"],
+          "angle": "US interests include ending the war on terms that deter renewed Russian aggression, preserving NATO cohesion and sharing the burden with Europe. The State Department, the NSC, the Pentagon and special envoys carry the diplomacy. A binding US security guarantee would raise a constitutional question: a treaty needs two-thirds Senate consent, whereas an executive arrangement does not. Check Washington's stated position in current reporting.",
+          "static": "Security assurances versus guarantees (Budapest Memorandum 1994, NATO Article 5); treaty ratification under Article II; Geneva Conventions on prisoners of war.",
+          "facts": [
+            "Under the 1994 Budapest Memorandum, the US, UK and Russia gave Ukraine security assurances in exchange for it giving up Soviet nuclear weapons.",
+            "NATO's Article 5 treats an armed attack on one member as an attack on all; it has been invoked once, after 9/11.",
+            "The US Constitution requires two-thirds of senators present to consent to a treaty.",
+            "The Third Geneva Convention (1949) governs the treatment of prisoners of war, including their repatriation after active hostilities."
+          ],
+          "mcq": {
+            "question": "What vote is required in the US Senate to give advice and consent to ratification of a treaty?",
+            "options": ["Simple majority of senators present", "Three-fifths of all senators", "Two-thirds of senators present", "Three-quarters of all senators"],
+            "answer": 2,
+            "explain": "Article II, Section 2 requires the consent of two-thirds of senators present. Three-fifths is the cloture threshold, which is a different rule."
+          },
+          "essay": "Should the US offer Ukraine a Senate-ratified security guarantee, or leave the guarantee mainly to European states? Argue for or against."
+        },
+        {
+          "story": 4,
+          "areas": ["World History and Geography", "U.S. Government, History, and Society"],
+          "angle": "US interests include halting mass atrocities, humanitarian access, regional stability in the Red Sea and Sahel, and limiting external arms flows. State (Africa Bureau, PRM), USAID functions now folded into State, Treasury sanctions and the Quad mediation format (US, Saudi Arabia, UAE, Egypt) are the main tools. Washington has already used sanctions and a January 2025 genocide determination against the RSF. Check its current stated position in reporting.",
+          "static": "Sudan's war since April 2023 between the SAF and RSF; Jeddah talks; genocide determinations and sanctions; South Sudan's 2011 secession; humanitarian appeals and funding.",
+          "facts": [
+            "Fighting between the Sudanese Armed Forces and the Rapid Support Forces began on 15 April 2023.",
+            "South Sudan seceded from Sudan in July 2011 after a 2011 referendum under the 2005 Comprehensive Peace Agreement.",
+            "The US determined in January 2025 that the RSF and allied militias committed genocide in Darfur.",
+            "Sudan borders Egypt, Libya, Chad, Central African Republic, South Sudan, Ethiopia and Eritrea."
+          ],
+          "mcq": {
+            "question": "Which of the following countries does NOT share a border with Sudan?",
+            "options": ["Chad", "Ethiopia", "Uganda", "Egypt"],
+            "answer": 2,
+            "explain": "Uganda borders South Sudan but not Sudan. Chad, Ethiopia and Egypt all share land borders with Sudan."
+          },
+          "essay": "Should the US treat Sudan's army and the RSF equally in sanctions and diplomacy, or differentiate between them? Argue for or against."
+        },
+        {
+          "story": 5,
+          "areas": ["World History and Geography", "U.S. Government, History, and Society"],
+          "angle": "US interests include Red Sea and Bab el-Mandeb shipping security, Saudi partnership, countering Iran-backed groups and avoiding a humanitarian collapse. The State Department, Treasury and CENTCOM act through sanctions, interdiction and UN diplomacy. The Houthis were designated a Foreign Terrorist Organization in 2025, which constrains engagement. Check Washington's stated position in current reporting.",
+          "static": "Yemen's divided control (Houthis in Sanaa since 2014); UNSCR 2216 and the arms embargo; Taiz siege; Stockholm Agreement 2018; Bab el-Mandeb chokepoint; FTO designation authorities.",
+          "facts": [
+            "Houthis seized Sanaa in September 2014; a Saudi-led coalition intervened in March 2015.",
+            "UN Security Council Resolution 2216 (2015) imposed an arms embargo on Houthi leaders and demanded their withdrawal from seized areas.",
+            "Bab el-Mandeb links the Red Sea to the Gulf of Aden, and lies between Yemen and Djibouti and Eritrea.",
+            "The US redesignated the Houthis (Ansar Allah) as a Foreign Terrorist Organization in March 2025."
+          ],
+          "mcq": {
+            "question": "The Bab el-Mandeb strait, near Yemen, connects which two bodies of water?",
+            "options": ["Red Sea and Gulf of Aden", "Persian Gulf and Gulf of Oman", "Mediterranean Sea and Red Sea", "Arabian Sea and Bay of Bengal"],
+            "answer": 0,
+            "explain": "Bab el-Mandeb connects the Red Sea to the Gulf of Aden. The Persian Gulf and Gulf of Oman are linked by the Strait of Hormuz."
+          },
+          "essay": "Should the US prioritize a Saudi-Houthi settlement over its Foreign Terrorist Organization policy toward the Houthis? Argue for or against."
+        },
+        {
+          "story": 6,
+          "areas": ["World History and Geography", "U.S. Government, History, and Society"],
+          "angle": "The US interest is mostly soft power and institutional influence: it announced in July 2025 that it would leave UNESCO, effective 31 December 2026, so the decision is imminent. State's Bureau of International Organization Affairs handles UNESCO. The US is not a party to the 2003 intangible heritage convention, though it protects cultural property through the 1983 Cultural Property Implementation Act. Check current reporting for Washington's position.",
+          "static": "UNESCO's lists: World Heritage (1972 Convention) versus Intangible Cultural Heritage (2003 Convention); US membership history; cultural property diplomacy.",
+          "facts": [
+            "The Convention for the Safeguarding of the Intangible Cultural Heritage was adopted in 2003 and entered into force in 2006.",
+            "The World Heritage Convention dates from 1972 and covers sites; intangible heritage covers living practices, rituals and knowledge.",
+            "The US left UNESCO in 1984, rejoined in 2003, withdrew again in 2018 and rejoined in 2023.",
+            "UNESCO is headquartered in Paris, and the US has announced its withdrawal effective 31 December 2026."
+          ],
+          "mcq": {
+            "question": "Which international instrument underpins UNESCO's Representative List of the Intangible Cultural Heritage of Humanity?",
+            "options": ["1972 World Heritage Convention", "2003 Convention for the Safeguarding of the Intangible Cultural Heritage", "1954 Hague Convention", "2005 Convention on Cultural Diversity"],
+            "answer": 1,
+            "explain": "The Representative List was created under the 2003 Convention. The 1972 Convention governs World Heritage sites, and the 1954 Hague Convention protects cultural property in armed conflict."
+          },
+          "essay": "Is leaving UNESCO an effective way for the US to pursue its interests in cultural diplomacy? Argue for or against."
+        },
+        {
+          "story": 7,
+          "areas": ["World History and Geography", "U.S. Government, History, and Society"],
+          "angle": "The direct US stake is cultural: the State Department's Bureau of Educational and Cultural Affairs, its Cultural Heritage Center and the Ambassadors Fund for Cultural Preservation support heritage work and fight antiquities trafficking. Egypt is also a major partner, receiving about 1.3 billion dollars in annual US military financing. The Cultural Property Implementation Act (1983) allows import restrictions under bilateral agreements. Check any US statement in current reporting.",
+          "static": "Ancient Egypt chronology: Second Intermediate Period, Hyksos rule, 17th Dynasty at Thebes, Ahmose I and the New Kingdom; Theban Necropolis; canopic jars; antiquities protection law.",
+          "facts": [
+            "The 17th Dynasty ruled from Thebes during the Second Intermediate Period, when the Hyksos controlled northern Egypt from Avaris.",
+            "Ahmose I expelled the Hyksos around 1550 BCE and founded the 18th Dynasty, beginning the New Kingdom.",
+            "Canopic jars held mummified organs such as the liver, lungs, stomach and intestines.",
+            "Deir el-Bahari, on Luxor's west bank, holds Hatshepsut's mortuary temple of the New Kingdom."
+          ],
+          "mcq": {
+            "question": "Which pharaoh expelled the Hyksos from Egypt and founded the 18th Dynasty?",
+            "options": ["Ahmose I", "Thutmose III", "Ramesses II", "Akhenaten"],
+            "answer": 0,
+            "explain": "Ahmose I, of a Theban line, drove out the Hyksos and began the New Kingdom. The other three ruled later in the 18th and 19th Dynasties."
+          },
+          "essay": "Should the US tie parts of its cultural-preservation funding to Egypt's own heritage-protection and antiquities-trafficking enforcement? Argue for or against."
+        }
+      ],
+      "desk": [
+        {
+          "headline": "Fed raises federal funds rate a quarter point to 4%-4.25% in unanimous vote",
+          "category": "Economy",
+          "areas": ["Economics", "Mathematics and Statistics"],
+          "summary": "On December 9, 2026 the FOMC voted 12-0 to raise the target range for the federal funds rate by 1/4 percentage point, to 4 to 4-1/4 percent. The statement says activity is growing strongly and inflation remains elevated, and that the increase should help return inflation to 2 percent. The Committee also continues to maintain ample reserves in the banking system.",
+          "why": "The FOMC, monetary policy tools and the dual mandate (maximum employment, stable prices) are core economics material. Revise how the federal funds rate transmits to borrowing costs, and how to compute percentage and percentage-point changes.",
+          "facts": [
+            "The FOMC vote on December 9, 2026 was 12-0.",
+            "The new target range is 4 to 4-1/4 percent.",
+            "The increase was 1/4 percentage point.",
+            "The statement says inflation remains elevated; the Committee's goal is 2 percent."
+          ],
+          "mcq": {
+            "question": "The Fed raised the lower bound of its target range by 0.25 percentage points to 4.00%. The lower bound was therefore 3.75% before. Roughly what percentage increase is that in the lower bound itself?",
+            "options": ["0.25%", "6.25%", "6.67%", "25%"],
+            "answer": 2,
+            "explain": "0.25 divided by 3.75 is about 0.0667, or 6.67%. A percentage-point change differs from a percentage change."
+          },
+          "sources": [
+            {"name": "Federal Reserve press release, December 9, 2026", "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"}
+          ]
+        },
+        {
+          "headline": "Trump signs stopgap bill funding government through March 19, averting shutdown",
+          "category": "Government",
+          "areas": ["U.S. Government, History, and Society", "Mathematics and Statistics"],
+          "summary": "The House passed the stopgap 344-74, then the Senate passed it 82-14 on Friday, December 11, hours before the deadline. Trump signed it on Saturday, December 12, saying 'There'll be no shutdown.' It funds most government operations through March 19, 2027.",
+          "why": "Appropriations and the power of the purse (Article I) are staples of US government questions. Revise continuing resolutions versus full-year appropriations, and the bicameral process and presidential signature.",
+          "facts": [
+            "The House passed its version 344-74.",
+            "The Senate passed the stopgap 82-14 on Friday night.",
+            "The funding runs through March 19.",
+            "Trump signed the bill on Saturday, December 12, 2026."
+          ],
+          "mcq": {
+            "question": "The House passed the stopgap 344-74. About what share of those voting supported it?",
+            "options": ["About 62%", "About 74%", "About 82%", "About 92%"],
+            "answer": 2,
+            "explain": "344 / (344+74) = 344/418, about 82.3%."
+          },
+          "sources": [
+            {"name": "ABC7 News (AP), Senate passes funding bill, December 12, 2026", "url": "https://abc7news.com/story/senate-tees-friday-test-vote-funding-bill-avoid-government-shutdown/20147078/"},
+            {"name": "Federal News Network, Trump signs bill averting shutdown", "url": "https://federalnewsnetwork.com/government-shutdown/2026/12/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown-the-next-deadline-is-in-march/"}
+          ]
+        },
+        {
+          "headline": "Rubio year-end press conference: Ukraine, Venezuela and China export controls",
+          "category": "Foreign policy",
+          "areas": ["U.S. Government, History, and Society", "World History and Geography"],
+          "summary": "Secretary of State Marco Rubio held a year-end news conference on December 9, 2026 (PBS NewsHour). He called Zelenskyy's claim that Washington does not want Ukraine to win 'an ungrateful statement' and said the war is 'not on the verge of a resolution.' He also took a firmer line on alleged transfers of advanced Nvidia chips to Chinese firms, which may violate US export controls.",
+          "why": "Candidates are expected to articulate current US policy and the Secretary of State's role in communicating it. Revise US aid to Ukraine, export-control tools and Western Hemisphere security policy.",
+          "facts": [
+            "The press conference was reported on December 9, 2026.",
+            "Rubio said the US has given Ukraine more assistance than any other country.",
+            "He said the war has gone on for almost five years.",
+            "Rubio backed military operations against alleged smugglers in the Caribbean and eastern Pacific."
+          ],
+          "mcq": {
+            "question": "Who is the principal US official responsible for conducting foreign policy and leading the State Department?",
+            "options": ["Secretary of Defense", "Secretary of State", "National Security Advisor", "Treasury Secretary"],
+            "answer": 1,
+            "explain": "The Secretary of State heads the State Department and is the president's chief foreign affairs adviser."
+          },
+          "sources": [
+            {"name": "PBS NewsHour, Rubio holds year-end news conference", "url": "https://www.pbs.org/newshour/world/watch-live-rubio-holds-year-end-news-conference"}
+          ]
+        },
+        {
+          "headline": "Israeli strike on UN position in Syria kills four Nepalese peacekeepers",
+          "category": "World",
+          "areas": ["World History and Geography"],
+          "summary": "An Israeli artillery shell struck a UN facility in southern Syria around December 16, 2026, killing Nepalese peacekeepers. Euronews reported on December 17 that the toll rose to four. Israel called the strike accidental, and UN envoys demanded Israeli withdrawal from the UN-monitored buffer zone.",
+          "why": "Peacekeeping, the Golan buffer zone and Syria-Israel relations are recurring world-affairs topics. Revise UNDOF (set up in 1974) and the role of the UN Security Council in peacekeeping.",
+          "facts": [
+            "The strike hit a UN facility in southern Syria.",
+            "Euronews on December 17, 2026 reported the death toll at four.",
+            "The peacekeepers were Nepalese, serving with UNDOF.",
+            "UNDOF has patrolled the Israel-Syria buffer zone since 1974."
+          ],
+          "mcq": {
+            "question": "Which UN force monitors the buffer zone between Israel and Syria?",
+            "options": ["UNIFIL", "UNDOF", "MONUSCO", "UNFICYP"],
+            "answer": 1,
+            "explain": "UNDOF (UN Disengagement Observer Force) has monitored the Golan buffer zone since 1974. UNIFIL is in Lebanon."
+          },
+          "sources": [
+            {"name": "Euronews, December 17, 2026", "url": "https://euronews.com/2026/12/17/death-toll-from-israels-accidental-strike-on-un-outpost-in-syria-rises-to-four-un-says"},
+            {"name": "Al Jazeera, December 17, 2026", "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed"}
+          ]
+        }
+      ],
+      "notes": "The desk has four items rather than five: no verified US society or history item from the last 48 hours turned up. The Fed, funding-bill and Rubio items are 8 to 11 days old but are the most recent verified items found."
+    }
+  },
+  "counsel": {
+    "overview": "Today's stories share one pattern: pauses and paper settlements that do not resolve the underlying contest. The Hormuz standoff persists after an interim MoU collapsed, Ukraine's talks produce prisoner swaps rather than territory deals, and Sudan's army chief demands that the RSF disarm before any truce. In Israel, Eisenkot's government governs only through abstentions, and in Yemen a sealed checkpoint at Taiz shows how control of a single road can decide a humanitarian crisis. Culture and archaeology offer a counterpoint, with UNESCO's lists and the Luxor tomb showing how states and scholars use the past to claim continuity and prestige.",
+    "omens": [
+      {"title": "Truces without enforcement", "detail": "Stories 1, 3 and 4: the Islamabad MoU collapsed within about a month, Ukraine's talks yield swaps but no settlement, and Burhan's disarm-first demand shows that outside truce pressure has little purchase while a side believes it is advancing."},
+      {"title": "Weak governments, strong consequences", "detail": "Stories 2 and 5: Eisenkot's 58-50 minority government depends on abstentions, while the closure of the al-Hanjar checkpoint shows how control of one access route can shape the fate of a whole city."},
+      {"title": "Chokepoints and coercion", "detail": "Stories 1 and 5: Hormuz mining and the US blockade, and the Taiz siege and Red Sea exposure, show that control of routes is the real lever in the Gulf and Yemen."},
+      {"title": "Heritage as soft power", "detail": "Stories 6 and 7: China hosted UNESCO's session with 60 inscriptions, and Egypt's announcement of an intact 17th Dynasty tomb drew wide coverage; both show states using the past for prestige."}
+    ],
+    "method": "Huginn searched today's news first. Muninn then flew one memory flight per story, in parallel, to find what led up to it, while the UPSC and FSOT researchers wrote exam lenses and desks. Odin's counsel combines both ravens' reports. The ravens use live web search, so check early figures against the linked sources."
+  }
+}
