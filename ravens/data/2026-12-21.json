@@ -1,0 +1,614 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T00:50:00.000Z",
+  "huginn": {
+    "date": "2026-12-21",
+    "overview": "The world is in a holding pattern into the year-end. Great-power summitry (Trump and Xi in Miami) produced warm optics and few agreements. The Ukraine and Iran/Gulf tracks are stalled, and Sudan's war continues with no truce in sight. The cultural and archaeological news (a Luxor tomb, UNESCO's intangible heritage lists) is a counterpoint to the standoffs.",
+    "stories": [
+      {
+        "headline": "Trump and Xi meet at the Miami G20 with warm optics but few agreements",
+        "category": "geopolitics",
+        "region": "East Asia / United States",
+        "summary": "Trump and Xi Jinping held a long dinner meeting (about 2.5 hours, per the White House) on the sidelines of the G20 in Miami (Doral) in mid-December. Chinese readouts say Trump reaffirmed that US Taiwan policy is unchanged and that there was movement on chips. The trade truce expires on 10 January 2027. Trump said on 10 December it would be extended and Beijing's commerce ministry has said it is working toward an extension, but no new end date or formal text has been reported. Brazil declined to sign the summit's 'Doral Declaration', partly over climate language.",
+        "analysis": "Both leaders gain from stability. Washington wants Chinese soybean purchases and a calm supply chain for rare earths. Beijing wants relief on chip export controls and reassurance on Taiwan. The truce has been extended in short increments (a two-month extension in September), which shows how little has been settled on chips, rare earths and tariffs. The Brazil split shows that G20 consensus on climate is eroding under a US-hosted summit. For UPSC and FSOT, this is a case study in managed rivalry and transactional great-power diplomacy.",
+        "watch": "Whether a formal extension of the 10 January truce is announced, and whether Beijing's chip and Taiwan readouts are matched by a White House statement.",
+        "sources": [
+          {"name": "SCMP", "url": "https://scmp.com/news/china/diplomacy/article/3378269/xi-trump-talk-chip-exports-and-taiwan-dinner-our-g20-takeaways"},
+          {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china"},
+          {"name": "Irish Times", "url": "https://www.irishtimes.com/world/asia-pacific/2026/12/18/g20-summit-puts-a-spring-in-chinas-step/"}
+        ]
+      },
+      {
+        "headline": "Putin's year-end press conference gives no timeline for ending the Ukraine war",
+        "category": "geopolitics",
+        "region": "Europe / Russia",
+        "summary": "At his annual year-end press conference on 10 December, Putin gave no timeline for ending the war. He held to maximalist terms, including that Kyiv drop its NATO aspirations and cede territory Moscow claims, and he praised Russia's nuclear arsenal. The Kremlin had said on 7 December that no new US-Russia-Ukraine round was agreed before the New Year. Ukrainian, US and European officials have meanwhile discussed security guarantees and a path to a settlement, and Kushner has warned of 'significant challenges'. Ukraine's commander-in-chief has rejected claims that Russian victory is inevitable.",
+        "analysis": "Moscow is using the US-led process to split Washington from Europe, and is trying to keep Europeans out of the room. Europe is building its own framework, including a sanctions snapback idea reported by Politico. The central gap has not moved. Russia wants territory and neutrality for Ukraine, while Kyiv and its European backers want binding security guarantees. Trump's earlier hopes of a quick deal have faded, and the war now depends on battlefield and economic endurance.",
+        "watch": "Whether any trilateral round is scheduled for January, and whether Europe gets a formal seat in the talks.",
+        "sources": [
+          {"name": "Al Jazeera", "url": "https://aljazeera.com/news/2026/12/10/putins-year-in-review-in-russia-what-are-the-key-takeaways"},
+          {"name": "Al Jazeera", "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"},
+          {"name": "Kyiv Independent", "url": "https://kyivindependent.com/putin-uses-year-end-press-conference-to-double-down-on-war-threaten-nato-and-invoke-roman-empire/"}
+        ]
+      },
+      {
+        "headline": "Iran moves to 'break' the US naval blockade as US-Iran talks stay frozen",
+        "category": "geopolitics",
+        "region": "Middle East / Gulf",
+        "summary": "Al Jazeera's live coverage of 16 December reports that Iran's armed forces received orders to break the US blockade of its ports. An Iranian official said the process had begun but would be gradual. Iran International reports a widening of attacks on shipping. Qatar said on 1 December that it is still trying to revive US-Iran talks after months of deadlock. The sides remain far apart, chiefly over the Strait of Hormuz. The blockade was reinstated on 14 July 2026, after a ceasefire in April and a memorandum of understanding in June.",
+        "analysis": "The conflict began with US and Israeli attacks on Iran in February and is now a contest over control of Gulf sea lanes. Washington says oil flows are close to pre-war levels, which weakens the case for urgency. Tehran uses threats to shipping as its main leverage. Qatar is the main mediator. For India, a major buyer of Gulf oil and energy, Hormuz is a direct economic concern.",
+        "watch": "Any naval incident that tests the blockade, and whether Qatar can convene a new round of US-Iran talks.",
+        "sources": [
+          {"name": "Al Jazeera", "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out"},
+          {"name": "Khaleej Times", "url": "https://www.khaleejtimes.com/mena/mediator-qatar-efforts-to-revive-us-iran-talks-ongoing"},
+          {"name": "Iran International", "url": "https://iranintl.com/en/202612174575"}
+        ]
+      },
+      {
+        "headline": "Sudan's army chief rejects ceasefire proposals unless the RSF disarms first",
+        "category": "geopolitics",
+        "region": "Africa / Sudan",
+        "summary": "Army chief Abdel Fattah al-Burhan said on 10 December that he rejects international ceasefire proposals unless the Rapid Support Forces (RSF) disarm first. Fighting continues in Kordofan and Blue Nile, and reports say senior RSF commanders and intelligence officials have defected. One regional digest reports that the Quintet mechanism convened technical consultations in Kigali in mid-December, with the civilian coalition Somoud taking part. Türkiye and seven other countries have warned against military escalation.",
+        "analysis": "Burhan's precondition effectively rules out a truce. It treats the RSF as a rebel force to be dismantled, not an equal party. The war is also a proxy contest, in which outside powers back the two sides. Humanitarian conditions are among the worst in the world. Defections suggest the RSF may be weakening, but that may lead to more fighting, not less.",
+        "watch": "The outcome of any Kigali consultations and whether more RSF commanders defect.",
+        "sources": [
+          {"name": "War History / Sudan timeline", "url": "https://warhistory.org/maps/sudan/2026-12-10/in-omdurman-army-chief-burhan-rejects-ceasefire-proposals-unless-the-rsf-disarms-first"},
+          {"name": "Africa Center for Strategic Studies", "url": "https://africacenter.org/daily-media-review/africa-media-review-for-december-14-2026/"}
+        ]
+      },
+      {
+        "headline": "Europe and West Africa move to re-engage the Alliance of Sahel States",
+        "category": "geopolitics",
+        "region": "Africa / Sahel",
+        "summary": "The Critical Threats Africa File for 17 December reports that the European Union and West African blocs are advancing separate efforts to re-engage the Alliance of Sahel States (AES: Mali, Burkina Faso, Niger). Iran's foreign minister Abbas Araghchi toured countries in northwest Africa from 13 to 15 December. Separately, the WHO chief called for an Ebola truce in DR Congo on 16 December.",
+        "analysis": "The AES states left ECOWAS and turned from France toward Russia. Both Europe and ECOWAS now want to rebuild working ties on security and trade, and are competing with Russia, Türkiye, Iran and the Gulf states for influence. Iran's outreach shows Tehran looking for diplomatic ground while under blockade. The main source for these items is a single analytic digest, so details should be checked against the linked sources.",
+        "watch": "Whether any formal EU or ECOWAS delegation is received in Bamako, Ouagadougou or Niamey.",
+        "sources": [
+          {"name": "Critical Threats", "url": "https://www.criticalthreats.org/analysis/iran-libya-aes-niger-ghana-sudan-rsf-ethiopia-egypt-saudi-arabia-jubbaland-puntland-somalia-haftar-russia-france-turkey-algeria-drc-iscap-adf-ecowas-eu"},
+          {"name": "Africanews", "url": "https://www.africanews.com/amp/2026/12/14/west-african-leaders-agree-to-normalize-ties-with-army-led-sahel-states/"}
+        ]
+      },
+      {
+        "headline": "UNESCO's henna listing brings India's intangible heritage tally to 17",
+        "category": "culture",
+        "region": "Global / South Asia",
+        "summary": "At the 21st session of UNESCO's Intergovernmental Committee for the Safeguarding of Intangible Cultural Heritage in Xiamen, China (30 November to 5 December), the multinational 'Henna: Rituals, Aesthetic and Social Practices' listing was reported on 3 December to include India, taking India's total to 17 elements. The session's other listings include the pilgrimage to the Black Christ of Esquipulas (Guatemala and Panama) and, per Time Out, Chinese cuisine's cooking and food-preparation practices. India's previous addition, Deepavali, came in December 2025 at the 20th session in New Delhi's Red Fort.",
+        "analysis": "Multinational nominations such as henna are the preferred route because they present culture as shared across borders. They also let states use heritage diplomacy for soft power. China's hosting and its own listing reflect Beijing's growing role in UNESCO. The Convention for the Safeguarding of the Intangible Cultural Heritage (2003) is a frequent exam topic. Sources differ on India's earlier count, but both reach 17.",
+        "watch": "India's nominations for the next cycle and any further Indian elements announced.",
+        "sources": [
+          {"name": "All India Radio (News on AIR)", "url": "https://newsonair.gov.in/unesco-inscribes-henna-rituals-and-practices-on-representative-list-of-intangible-cultural-heritage-of-humanity/"},
+          {"name": "Time Out", "url": "https://www.timeout.com/news/these-cultural-traditions-are-now-unesco-protected-from-henna-to-chinese-food-120926"},
+          {"name": "Swarajya", "url": "https://swarajyamag.com/news-brief/unesco-inscribes-henna-traditions-on-intangible-heritage-list-taking-indias-global-cultural-tally-to-17"}
+        ]
+      },
+      {
+        "headline": "Egypt announces the tomb of Teti-Nefer, a 17th Dynasty governor, near Hatshepsut's temple",
+        "category": "history",
+        "region": "Egypt / Luxor",
+        "summary": "Egypt's Ministry of Tourism and Antiquities announced on 12 December the tomb of Teti-Nefer, a local governor (haty-a) of the 17th Dynasty (about 1580 to 1550 BCE), in Eastern Asasif on Luxor's West Bank near Deir el-Bahari. A joint Supreme Council of Antiquities and Zahi Hawass Foundation mission found it. Finds include a mummy in a feather-patterned rishi coffin, four canopic jars with Four Sons of Horus lids in a wooden chest, and rare wooden furniture, including a bed frame and a seat. Reports differ on how intact the tomb is, and the coffin is damaged. The finds are planned for display at the Egyptian Museum in Tahrir Square.",
+        "analysis": "The 17th Dynasty ruled Thebes while the Hyksos held the north of Egypt. It led the war of liberation that the 18th Dynasty completed, and so it is a hinge between the Second Intermediate Period and the New Kingdom. Its burials are scarce in museums, so even a modest provincial tomb helps fill gaps in the evidence. Egypt's announcements also support its tourism and the Grand Egyptian Museum drive.",
+        "watch": "Publication of the inscriptions and any link between Teti-Nefer and a particular king.",
+        "sources": [
+          {"name": "Greek Reporter", "url": "https://greekreporter.com/2026/12/15/tomb-teti-nefer-rare-egyptian-burial-treasures/"},
+          {"name": "Archaeology Magazine", "url": "https://archaeologymag.com/2026/12/tomb-of-egyptian-governor-near-hatshepsuts-temple/"},
+          {"name": "The History Blog", "url": "https://www.thehistoryblog.com/archives/date/2026/12/13"}
+        ]
+      }
+    ],
+    "threads_to_watch": [
+      "US-China trade truce expiry on 10 January 2027",
+      "Ukraine peace talks and Europe's seat at the table",
+      "Strait of Hormuz and the US blockade of Iran",
+      "Qatar mediation between the US and Iran",
+      "Sudan ceasefire and RSF defections",
+      "Alliance of Sahel States and the EU and ECOWAS",
+      "UNESCO heritage diplomacy and India's nominations"
+    ],
+    "notes": "Little news was dated 21 December itself, so these are stories from the past one to two weeks that are still developing. Gaza and Indo-Pacific coverage is thin today because no firmly dated December 2026 items were found. The Sahel story rests mainly on one analytic digest, reports differ on how intact the Teti-Nefer tomb is, and the exact date and form of India's henna listing varies between sources. Check the linked articles before quoting figures or dates."
+  },
+  "muninn": {
+    "date": "2026-12-20",
+    "overview": "Almost every story today is a deadline or standoff inherited from earlier deals that never settled the underlying dispute: the US-China truce, the Iran ceasefire and blockade, Putin's 2022-24 terms, and Burhan's disarm-first line. Diplomacy is thin while leverage is being tested on the ground and at sea. Meanwhile, middle powers (Iran, ECOWAS, EU states) are repositioning in the Sahel as Western influence recedes.",
+    "on_this_day": {
+      "year": "1991",
+      "event": "On 21 December 1991 leaders of 11 former Soviet republics signed the Alma-Ata Declaration, confirming the end of the USSR and the Commonwealth of Independent States; Gorbachev resigned four days later.",
+      "why_it_matters": "The dissolution of the Soviet Union underlies Putin's grievances and his claims over Ukraine, which are central to story 2."
+    },
+    "memories": [
+      {
+        "story": 1,
+        "yesterday": "Trump and Xi held a roughly 2.5-hour closed-door dinner at Doral on 15 December, with no public remarks. Trump said the truce would be extended, but Beijing's readout skipped the truce, rare earths and AI safeguards. The G20 closed with a Doral Declaration backed by 19 of 21 members, and Brazil declined to endorse it.",
+        "backstory": "The tariff escalation of 2025 was frozen by the Trump-Xi meeting in Busan on 30 October 2025, which set up a one-year truce trading Chinese rare-earth export curbs against reduced US tariffs and fentanyl-related measures. That truce is the scaffolding of the relationship, and it runs out on 10 January 2027. Washington wants chips, rare earths and AI guardrails on the table, while Beijing wants export controls eased and Taiwan language softened. The pattern is warm summit optics with thin written commitments, which leaves both sides holding leverage into the January deadline.",
+        "precedent": "The Buenos Aires G20 dinner of 1 December 2018 produced a 90-day tariff truce that collapsed in May 2019 when the sides could not agree on text. It shows that a hospitable dinner and a headline pause do not settle structural disputes, and that the deadline itself becomes the crisis.",
+        "timeline": [
+          {"date": "2025-10-30", "event": "Trump and Xi meet in Busan and agree a one-year trade truce"},
+          {"date": "2026-12-10", "event": "Trump says the truce expiring 10 January 2027 will be extended; China does not confirm"},
+          {"date": "2026-12-15", "event": "Trump and Xi dine for about 2.5 hours at Doral on the G20 sidelines"},
+          {"date": "2026-12-15", "event": "G20 adopts the Doral Declaration without Brazil's endorsement"},
+          {"date": "2027-01-10", "event": "Truce deadline"}
+        ],
+        "sources": [
+          {"name": "Al-Monitor, Trump and Xi take centre stage as truce nears expiry", "url": "https://al-monitor.com/originals/2026/12/trump-xi-take-centre-stage-g20-trade-truce-nears-expiry"},
+          {"name": "Korea JoongAng Daily, VIP treatment but few agreements", "url": "https://www.koreajoongangdaily.com/world/trump-and-xi-keep-up-the-vip-treatment-but-actual-agreements-remain-scarce/13025550"},
+          {"name": "Asia Times, Trump-Xi meal signals calm", "url": "https://asiatimes.com/2026/12/trump-xi-meal-signals-calm-but-us-china-tensions-havent-gone-away/"},
+          {"name": "Latin Times, Brazil rejects Doral Declaration", "url": "https://www.latintimes.com/g20-summit-brazil-rejects-doral-declaration-trump-xi-truce-602874"}
+        ]
+      },
+      {
+        "story": 2,
+        "yesterday": "At his 10 December year-end news conference Putin gave no timeline for ending the war, saying Russia will take all of Donetsk and that the question is when. He predicted the war would end within months if the West cut aid to Ukraine, touted Russia's nuclear arsenal, and vowed to strengthen forces in Kaliningrad. Coverage noted no mention of US-mediated talks, and no new trilateral round is expected before the New Year.",
+        "backstory": "After the February 2022 invasion, the Istanbul talks of spring 2022 failed, and Putin has since pointed to them as proof that the West sabotaged a deal. In June 2024 he set out terms that include Ukrainian withdrawal from four claimed regions and a renunciation of NATO membership, and he has stayed with them. The Trump administration's diplomacy since 2025, including the Alaska summit in August 2025, has not shifted those demands. Moscow's strategy rests on the belief that time and battlefield attrition favour it.",
+        "precedent": "The Korean War armistice talks (1951-53) dragged on for two years while fighting continued, because each side bargained from the front line it was still trying to move. It suggests Putin's refusal to give a timeline reflects a bet that territorial gains will improve his terms.",
+        "timeline": [
+          {"date": "2022-02-24", "event": "Russia launches full-scale invasion of Ukraine"},
+          {"date": "2022-03/04", "event": "Istanbul negotiations collapse"},
+          {"date": "2024-06-14", "event": "Putin sets out maximalist terms including NATO renunciation"},
+          {"date": "2025-08-15", "event": "Trump-Putin summit in Alaska"},
+          {"date": "2026-12-10", "event": "Year-end press conference with no timeline for ending the war"}
+        ],
+        "sources": [
+          {"name": "Euronews, Putin gives no timeline", "url": "https://www.euronews.com/2026/12/10/putin-gives-no-timeline-to-end-war-on-ukraine-in-marathon-end-of-year-news-conference"},
+          {"name": "Al Jazeera, key takeaways", "url": "https://aljazeera.com/news/2026/12/10/putins-year-in-review-in-russia-what-are-the-key-takeaways"},
+          {"name": "Kyiv Independent", "url": "https://kyivindependent.com/putin-uses-year-end-press-conference-to-double-down-on-war-threaten-nato-and-invoke-roman-empire/"},
+          {"name": "Daily Sabah, Putin sticks to war terms", "url": "https://www.dailysabah.com/world/europe/putin-sticks-to-ukraine-war-terms-signals-talks-but-no-compromise"}
+        ]
+      },
+      {
+        "story": 3,
+        "yesterday": "On about 14 December Iranian state TV declared that breaking the blockade had begun, and on 16 December Iran's top security official said the armed forces had been ordered to challenge it. Al Jazeera's analysis (18 December) suggests Tehran aims to make the blockade economically and politically unsustainable for Washington rather than to defeat the US Navy. The USS George H.W. Bush's deployment was extended a third time.",
+        "backstory": "The US began blockading Iranian ports in April 2026 after the Islamabad talks collapsed, following Iran's restrictions on Hormuz shipping during the war. Pakistan and Qatar helped secure the April ceasefire and a June interim deal, under which the blockade was lifted, but the arrangement unravelled and the blockade returned in July. Iran has called the blockade an act of war and demands that it be lifted, along with release of frozen assets, before direct talks resume. Qatar keeps mediating.",
+        "precedent": "The Anglo-American naval blockade of Germany in 1914-19 and the 1962 Cuban quarantine show opposite ends of the logic. A blockade is a slow economic weapon, but contesting it at sea raises the risk of an incident that escalates quickly. The question is whether either side prefers a clash to a face-saving deal.",
+        "timeline": [
+          {"date": "2026-04-12", "event": "Islamabad talks collapse; US begins blockading Iranian ports the next day"},
+          {"date": "2026-06", "event": "Interim US-Iran understanding; blockade lifted"},
+          {"date": "2026-07-14", "event": "Blockade reinstated"},
+          {"date": "2026-11-21", "event": "Iran says it held talks with Qatari mediators and presents its conditions"},
+          {"date": "2026-12-16", "event": "Iran says it has begun to break the blockade"}
+        ],
+        "sources": [
+          {"name": "Al Jazeera, Iran says it has begun to break the US naval blockade", "url": "https://aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options"},
+          {"name": "Al Jazeera, How long can US hold out in Hormuz", "url": "https://aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade"},
+          {"name": "Al Jazeera, Iran-Qatar mediator talks", "url": "https://aljazeera.com/news/2026/11/21/iran-says-held-talks-with-qatari-mediators-urges-us-to-accept-conditions"},
+          {"name": "NPR, Islamabad talks collapse", "url": "https://www.npr.org/2026/04/12/nx-s1-5782538/u-s-iran-peace-talks-islamabad-collapse"}
+        ]
+      },
+      {
+        "story": 4,
+        "yesterday": "Around 10 December Burhan again rejected international ceasefire proposals unless the RSF first gathers in designated areas and disarms, and said military operations would continue. This comes as high-level RSF commanders keep defecting to the army, which strengthens his belief that he can win without a truce.",
+        "backstory": "The war began in April 2023 as a power struggle between Burhan's army and Hemedti's RSF. The US-backed Quad plan of September 2025 proposed a three-month humanitarian truce followed by nine months of political talks. The RSF accepted it in November 2025, while Burhan called it the worst yet and objected to a UAE role, because the UAE is accused of backing the RSF. The army has since gained ground in Kordofan, and defections from the RSF, starting with Abu Aqla Kaikel in October 2024, have grown through 2026. Burhan has said any peace must begin with the RSF leaving urban areas.",
+        "precedent": "Sri Lanka in 2009 is the cautionary parallel. A government that believes it is winning refuses a pause and pursues total victory, at a heavy cost to civilians. A closer comparison may be the many Sudanese ceasefires since 2023 that have collapsed over sequencing, meaning who disarms first.",
+        "timeline": [
+          {"date": "2023-04-15", "event": "War breaks out between the army and RSF"},
+          {"date": "2024-10", "event": "RSF commander Abu Aqla Kaikel defects to the army"},
+          {"date": "2025-11-23", "event": "Burhan rejects the Quad plan as 'the worst yet'; RSF has accepted it"},
+          {"date": "2026-11-30", "event": "AP reports high-level RSF defections thinning its ranks"},
+          {"date": "2026-12-10", "event": "Burhan again conditions any ceasefire on RSF disarming first"}
+        ],
+        "sources": [
+          {"name": "Sudan Tribune, 11 December 2026", "url": "https://sudantribune.com/article/322211"},
+          {"name": "Al Jazeera, Burhan rejects Quad truce proposal", "url": "https://www.aljazeera.com/news/2025/11/24/sudan-army-chief-rejects-truce-proposal-citing-uae-role"},
+          {"name": "PBS, top paramilitary commander defects", "url": "https://www.pbs.org/newshour/world/a-top-paramilitary-commander-defects-to-sudans-military-as-war-enters-4th-year"},
+          {"name": "Washington Institute, RSF defections a turning point", "url": "https://www.washingtoninstitute.org/policy-analysis/rsf-defections-turning-point-sudans-war"}
+        ]
+      },
+      {
+        "story": 5,
+        "yesterday": "Nine EU states wrote to the Commission around 1 December asking it to resume cooperation with the AES. On 13 December ECOWAS leaders in Abuja renewed Lansana Kouyate's mandate to negotiate with Burkina Faso, Mali and Niger until June 2027, and agreed to normalise ties. From 13 to 15 December Iran's Araghchi toured Libya and Niger, and in Niamey held the first joint Iran-AES foreign ministers' meeting, launching a 'strategic partnership'.",
+        "backstory": "The juntas took power in Mali (2020-21), Burkina Faso (2022) and Niger (July 2023), expelled French forces and turned towards Russia. They formed the Alliance of Sahel States in September 2023, became a confederation in 2024, and left ECOWAS formally in January 2025. Europe cut or froze much aid and cooperation, but jihadist violence and migration routes keep the region strategically important. Germany, Italy and Spain are among the states now pressing for a pragmatic reset, with human rights groups urging conditions. Iran's arrival shows that other powers are filling the gap.",
+        "precedent": "Western engagement with the Taliban and with the Burmese junta after earlier isolation shows that non-recognition rarely removes a regime and tends to push it towards rival patrons. It suggests that re-engagement is as much about regaining influence as about approval.",
+        "timeline": [
+          {"date": "2023-07", "event": "Coup in Niger; AES formed in September"},
+          {"date": "2024-07", "event": "AES becomes a confederation"},
+          {"date": "2025-01", "event": "Mali, Burkina Faso and Niger formally leave ECOWAS"},
+          {"date": "2026-12-01", "event": "Nine EU states urge the Commission to resume cooperation with the AES"},
+          {"date": "2026-12-13", "event": "ECOWAS extends Kouyate's mandate to June 2027 and agrees to normalise ties"},
+          {"date": "2026-12-14", "event": "Araghchi meets AES ministers in Niamey"}
+        ],
+        "sources": [
+          {"name": "AllAfrica (FR), nine EU members ask Commission to re-engage AES", "url": "https://fr.allafrica.com/stories/202612020241.html"},
+          {"name": "Africanews, West African leaders agree to normalise ties", "url": "https://www.africanews.com/amp/2026/12/14/west-african-leaders-agree-to-normalize-ties-with-army-led-sahel-states/"},
+          {"name": "Africanews, Iran and Sahel states pledge closer ties", "url": "https://www.africanews.com/2026/12/14/iran-and-sahel-states-pledge-to-strengthen-ties-at-niamey-meeting/"},
+          {"name": "Al Jazeera, Araghchi visits Libya, Niger", "url": "https://aljazeera.com/news/2026/12/13/araghchi-visits-libya-niger-why-is-iran-courting-tripoli-and-the-sahel"}
+        ]
+      },
+      {
+        "story": 6,
+        "yesterday": "At the 21st session of the Intergovernmental Committee in Xiamen (which ran roughly 30 November to 5 December), the multinational henna inscription was reported to be extended to include India, announced about 3 to 4 December. India's delegation was led by Sandhya Purecha of the Sangeet Natak Akademi.",
+        "backstory": "'Henna: rituals, aesthetic and social practices' was first inscribed in 2024 on UNESCO's Representative List, nominated by 16 Arab countries. Mehndi is central to South Asian weddings and festivals, and India's accession fits the way UNESCO now encourages shared traditions to be recognised jointly, rather than as national possessions. The addition takes India to 17 elements on the list.",
+        "precedent": "The multinational inscription of Nowruz in 2009 (and its extension later) shows that shared heritage can build soft-power links across borders. Disputed ownership claims, as with kimchi or couscous, show the flip side.",
+        "timeline": [
+          {"date": "2024-12", "event": "Henna rituals inscribed on the Representative List (19th session)"},
+          {"date": "2026-11-30", "event": "21st committee session opens in Xiamen"},
+          {"date": "2026-12-03", "event": "India added to the henna inscription, reportedly making 17 elements"}
+        ],
+        "sources": [
+          {"name": "UNESCO ICH, Henna: rituals, aesthetic and social practices", "url": "https://ich.unesco.org/en/RL/henna-rituals-aesthetic-and-social-practices-02116"},
+          {"name": "UNESCO decision 19.COM 7.B.15", "url": "https://ich.unesco.org/en/decisions/19.COM/7.B.15"},
+          {"name": "Gulf News, 17 nations recognised for henna", "url": "https://gulfnews.com/amp/story/lifestyle%2Ffashion%2Fuae-oman-and-india-among-17-nations-recognised-by-unesco-for-shared-henna-traditions-1.500769982"},
+          {"name": "Swarajya, India's tally to 17", "url": "https://swarajyamag.com/news-brief/unesco-inscribes-henna-traditions-on-intangible-heritage-list-taking-indias-global-cultural-tally-to-17"}
+        ]
+      },
+      {
+        "story": 7,
+        "yesterday": "On 12 December Egypt's Ministry of Tourism and Antiquities announced the tomb of Teti-Nefer, a haty-a (local governor), found by a mission led by Zahi Hawass in the Eastern Asasif near Hatshepsut's temple. It held a mummy in a rishi (feather-pattern) coffin, a chest with four canopic jars, a carved wooden bed frame and a washing seat.",
+        "backstory": "The 17th Dynasty (about 1580-1550 BCE) ruled from Thebes while the Hyksos controlled the Delta, and its kings began the war of liberation. The Theban necropolis on the west bank, including Asasif and Dra Abu el-Naga, has yielded rishi coffins of this era, such as the Met's Coffin of Teti from an Asasif burial. Provincial officials like Teti-Nefer are valuable because they show the administrative life of a divided Egypt. Egypt also uses major announcements to promote tourism, so claims of significance deserve scrutiny until formal publication.",
+        "precedent": "The 1922 discovery of Tutankhamun's tomb shows how a find can reshape public interest in Egypt, though that find was royal, and Teti-Nefer's is notable chiefly as an elite non-royal burial. The nearer comparison is the 17th Dynasty royal burials at Dra Abu el-Naga, which illuminate the run-up to the Hyksos expulsion.",
+        "timeline": [
+          {"date": "c.1580-1550 BCE", "event": "17th Dynasty rules Thebes while the Hyksos hold the north"},
+          {"date": "c.1550 BCE", "event": "Ahmose I expels the Hyksos and begins the New Kingdom"},
+          {"date": "2026-12-12", "event": "Egypt announces the tomb of Teti-Nefer"}
+        ],
+        "sources": [
+          {"name": "The History Blog, tomb of 17th Dynasty official", "url": "https://www.thehistoryblog.com/archives/date/2026/12/13"},
+          {"name": "Archaeology Wiki", "url": "https://www.archaeology.wiki/blog/2026/12/14/intact-tomb-of-a-17th-dynasty-official-discovered/"},
+          {"name": "Greek Reporter", "url": "https://greekreporter.com/2026/12/15/tomb-teti-nefer-rare-egyptian-burial-treasures/"},
+          {"name": "Met Museum, Coffin of Teti", "url": "https://www.metmuseum.org/art/collection/search/552356"}
+        ]
+      }
+    ],
+    "notes": "Background dates and precedents (the Busan truce, the Alma-Ata Declaration, historical parallels) come from general knowledge rather than fetched pages. The Kigali consultations in story 4 are reported by one regional digest only. The 14 July blockade reinstatement and the February war start come from Huginn's sourcing. The date of India's henna listing varies between 3 and 4 December in reports, and UNESCO's own 2026 decision text was not located."
+  },
+  "exam": {
+    "upsc": {
+      "lenses": [
+        {
+          "story": 1,
+          "papers": ["GS2", "Prelims"],
+          "topics": ["Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests", "Effect of policies and politics of developed and developing countries on India's interests"],
+          "angle": "US-China managed rivalry shapes tariffs, chip export controls and supply-chain shifts that India hopes to benefit from, but a US-China thaw can also cut India's leverage as an alternative partner. Brazil's refusal to sign over climate language shows G20 consensus is fraying, which matters after India's consensus-based 2023 Delhi Declaration.",
+          "static": "G20: founded 1999 (finance track), leaders' summits since 2008; no permanent secretariat, run by a rotating presidency and troika; African Union admitted 2023.",
+          "facts": [
+            "G20 has no permanent secretariat; the rotating presidency sets the agenda, supported by the previous and next presidencies (troika).",
+            "India held the G20 presidency in 2022-23; the New Delhi summit in September 2023 adopted a leaders' declaration by consensus.",
+            "The African Union was admitted as a permanent G20 member at the 2023 New Delhi summit.",
+            "The US holds the 2026 G20 presidency, with the leaders' summit at Doral, Miami, per the story."
+          ],
+          "mcq": {
+            "question": "Consider the following statements about the G20:\n1. It has a permanent secretariat headquartered in Geneva.\n2. The African Union became a full member at the 2023 New Delhi summit.\nWhich of the statements given above is/are correct?",
+            "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+            "answer": 1,
+            "explain": "The G20 has no permanent secretariat; presidency rotates. The African Union was admitted as a permanent member at the 2023 New Delhi summit."
+          },
+          "mains": "US-China summitry increasingly produces 'warm optics but few agreements'. Analyse its implications for India's trade, technology and strategic choices, and suggest how India should hedge. (150 words)"
+        },
+        {
+          "story": 2,
+          "papers": ["GS2", "Prelims"],
+          "topics": ["Effect of policies and politics of developed and developing countries on India's interests", "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests"],
+          "angle": "A prolonged Ukraine war keeps energy and fertiliser prices volatile and tests India's balancing between Russia (oil, defence supplies) and the West. Any European security-guarantee architecture or sanctions tightening directly affects India's Russian crude purchases and defence payment channels.",
+          "static": "NATO and the North Atlantic (Washington) Treaty 1949, Article 5 collective defence; Budapest Memorandum 1994; India's strategic autonomy.",
+          "facts": [
+            "NATO was founded by the North Atlantic (Washington) Treaty of 1949; Article 5 provides for collective defence.",
+            "Finland joined NATO in April 2023 and Sweden in March 2024.",
+            "Under the 1994 Budapest Memorandum Ukraine gave up Soviet-era nuclear weapons in return for security assurances.",
+            "At Samarkand in September 2022 PM Modi told Putin 'today's era is not of war'."
+          ],
+          "mcq": {
+            "question": "Consider the following statements:\n1. Article 5 of the North Atlantic Treaty provides for collective defence.\n2. Finland and Sweden both became NATO members after 2022.\nWhich of the statements given above is/are correct?",
+            "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+            "answer": 2,
+            "explain": "Article 5 is NATO's collective-defence clause. Finland joined in 2023 and Sweden in 2024."
+          },
+          "mains": "Examine how the prolonged Russia-Ukraine war and talk of European security guarantees test India's doctrine of strategic autonomy. (250 words)"
+        },
+        {
+          "story": 3,
+          "papers": ["GS2", "GS3", "Prelims"],
+          "topics": ["Effect of policies and politics of developed and developing countries on India's interests", "Indian Diaspora; India and its neighbourhood relations", "Energy security; infrastructure: energy"],
+          "angle": "India imports most of its crude and a large share of LNG from the Gulf, nearly all via the Strait of Hormuz, so a naval blockade or Iranian counter-moves threaten supply, freight and insurance costs and the safety of Indians in the Gulf. It also clouds the Chabahar route to Afghanistan and Central Asia.",
+          "static": "Strait of Hormuz geography; JCPOA 2015 and US withdrawal 2018; freedom of navigation under UNCLOS; Chabahar port.",
+          "facts": [
+            "The Strait of Hormuz links the Persian Gulf with the Gulf of Oman; roughly a fifth of global oil consumption passes through it.",
+            "The JCPOA was signed in 2015; the US withdrew from it in 2018.",
+            "India Ports Global signed a 10-year contract in May 2024 to operate Iran's Shahid Beheshti terminal at Chabahar.",
+            "UNCLOS Part III guarantees transit passage through straits used for international navigation."
+          ],
+          "mcq": {
+            "question": "The Strait of Hormuz connects which of the following water bodies?",
+            "options": ["Persian Gulf and Gulf of Oman", "Red Sea and Gulf of Aden", "Red Sea and Mediterranean Sea", "Arabian Sea and Bay of Bengal"],
+            "answer": 0,
+            "explain": "Hormuz lies between Iran and Oman and links the Persian Gulf to the Gulf of Oman. The Red Sea-Gulf of Aden link is Bab-el-Mandeb."
+          },
+          "mains": "A prolonged US blockade of Iranian ports and tension around the Strait of Hormuz poses multiple risks to India. Analyse the risks and the policy options available. (250 words)"
+        },
+        {
+          "story": 4,
+          "papers": ["GS2", "Prelims"],
+          "topics": ["India and its neighbourhood relations", "Important International institutions, agencies and fora, their structure, mandate", "Effect of policies and politics of developed and developing countries on India's interests"],
+          "angle": "India's link is indirect: Sudan hosts Indian nationals and Indian firms in oil and pharma, and India evacuated citizens in 2023 under Operation Kaveri. The war also tests the AU and IGAD mediation India backs as a Global South voice, and the humanitarian crisis feeds Red Sea instability.",
+          "static": "Sudan geography (Blue and White Nile confluence at Khartoum); SAF versus RSF conflict since April 2023; AU and IGAD roles; Operation Kaveri.",
+          "facts": [
+            "Fighting between the Sudanese Armed Forces (led by Burhan) and the Rapid Support Forces began on 15 April 2023.",
+            "India evacuated its nationals from Sudan in April 2023 under Operation Kaveri, via Jeddah.",
+            "The Blue Nile, rising at Lake Tana in Ethiopia, meets the White Nile at Khartoum to form the Nile.",
+            "US and Saudi-mediated Jeddah talks in 2023 produced the Jeddah Declaration on civilian protection."
+          ],
+          "mcq": {
+            "question": "The Blue Nile and the White Nile join at which of the following cities to form the main Nile?",
+            "options": ["Juba", "Khartoum", "Aswan", "Port Sudan"],
+            "answer": 1,
+            "explain": "The two Niles meet at Khartoum, Sudan's capital. Juba is in South Sudan, Aswan in Egypt, and Port Sudan is on the Red Sea."
+          },
+          "mains": "The Sudan conflict shows the limits of regional mediation in Africa. Discuss, and examine what role India can play as a Global South partner. (150 words)"
+        },
+        {
+          "story": 5,
+          "papers": ["GS2"],
+          "topics": ["Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests", "Important International institutions, agencies and fora, their structure, mandate"],
+          "angle": "India's link is indirect. The Sahel's coups, jihadist violence and ECOWAS rupture affect Africa's stability, a priority of India's Africa outreach, including Indian peacekeepers, energy and mining interests and the India-Africa Forum Summit.",
+          "static": "ECOWAS (Treaty of Lagos 1975); Alliance of Sahel States and its Confederation (2024); African Union suspension of coup-ridden states.",
+          "facts": [
+            "ECOWAS was founded by the Treaty of Lagos in 1975.",
+            "Mali, Burkina Faso and Niger formed the Alliance of Sahel States in September 2023 (Liptako-Gourma Charter) and a Confederation in July 2024.",
+            "The three states' withdrawal from ECOWAS took effect in January 2025.",
+            "Mali (2020, 2021), Burkina Faso (2022) and Niger (2023) each saw military takeovers."
+          ],
+          "mcq": {
+            "question": "Which one of the following countries is a member of the Alliance of Sahel States?",
+            "options": ["Chad", "Niger", "Mauritania", "Senegal"],
+            "answer": 1,
+            "explain": "The Alliance comprises Mali, Burkina Faso and Niger. Chad, Mauritania and Senegal are not members."
+          },
+          "mains": "Military governments in the Sahel have left ECOWAS and formed their own alliance. Assess the implications for regional integration in Africa and for India's Africa engagement. (150 words)"
+        },
+        {
+          "story": 6,
+          "papers": ["Prelims", "GS1"],
+          "topics": ["Indian culture will cover the salient aspects of Art Forms, Literature and Architecture from ancient to modern times", "Important International institutions, agencies and fora, their structure, mandate"],
+          "angle": "Each inscription raises India's cultural soft power and tourism, and henna's multinational listing reflects a shared South Asian and West Asian tradition. This makes it useful for cultural diplomacy and for the Prelims theme of UNESCO lists and Indian elements.",
+          "static": "UNESCO 2003 Convention for the Safeguarding of the Intangible Cultural Heritage; Representative List versus Urgent Safeguarding List; India's elements.",
+          "facts": [
+            "The UNESCO Convention for the Safeguarding of the Intangible Cultural Heritage was adopted in 2003; India ratified it in 2005.",
+            "Kolkata's Durga Puja was inscribed in 2021 and Gujarat's Garba in 2023.",
+            "Kumbh Mela (2017) and Yoga (2016) are also on India's list of inscribed elements.",
+            "Multinational nominations such as Nowruz are inscribed jointly by several countries."
+          ],
+          "mcq": {
+            "question": "The UNESCO Convention for the Safeguarding of the Intangible Cultural Heritage was adopted in which year?",
+            "options": ["1972", "2003", "2005", "2001"],
+            "answer": 1,
+            "explain": "The ICH Convention was adopted in 2003. 1972 is the World Heritage Convention; 2005 is the Convention on the Diversity of Cultural Expressions."
+          },
+          "mains": "Intangible cultural heritage is a tool of soft power as well as a responsibility. Discuss with reference to India's UNESCO inscriptions. (150 words)"
+        },
+        {
+          "story": 7,
+          "papers": ["GS1", "Prelims"],
+          "topics": ["Indian culture will cover the salient aspects of Art Forms, Literature and Architecture from ancient to modern times"],
+          "angle": "The link to India is indirect and the UPSC syllabus does not cover ancient Egypt, so this is low priority. Its only use is as a general-awareness item and as an example of archaeology and heritage as a tool of tourism and soft power, comparable to India's ASI-led discoveries.",
+          "static": "Ancient Egyptian chronology (Second Intermediate Period, Thebes); Rosetta Stone and decipherment of hieroglyphs; ASI's role in India.",
+          "facts": [
+            "Ancient Thebes corresponds to modern Luxor on the Nile's east and west banks; the Valley of the Kings lies on the west bank.",
+            "The 17th Dynasty ruled from Thebes during the Second Intermediate Period, before the New Kingdom began.",
+            "The Rosetta Stone carries hieroglyphic, Demotic and Greek texts and helped Champollion decipher hieroglyphs in 1822."
+          ],
+          "mcq": {
+            "question": "Ancient Thebes, site of Karnak and the Valley of the Kings, corresponds to which modern Egyptian city?",
+            "options": ["Alexandria", "Giza", "Luxor", "Aswan"],
+            "answer": 2,
+            "explain": "Thebes lies at modern Luxor, site of Karnak and the Valley of the Kings. Giza is near Memphis, and Alexandria was founded by Alexander."
+          },
+          "mains": "How can archaeological discoveries and heritage management be used for cultural diplomacy and tourism? Illustrate with Indian examples. (150 words)"
+        }
+      ],
+      "desk": [],
+      "notes": "Today's India desk could not be compiled: no dated, verifiable India item from 19 to 21 December could be confirmed within the search budget, so no desk questions are given rather than risk wrong facts. Leads to check at the source: the Winter Session of Parliament is listed by PRS as starting on 21 December 2026, and India's henna listing at UNESCO (story 6) is the most recent verified culture item."
+    },
+    "fsot": {
+      "lenses": [
+        {
+          "story": 1,
+          "areas": ["Economics", "U.S. Government, History, and Society"],
+          "angle": "Washington's interests are a durable trade truce, limits on China's access to advanced chips, and unchanged Taiwan policy. Key actors are the White House, USTR, the Commerce Department's Bureau of Industry and Security (export controls), Treasury, and State's East Asia bureau. Chinese readouts say US Taiwan policy is unchanged; treat that as Beijing's account, not a confirmed US statement.",
+          "static": "US-China relations rest on the Three Communiques and the Taiwan Relations Act, while economic leverage runs through tariffs and export controls. G20 outcomes depend on consensus, so single members can block language such as climate text.",
+          "facts": [
+            "The US and China established formal diplomatic relations on 1 January 1979, switching recognition from Taipei to Beijing.",
+            "The Taiwan Relations Act (1979) commits the US to make available defensive arms to Taiwan.",
+            "The Commerce Department's Bureau of Industry and Security administers the Export Administration Regulations, which cover advanced semiconductor exports.",
+            "The G20 began as a finance ministers' forum in 1999; leaders' summits started in 2008 after the financial crisis."
+          ],
+          "mcq": {
+            "question": "Which US agency administers the Export Administration Regulations that restrict exports of advanced semiconductors to China?",
+            "options": ["Office of the US Trade Representative", "Bureau of Industry and Security, Department of Commerce", "Office of Foreign Assets Control, Department of the Treasury", "Federal Communications Commission"],
+            "answer": 1,
+            "explain": "BIS in the Commerce Department writes and enforces the EAR, including chip export controls. USTR handles tariffs and trade negotiations, and OFAC administers financial sanctions."
+          },
+          "essay": "Should the US trade chip export controls for a longer tariff truce with China? Argue for or against."
+        },
+        {
+          "story": 2,
+          "areas": ["World History and Geography", "U.S. Government, History, and Society"],
+          "angle": "The US interest is ending the war on terms that do not reward aggression or weaken NATO, while managing escalation risk with a nuclear power. The White House, State, DoD and the NSC lead diplomacy, and Congress controls aid and sanctions legislation. Putin's demands (no NATO for Ukraine, territorial cession) conflict with Kyiv's and European positions, and Europe's security-guarantee talks are central to any settlement.",
+          "static": "NATO's Article 5 collective defense and the 1994 Budapest Memorandum frame the debate over security guarantees for Ukraine. Russia's demands trace to NATO enlargement and the 2014 annexation of Crimea.",
+          "facts": [
+            "Under the 1994 Budapest Memorandum, Ukraine gave up Soviet-era nuclear weapons in return for assurances from Russia, the US and the UK.",
+            "NATO's Article 5 treats an armed attack on one member as an attack on all; it has been invoked once, after 9/11.",
+            "At the 2008 Bucharest summit NATO said Ukraine and Georgia would become members, with no timeline or membership plan.",
+            "Russia annexed Crimea in March 2014, an act most states and the UN General Assembly did not recognize."
+          ],
+          "mcq": {
+            "question": "In the 1994 Budapest Memorandum, Ukraine agreed to give up the nuclear weapons on its territory in exchange for what?",
+            "options": ["Immediate NATO membership", "Security assurances from Russia, the US and the UK respecting its sovereignty and borders", "A binding UN Security Council mutual defense treaty", "Full membership in the Commonwealth of Independent States"],
+            "answer": 1,
+            "explain": "The Memorandum gave political assurances, not a binding defense guarantee, to respect Ukraine's independence and borders. Ukraine did not gain NATO membership."
+          },
+          "essay": "Should the US support binding Western security guarantees for Ukraine in exchange for territorial concessions? Argue for or against."
+        },
+        {
+          "story": 3,
+          "areas": ["U.S. Government, History, and Society", "World History and Geography", "Economics"],
+          "angle": "US interests are freedom of navigation, curbing Iran's nuclear and missile programs, and protecting energy markets and partners such as Israel and Gulf states. The President directs forces as Commander in Chief (Article II), but Congress holds war powers and sanctions authority. Treasury, State, DoD/CENTCOM and the Navy are key actors, with Qatar acting as mediator.",
+          "static": "The War Powers Resolution of 1973 sets reporting and time limits on presidential use of force, and the Strait of Hormuz is a critical global oil chokepoint. A blockade is generally treated as a belligerent act under the law of armed conflict.",
+          "facts": [
+            "The War Powers Resolution (1973) requires the President to notify Congress within 48 hours of committing forces to hostilities.",
+            "Roughly one fifth of global oil consumption passes through the Strait of Hormuz.",
+            "The 2015 JCPOA limited Iran's nuclear program; the US withdrew in May 2018.",
+            "The Constitution gives Congress the power to declare war and makes the President Commander in Chief."
+          ],
+          "mcq": {
+            "question": "Under the War Powers Resolution of 1973, within what period must the President report to Congress after introducing US forces into hostilities?",
+            "options": ["24 hours", "48 hours", "7 days", "30 days"],
+            "answer": 1,
+            "explain": "The WPR requires a written report within 48 hours. The separate 60-day clock (plus 30 days to withdraw) limits how long forces may stay without authorization."
+          },
+          "essay": "Should Congress vote to authorize or restrict the naval blockade of Iran? Argue for or against."
+        },
+        {
+          "story": 4,
+          "areas": ["World History and Geography", "U.S. Government, History, and Society"],
+          "angle": "US interests are ending mass atrocities and famine, preventing regional spillover into the Red Sea, Chad, South Sudan and the Horn, and limiting Gulf and other outside backers of the warring sides. State's Bureau of African Affairs and Treasury sanctions are the main tools. Burhan's demand that the RSF disarm first stalls the mediation efforts.",
+          "static": "Sudan's war is a power struggle between the Sudanese Armed Forces (SAF) and the paramilitary Rapid Support Forces (RSF), which began in April 2023. It builds on Darfur's legacy and South Sudan's 2011 secession.",
+          "facts": [
+            "The SAF-RSF war began on 15 April 2023 in Khartoum, after disputes over merging the RSF into the army.",
+            "General Abdel Fattah al-Burhan leads the SAF; Mohamed Hamdan Dagalo (Hemedti) leads the RSF.",
+            "South Sudan became independent from Sudan in July 2011, taking most of the oil fields.",
+            "Blue Nile State borders Ethiopia and South Sudan; Kordofan lies in south-central Sudan."
+          ],
+          "mcq": {
+            "question": "Which 2011 event most reshaped Sudan's economy and territory?",
+            "options": ["Darfur gained autonomy under a UN mandate", "South Sudan became independent, taking most of the oil fields", "Eritrea merged with Sudan", "The Nile waters treaty with Egypt was cancelled"],
+            "answer": 1,
+            "explain": "After a 2011 referendum, South Sudan seceded and took most of the oil production, leaving Sudan with a large revenue shortfall."
+          },
+          "essay": "Should the US pressure Gulf partners to stop supporting Sudan's warring parties even at the cost of other cooperation? Argue for or against."
+        },
+        {
+          "story": 5,
+          "areas": ["World History and Geography", "U.S. Government, History, and Society"],
+          "angle": "The US wants counterterrorism access in the Sahel, lower Russian influence, and stability, but US law limits engagement with governments that took power by coup. State's African Affairs bureau and DoD/AFRICOM are the relevant actors. Any US assistance is constrained by the annual appropriations coup restriction.",
+          "static": "Mali, Burkina Faso and Niger, all landlocked, were governed by military juntas after coups and formed the Alliance of Sahel States, leaving ECOWAS. Section 7008 of annual foreign-operations appropriations bars most aid to governments installed by coup.",
+          "facts": [
+            "Mali (2020/2021), Burkina Faso (2022) and Niger (July 2023) all had military takeovers.",
+            "The three states formed the Alliance of Sahel States in 2023 and a confederation in July 2024.",
+            "Their withdrawal from ECOWAS took effect in January 2025.",
+            "The US withdrew its troops from Niger in 2024, ending operations at Air Base 201 near Agadez."
+          ],
+          "mcq": {
+            "question": "Which provision in annual US appropriations law restricts most assistance to a government whose elected leader was deposed by a military coup?",
+            "options": ["Section 7008 coup restriction", "The Leahy Law", "The Glenn Amendment", "The Jackson-Vanik Amendment"],
+            "answer": 0,
+            "explain": "Section 7008 is the coup restriction. The Leahy Law concerns human rights vetting of security units, Glenn concerns nuclear proliferation, and Jackson-Vanik concerns trade and emigration."
+          },
+          "essay": "Should the US relax coup-related aid restrictions to compete with Russia in the Sahel? Argue for or against."
+        },
+        {
+          "story": 6,
+          "areas": ["World History and Geography", "U.S. Government, History, and Society"],
+          "angle": "This is mostly a cultural-diplomacy story, but the context matters. The US announced in 2025 it would leave UNESCO, a step set to take effect at the end of 2026. Cultural heritage supports soft power through State's Bureau of Educational and Cultural Affairs, and the US is not party to the 2003 intangible heritage convention.",
+          "static": "UNESCO's 2003 Convention for the Safeguarding of the Intangible Cultural Heritage governs the Representative List; it is separate from the 1972 World Heritage Convention covering sites. Multinational nominations show shared heritage across borders.",
+          "facts": [
+            "The Convention for the Safeguarding of the Intangible Cultural Heritage was adopted by UNESCO in 2003.",
+            "The 1972 World Heritage Convention covers cultural and natural sites; the US ratified it in 1973.",
+            "UNESCO's Intangible Heritage lists include the Representative List and the List in Need of Urgent Safeguarding."
+          ],
+          "mcq": {
+            "question": "Which UNESCO instrument governs the inscription of practices like henna traditions on the Representative List?",
+            "options": ["1972 World Heritage Convention", "2003 Convention for the Safeguarding of the Intangible Cultural Heritage", "1954 Hague Convention", "1970 Convention on illicit trafficking in cultural property"],
+            "answer": 1,
+            "explain": "The 2003 Convention covers living traditions and rituals. The 1972 Convention covers sites, and the 1954 and 1970 conventions cover armed conflict and trafficking."
+          },
+          "essay": "Should the US stay out of UNESCO and still promote cultural heritage through bilateral programs? Argue for or against."
+        },
+        {
+          "story": 7,
+          "areas": ["World History and Geography", "U.S. Government, History, and Society"],
+          "angle": "The find has little direct policy weight, but it connects to US-Egypt cultural cooperation: the Cultural Property Implementation Act enables import restrictions on Egyptian antiquities under a bilateral agreement. State's Cultural Heritage Center and the Ambassadors Fund for Cultural Preservation support such work, and Egypt uses discoveries for tourism and soft power.",
+          "static": "The 17th Dynasty belongs to the Second Intermediate Period, when Thebes ruled Upper Egypt while the Hyksos held the north. Ahmose I's victory c.1550 BCE began the New Kingdom.",
+          "facts": [
+            "The 17th Dynasty ruled from Thebes (modern Luxor) during the Second Intermediate Period.",
+            "The Hyksos, ruling from Avaris in the Delta, formed the 15th Dynasty.",
+            "Ahmose I expelled the Hyksos and founded the 18th Dynasty and New Kingdom around 1550 BCE.",
+            "Deir el-Bahari on Luxor's west bank holds Hatshepsut's mortuary temple; Asasif is a nearby necropolis."
+          ],
+          "mcq": {
+            "question": "In which period of ancient Egyptian history did the 17th Dynasty, ruling from Thebes, fall?",
+            "options": ["Old Kingdom", "Middle Kingdom", "Second Intermediate Period", "Late Period"],
+            "answer": 2,
+            "explain": "The 17th Dynasty was the last Theban dynasty of the Second Intermediate Period, before Ahmose I reunified Egypt and started the New Kingdom."
+          },
+          "essay": "Should the US prioritize cultural-property agreements with countries like Egypt as a diplomatic tool? Argue for or against."
+        }
+      ],
+      "desk": [
+        {
+          "headline": "Trump signs stopgap bill funding most agencies through March 19",
+          "category": "Government",
+          "areas": ["U.S. Government, History, and Society"],
+          "summary": "Trump signed a continuing resolution on Saturday, December 12, 2026, after the Senate passed it Friday night, hours before a midnight deadline. It funds most federal agencies through March 19, 2027. Veterans Affairs, military construction and the legislative branch got full-year funding. Senate Democrats had blocked a broader year-end package.",
+          "why": "The FSOT tests how appropriations, continuing resolutions and shutdown deadlines work. Revise Congress's power of the purse (Article I, Section 9), the Antideficiency Act, and the difference between regular appropriations, continuing resolutions and omnibus bills.",
+          "facts": [
+            "Most federal agencies are funded through March 19, per PBS.",
+            "VA, military construction and the legislative branch received full-year funding.",
+            "The annual defense bill was dropped from the package; Democrats sought limits on funding for offensive operations in the Iran war."
+          ],
+          "mcq": {
+            "question": "Which constitutional provision is the main basis for Congress's control over federal spending?",
+            "options": ["The Appropriations Clause (Article I, Section 9)", "The Supremacy Clause (Article VI)", "The Take Care Clause (Article II)", "The Commerce Clause (Article I, Section 8)"],
+            "answer": 0,
+            "explain": "Article I, Section 9 says no money may be drawn from the Treasury except through appropriations made by law. Continuing resolutions are one way Congress exercises this power."
+          },
+          "sources": [
+            {"name": "PBS NewsHour: Trump signs bill that keeps the government open and averts shutdown", "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown"},
+            {"name": "NPR: Senate passes stopgap bill", "url": "https://www.npr.org/2026/12/12/nx-s1-6073177/senate-passes-stopgap-bill-narrowly-averting-government-shutdown"}
+          ]
+        },
+        {
+          "headline": "Fed raises rates a quarter point to 4%-4.25% on a 12-0 vote",
+          "category": "Economy",
+          "areas": ["Economics", "Mathematics and Statistics"],
+          "summary": "On December 9, 2026, the FOMC raised the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent. The vote was 12-0. The statement says inflation 'remains elevated' and that the action will help support a timely return to the 2 percent goal.",
+          "why": "Monetary policy tools, the dual mandate and central bank independence are core economics topics. Revise the federal funds rate, how rate changes affect inflation and employment, and reading percentage-point changes.",
+          "facts": [
+            "The FOMC raised the target range by 0.25 percentage points to 4 to 4-1/4 percent.",
+            "The vote was 12-0.",
+            "The Fed's stated inflation goal is 2 percent."
+          ],
+          "mcq": {
+            "question": "The FOMC raised the target range by 0.25 percentage points to 4.00%-4.25%. What was the upper bound of the previous range?",
+            "options": ["3.50%", "3.75%", "4.00%", "4.25%"],
+            "answer": 2,
+            "explain": "Subtracting 0.25 from the new upper bound of 4.25% gives 4.00%. The previous range was 3.75%-4.00%."
+          },
+          "sources": [
+            {"name": "Federal Reserve: FOMC statement, December 9, 2026", "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"}
+          ]
+        },
+        {
+          "headline": "Supreme Court takes up large-capacity magazine bans after hearing AR-15 ban arguments",
+          "category": "Government",
+          "areas": ["U.S. Government, History, and Society"],
+          "summary": "SCOTUSblog reports the justices agreed to decide the constitutionality of large-capacity magazine bans in Davenport v. Association of New Jersey Rifle and Pistol Clubs. Argument is likely in the spring, with a decision by late June or early July. The Court also heard arguments on AR-15-style rifle bans, where the justices appeared divided. On December 16 the Court also vacated a ruling against Alabama's congressional map.",
+          "why": "Second Amendment doctrine and the Court's term calendar are common FSOT topics. Revise District of Columbia v. Heller, McDonald v. Chicago and NYSRPA v. Bruen, and how certiorari works.",
+          "facts": [
+            "The Court granted review in Davenport on large-capacity magazine bans.",
+            "Argument is likely in spring, with a decision by late June or early July.",
+            "The AR-15 ban matter was argued, not decided, and the justices appeared divided.",
+            "On December 16 the Court vacated a lower-court ruling that found Alabama's 2023 congressional map racially discriminatory; Justice Jackson dissented."
+          ],
+          "mcq": {
+            "question": "Which amendment is at issue in the Court's review of magazine and AR-15 bans?",
+            "options": ["First Amendment", "Second Amendment", "Fourth Amendment", "Tenth Amendment"],
+            "answer": 1,
+            "explain": "These cases concern the right to keep and bear arms, which the Second Amendment protects."
+          },
+          "sources": [
+            {"name": "SCOTUSblog: Justices to decide constitutionality of large-capacity magazine bans", "url": "https://www.scotusblog.com/2026/12/supreme-court-to-decide-constitutionality-of-large-capacity-magazines/"},
+            {"name": "SCOTUSblog: Supreme Court appears divided over AR-15 bans", "url": "https://www.scotusblog.com/2026/12/supreme-court-appears-divided-over-whether-bans-on-ar-15-style-semiautomatic-rifles-violate-the-/"},
+            {"name": "SCOTUSblog: Supreme Court vacates ruling on Alabama congressional map", "url": "https://www.scotusblog.com/2026/12/supreme-court-vacates-lower-court-ruling-finding-alabama-congressional-map-to-be-racially-discri/"}
+          ]
+        }
+      ],
+      "notes": "Today's Washington desk has three items instead of five. Coverage dated 19 to 21 December was thin, so the newest verified items are from 9 to 16 December. Items on a Rubio year-end briefing and AUSMIN, and on Haiti's Carrefour evacuations, were left out because they could not be verified. Reports differ slightly on the Senate tally for the stopgap bill, so it is not quoted. Reuters and AP could not be searched, so check linked sources before quoting figures."
+    }
+  },
+  "counsel": {
+    "overview": "Today's stories share one pattern: truces and summit optics that pause a contest without settling it. Trump and Xi dined at Doral with the 10 January trade-truce deadline unresolved, Putin offered no timeline in Ukraine, and Iran says it has begun to challenge the US blockade while Qatar tries to revive talks. In Sudan, Burhan makes RSF disarmament the price of any ceasefire, and in the Sahel middle powers from the EU to Iran are moving into the space left by retreating Western influence. Culture and archaeology, from UNESCO's henna listing to a 17th Dynasty tomb at Luxor, offer a counterpoint in which states and scholars claim continuity and prestige.",
+    "omens": [
+      {"title": "Deadlines are the new diplomacy", "detail": "The US-China truce ends on 10 January 2027 (story 1), and Muninn's 2018 Buenos Aires precedent shows a friendly dinner can precede a collapse. Watch whether the same deadline-driven logic shapes the blockade standoff (story 3)."},
+      {"title": "Sequencing blocks peace", "detail": "Putin's maximalist terms (story 2), Iran's demand that the blockade end before talks (story 3) and Burhan's disarm-first line (story 4) all make the order of concessions the real dispute."},
+      {"title": "Vacuums are filled by third powers", "detail": "Iran's Niamey meeting with the Sahel states and the EU and ECOWAS reset (story 5) come as Iran is under blockade (story 3), showing sanctioned and rival powers seeking partners while Western leverage thins."},
+      {"title": "Heritage as soft power", "detail": "UNESCO's multinational henna listing (story 6) and Egypt's announcement of the Teti-Nefer tomb (story 7) both show states using the past for prestige, tourism and diplomacy."}
+    ],
+    "method": "Huginn searched today's news first. Muninn then flew one memory flight per story, in parallel, to find what led up to it, while the UPSC and FSOT researchers wrote exam lenses and desks. Odin's counsel combines both ravens' reports. The ravens use live web search, so check early figures against the linked sources."
+  }
+}
