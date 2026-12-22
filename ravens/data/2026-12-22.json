@@ -1,0 +1,1257 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T00:36:22.000Z",
+  "huginn": {
+    "date": "2026-12-22",
+    "overview": "The world is still dominated by three unfinished wars: the US-Iran confrontation around the Strait of Hormuz, the Russia-Ukraine war with its stop-start peace diplomacy, and Sudan's civil war. The mood is one of grinding stalemate and holiday-season truce bargaining. Meanwhile year-end archaeology and heritage reviews offer a quieter counterpoint.",
+    "stories": [
+      {
+        "headline": "Hormuz mines and a US blockade keep the Iran war unresolved",
+        "category": "geopolitics",
+        "region": "Middle East / Persian Gulf",
+        "summary": "Al Jazeera's live coverage for 14-16 December 2026 reports Tehran saying eight tankers were struck in the Strait of Hormuz in a single day and Iran moving to 'break' the US blockade of its ports. Earlier in the month CENTCOM said it destroyed an Iranian sea drone laying mines. Pakistan has offered to host fresh US-Iran talks in Islamabad, and Treasury Secretary Bessent has threatened secondary sanctions on countries trading with Iran.",
+        "analysis": "Hormuz carries roughly a fifth of the world's traded oil, so mines and blockades give Iran leverage far beyond its conventional strength. Washington is pairing military pressure with sanctions aimed at Iran's trading partners, which pulls in China, India and the Gulf states. Regional powers urge diplomacy because they bear the spillover. Mediation by a middle power such as Pakistan reflects how little direct US-Iran trust remains.",
+        "watch": "Whether the Islamabad talks offer gets a US and Iranian acceptance, and whether tanker insurance and oil prices keep rising.",
+        "sources": [
+          {
+            "name": "Al Jazeera (live, 16 Dec)",
+            "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out"
+          },
+          {
+            "name": "Al Jazeera (live, 15 Dec)",
+            "url": "https://aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks"
+          },
+          {
+            "name": "Al Jazeera (live, 10 Dec)",
+            "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue"
+          }
+        ]
+      },
+      {
+        "headline": "Ukraine peace diplomacy: weekly Western coordination, Kremlin says no talks before year's end, holiday truces agreed",
+        "category": "geopolitics",
+        "region": "Europe / Russia-Ukraine",
+        "summary": "Ukraine, US and European officials met around 9-10 December to coordinate positions and discuss security guarantees, with Jared Kushner saying the group meets weekly. The Kremlin said on 7 December it had no plans for talks with Ukraine and the US before the end of 2026. After a call between Trump and Putin, short holiday pauses were announced (31 December to 2 January and 6-8 January, with a Christmas pause on 24-26 December reported later), and a prisoner exchange was finalised. Kushner said 'considerable' work remains.",
+        "analysis": "Moscow is using limited, symbolic truces and prisoner swaps to appear flexible while giving no ground on territory, which remains the core sticking point. Kyiv's refusal to cede land and Europe's push for security guarantees make a comprehensive deal unlikely near term. Humanitarian exchanges are the one track that reliably works.",
+        "watch": "Whether the holiday pauses are observed, and whether the prisoner exchange planned for late December goes ahead.",
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+          },
+          {
+            "name": "Al Jazeera: Kushner says considerable work left",
+            "url": "https://aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war"
+          },
+          {
+            "name": "IBTimes UK",
+            "url": "https://www.ibtimes.co.uk/kremlin-putin-proposed-ukraine-ceasefires-new-year-christmas-1838306"
+          }
+        ]
+      },
+      {
+        "headline": "Sudan: army strikes RSF positions in Darfur as Burhan rejects an imposed ceasefire",
+        "category": "geopolitics",
+        "region": "Africa / Sudan",
+        "summary": "Al Jazeera reported on 15 December that Sudan's army bombed the RSF's military headquarters in Nyala, Darfur, and other reports describe army drone strikes on an RSF camp in Darfur that officials say killed at least 160 fighters. Army chief Abdel Fattah al-Burhan has rejected a truce imposed from outside and ties any pause to the RSF disarming. On 10 December Secretary of State Rubio called for an immediate 90-day humanitarian ceasefire. Khartoum accuses Ethiopia of backing the RSF, which Ethiopia denies.",
+        "analysis": "The war has hardened into a contest over who controls Darfur and Kordofan, with both sides believing they can still win militarily. External patrons and supply lines, including accusations against neighbours, make a negotiated settlement harder. Over 25 million people need aid, so every escalation compounds one of the world's largest humanitarian crises.",
+        "watch": "Whether the US-backed 90-day humanitarian truce gains any traction, and the fighting on the Darfur-Kordofan front lines.",
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala"
+          },
+          {
+            "name": "Al Jazeera: Rubio calls for 90-day ceasefire",
+            "url": "https://aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan"
+          },
+          {
+            "name": "ITV: Army drone strikes on Darfur camp",
+            "url": "https://www.itv.com/news/2026-12-15/at-least-160-killed-in-sudanese-military-strikes-on-darfur-paramilitary-camp"
+          }
+        ]
+      },
+      {
+        "headline": "Israel's new government approves an October 7 state inquiry as Gaza strikes continue under a fragile ceasefire",
+        "category": "geopolitics",
+        "region": "Middle East / Israel-Palestine-Lebanon",
+        "summary": "Gadi Eisenkot's new Israeli government took office around 10 December and, around 14 December, approved a state commission of inquiry into the failures before and during the 7 October 2023 attack, with members to be appointed by the Supreme Court president. It has also said it will curb settler violence in the West Bank. Israeli strikes in Gaza have continued despite the ceasefire, and Hezbollah supporters rallied in Beirut on 13 December, according to live coverage.",
+        "analysis": "A state commission is something the previous government resisted for over two years, so its approval signals a real shift in Israeli domestic politics. Yet the Gaza ceasefire remains hollow, with continued killings and severe winter conditions for displaced people. Hezbollah's street pressure in Lebanon shows the regional war's effects reaching Israel's northern neighbour.",
+        "watch": "The powers and membership of the inquiry commission, and any move to the ceasefire's second phase.",
+        "sources": [
+          {
+            "name": "Al Jazeera: Eisenkot to establish inquiry",
+            "url": "https://aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures"
+          },
+          {
+            "name": "The National: Eisenkot approves inquiry",
+            "url": "https://thenationalnews.com/news/mena/2026/12/14/eisenkot-approves-highest-level-inquiry-into-october-7-attacks"
+          },
+          {
+            "name": "Le Temps live blog",
+            "url": "https://www.letemps.ch/en/world/live-middle-east-as-the-eisenkot-government-vows-to-curb-settler-violence-in-the-west-bank-strikes-kill-four-more-people-in-gaza"
+          }
+        ]
+      },
+      {
+        "headline": "UNESCO's 2026 World Heritage session put Tyre on the danger list and added new sites in Iran, Lebanon and Palestine",
+        "category": "culture",
+        "region": "Global / Middle East",
+        "summary": "The World Heritage Committee's 48th session, held in Busan in July 2026, inscribed 25 new sites (19 cultural, five natural and one mixed), including sites in Iran, Lebanon and Palestine. It also placed the ancient Phoenician city of Tyre in Lebanon on the List of World Heritage in Danger, along with other sites. The year-end heritage reviews keep returning to these decisions.",
+        "analysis": "Heritage listing is a quiet arena of geopolitics. Inscribing sites in countries at war or under occupation is both a protection tool and a statement of recognition. Tyre's danger listing reflects war damage to the area, and it brings monitoring and funding obligations. For UPSC, note the Convention's criteria and the 'in danger' list mechanism.",
+        "watch": "Follow-up UNESCO monitoring of Tyre, and how states respond to danger listings.",
+        "sources": [
+          {
+            "name": "The Art Newspaper",
+            "url": "https://www.theartnewspaper.com/2026/07/29/sites-in-iran-lebanon-and-palestine-among-25-new-additions-to-unescos-world-heritage-list"
+          },
+          {
+            "name": "Artnet News",
+            "url": "https://news.artnet.com/art-world/unesco-world-heritage-sites-2026-2791080"
+          },
+          {
+            "name": "UNESCO decision 48 COM 7B.94",
+            "url": "https://whc.unesco.org/en/decisions/9207"
+          }
+        ]
+      },
+      {
+        "headline": "Intact tomb of 17th Dynasty governor Teti-Nefer found near Hatshepsut's temple at Luxor",
+        "category": "history",
+        "region": "Egypt",
+        "summary": "Egyptian officials announced around 12-13 December an intact tomb of Teti-Nefer, a 17th Dynasty governor, in the Asasif area near Hatshepsut's temple at Deir el-Bahari. Reports say it held his mummy in a rishi-style coffin, canopic jars and wooden furniture.",
+        "analysis": "The 17th Dynasty (c. 1580-1550 BCE) was the Theban line that fought the Hyksos and set the stage for the New Kingdom, so a governor's undisturbed burial is useful evidence of Theban elite life in that struggle. Rishi (feathered) coffins are characteristic of the period. Egypt also uses such announcements to promote tourism and the Grand Egyptian Museum's profile.",
+        "watch": "Publication of inscriptions and where the finds will be displayed.",
+        "sources": [
+          {
+            "name": "Archaeology Magazine: Tomb near Hatshepsut's temple",
+            "url": "https://archaeologymag.com/2026/12/tomb-of-egyptian-governor-near-hatshepsuts-temple/"
+          },
+          {
+            "name": "Greek Reporter",
+            "url": "https://greekreporter.com/2026/12/15/tomb-teti-nefer-rare-egyptian-burial-treasures/"
+          }
+        ]
+      },
+      {
+        "headline": "Greece's year in archaeology: a monumental Mycenaean tomb on Euboea and the Arsinoe settlement",
+        "category": "history",
+        "region": "Greece / Mediterranean",
+        "summary": "Greek Reporter's 19 December review of 2026's biggest Greek finds includes a monumental Mycenaean tholos tomb near Psachna on Euboea, uncovered during road works in November, and the Arsinoe settlement at Angelokastro in Aetolia-Acarnania. A companion 17 December list covers global finds.",
+        "analysis": "Mycenaean tombs are the main evidence for the Late Bronze Age palatial world (c. 1600-1100 BCE) that Linear B tablets point back to. Each undisturbed burial can reveal trade links across the Aegean, and the Bronze Age collapse that ended that world is a recurring exam topic. Many Greek finds come from infrastructure works, which puts archaeology and development in tension.",
+        "watch": "Scholarly publication of the Euboea tomb and its grave goods.",
+        "sources": [
+          {
+            "name": "Greek Reporter (Greece list)",
+            "url": "https://greekreporter.com/2026/12/19/archaeological-discoveries-greece-2026-2/"
+          },
+          {
+            "name": "Protothema: Psachna tomb",
+            "url": "https://en.protothema.gr/2026/11/26/remarkable-discovery-in-euboea-mycenaean-tomb-more-than-3200-years-old-unearthed-in-psachna/"
+          },
+          {
+            "name": "Heritage Daily: Euboea tomb",
+            "url": "https://www.heritagedaily.com/2026/11/monumental-3200-year-old-mycenaean-tomb-unearthed-on-euboea/160185"
+          }
+        ]
+      }
+    ],
+    "threads_to_watch": [
+      "Strait of Hormuz mines and US blockade",
+      "Islamabad as venue for US-Iran talks",
+      "Ukraine holiday pauses (24-26 Dec, 31 Dec-2 Jan, 6-8 Jan)",
+      "Late-December prisoner exchange",
+      "Sudan 90-day humanitarian truce",
+      "Israel's October 7 state inquiry",
+      "Tyre on the UNESCO danger list"
+    ],
+    "notes": "Coverage dated exactly 22 December was thin, so most stories are from 7-19 December and are still developing. Figures come mostly from live blogs and news summaries and should be checked against the linked sources, especially the Luxor tomb and the Greek finds. There was little current coverage of the Indo-Pacific, East Asia or Latin America."
+  },
+  "muninn": {
+    "date": "2026-12-21",
+    "overview": "Each of today's conflicts is going through diplomacy that has failed before: truces that are announced and then break down, blockades that are lifted and then reimposed, and ceasefires rejected by the side that thinks it is winning. Israel's inquiry, like the Agranat Commission before it, shows that wars end in political reckonings. Meanwhile heritage is both a casualty (Tyre) and a source of discovery (Luxor, Greece).",
+    "on_this_day": {
+      "year": "1989",
+      "event": "The Brandenburg Gate in Berlin was reopened to pedestrians on 22 December 1989, weeks after the Berlin Wall fell, with West German Chancellor Helmut Kohl and East German Prime Minister Hans Modrow attending.",
+      "why_it_matters": "It marks a divide closed by politics rather than by arms, a contrast to today's blockades and rejected truces."
+    },
+    "memories": [
+      {
+        "story": 1,
+        "yesterday": "Al Jazeera reported that Iran's Mohsen Rezaei said Tehran has begun breaking the US blockade of its ports in stages. On 14 December Iranian forces said eight tankers were struck in the strait, and Rezaei warned that US vessels coming within an unspecified distance of Iranian ships would be hit. Trump called the blockade the 'most effective in history' and said he is no longer seeking a deal.",
+        "backstory": "The war began on 28 February 2026, when Israel and the US struck Iran and killed Supreme Leader Ali Khamenei; his son Mojtaba succeeded him. Iran responded by choking Hormuz traffic and laying mines. Pakistan brokered a ceasefire in early April, but the Islamabad talks failed and the US blockaded Iranian ports. A June deal was announced and the blockade lifted, then the arrangement broke down in July when ship attacks in Hormuz led to renewed US strikes. The USS George H.W. Bush's deployment has been extended a third time.",
+        "precedent": "The 1980s 'Tanker War' is the closest parallel. Iran and Iraq both attacked Gulf shipping, mines damaged the USS Samuel B. Roberts in 1988, and the US answered with Operation Praying Mantis and naval escorts. It shows that cheap mines can impose costs on a superior navy for years, and that such conflicts tend to end through exhaustion and diplomacy rather than victory at sea.",
+        "timeline": [
+          {
+            "date": "2026-02-28",
+            "event": "US and Israeli strikes on Iran kill Ali Khamenei; Iran restricts Hormuz shipping"
+          },
+          {
+            "date": "2026-04",
+            "event": "Pakistan-brokered ceasefire; Islamabad talks later fail and the US blockades Iranian ports (start date reported variously)"
+          },
+          {
+            "date": "2026-06-14",
+            "event": "Trump announces a deal with Iran and the blockade is lifted"
+          },
+          {
+            "date": "2026-07-08",
+            "event": "Strikes resume after attacks on ships in Hormuz; Trump declares the ceasefire over"
+          },
+          {
+            "date": "2026-12-14",
+            "event": "Iran reports eight tankers hit in one day; by 17-18 Dec it says it is breaking the blockade in stages"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera: How long can US hold out in Hormuz",
+            "url": "https://aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade"
+          },
+          {
+            "name": "Al Jazeera: Iran's 'new phase' for Hormuz",
+            "url": "https://www.aljazeera.com/news/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like"
+          },
+          {
+            "name": "ABC News: 4 phases of the Iran war",
+            "url": "https://www.goodmorningamerica.com/news/story/4-phases-iran-war-key-moments-start-epic-132703824"
+          },
+          {
+            "name": "Boston Globe: How Trump's Iran ceasefire collapsed",
+            "url": "https://www.bostonglobe.com/2026/07/25/world/how-trumps-iran-ceasefire-collapsed/"
+          }
+        ]
+      },
+      {
+        "story": 2,
+        "yesterday": "After an 11 December call with Putin, Trump said Russia had accepted two short holiday ceasefires, 31 December to 2 January and 6 to 8 January, and the Kremlin confirmed the proposal. Reports on 14 December say a Christmas pause on 24-26 December was added, which Russia's Defence Ministry confirmed. A prisoner exchange was also finalised. Kushner said 'considerable' work remains to end the war.",
+        "backstory": "US-led mediation has run since 2025, with Witkoff and Kushner shuttling between Moscow, Kyiv and Florida. Moscow has repeatedly accepted brief, symbolic pauses while rejecting an open-ended ceasefire. Kyiv and its European backers coordinate weekly with Washington. The core disputes over territory and security guarantees are unresolved, so the truces are tactical gestures, not steps in a settlement.",
+        "precedent": "The 1914 Christmas Truce was spontaneous and ended with the fighting resuming at full intensity. It shows that holiday pauses relieve soldiers and make good headlines but do not change a war's strategic logic unless political aims shift.",
+        "timeline": [
+          {
+            "date": "2025-12",
+            "event": "Witkoff and Kushner meet Putin in Moscow and hold Florida talks with Ukrainian negotiators"
+          },
+          {
+            "date": "2026-12-07",
+            "event": "Kremlin says it has no plans for talks before year's end"
+          },
+          {
+            "date": "2026-12-11",
+            "event": "Trump announces two holiday ceasefires after a call with Putin; Kushner says 'considerable' work remains"
+          },
+          {
+            "date": "2026-12-14",
+            "event": "Russia agrees an additional Christmas pause, 24-26 Dec"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera: Kushner says considerable work left",
+            "url": "https://aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war"
+          },
+          {
+            "name": "Al Jazeera: Russia agrees additional holiday pause",
+            "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"
+          },
+          {
+            "name": "IBTimes: Putin-proposed ceasefires",
+            "url": "https://www.ibtimes.co.uk/kremlin-putin-proposed-ukraine-ceasefires-new-year-christmas-1838306"
+          }
+        ]
+      },
+      {
+        "story": 3,
+        "yesterday": "On 10 December Rubio called for an immediate 90-day ceasefire, and Burhan replied that Sudan rejects any truce imposed from outside, tying a humanitarian pause to the RSF gathering in designated areas and disarming. Around 15 December, army drone strikes on an RSF camp in Darfur were reported to have killed at least 160 fighters (an official claim). Khartoum again accused Ethiopia of backing the RSF, and Ethiopia denies it.",
+        "backstory": "The war between the army and the RSF began in April 2023. The RSF took El Fasher in 2025 in an offensive UN experts said bore the hallmarks of genocide, and has since built a parallel administration in Nyala. In November 2025 the army rejected a US-led Quad plan and the RSF declared a unilateral truce that did not stop the drone strikes. In 2026 Khartoum began accusing Ethiopia of hosting RSF training and launching drones.",
+        "precedent": "The Bosnian war's UN-declared 'safe areas' and repeated truces of 1992-95 failed because the parties used pauses to regroup and the stronger side believed it could win. Ceasefires hold only when both sides think the front line has stopped paying off.",
+        "timeline": [
+          {
+            "date": "2023-04",
+            "event": "Fighting between the army and the RSF begins"
+          },
+          {
+            "date": "2025-11",
+            "event": "Army rejects the US-backed Quad plan; RSF declares a unilateral three-month truce"
+          },
+          {
+            "date": "2026-03",
+            "event": "Khartoum first accuses Ethiopia of drone attacks launched from its territory"
+          },
+          {
+            "date": "2026-12-10",
+            "event": "Rubio calls for a 90-day truce; Burhan rejects an imposed ceasefire"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera: Rubio calls for 90-day ceasefire",
+            "url": "https://aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan"
+          },
+          {
+            "name": "ITV: Army drone strikes on Darfur camp",
+            "url": "https://www.itv.com/news/2026-12-15/at-least-160-killed-in-sudanese-military-strikes-on-darfur-paramilitary-camp"
+          },
+          {
+            "name": "Al Jazeera: Sudan-Ethiopia divisions",
+            "url": "https://aljazeera.com/news/2026/11/3/deadly-rsf-drone-strikes-reveal-deep-divisions-between-sudan-and-ethiopia"
+          },
+          {
+            "name": "Al Jazeera: RSF unilateral truce (Nov 2025)",
+            "url": "https://www.aljazeera.com/news/2025/11/24/rsf-announces-unilateral-three-month-humanitarian-truce-in-sudan"
+          }
+        ]
+      },
+      {
+        "story": 4,
+        "yesterday": "Gadi Eisenkot took office around 10 December. On about 14 December his government unanimously approved a state commission of inquiry into the 7 October 2023 attack. The Supreme Court president will appoint its members. It will cover roughly a decade of decisions before the attack, and an interim report is due within a year. Likud called it a biased political body.",
+        "backstory": "Netanyahu's governments resisted a state commission for more than two years, favouring narrower alternatives. A state commission can summon witnesses and make personal recommendations. Eisenkot, a former chief of staff, rose as Netanyahu's main challenger ahead of the 27 October 2026 election, which was inconclusive, and he built a coalition afterwards. He has said the inquiry will cover his own tenure as military chief from 2015 to 2019.",
+        "precedent": "The Agranat Commission, set up after the 1973 Yom Kippur War, faulted the military leadership and led to the resignations of the chief of staff and others. The public anger that followed helped bring down Golda Meir's government in 1974 and ended Labor's long dominance in 1977. Eisenkot's inquiry may likewise reshape Israeli politics.",
+        "timeline": [
+          {
+            "date": "1974-04",
+            "event": "Agranat Commission publishes its first report on the 1973 war; Meir resigns soon after"
+          },
+          {
+            "date": "2023-10-07",
+            "event": "Hamas attack on southern Israel"
+          },
+          {
+            "date": "2026-10-27",
+            "event": "Israeli Knesset election yields no clear winner"
+          },
+          {
+            "date": "2026-12-10",
+            "event": "Eisenkot government takes office (approximate, per press reports)"
+          },
+          {
+            "date": "2026-12-14",
+            "event": "Cabinet approves a state commission of inquiry"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera: Eisenkot to establish inquiry",
+            "url": "https://aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures"
+          },
+          {
+            "name": "The National: Eisenkot approves inquiry",
+            "url": "https://thenationalnews.com/news/mena/2026/12/14/eisenkot-approves-highest-level-inquiry-into-october-7-attacks"
+          },
+          {
+            "name": "Israel Hayom",
+            "url": "https://www.israelhayom.com/2026/12/12/israel-moves-toward-state-commission-of-inquiry-into-october-7/"
+          }
+        ]
+      },
+      {
+        "story": 5,
+        "yesterday": "The session itself ended months ago, so December's news is follow-through. The 48th Committee session met in Busan in July 2026 and put six sites on the danger list, including Tyre in Lebanon, at Beirut's request after Israeli strikes damaged the area, along with Chersonese in occupied Crimea and Paramaribo in Suriname.",
+        "backstory": "Tyre has been a World Heritage Site since 1984, a Phoenician port famed for its purple dye, which Alexander besieged in 332 BC. Fighting in the recent war damaged its archaeological zone. The Committee's 2026 record also shows politics in the lists, with Chersonese added while under Russian occupation.",
+        "precedent": "Dubrovnik was placed on the danger list in 1991 after Yugoslav shelling and removed in 1998 after reconstruction. It shows that danger listing can mobilise repair funds and attention, though it cannot stop bombardment.",
+        "timeline": [
+          {
+            "date": "1984",
+            "event": "Tyre inscribed on the World Heritage List"
+          },
+          {
+            "date": "1991",
+            "event": "Dubrovnik placed on the danger list after shelling"
+          },
+          {
+            "date": "2026-07",
+            "event": "Committee's 48th session in Busan places Tyre on the danger list"
+          }
+        ],
+        "sources": [
+          {
+            "name": "UNESCO decision 48 COM 7B.94",
+            "url": "https://whc.unesco.org/en/decisions/9207"
+          },
+          {
+            "name": "Times of Israel: Tyre on danger list",
+            "url": "https://www.timesofisrael.com/unesco-adds-war-hit-lebanese-city-of-tyre-to-list-of-world-heritage-sites-in-danger/"
+          },
+          {
+            "name": "UPI: Danger list additions",
+            "url": "https://www.upi.com/Top_News/World-News/2026/07/26/korea-sites-Palestine-South-Sudan-Lebanon-added-UNESCO-Danger-list/5461785109501/"
+          }
+        ]
+      },
+      {
+        "story": 6,
+        "yesterday": "Egyptian officials announced around 12-13 December that an intact tomb of the governor Teti-Nefer had been found in the Asasif area near Hatshepsut's temple. It held his mummy in a rishi (feather-pattern) coffin, four canopic jars and a wooden chair. A display at the Egyptian Museum is reportedly planned.",
+        "backstory": "The joint mission has dug in the area since October 2022. The 17th Dynasty (c. 1580-1550 BC) ruled Thebes while Hyksos kings held the north, and its rulers launched the war of reunification that led to the New Kingdom. Few objects survive from this period, so an intact context is rare.",
+        "precedent": "Tutankhamun's tomb (1922) shows how an unplundered find can reshape knowledge of a period, though Teti-Nefer was a regional official, so his value lies in everyday material culture rather than royal treasure.",
+        "timeline": [
+          {
+            "date": "c. 1580-1550 BC",
+            "event": "17th Dynasty rules Thebes"
+          },
+          {
+            "date": "c. 1470 BC",
+            "event": "Hatshepsut's temple at Deir el-Bahari built, about a century later"
+          },
+          {
+            "date": "2022-10",
+            "event": "Excavations in the area begin"
+          },
+          {
+            "date": "2026-12-13",
+            "event": "Tomb announced (reports give 12 or 13 Dec)"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Archaeology Magazine: Tomb near Hatshepsut's temple",
+            "url": "https://archaeologymag.com/2026/12/tomb-of-egyptian-governor-near-hatshepsuts-temple/"
+          },
+          {
+            "name": "The History Blog",
+            "url": "https://www.thehistoryblog.com/archives/date/2026/12/13"
+          },
+          {
+            "name": "Greek Reporter",
+            "url": "https://greekreporter.com/2026/12/15/tomb-teti-nefer-rare-egyptian-burial-treasures/"
+          }
+        ]
+      },
+      {
+        "story": 7,
+        "yesterday": "Greek Reporter's 19 December roundup of 2026's top finds put the Mycenaean tholos tomb at Psachna on Euboea and the Arsinoe settlement at Angelokastro among them. Psachna's tomb came to light during roadworks in November, and its chamber has not been opened.",
+        "backstory": "Mycenaean palatial culture (c. 1600-1100 BC) left tholos (beehive) tombs and chamber tombs across Greece. Psachna is reported as the 126th known tholos in Greece and among the 20 largest. Orchomenos in Boeotia has produced large rock-cut tombs, including a 2017 chamber tomb. Many Greek finds come from infrastructure works, which places archaeology and development in tension.",
+        "precedent": "The Athens metro excavations of the 1990s turned a transport project into a major archaeological dig and are still the model for rescue archaeology.",
+        "timeline": [
+          {
+            "date": "c. 1600-1100 BC",
+            "event": "Mycenaean civilisation"
+          },
+          {
+            "date": "2017",
+            "event": "Large chamber tomb found at Orchomenos"
+          },
+          {
+            "date": "2026-11-26",
+            "event": "Psachna tholos reported during road works on Euboea"
+          },
+          {
+            "date": "2026-12-19",
+            "event": "Greek Reporter publishes its list of the year's biggest discoveries"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Greek Reporter: Top 10 Greek discoveries 2026",
+            "url": "https://greekreporter.com/2026/12/19/archaeological-discoveries-greece-2026-2/"
+          },
+          {
+            "name": "Protothema: Psachna tomb",
+            "url": "https://en.protothema.gr/2026/11/26/remarkable-discovery-in-euboea-mycenaean-tomb-more-than-3200-years-old-unearthed-in-psachna/"
+          },
+          {
+            "name": "Heritage Daily: Euboea tomb",
+            "url": "https://www.heritagedaily.com/2026/11/monumental-3200-year-old-mycenaean-tomb-unearthed-on-euboea/160185"
+          }
+        ]
+      }
+    ],
+    "notes": "Some details rest on single or secondary reports: the Nyala strike (reports describe drone strikes on an RSF camp in Darfur), the Luxor tomb date (12 or 13 December), and the Iran-war details of the mine incidents. The UNESCO session took place in July 2026, so story 5 is follow-through rather than new news."
+  },
+  "exam": {
+    "upsc": {
+      "lenses": [
+        {
+          "story": 1,
+          "papers": [
+            "Prelims",
+            "GS2",
+            "GS3"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Indian diaspora and West Asia relations",
+            "Energy security; infrastructure"
+          ],
+          "angle": "India imports most of its crude oil and a large share of its LNG (notably from Qatar), much of it passing through Hormuz, so mines or blockades hit prices, freight and the rupee. Secondary sanctions on those trading with Iran would also threaten the Chabahar project and India's connectivity to Central Asia. Around 9 million Indians live in the Gulf, which adds an evacuation and remittance risk.",
+          "static": "UNCLOS regime of transit passage through international straits (Part III) versus innocent passage; India's energy security, strategic reserves and Chabahar.",
+          "facts": [
+            "The Strait of Hormuz links the Persian Gulf with the Gulf of Oman; its shipping lanes lie within Iranian and Omani waters.",
+            "Roughly one-fifth of global oil consumption normally passes through Hormuz, along with large volumes of Qatari LNG.",
+            "Under UNCLOS Article 44, states bordering a strait cannot suspend transit passage; innocent passage may be temporarily suspended.",
+            "Iran signed but has not ratified UNCLOS; the United States has not ratified it either."
+          ],
+          "mcq": {
+            "question": "Consider the following statements about the Strait of Hormuz:\n1. It connects the Persian Gulf with the Gulf of Oman.\n2. Under the UNCLOS regime of transit passage, states bordering an international strait cannot suspend transit passage.\n3. It lies between Oman and Yemen.\nWhich of the statements given above are correct?",
+            "options": [
+              "1 only",
+              "1 and 2 only",
+              "2 and 3 only",
+              "1, 2 and 3"
+            ],
+            "answer": 1,
+            "explain": "Hormuz joins the Persian Gulf and Gulf of Oman, and UNCLOS Article 44 bars suspension of transit passage. It lies between Iran and Oman, not Yemen, so statement 3 is wrong."
+          },
+          "mains": "A conflict in the Strait of Hormuz threatens India's energy and economic security. Examine the vulnerabilities and suggest a multi-pronged response. (250 words)"
+        },
+        {
+          "story": 2,
+          "papers": [
+            "Prelims",
+            "GS2"
+          ],
+          "topics": [
+            "Important International institutions, agencies and fora, their structure, mandate",
+            "Effect of policies and politics of developed and developing countries on India's interests"
+          ],
+          "angle": "India has abstained on UN votes on Ukraine and calls for dialogue and diplomacy, while buying discounted Russian oil and importing Russian defence equipment. Any settlement or sanctions change affects India's energy costs, defence supply chains and its balance between Russia and the West. The link is indirect but strategic.",
+          "static": "Strategic autonomy and non-alignment; Budapest Memorandum (1994); sanctions and rupee-rouble trade; India's position in UNGA votes.",
+          "facts": [
+            "Under the 1994 Budapest Memorandum, Ukraine gave up Soviet-era nuclear weapons and joined the NPT as a non-nuclear state.",
+            "The Memorandum's security assurances were given by Russia, the United Kingdom and the United States.",
+            "Belarus borders Ukraine to the north and has served as a venue for Russia-Ukraine contacts since 2022.",
+            "India has repeatedly stated that it supports dialogue and diplomacy."
+          ],
+          "mcq": {
+            "question": "The 1994 Budapest Memorandum is associated with which of the following?",
+            "options": [
+              "Security assurances to Ukraine in return for giving up nuclear weapons and joining the NPT as a non-nuclear state",
+              "Russian recognition of Crimea as part of Russia",
+              "The founding of the Commonwealth of Independent States",
+              "Ukraine's admission to NATO's Partnership for Peace"
+            ],
+            "answer": 0,
+            "explain": "Ukraine, Belarus and Kazakhstan joined the NPT as non-nuclear states in exchange for assurances on their sovereignty and territorial integrity. The Memorandum has nothing to do with Crimea's status, the CIS or NATO."
+          },
+          "mains": "India's stance on the Ukraine war shows strategic autonomy in practice. Discuss its costs and benefits as peace diplomacy intensifies. (250 words)"
+        },
+        {
+          "story": 3,
+          "papers": [
+            "Prelims",
+            "GS2"
+          ],
+          "topics": [
+            "Important International institutions, agencies and fora, their structure, mandate",
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Indian diaspora"
+          ],
+          "angle": "India's link is indirect but real. Sudan is an Africa-policy and Red Sea security issue, and India evacuated its nationals in 2023 under Operation Kaveri. India also has energy and trade interests in Africa and contributes to UN peacekeeping. The war tests India's claim to represent the Global South and the African Union's mediation role.",
+          "static": "Africa as a foreign-policy priority (India-Africa Forum Summit); UN peacekeeping and humanitarian principles; African Union and IGAD; Red Sea geopolitics.",
+          "facts": [
+            "The war between the Sudanese Armed Forces (Gen. Burhan) and the Rapid Support Forces (Hemedti) began in April 2023.",
+            "Nyala is the capital of South Darfur state and a major RSF stronghold.",
+            "Sudan has a Red Sea coast and borders seven countries, including Egypt, Chad, Ethiopia, Eritrea and South Sudan.",
+            "India's Operation Kaveri in 2023 evacuated Indian nationals from Sudan through Port Sudan and Jeddah."
+          ],
+          "mcq": {
+            "question": "Which one of the following countries does NOT share a land border with Sudan?",
+            "options": [
+              "Chad",
+              "Eritrea",
+              "Uganda",
+              "Ethiopia"
+            ],
+            "answer": 2,
+            "explain": "Sudan borders Egypt, Libya, Chad, the Central African Republic, South Sudan, Ethiopia and Eritrea. Uganda borders South Sudan, not Sudan."
+          },
+          "mains": "The Sudan conflict shows the limits of external mediation in internal wars. Examine the role India and the African Union can play. (150 words)"
+        },
+        {
+          "story": 4,
+          "papers": [
+            "GS2"
+          ],
+          "topics": [
+            "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests",
+            "Effect of policies and politics of developed and developing countries on India's interests"
+          ],
+          "angle": "A new Israeli government and a state inquiry into October 7 affect West Asian stability, which affects India's energy supply, its diaspora and the IMEC corridor. India has a strategic partnership with Israel in defence, agriculture and technology, and also backs a two-state solution. A durable ceasefire is the precondition for projects such as IMEC and I2U2.",
+          "static": "India-Israel relations since 1992; India's two-state position; IMEC (2023) and I2U2; parliamentary system and commissions of inquiry.",
+          "facts": [
+            "India and Israel established full diplomatic relations in 1992.",
+            "The Knesset has 120 members, and a government needs the confidence of at least 61.",
+            "I2U2 is a grouping of India, Israel, the UAE and the United States.",
+            "IMEC was announced at the G20 Summit in New Delhi in September 2023."
+          ],
+          "mcq": {
+            "question": "I2U2, a minilateral grouping in which India participates, comprises which of the following?",
+            "options": [
+              "India, Israel, Iran, USA",
+              "India, Israel, UAE, USA",
+              "India, Italy, UAE, UK",
+              "India, Israel, UAE, Saudi Arabia"
+            ],
+            "answer": 1,
+            "explain": "I2U2 stands for India, Israel, UAE and USA, and it is also called the West Asian Quad."
+          },
+          "mains": "Evaluate how political change in Israel and the fragile Gaza ceasefire affect India's West Asia policy, including IMEC. (250 words)"
+        },
+        {
+          "story": 5,
+          "papers": [
+            "Prelims",
+            "GS1"
+          ],
+          "topics": [
+            "Indian culture - salient aspects of art forms, literature and architecture from ancient to modern times",
+            "Important International institutions, agencies and fora, their structure, mandate"
+          ],
+          "angle": "India's 40-plus World Heritage sites and its yearly nominations make the Committee's procedures, including the In Danger list, standard Prelims material. Inscriptions in conflict zones such as Tyre show how heritage and war intersect. India hosted the 46th session in New Delhi in 2024.",
+          "static": "World Heritage Convention (1972): criteria, tentative list, List of World Heritage in Danger, the Committee's role and ICOMOS/IUCN as advisory bodies.",
+          "facts": [
+            "The Convention concerning the Protection of the World Cultural and Natural Heritage was adopted by UNESCO in 1972.",
+            "The World Heritage Committee has 21 States Parties as members, elected by the General Assembly of States Parties.",
+            "India hosted the 46th Committee session in New Delhi in July 2024, the first time it did so.",
+            "The List of World Heritage in Danger is provided for under Article 11(4) of the Convention."
+          ],
+          "mcq": {
+            "question": "Consider the following statements:\n1. The World Heritage Committee consists of 21 States Parties to the Convention.\n2. India hosted the 46th session of the Committee in New Delhi in 2024.\n3. The World Heritage Convention was adopted in 1992.\nWhich of the statements given above are correct?",
+            "options": [
+              "1 only",
+              "1 and 2 only",
+              "2 and 3 only",
+              "1, 2 and 3"
+            ],
+            "answer": 1,
+            "explain": "The Committee has 21 members and India hosted the 46th session in 2024. The Convention was adopted in 1972, so statement 3 is wrong."
+          },
+          "mains": "What are the criteria and procedures for World Heritage inscription? Discuss the challenges of protecting heritage in conflict zones. (150 words)"
+        },
+        {
+          "story": 6,
+          "papers": [
+            "Prelims",
+            "GS1"
+          ],
+          "topics": [
+            "Indian culture - salient aspects of art forms, literature and architecture from ancient to modern times"
+          ],
+          "angle": "The link to India is indirect: this is world art and culture, relevant for comparative archaeology and heritage management. The discovery shows how excavation, conservation and scientific documentation work, and the ASI faces the same issues with tombs and sites in India.",
+          "static": "Ancient Egyptian chronology: Old, Middle and New Kingdoms; Thebes as a World Heritage Site; the role of archaeology in reconstructing history.",
+          "facts": [
+            "Hatshepsut's mortuary temple is at Deir el-Bahari on the west bank of the Nile opposite Luxor.",
+            "Hatshepsut was a female pharaoh of the 18th Dynasty, which belongs to the New Kingdom.",
+            "The 17th Dynasty ruled from Thebes during the Second Intermediate Period, while the Hyksos held northern Egypt.",
+            "Ancient Thebes with its necropolis was inscribed as a UNESCO World Heritage Site in 1979."
+          ],
+          "mcq": {
+            "question": "Hatshepsut, whose temple stands at Deir el-Bahari near Luxor, ruled Egypt during which period?",
+            "options": [
+              "Old Kingdom",
+              "Middle Kingdom",
+              "New Kingdom",
+              "Ptolemaic period"
+            ],
+            "answer": 2,
+            "explain": "Hatshepsut belonged to the 18th Dynasty, the first dynasty of the New Kingdom. The Ptolemaic period came over a thousand years later."
+          },
+          "mains": "Why do archaeological discoveries matter for reconstructing ancient history? Illustrate with examples from India and elsewhere. (150 words)"
+        },
+        {
+          "story": 7,
+          "papers": [
+            "Prelims",
+            "GS1"
+          ],
+          "topics": [
+            "Indian culture - salient aspects of art forms, literature and architecture from ancient to modern times",
+            "History of the world"
+          ],
+          "angle": "The link to India is indirect. Finds from Bronze Age Greece are useful for comparison with the Harappan civilisation in trade, burial practice and urban planning. They also illustrate how heritage management and archaeology work.",
+          "static": "Bronze Age civilisations of the Aegean (Minoan, Mycenaean) and their comparison with the Harappan civilisation; Linear B script.",
+          "facts": [
+            "The Mycenaean civilisation flourished in Late Bronze Age Greece, roughly 1600 to 1100 BCE.",
+            "Linear B, used by the Mycenaeans, was deciphered by Michael Ventris in 1952 as an early form of Greek.",
+            "Euboea is the second-largest Greek island, after Crete.",
+            "Mycenae and Tiryns were inscribed as a UNESCO World Heritage Site in 1999."
+          ],
+          "mcq": {
+            "question": "Linear B, the script of the Mycenaean civilisation, was shown by Michael Ventris to represent which language?",
+            "options": [
+              "Early Greek",
+              "Minoan",
+              "Phoenician",
+              "Hittite"
+            ],
+            "answer": 0,
+            "explain": "Ventris deciphered Linear B in 1952 and showed it wrote an early form of Greek. Linear A, the Minoan script, remains undeciphered."
+          },
+          "mains": "Compare the urban and trade features of the Harappan civilisation with those of the Bronze Age Aegean civilisations. (250 words)"
+        }
+      ],
+      "desk": [
+        {
+          "headline": "Winter Session of Parliament 2026 begins (21-30 Dec) with six new bills listed",
+          "category": "polity",
+          "papers": [
+            "Prelims",
+            "GS2"
+          ],
+          "summary": "The Winter Session runs from 21 to 30 December 2026 with seven sittings, per PRS. Six bills are listed for introduction, consideration and passing, and supplementary demands for grants 2026-27 are also on the agenda. Reported items include a Banking Corporate Governance Reforms Bill, an amendment to the National Anti-Doping Act 2022, and a bill extending the Delhi Laws (Special Provisions) Second Act 2011.",
+          "why": "Parliamentary procedure and legislative business are core GS2 topics, and bill names often feed Prelims. Revise the legislative process (Articles 107-122), types of bills, and supplementary demands under Article 115.",
+          "facts": [
+            "Winter Session 2026 runs 21-30 December 2026 with seven sittings (PRS Session Alert).",
+            "29 bills are pending in Parliament, per PRS.",
+            "The anti-doping bill amends the National Anti-Doping Act 2022 to add penal provisions and align with the revised WADA Code."
+          ],
+          "mcq": {
+            "question": "Supplementary demands for grants are presented to Parliament under which Article of the Constitution?",
+            "options": [
+              "Article 112",
+              "Article 115",
+              "Article 116",
+              "Article 117"
+            ],
+            "answer": 1,
+            "explain": "Article 115 covers supplementary, additional or excess grants. Article 112 is the annual financial statement, 116 is votes on account, and 117 deals with financial bills."
+          },
+          "sources": [
+            {
+              "name": "PRS Legislative Research - Session Alert, Winter Session 2026",
+              "url": "https://prsindia.org/sessiontrack/winter-session-2026/session-alert"
+            },
+            {
+              "name": "All India Radio (newsonair) - Govt lists 6 new bills for Winter Session",
+              "url": "https://newsonair.gov.in/govt-lists-6-new-bills-including-stricter-anti-doping-law-for-winter-session-of-parliament-beginning-dec-21/"
+            }
+          ]
+        },
+        {
+          "headline": "RBI raises FY27 GDP growth projection to 7.5% in December policy",
+          "category": "economy",
+          "papers": [
+            "Prelims",
+            "GS3"
+          ],
+          "summary": "In its 4 December 2026 policy statement, the RBI raised its growth projection for the current fiscal to 7.5% from 7.1%, citing high-frequency data. Governor Sanjay Malhotra said private consumption and fixed investment remain the main drivers. The statement puts forex import cover at about 10 months.",
+          "why": "Monetary policy, growth projections and external-sector indicators recur in Prelims and GS3 Mains. Revise the MPC structure, the repo rate transmission mechanism and the components of the balance of payments.",
+          "facts": [
+            "RBI raised its growth projection to 7.5% from 7.1% on 4 December 2026.",
+            "Forex reserves cover around 10 months of imports, per the Governor's statement.",
+            "India Manufacturing PMI was 55.7 in November 2026, against 54.7 in October."
+          ],
+          "mcq": {
+            "question": "Which body in India decides the policy repo rate?",
+            "options": [
+              "Reserve Bank of India Board",
+              "Monetary Policy Committee",
+              "Finance Commission",
+              "Financial Stability and Development Council"
+            ],
+            "answer": 1,
+            "explain": "The six-member Monetary Policy Committee, set up under the RBI Act 1934 as amended in 2016, decides the policy repo rate to meet the inflation target."
+          },
+          "sources": [
+            {
+              "name": "RBI - Governor's Statement, 4 December 2026",
+              "url": "https://images.assettype.com/banco-news/2026-12-04/8nwp4z5s/Governor_s_Statement__December_4__2026.pdf"
+            },
+            {
+              "name": "Siasat - RBI raises FY27 GDP growth forecast to 7.5 pc from 7.1 pc",
+              "url": "https://www.siasat.com/rbi-raises-fy27-gdp-growth-forecast-to-7-5-pc-from-7-1-pc-3593232/amp/"
+            }
+          ]
+        },
+        {
+          "headline": "India and the EU sign free trade agreement in Brussels",
+          "category": "international",
+          "papers": [
+            "Prelims",
+            "GS2",
+            "GS3"
+          ],
+          "summary": "India and the EU signed their free trade agreement in Brussels in mid-December 2026 (reports give 16 December), with Commerce Minister Piyush Goyal and EU Trade Commissioner Maros Sefcovic signing. It turns the political conclusion announced on 27 January 2026 into a legal text, after talks that began in 2007. Reports say it cuts tariffs on goods such as cars, wines, textiles and footwear.",
+          "why": "FTAs and India's trade diplomacy are frequent GS2 and GS3 themes. Revise the types of trade agreements (FTA, CEPA, PTA), the WTO MFN exception for FTAs, and the Ministry of Commerce's role.",
+          "facts": [
+            "Political conclusion of the negotiations was announced on 27 January 2026.",
+            "Talks began in 2007, per reporting.",
+            "The agreement was signed in Brussels in December 2026."
+          ],
+          "mcq": {
+            "question": "Which Union Minister signed the India-EU free trade agreement for India in Brussels in December 2026?",
+            "options": [
+              "External Affairs Minister S. Jaishankar",
+              "Finance Minister Nirmala Sitharaman",
+              "Commerce Minister Piyush Goyal",
+              "Agriculture Minister"
+            ],
+            "answer": 2,
+            "explain": "Per newsonair and other reports, Commerce Minister Piyush Goyal signed with EU Trade Commissioner Maros Sefcovic."
+          },
+          "sources": [
+            {
+              "name": "All India Radio (newsonair) - India and EU sign landmark FTA in Brussels",
+              "url": "https://newsonair.gov.in/india-and-european-union-sign-landmark-free-trade-agreement-in-brussels/"
+            },
+            {
+              "name": "PM India - Glimpses of the conclusion of the India-EU FTA",
+              "url": "https://www.pmindia.gov.in/en/news_updates/pm-shares-glimpses-of-the-conclusion-of-the-historic-india-eu-free-trade-agreement/"
+            }
+          ]
+        },
+        {
+          "headline": "NavIC services restored with NVS-03; ISRO tests Gaganyaan parachute",
+          "category": "science",
+          "papers": [
+            "Prelims",
+            "GS3"
+          ],
+          "summary": "The Department of Space year-end review (17 December 2026) says NavIC position, navigation and timing services were restored after NVS-03 became operational on 3 December. ISRO also tested a new two-stage reefing parachute design on 15 December in Sheopur, Madhya Pradesh, in preparation for the uncrewed Gaganyaan G1 mission.",
+          "why": "Space technology and indigenous navigation are staple Prelims and GS3 topics. Revise NavIC's regional coverage, the Gaganyaan programme's stages and the role of IN-SPACe.",
+          "facts": [
+            "NVS-03 became operational on 3 December 2026, per the Department of Space year-end review.",
+            "The parachute test took place on 15 December 2026 in Sheopur, Madhya Pradesh.",
+            "The parachute test prepares for the uncrewed Gaganyaan G1 mission."
+          ],
+          "mcq": {
+            "question": "NavIC, India's regional navigation satellite system, is operated by which organisation?",
+            "options": [
+              "DRDO",
+              "ISRO",
+              "NRSC",
+              "IN-SPACe"
+            ],
+            "answer": 1,
+            "explain": "NavIC (Navigation with Indian Constellation) is developed and operated by ISRO. NRSC handles remote sensing data, and IN-SPACe is a promotion and authorisation body."
+          },
+          "sources": [
+            {
+              "name": "Drishti IAS - Department of Space Year-End Review 2026",
+              "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/department-of-space-year-end-review-2026"
+            },
+            {
+              "name": "DD India - Department of Space Year-End Review 2026",
+              "url": "https://ddindia.co.in/2026/12/department-of-space-year-end-review-2026-isro-records-major-milestones-in-space-exploration-gaganyaan-and-commercial-launches/"
+            }
+          ]
+        },
+        {
+          "headline": "UNESCO inscribes henna rituals on Representative List of Intangible Cultural Heritage",
+          "category": "culture",
+          "papers": [
+            "Prelims",
+            "GS1"
+          ],
+          "summary": "UNESCO inscribed Henna: Rituals, Aesthetic and Social Practices on its Representative List on 3 December 2026 at the 21st session of the Intergovernmental Committee in Xiamen, China. It is a multinational inscription, and India is among the countries named.",
+          "why": "UNESCO heritage lists are a high-yield Prelims topic, and GS1 covers Indian art and culture. Revise the 2003 Convention for the Safeguarding of Intangible Cultural Heritage and the difference between its lists and World Heritage Sites under the 1972 Convention.",
+          "facts": [
+            "Henna was inscribed on 3 December 2026 at the 21st Intergovernmental Committee session.",
+            "The session was held in Xiamen, China.",
+            "Deepavali was inscribed in December 2025 at the committee session held at the Red Fort, New Delhi."
+          ],
+          "mcq": {
+            "question": "Henna rituals, inscribed by UNESCO in December 2026, were added to which list?",
+            "options": [
+              "List of Intangible Cultural Heritage in Need of Urgent Safeguarding",
+              "Representative List of the Intangible Cultural Heritage of Humanity",
+              "World Heritage List",
+              "Memory of the World Register"
+            ],
+            "answer": 1,
+            "explain": "The inscription was on the Representative List of the Intangible Cultural Heritage of Humanity under the 2003 Convention. The World Heritage List covers sites under the 1972 Convention."
+          },
+          "sources": [
+            {
+              "name": "All India Radio (newsonair) - UNESCO inscribes henna rituals",
+              "url": "https://newsonair.gov.in/unesco-inscribes-henna-rituals-and-practices-on-representative-list-of-intangible-cultural-heritage-of-humanity/"
+            },
+            {
+              "name": "Swarajya - UNESCO inscribes henna traditions",
+              "url": "https://swarajyamag.com/news-brief/unesco-inscribes-henna-traditions-on-intangible-heritage-list-taking-indias-global-cultural-tally-to-17"
+            }
+          ]
+        }
+      ],
+      "notes": "Search coverage of 20-22 December was thin, so only the Winter Session item falls inside the last 48 hours; the others are recent background from 3-17 December. Check the bill list (sources differ on six or seven bills) and the NavIC satellite count against PRS and ISRO before memorising. India's count of UNESCO intangible heritage elements is reported inconsistently, so it is left out."
+    },
+    "fsot": {
+      "lenses": [
+        {
+          "story": 1,
+          "areas": [
+            "World History and Geography",
+            "Economics",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "Washington's core interests are freedom of navigation, energy-price stability and containing Iran. The Navy (Fifth Fleet, Bahrain) enforces any blockade, and Treasury (OFAC) administers sanctions. Secondary sanctions are a coercive economic tool aimed at third-country firms and banks, and they strain relations with trading partners. Pakistan's offer shows mediation by regional states.",
+          "static": "Chokepoints and maritime law. Transit passage through international straits (UNCLOS Part III), which the US treats as customary law though it has not ratified UNCLOS. Primary versus secondary sanctions.",
+          "facts": [
+            "The Strait of Hormuz is about 21 miles (33 km) wide at its narrowest, linking the Persian Gulf to the Gulf of Oman.",
+            "Roughly one-fifth of world oil consumption passes through Hormuz, according to the US Energy Information Administration.",
+            "The US Navy's Fifth Fleet is headquartered in Manama, Bahrain.",
+            "Secondary sanctions threaten penalties on non-US parties who deal with a targeted country, unlike primary sanctions, which bind US persons."
+          ],
+          "mcq": {
+            "question": "Under the UN Convention on the Law of the Sea, which regime applies to foreign ships and aircraft passing through a strait used for international navigation, such as Hormuz?",
+            "options": [
+              "Innocent passage, which coastal states may suspend at will",
+              "Transit passage, which coastal states may not suspend",
+              "Archipelagic sea lanes passage",
+              "Exclusive economic zone freedoms limited to warships"
+            ],
+            "answer": 1,
+            "explain": "UNCLOS Part III gives transit passage through straits used for international navigation, and bordering states cannot suspend it. Innocent passage is the weaker regime that applies in territorial seas generally."
+          },
+          "essay": "Should the US rely on secondary sanctions against third countries to pressure Iran, or does this risk more harm to US alliances than it gains?"
+        },
+        {
+          "story": 2,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "The US interest is ending the war on terms that deter further Russian aggression while preserving NATO cohesion and the credibility of US commitments. The State Department and National Security Council lead diplomacy alongside European allies, and Congress controls assistance through appropriations. A truce or prisoner exchange is a confidence-building step, but a comprehensive settlement still turns on territory and security guarantees.",
+          "static": "Post-Cold War European security: the 1994 Budapest Memorandum, the 2014 annexation of Crimea, the Minsk agreements, and the 2022 full-scale invasion. Differences between ceasefires, truces and peace treaties.",
+          "facts": [
+            "Under the 1994 Budapest Memorandum, the US, UK and Russia gave Ukraine security assurances after it gave up Soviet nuclear weapons.",
+            "Russia annexed Crimea in March 2014, a move most UN member states did not recognize.",
+            "Russia launched its full-scale invasion of Ukraine on 24 February 2022.",
+            "The Minsk agreements of 2014 and 2015 tried and failed to end fighting in eastern Ukraine."
+          ],
+          "mcq": {
+            "question": "In the 1994 Budapest Memorandum, Ukraine received security assurances from the US, UK and Russia in exchange for:",
+            "options": [
+              "Joining NATO's Partnership for Peace as a full member",
+              "Acceding to the Nuclear Non-Proliferation Treaty as a non-nuclear-weapon state",
+              "Recognizing Crimea as Russian territory",
+              "Leasing the Sevastopol naval base to Russia permanently"
+            ],
+            "answer": 1,
+            "explain": "Ukraine acceded to the NPT as a non-nuclear-weapon state and transferred the Soviet-era warheads on its soil to Russia. The assurances were political commitments, not a binding defense treaty."
+          },
+          "essay": "Should the US push Ukraine to accept a ceasefire along current lines in return for security guarantees, or insist on a negotiated settlement that restores its territory?"
+        },
+        {
+          "story": 3,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "The US interest is stopping mass atrocities and famine, preventing regional spillover in the Red Sea and Horn of Africa, and limiting the influence of outside backers. The State Department leads diplomacy and works with Saudi Arabia, the UAE and Egypt. Rubio's call for a 90-day humanitarian truce fits a long-running US effort to secure access for aid.",
+          "static": "Sudan's civil war between the army (SAF) and the Rapid Support Forces, which began in April 2023. Humanitarian truces versus ceasefires. Darfur's history of genocide and ICC referral. Targeted sanctions and humanitarian access norms.",
+          "facts": [
+            "Fighting between the Sudanese army and the Rapid Support Forces began on 15 April 2023.",
+            "Nyala is the capital of South Darfur state and a major RSF-linked city.",
+            "Khartoum lies at the confluence of the Blue Nile and White Nile.",
+            "South Sudan became independent from Sudan in July 2011 after a referendum."
+          ],
+          "mcq": {
+            "question": "Sudan's capital, Khartoum, sits at the confluence of which two rivers?",
+            "options": [
+              "The Blue Nile and the White Nile",
+              "The White Nile and the Atbara",
+              "The Blue Nile and the Sobat",
+              "The Atbara and the Sobat"
+            ],
+            "answer": 0,
+            "explain": "The Blue Nile and White Nile join at Khartoum to form the main Nile, which flows north through Sudan into Egypt."
+          },
+          "essay": "Is a time-limited humanitarian truce a realistic first step in Sudan, or does it risk legitimizing both warring parties?"
+        },
+        {
+          "story": 4,
+          "areas": [
+            "U.S. Government, History, and Society",
+            "World History and Geography"
+          ],
+          "angle": "The US interest is a durable Gaza ceasefire, the return of hostages and remains, Israel's security and regional normalization. The State Department and NSC manage diplomacy, and the Defense Department manages security cooperation. Congress holds the purse for US military aid. A new Israeli government's domestic accountability steps are an internal matter, but they shape coalition stability and the ceasefire.",
+          "static": "Israel's parliamentary system: a 120-seat Knesset, coalition governments, Basic Laws in place of a written constitution, and state commissions of inquiry. US-Israel security assistance and the Gaza ceasefire framework.",
+          "facts": [
+            "The Knesset has 120 members, so a governing coalition needs at least 61 seats.",
+            "Israel has no single written constitution. It relies on Basic Laws and Supreme Court rulings.",
+            "Hamas-led attackers struck southern Israel on 7 October 2023, triggering the Gaza war.",
+            "The 2016 US-Israel memorandum pledged $38 billion in military aid over fiscal years 2019 to 2028."
+          ],
+          "mcq": {
+            "question": "How many Knesset seats make a majority in Israel's 120-seat parliament?",
+            "options": [
+              "59",
+              "60",
+              "61",
+              "65"
+            ],
+            "answer": 2,
+            "explain": "A majority of the 120 seats is 61, which is why Israeli governments are almost always built from coalitions."
+          },
+          "essay": "Should the US publicly press Israel to hold an independent state inquiry into October 7, or treat it as an internal matter?"
+        },
+        {
+          "story": 5,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "UNESCO inscriptions turn on cultural diplomacy and politics, as with Palestine's membership and Iran's and Lebanon's listings. The US announced in 2025 that it would withdraw from UNESCO effective the end of 2026, but it remains party to the 1972 World Heritage Convention, and its sites are inscribed through the National Park Service.",
+          "static": "The 1972 World Heritage Convention, the 21-member World Heritage Committee, criteria for Outstanding Universal Value, and the List of World Heritage in Danger. US-UNESCO history of withdrawal and return.",
+          "facts": [
+            "The World Heritage Convention was adopted by UNESCO in 1972 and entered into force in 1975.",
+            "The World Heritage Committee has 21 states parties and decides on inscriptions each year.",
+            "The List of World Heritage in Danger highlights sites threatened by conflict, disaster or development.",
+            "The US first withdrew from UNESCO in 1984, rejoined in 2003, withdrew in 2018 and rejoined in 2023."
+          ],
+          "mcq": {
+            "question": "The United States first withdrew from UNESCO, effective at the end of 1984, during the administration of which president?",
+            "options": [
+              "Jimmy Carter",
+              "Ronald Reagan",
+              "Richard Nixon",
+              "George H. W. Bush"
+            ],
+            "answer": 1,
+            "explain": "The Reagan administration gave notice in 1983, citing politicization and mismanagement, and withdrawal took effect on 31 December 1984. The US rejoined in 2003 under George W. Bush."
+          },
+          "essay": "Does US withdrawal from UNESCO advance American interests, or does it cede influence over heritage and education norms to rivals?"
+        },
+        {
+          "story": 6,
+          "areas": [
+            "World History and Geography"
+          ],
+          "angle": "The find has little direct policy weight, but it connects to US cultural property diplomacy. The State Department's Cultural Heritage Center works with the Cultural Property Advisory Committee under the 1983 Convention on Cultural Property Implementation Act. Egypt also uses archaeology as a source of soft power and tourism revenue.",
+          "static": "Ancient Egyptian chronology: the Second Intermediate Period (Hyksos in the north, Theban 17th Dynasty in the south), reunification under Ahmose I, and the New Kingdom (18th Dynasty). Cultural property law and the 1970 UNESCO Convention.",
+          "facts": [
+            "Luxor occupies the site of ancient Thebes, on the Nile in Upper Egypt.",
+            "The 17th Dynasty ruled Thebes during the Second Intermediate Period, while the Hyksos held the Nile Delta.",
+            "Ahmose I, who followed the last 17th Dynasty king, expelled the Hyksos and founded the 18th Dynasty.",
+            "Hatshepsut's temple at Deir el-Bahari dates to the 18th Dynasty, around the 15th century BCE."
+          ],
+          "mcq": {
+            "question": "Theban rulers of Egypt's 17th Dynasty led the campaigns that ended the rule of which group in northern Egypt?",
+            "options": [
+              "The Hittites",
+              "The Hyksos",
+              "The Assyrians",
+              "The Persians"
+            ],
+            "answer": 1,
+            "explain": "The Theban kings, culminating in Ahmose I, drove the Hyksos out of the Delta and reunified Egypt, beginning the New Kingdom."
+          },
+          "essay": "Should the US maintain import restrictions on antiquities from countries like Egypt, even if this limits legitimate collecting and museum acquisitions?"
+        },
+        {
+          "story": 7,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "Greece is a NATO ally and a key US partner in the eastern Mediterranean, with US access to Souda Bay under a defense cooperation agreement. Archaeology matters to US policy through cultural property agreements and the diplomacy around repatriating antiquities. The 1947 Truman Doctrine began the US-Greek strategic relationship.",
+          "static": "The Mycenaean civilization (about 1600 to 1100 BCE) and the Late Bronze Age collapse. Linear B, deciphered in 1952 as an early form of Greek. The Truman Doctrine and Cold War containment in the eastern Mediterranean.",
+          "facts": [
+            "Mycenaean civilization flourished on mainland Greece from about 1600 to 1100 BCE.",
+            "Michael Ventris deciphered Linear B in 1952, showing it recorded an early form of Greek.",
+            "Euboea is Greece's second-largest island, after Crete, and lies just off the mainland coast.",
+            "Greece joined NATO in 1952, together with Turkey."
+          ],
+          "mcq": {
+            "question": "The 1947 Truman Doctrine pledged US aid chiefly to which pair of countries facing communist pressure?",
+            "options": [
+              "Greece and Turkey",
+              "Italy and France",
+              "Yugoslavia and Albania",
+              "Poland and Czechoslovakia"
+            ],
+            "answer": 0,
+            "explain": "In March 1947 President Truman asked Congress for aid to Greece and Turkey, establishing the containment policy that shaped early Cold War US foreign policy."
+          },
+          "essay": "Should the US treat the return of looted antiquities to Greece and other source countries as a foreign policy priority?"
+        }
+      ],
+      "desk": [
+        {
+          "headline": "Fed raises federal funds target range by a quarter point to 4 to 4-1/4 percent in a unanimous vote",
+          "category": "Economy",
+          "areas": [
+            "Economics"
+          ],
+          "summary": "On December 9, 2026 the FOMC voted 12-0 to raise the federal funds target range by 1/4 percentage point, to 4 to 4-1/4 percent. The statement says inflation remains elevated and the action will help support a timely return of inflation to the 2 percent goal. It also says hiring has matched workforce growth and the unemployment rate has barely moved.",
+          "why": "The FSOT economics area tests monetary policy tools and the Fed's dual mandate of maximum employment and stable prices. Revise how raising the policy rate affects borrowing, demand and inflation.",
+          "facts": [
+            "The FOMC statement was released December 9, 2026.",
+            "The committee vote was 12-0.",
+            "The new target range for the federal funds rate is 4 to 4-1/4 percent.",
+            "The Fed's inflation goal is 2 percent."
+          ],
+          "mcq": {
+            "question": "The FOMC raised the federal funds target range by 1/4 percentage point to 4 to 4-1/4 percent. Which outcome is the most direct intended effect of this action?",
+            "options": [
+              "Reducing upward pressure on inflation by tightening financial conditions",
+              "Increasing the federal budget deficit",
+              "Devaluing the dollar on purpose to boost exports",
+              "Lowering the unemployment rate directly through hiring subsidies"
+            ],
+            "answer": 0,
+            "explain": "A rate hike tightens financial conditions to restrain demand and support a return of inflation to the 2 percent goal, as the statement says. The other options are not mechanisms of the policy-rate decision."
+          },
+          "sources": [
+            {
+              "name": "Federal Reserve FOMC statement, December 9, 2026",
+              "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+            },
+            {
+              "name": "KPMG, December 2026 FOMC meeting",
+              "url": "https://kpmg.com/us/en/articles/2026/december-2026-fomc-meeting.html"
+            }
+          ]
+        },
+        {
+          "headline": "November CPI: prices fall 0.1% on the month as gasoline drops, but annual inflation holds at 3.7%",
+          "category": "Economy",
+          "areas": [
+            "Economics",
+            "Mathematics and Statistics"
+          ],
+          "summary": "BLS reported that the CPI-U fell 0.1 percent seasonally adjusted in November after rising 0.4 percent in October. The 12-month rise was 3.7 percent, and core prices (excluding food and energy) were up 0.2 percent on the month and 2.9 percent over the year. Gasoline fell 8.6 percent in November, the largest contributor to the monthly decline.",
+          "why": "Questions on the Economics and Mathematics and Statistics areas often ask candidates to read headline versus core inflation and monthly versus annual changes. Revise what the CPI measures, why core strips out food and energy, and how to compute percent change.",
+          "facts": [
+            "The BLS November 2026 CPI was released December 10.",
+            "All-items CPI-U rose 3.7 percent over the 12 months to November.",
+            "Core CPI rose 2.9 percent over the 12 months to November.",
+            "The next CPI release (December data) is scheduled for January 13, 2027."
+          ],
+          "mcq": {
+            "question": "A basket of goods cost exactly $200 in November 2025. If it tracked the 3.7 percent 12-month CPI-U increase, what would it cost in November 2026?",
+            "options": [
+              "$203.70",
+              "$207.40",
+              "$237.00",
+              "$192.60"
+            ],
+            "answer": 1,
+            "explain": "200 x 1.037 = 207.40. A 3.7 percent rise on $200 is $7.40, so $203.70 would be a 1.85 percent rise."
+          },
+          "sources": [
+            {
+              "name": "BLS Consumer Price Index News Release, November 2026",
+              "url": "https://www.bls.gov/news.release/cpi.htm"
+            },
+            {
+              "name": "BLS CPI Summary, 2026 M11",
+              "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+            }
+          ]
+        },
+        {
+          "headline": "House passes bill banning new stock purchases by members of Congress, the president, vice president and justices",
+          "category": "Government",
+          "areas": [
+            "U.S. Government, History, and Society"
+          ],
+          "summary": "On December 9, 2026 the House passed Rep. Bryan Steil's stock trading bill 296-126, per NPR. It would bar lawmakers, the president, the vice president, Supreme Court justices and their families from buying individual stocks, while allowing them to hold and sell existing holdings; diversified funds are exempt. Its Senate prospects are uncertain as the current Congress ends.",
+          "why": "This touches the separation of powers, congressional ethics and the legislative process (passage by one chamber is not enactment). Revise how a bill becomes law and the effect of a new Congress convening in January.",
+          "facts": [
+            "The House vote was 296-126 on December 9, 2026, per NPR.",
+            "The bill covers the president, vice president and Supreme Court justices as well as members of Congress.",
+            "Existing holdings may be kept or sold; diversified funds are exempt."
+          ],
+          "mcq": {
+            "question": "After the House passes a bill, what must happen before it can become law?",
+            "options": [
+              "The Supreme Court must certify it",
+              "The Senate must pass the same text and the president must sign it or Congress must override a veto",
+              "The bill automatically becomes law after 10 days",
+              "The Senate Majority Leader may sign it alone"
+            ],
+            "answer": 1,
+            "explain": "Under Article I, Section 7, both chambers must pass identical text and the president must sign it, or Congress must override a veto."
+          },
+          "sources": [
+            {
+              "name": "NPR, House passes bill that would ban lawmakers from buying stocks",
+              "url": "https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban"
+            }
+          ]
+        },
+        {
+          "headline": "Supreme Court week: declines Ten Commandments classroom cases, takes up Carroll and magazine-ban cases, and the Venezuelan TPS dispute is pending",
+          "category": "Government",
+          "areas": [
+            "U.S. Government, History, and Society"
+          ],
+          "summary": "Per SCOTUSblog, on December 14 the Court declined to hear challenges to Texas and Louisiana laws requiring Ten Commandments displays in public school classrooms. On December 16 it granted review in United States v. Carroll and Davenport v. Association of New Jersey Rifle and Pistol Clubs (large-capacity magazine bans). Justice Kagan issued an administrative stay on December 11 in Mullin v. National TPS Alliance, the Venezuelan TPS case.",
+          "why": "The Court's docket mixes First Amendment Establishment Clause, Second Amendment and executive-power questions that recur in the Government area. Revise the cert process (denial is not a ruling on the merits), the emergency docket, and what an administrative stay does.",
+          "facts": [
+            "The Court declined the Ten Commandments classroom cases on December 14, 2026.",
+            "On December 16 the Court granted review in United States v. Carroll and Davenport.",
+            "Justice Kagan issued an administrative stay on December 11 in Mullin v. National TPS Alliance."
+          ],
+          "mcq": {
+            "question": "When the Supreme Court declines to hear (denies certiorari in) a case, what does that mean?",
+            "options": [
+              "The Court has affirmed the lower court on the merits and set binding national precedent",
+              "The lower court ruling stands, and the denial is not a merits ruling",
+              "The case is sent to Congress for resolution",
+              "The Court has found the law unconstitutional"
+            ],
+            "answer": 1,
+            "explain": "Denial of certiorari leaves the lower-court decision in place but does not set national precedent or decide the merits."
+          },
+          "sources": [
+            {
+              "name": "SCOTUSblog, A very significant week at SCOTUS",
+              "url": "https://scotusblog.com/2026/12/a-very-significant-week-at-scotus/"
+            }
+          ]
+        },
+        {
+          "headline": "Rubio year-end press conference: Ukraine talks stalled, no peace deal, focus on a 60 to 90 day humanitarian ceasefire",
+          "category": "Foreign policy",
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "summary": "In his year-end press conference (NPR, December 10, 2026), Secretary of State Marco Rubio said Russia-Ukraine talks have not been fruitful, with prisoner exchanges and some other items agreed but no peace deal. He said the war is not on the verge of resolution, and cited a 60 to 90 day humanitarian ceasefire as a near-term aim. He also said Europeans must be represented in talks on European security architecture.",
+          "why": "The Foreign Service Officer Test draws on US diplomacy and the Secretary of State's role in negotiation and alliance management. Revise the timeline of the war that began with Russia's February 2022 full-scale invasion, and the role of NATO and European partners in security talks.",
+          "facts": [
+            "Rubio said the talks have not been fruitful to this point and no peace deal has been agreed.",
+            "The stated near-term goal is a 60 to 90 day humanitarian ceasefire.",
+            "He said Europeans must be represented in talks on European security architecture."
+          ],
+          "mcq": {
+            "question": "According to Rubio's December 2026 remarks, what is the stated near-term goal of US diplomacy on the Russia-Ukraine war?",
+            "options": [
+              "A final peace treaty signed by year end",
+              "A 60 to 90 day humanitarian ceasefire",
+              "Immediate NATO membership for Ukraine",
+              "Lifting all sanctions on Russia"
+            ],
+            "answer": 1,
+            "explain": "Rubio said he was not prepared to announce a final deal and named a 60 to 90 day humanitarian ceasefire as the near-term goal."
+          },
+          "sources": [
+            {
+              "name": "NPR, Marco Rubio addresses Ukraine, Iran and China in end-of-year press conference",
+              "url": "https://www.npr.org/2026/12/10/nx-s1-6070971/marco-rubio-addresses-ukraine-iran-and-china-in-end-of-year-press-conference"
+            },
+            {
+              "name": "State Department, Secretary Rubio remarks to the press",
+              "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-remarks-to-the-press-25"
+            }
+          ]
+        }
+      ],
+      "notes": "No coverage dated 20-22 December was found, so the desk items are the latest verified material from 9-16 December. The Rubio quotes come from press summaries, so check the State Department transcript before quoting. The stock-trading bill vote count rests on NPR alone."
+    }
+  },
+  "counsel": {
+    "overview": "Today's stories share one pattern: pauses and gestures that do not settle the contest underneath. In the Gulf, Iran says it is breaking the US blockade in stages while Trump says he is no longer seeking a deal. In Ukraine, the Kremlin ruled out talks before year's end yet agreed short holiday truces and a prisoner exchange, and in Sudan Burhan rejects any truce imposed from outside. Israel's new government has approved the state inquiry its predecessors resisted, a reminder that wars end in political reckonings. Heritage news runs alongside, with Tyre on the danger list and new finds in Luxor and Greece showing the past both damaged and recovered.",
+    "omens": [
+      {
+        "title": "Truces without settlement",
+        "detail": "Stories 1, 2 and 3: the June Iran deal collapsed in July, Russia's holiday pauses sit beside no agreement on territory, and Burhan's disarm-first stance shows pauses hold only when both sides believe the front line has stopped paying off."
+      },
+      {
+        "title": "Chokepoints and coercion",
+        "detail": "Stories 1 and 3: mines and a blockade in Hormuz, and a Red Sea-adjacent war in Sudan fed by outside patrons, show that control of routes and supply lines is the real lever."
+      },
+      {
+        "title": "Accountability after war",
+        "detail": "Stories 4 and 5: Israel's approved state commission echoes the Agranat Commission after 1973, while Tyre's danger listing shows the cost of war to shared heritage."
+      },
+      {
+        "title": "Archaeology and development",
+        "detail": "Stories 6 and 7: the Luxor tomb and the Psachna tomb on Euboea show that intact burials are rare, and that new finds often surface through state projects and road works and are used for prestige and tourism."
+      }
+    ],
+    "method": "Huginn searched today's news first. Muninn then flew one memory flight per story, in parallel, to find what led up to it, while the UPSC and FSOT researchers wrote exam lenses and desks. Odin's counsel combines both ravens' reports. The ravens use live web search, so check early figures against the linked sources."
+  }
+}
