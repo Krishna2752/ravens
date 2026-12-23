@@ -1,0 +1,737 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T00:35:22Z",
+  "huginn": {
+    "date": "2026-12-23",
+    "overview": "The world is still dominated by the Iran war. The Strait of Hormuz is contested, energy shortages are spreading, and the conflict now reaches Iraq, Yemen, Lebanon and the Gulf states. Ukraine diplomacy is moving in small steps such as large prisoner swaps. Away from the wars, UNESCO's heritage listings and a Maya archaeological find are the main cultural news of the month.",
+    "stories": [
+      {
+        "headline": "Hormuz stays contested as Tehran moves to 'break' the US blockade",
+        "category": "geopolitics",
+        "region": "Middle East / Persian Gulf",
+        "summary": "Al Jazeera's live coverage from 15-16 December 2026 reports that Iran's armed forces claimed eight tankers had hit naval mines in the Strait of Hormuz in a day. It also reports that Tehran was moving to 'break' a US blockade. Earlier in the month, US Central Command said it destroyed an Iranian mine-laying sea drone. Iran has closed some schools and universities to save energy as shortages bite.",
+        "analysis": "Hormuz carries roughly a fifth of the world's traded oil, so even partial disruption feeds into global prices and into import-dependent economies such as India's. The US is leaning on blockade and sanctions pressure, and Iran is answering with asymmetric tools: mines, drones and proxies. The US disputes several of Iran's claims about ships struck. The conflict has also drawn in Gulf states, Houthi forces in Yemen and Hezbollah in Lebanon, which makes any settlement harder to reach.",
+        "watch": "Whether Gulf mediators can get a direct US-Iran negotiating channel moving, and how Hormuz tanker traffic and insurance rates move.",
+        "sources": [
+          {"name": "Al Jazeera live blog, 16 Dec", "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out"},
+          {"name": "Al Jazeera live blog, 15 Dec", "url": "https://aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks"},
+          {"name": "Al Jazeera live blog, 11 Dec", "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit"}
+        ]
+      },
+      {
+        "headline": "Iraq's PM orders three Kataib Hezbollah-linked brigades disbanded and takes Jurf al-Sakhar",
+        "category": "geopolitics",
+        "region": "Iraq",
+        "summary": "On 16 December 2026 Prime Minister Ali al-Zaidi ordered the 45th, 46th and 47th Popular Mobilisation Forces brigades, and the command that ran them, dissolved. Kataib Hezbollah had refused to leave its stronghold of Jurf al-Sakhar south of Baghdad by a government deadline. Al-Zaidi visited the town on 18 December, saying there should be 'no armed factions', and the state has taken control of it. Weapons and buildings pass to the Popular Mobilisation Commission.",
+        "analysis": "The PMF was formed in 2014 to fight ISIS and was later made part of Iraq's state forces. In practice, several of its factions answer to Iran. A prime minister moving against one of the strongest of them while the US and Iran are at war is a major test of Iraqi sovereignty. Al Jazeera's correspondent warns the fighters may simply be folded into other PMF brigades under the same command. Whether the order has any real effect will depend on enforcement and on how Tehran responds.",
+        "watch": "Whether Kataib Hezbollah fighters actually register at the designated camps or retaliate, and how Iran and the US respond.",
+        "sources": [
+          {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband"},
+          {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar"},
+          {"name": "Al Jazeera analysis", "url": "https://aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups"}
+        ]
+      },
+      {
+        "headline": "Russia and Ukraine hold their largest prisoner swap of the war as peace diplomacy inches along",
+        "category": "geopolitics",
+        "region": "Eastern Europe",
+        "summary": "On 15-16 December 2026 Russia and Ukraine exchanged prisoners in a swap overseen by US envoys that ended in Belarus. The second stage on 16 December freed 502 prisoners from each side, reported as the largest swap of the war. It is part of a planned exchange of 3,404 people, with the next phase expected by the end of the month. Ukrainian, US and European officials also met around 9-10 December to align positions on peace talks and security guarantees.",
+        "analysis": "Humanitarian swaps are the one track where Moscow and Kyiv still deal with each other, and they let both sides show they are talking without conceding territory. Europe is working on its own framework so as not to be sidelined by a US-Russia deal. The core disputes, which are territory and what guarantees Ukraine gets, have not moved.",
+        "watch": "Whether the next phase of the exchange happens before year's end and whether a venue is fixed for a new round of talks.",
+        "sources": [
+          {"name": "OPB/AP", "url": "https://opb.org/article/2026/12/16/russia-and-ukraine-swap-hundreds-more-prisoners-in-biggest-release-overseen-by-us-envoys"},
+          {"name": "Euronews", "url": "https://euronews.com/2026/12/16/ukraine-russia-prisoner-exchange-ends-in-belarus-overseen-by-us-envoys"},
+          {"name": "Al Jazeera", "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"}
+        ]
+      },
+      {
+        "headline": "Israel's Eisenkot government approves a state inquiry into 7 October as Gaza strikes continue",
+        "category": "geopolitics",
+        "region": "Israel / Palestine",
+        "summary": "Around 14 December 2026 Prime Minister Gadi Eisenkot's cabinet approved a state commission of inquiry into the failures before and during the 7 October 2023 attack, according to The National. Le Temps' live coverage reports that Israeli strikes continue in Gaza and that the new government has vowed to curb settler violence in the West Bank. Reports of senior Hamas military figures being killed differ on names and dates, so those claims remain unconfirmed.",
+        "analysis": "A state commission of inquiry is a long-standing demand that the previous government resisted, so its approval is a direct shift in Israeli politics. The government's pledge on settler violence sits alongside continuing military operations in Gaza. Gaza's humanitarian situation and the wider Iran war constrain any ceasefire diplomacy.",
+        "watch": "Whether the commission is formally set up and given its scope, and whether the settler-violence pledge leads to enforcement.",
+        "sources": [
+          {"name": "The National", "url": "https://thenationalnews.com/news/mena/2026/12/14/eisenkot-approves-highest-level-inquiry-into-october-7-attacks"},
+          {"name": "Le Temps live", "url": "https://www.letemps.ch/en/world/live-middle-east-as-the-eisenkot-government-vows-to-curb-settler-violence-in-the-west-bank-strikes-kill-four-more-people-in-gaza"}
+        ]
+      },
+      {
+        "headline": "DR Congo Ebola outbreak is set to worsen as fighting blocks the response",
+        "category": "geopolitics",
+        "region": "Central Africa",
+        "summary": "On 8 December 2026 the WHO warned that the Ebola outbreak in DR Congo was set to worsen as fighting resumed in Ituri. Clashes on the road out of Bunia blocked medical supplies for about two weeks. The outbreak is caused by Bundibugyo virus, for which there is no licensed vaccine. WHO's Director-General has urged warring parties to agree a ceasefire.",
+        "analysis": "Armed conflict in eastern Congo cuts off health workers from communities, and displacement and mistrust slow contact tracing. That is why the WHO keeps asking armed groups for a pause in fighting. The outbreak ties together the region's security problems with global health governance.",
+        "watch": "Whether armed groups accept any humanitarian pause and whether supply routes reopen.",
+        "sources": [
+          {"name": "Al Jazeera, 8 Dec", "url": "https://aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns"},
+          {"name": "UN Geneva", "url": "https://www.ungeneva.org/en/news-media/news/2026/05/119037/ebola-outbreak-dr-congo-collides-conflict-and-hunger-who-warns"}
+        ]
+      },
+      {
+        "headline": "UNESCO adds Chinese cuisine and dozens of living traditions to its heritage lists",
+        "category": "culture",
+        "region": "Global / China",
+        "summary": "UNESCO's 21st Intergovernmental Committee on Intangible Cultural Heritage met in Xiamen, China, from 30 November to 5 December 2026. It added 56 elements to the Representative List and 3 to the Urgent Safeguarding List. Chinese cuisine, Guatemala's Maya sauces and Lesotho's Basotho hat craft were inscribed on the Representative List, and Mongolia's ethno-veterinary knowledge on the Urgent Safeguarding List. UNESCO's lists now stand at 903 elements from 161 countries. Press totals vary between 59 and 60 new entries.",
+        "analysis": "Intangible heritage covers practices, crafts, food and oral traditions, not monuments. Holding the session in China, with Chinese cuisine on the agenda, shows how states use the lists for soft power and tourism. The Urgent Safeguarding List is where the Convention does its protective work, because it covers traditions at risk of disappearing. Henna rituals, a multinational nomination, were also inscribed, which took India's count to 17 according to the Ministry of Culture.",
+        "watch": "Which countries submit nominations for the next cycle and any Indian entries in the 2027 pipeline.",
+        "sources": [
+          {"name": "UNESCO ICH wrap-up", "url": "https://ich.unesco.org/en/21com-wrap-up-13625"},
+          {"name": "ThePrint", "url": "https://theprint.in/india/chinas-culinary-traditions-hungarys-pottery-making-legacy-others-join-unesco-ich-list/3114644/"},
+          {"name": "Wanderlust", "url": "https://www.wanderlustmagazine.com/news/from-chinese-cuisine-to-barbadian-road-tennis-unesco-adds-60-living-traditions-to-its-intangible-cultural-heritage-lists/"}
+        ]
+      },
+      {
+        "headline": "Untouched Maya royal tombs at La Honradez point to early Teotihuacan presence",
+        "category": "history",
+        "region": "Guatemala / Mesoamerica",
+        "summary": "A Tulane-led team under Francisco Estrada-Belli reported two royal tombs, undisturbed by looters, at La Honradez in Guatemala. They date to about A.D. 300-450. A comal (tortilla griddle) found in one tomb is read as evidence that people from Teotihuacan lived in the area at least a generation earlier than previously thought. The excavation took place in August 2025 and the finds were publicised in December 2026.",
+        "analysis": "Teotihuacan, the great city of central Mexico, is known to have influenced the Maya lowlands, notably at Tikal around A.D. 378. The question is whether that influence came through conquest or through Maya elites adopting foreign styles. Estrada-Belli argues for imposition by force, while other scholars see largely peaceful trade and exchange. Domestic items such as a griddle matter because they suggest resident settlers rather than visiting envoys.",
+        "watch": "Peer-reviewed publication and isotope or DNA analysis of the burials, which would test the migration argument.",
+        "sources": [
+          {"name": "Archaeology Magazine", "url": "https://archaeologymag.com/2026/12/maya-tombs-in-guatemala-early-teotihuacan-presence/"},
+          {"name": "Live Science", "url": "https://livescience.com/archaeology/americas/hes-almost-remedying-a-past-evil-archaeologist-uses-tunnels-made-by-looters-to-find-royal-maya-tombs-in-guatemala"}
+        ]
+      }
+    ],
+    "threads_to_watch": [
+      "Hormuz mining and the US blockade",
+      "Gulf mediation between Washington and Tehran",
+      "Iraq PMF disarmament after Jurf al-Sakhar",
+      "Next phase of the Russia-Ukraine prisoner exchange",
+      "Setting up of Israel's 7 October inquiry commission",
+      "Ebola in eastern DR Congo and conflict access",
+      "Houthi missile strikes on Saudi Arabia"
+    ],
+    "notes": "Most of today's stories are developing situations from 9-19 December 2026, because coverage dated 22-23 December was thin. The Gaza item rests mainly on The National and Le Temps; reports of Hamas commanders killed conflict and are not relied on. Figures such as ship counts and mine claims come from Iranian or US statements and are disputed."
+  },
+  "muninn": {
+    "date": "2026-12-22",
+    "overview": "Several stories show outside powers using pressure and exchange to shape local balances. The US blockade of Iran is squeezing Tehran's allies, which helps explain Baghdad's move against Kataib Hezbollah. Prisoner swaps in Ukraine and an inquiry in Israel show that procedural steps can advance while core disputes stay open. Ebola in eastern Congo shows how conflict turns an outbreak into a long emergency.",
+    "on_this_day": {
+      "year": "1807",
+      "event": "On 22 December 1807, President Thomas Jefferson signed the Embargo Act, which closed US ports to foreign trade in response to British and French seizures of American ships.",
+      "why_it_matters": "It is a classic case of a trade embargo as a tool of coercion. It hurt the US economy more than its targets and was repealed in 1809, a useful comparison for the Hormuz blockade."
+    },
+    "memories": [
+      {
+        "story": 1,
+        "yesterday": "Between 13 and 17 December, Al Jazeera counted at least 15 vessels apparently struck, including eight tankers in one day. Iran's IRGC Navy said tankers caught fire after hitting mines, and the US disputed several of those claims. This follows CENTCOM's 4 December destruction of a mine-laying drone and Adm. Brad Cooper's 10 December statement that the main lanes are mine-free. CENTCOM says it has diverted 170 ships and that the blockade has cost Iran over $35 billion in oil revenue.",
+        "backstory": "The 2026 Iran war produced a US naval blockade that began in about April, was lifted for a time, and was reimposed in mid-July. Iran has answered with mining and harassment of Gulf shipping. The US says more than 4,000 commercial vessels have transited under its protection. Washington stresses a flowing strait and Tehran stresses a choked economy, so each side can claim the strait is under its control. The US Navy is under strain: the USS George H.W. Bush's deployment has been extended a third time.",
+        "precedent": "The 1987-88 Tanker War, in which the US reflagged and escorted Kuwaiti tankers (Operation Earnest Will) while Iran mined the Gulf, is the closest parallel. It showed that escorts and minesweeping can keep oil moving but not end the contest, and that a single mine strike (USS Samuel B. Roberts, 1988) can escalate it quickly.",
+        "timeline": [
+          {"date": "2026-04", "event": "US naval blockade of Iran first imposed"},
+          {"date": "2026-07", "event": "Blockade reimposed in mid-July"},
+          {"date": "2026-12-04", "event": "US forces destroy an Iranian mine-laying drone"},
+          {"date": "2026-12-10", "event": "CENTCOM's Cooper says the main lanes are mine-free and the blockade has cost Iran over $35bn"},
+          {"date": "2026-12-13/17", "event": "At least 15 vessels reported struck, including eight tankers in a single day"}
+        ],
+        "sources": [
+          {"name": "Al Jazeera: How long can US hold out in Hormuz", "url": "https://aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade"},
+          {"name": "Stars and Stripes: US forces destroy mine-laying drone", "url": "https://www.stripes.com/theaters/middle_east/2026-12-04/us-forces-destroy-mine-laying-drone-23662328.html"},
+          {"name": "Shafaq: CENTCOM diverted 170 ships", "url": "https://shafaq.com/en/World/CENTCOM-US-diverted-170-ships-under-Iran-blockade"},
+          {"name": "USNI: US reinstates naval blockade", "url": "https://news.usni.org/?p=123808"}
+        ]
+      },
+      {
+        "story": 2,
+        "yesterday": "On 16 December PM Ali al-Zaidi ordered PMF Brigades 45, 46 and 47 disbanded and folded into the Popular Mobilization Commission. The order came after Kataib Hezbollah missed a deadline to leave Jurf al-Sakhar. On 18 December he visited the former stronghold and said there is no place for armed groups. He also dismissed nine senior officials and referred some to the judiciary.",
+        "backstory": "Kataib Hezbollah has held Jurf al-Sakhar, south of Baghdad, since 2014. It is among the most Iran-aligned of the militias that grew inside the PMF after the war against ISIS, and it has long operated with its own agenda beside the state. The PMF was legalised in 2016 as a state body but kept its factional loyalties. Al-Zaidi's move comes while Iran is under US blockade, which reduces Tehran's ability to protect its Iraqi allies, and while Baghdad is courting US oil companies. Kataib Hezbollah has rejected the order, saying it breaches understandings in the Coordination Framework.",
+        "precedent": "Lebanon's 1989 Taif Agreement set out to disarm militias, but Hezbollah was allowed to keep its arms as a resistance force and became a state within a state. It shows that integration orders tend to succeed only if the armed group loses its backer or its argument for existing.",
+        "timeline": [
+          {"date": "2014", "event": "Kataib Hezbollah takes control of Jurf al-Sakhar"},
+          {"date": "2016", "event": "PMF legalised as a state-affiliated force"},
+          {"date": "2026-12-16", "event": "Al-Zaidi orders Brigades 45, 46 and 47 disbanded"},
+          {"date": "2026-12-18", "event": "Al-Zaidi visits Jurf al-Sakhar, says 'no armed factions'"},
+          {"date": "2026-12-19", "event": "Reports of Iraq seizing Kataib Hezbollah weapons"}
+        ],
+        "sources": [
+          {"name": "Al Jazeera: PM orders three brigades disbanded", "url": "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband"},
+          {"name": "Al Jazeera: 'No armed factions' in former stronghold", "url": "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar"},
+          {"name": "Al Jazeera: Iraq seizes weapons", "url": "https://aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups"},
+          {"name": "The National: brigades to relocate to camps", "url": "https://thenationalnews.com/news/mena/2026/12/16/iraqs-pmf-orders-disbanded-kataib-hezbollah-linked-brigades-to-relocate-to-camps"}
+        ]
+      },
+      {
+        "story": 3,
+        "yesterday": "On 15-16 December Russia and Ukraine carried out their biggest prisoner swap of the war. It was overseen by US envoys and ended in Belarus, with 502 prisoners freed from each side on 16 December. The swap is part of a planned 3,404-person exchange, and the next phase is expected by the end of the month. Security guarantees and territory remain unresolved.",
+        "backstory": "The swap deal traces to US-brokered trilateral talks in Abu Dhabi, with the most recent round in November, and earlier rounds went back to early 2026 (a 5 February swap followed an earlier round). Trump's envoys Witkoff and Kushner act as intermediaries and have framed the swaps as trust-building. Kyiv's stated line is that the war must end before guarantees can be settled, and Moscow still presses its demands on territory. Prisoner exchanges have been the only reliably productive channel in the nearly five-year war.",
+        "precedent": "The Korean War armistice talks of 1951-53 ran for two years, and the prisoner repatriation question was a main obstacle. Humanitarian exchanges can run alongside or ahead of a settlement without bringing one closer.",
+        "timeline": [
+          {"date": "2026-02-05", "event": "US-led talks end with first Ukraine-Russia swap in months"},
+          {"date": "2026-11", "event": "Abu Dhabi trilateral talks agree a large-scale exchange"},
+          {"date": "2026-12-15", "event": "First stage: 500 prisoners each side"},
+          {"date": "2026-12-16", "event": "Second stage: 502 each side, the largest swap of the war"}
+        ],
+        "sources": [
+          {"name": "OPB/AP: biggest release overseen by US envoys", "url": "https://opb.org/article/2026/12/16/russia-and-ukraine-swap-hundreds-more-prisoners-in-biggest-release-overseen-by-us-envoys"},
+          {"name": "Euronews: exchange ends in Belarus", "url": "https://euronews.com/2026/12/16/ukraine-russia-prisoner-exchange-ends-in-belarus-overseen-by-us-envoys"},
+          {"name": "SCMP: Kushner hails breakthrough, 3,404 POWs", "url": "https://scmp.com/news/world/russia-central-asia/article/3378341/kushner-hails-great-breakthrough-russia-ukraine-exchange-3400-pows"},
+          {"name": "Meduza: Feb 2026 talks and swap", "url": "https://meduza.io/en/feature/2026/02/05/u-s-led-talks-end-with-first-ukraine-russia-prisoner-swap-in-months-as-state-media-signals-new-demands-from-moscow"}
+        ]
+      },
+      {
+        "story": 4,
+        "yesterday": "Around 14 December Prime Minister Gadi Eisenkot's cabinet approved a state commission of inquiry into the failures of 7 October 2023. Its scope reaches back to the 2014 Gaza war and covers his own time as army chief from 2015 to 2019. Strikes in Gaza continue, and Israeli outlets report the killing of senior Hamas military figures, though accounts of names and dates conflict.",
+        "backstory": "Netanyahu had long refused a state commission of inquiry, and a new government approving one is a direct rebuke to him. Eisenkot, a former chief of staff, has promised to end Hamas rule in Gaza within 18 months, by agreement or by force. The October 2025 ceasefire remained largely stalled.",
+        "precedent": "The 1973-74 Agranat Commission examined the Yom Kippur War failures. It blamed the army leadership and spared the government, yet public anger still forced Golda Meir to resign. An inquiry's findings can matter less than the political reckoning it sets off.",
+        "timeline": [
+          {"date": "1974", "event": "Agranat Commission reports on the Yom Kippur War"},
+          {"date": "2023-10-07", "event": "Hamas attack on Israel"},
+          {"date": "2025-10", "event": "Gaza ceasefire takes effect but largely stalls"},
+          {"date": "2026-10-15", "event": "Eisenkot vows Hamas will no longer rule Gaza within 18 months"},
+          {"date": "2026-12-14", "event": "Cabinet approves state commission of inquiry"}
+        ],
+        "sources": [
+          {"name": "The National: Eisenkot approves highest-level inquiry", "url": "https://thenationalnews.com/news/mena/2026/12/14/eisenkot-approves-highest-level-inquiry-into-october-7-attacks"},
+          {"name": "Israel Hayom: Eisenkot 18-month vow", "url": "https://www.israelhayom.com/2026/10/15/eisenkot-vows-hamas-will-no-longer-rule-gaza-within-18-months/"},
+          {"name": "IBTimes: Eisenkot set to approve inquiry", "url": "https://www.ibtimes.com/israel-eisenkot-october-7-inquiry-3810824"}
+        ]
+      },
+      {
+        "story": 5,
+        "yesterday": "On 8 December WHO warned the outbreak was set to worsen as fighting resumed in Ituri. Clashes on the road out of Bunia blocked medical supplies for about two weeks. Case numbers had been falling in Ituri in recent months.",
+        "backstory": "The outbreak is caused by Bundibugyo virus, a rarer species with no licensed vaccine. It was declared in about May 2026, and on 27 May WHO's Tedros urged all warring parties to agree an immediate ceasefire. By 21 July the DRC had recorded 2,423 confirmed cases and 967 deaths, with Ituri holding over 90 percent. A November attack in Cantine, North Kivu, killed 94 people and displaced 34,000. Displacement, armed groups and hunger undermine contact tracing and treatment.",
+        "precedent": "The 2018-20 North Kivu and Ituri Ebola epidemic, which killed about 2,300 people, was prolonged by attacks on health workers and community distrust. WHO's appeals for humanitarian pauses then went largely unmet.",
+        "timeline": [
+          {"date": "2018-08", "event": "Earlier North Kivu/Ituri Ebola epidemic begins, lasting until 2020"},
+          {"date": "2026-05-27", "event": "Tedros calls for an immediate ceasefire"},
+          {"date": "2026-07-21", "event": "2,423 confirmed cases and 967 deaths"},
+          {"date": "2026-11", "event": "Cantine attack kills 94"},
+          {"date": "2026-12-08", "event": "WHO warns outbreak set to worsen as clashes resume"}
+        ],
+        "sources": [
+          {"name": "Al Jazeera: Ebola set to worsen amid clashes", "url": "https://aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns"},
+          {"name": "UN Geneva: Ebola collides with conflict and hunger", "url": "https://www.ungeneva.org/en/news-media/news/2026/05/119037/ebola-outbreak-dr-congo-collides-conflict-and-hunger-who-warns"},
+          {"name": "AllAfrica: Ebola still expanding", "url": "https://allafrica.com/stories/202607220011.html"},
+          {"name": "WHO/DRC joint statement", "url": "https://www.who.int/news/item/31-05-2026-joint-statement-by-the-government-of-the-democratic-republic-of-the-congo-and-who-concerning-the-outbreak-of-ebola-disease-caused-by-the-bundibugyo-virus"}
+        ]
+      },
+      {
+        "story": 6,
+        "yesterday": "The 21st session of the Intergovernmental Committee in Xiamen, Fujian, ended on 5 December. On 1 December it inscribed 'Chinese cuisine: knowledge and practices of the Chinese people regarding the preparation and enjoyment of food' on the Representative List. China now holds 46 elements, the most of any country.",
+        "backstory": "UNESCO's 2003 Convention for the Safeguarding of the Intangible Cultural Heritage created the lists to protect living practices. Food entries have grown into a soft-power contest, starting with the French gastronomic meal and the Mediterranean diet (2010) and Japanese washoku (2013). Italian cuisine followed in 2025. China's earlier entries include tea processing (2022) and the Spring Festival (2024). China hosting the session in a Chinese city made a high-profile win for its cuisine likely.",
+        "precedent": "The 2010 inscription of the French gastronomic meal turned a national food culture into a recognised heritage category, and others followed. It shows that these listings serve both preservation and national branding.",
+        "timeline": [
+          {"date": "2003", "event": "UNESCO adopts the Intangible Cultural Heritage Convention"},
+          {"date": "2010", "event": "French gastronomic meal and Mediterranean diet inscribed"},
+          {"date": "2022", "event": "Chinese tea processing inscribed"},
+          {"date": "2024", "event": "Spring Festival inscribed"},
+          {"date": "2026-12-01", "event": "Chinese cuisine inscribed in Xiamen"}
+        ],
+        "sources": [
+          {"name": "ECNS/Xinhua: Chinese cuisine inscribed", "url": "https://www.ecns.cn/china/2026-12-01/detail-ihfnrfsz5105525.shtml"},
+          {"name": "Global Times", "url": "https://www.globaltimes.cn/page/202612/1375410.shtml"},
+          {"name": "SCMP: Chinese cuisine joins UNESCO list", "url": "https://www.scmp.com/lifestyle/chinese-culture/article/3376592/chinese-cuisine-joins-unescos-top-table-intangible-cultural-heritage-list"},
+          {"name": "UNESCO: China to host 21st session", "url": "https://ich.unesco.org/en/news/china-to-host-the-21st-session-of-the-committee-in-2026-13578"}
+        ]
+      },
+      {
+        "story": 7,
+        "yesterday": "Coverage in December 2026 of Estrada-Belli's finds at La Honradez drew new attention to the two intact royal tombs. They hold a jade pendant of the rain god Chaak, shell jewellery and layers of chert, and a comal that is among the oldest known in the Maya lowlands.",
+        "backstory": "The tombs were found in August 2025 by Tulane's Francisco Estrada-Belli and a team of about 50, working under the Holmul Archaeological Project, and date to roughly AD 300-450. They were reached partly through looters' tunnels, and this was the site's first formal investigation. Estrada-Belli reads the comal as showing Teotihuacan-linked people in the lowlands at least a generation earlier than previously thought. At nearby Chochkitam, a shaft with over 100 remains, including cremations, is read as evidence of violent imposition. Other scholars see largely peaceful trade and exchange.",
+        "precedent": "The 378 AD 'entrada' of Siyaj K'ak' at Tikal, recorded in Maya inscriptions, marks the best-known Teotihuacan-linked intervention in the Maya world. La Honradez may push that story earlier, much as Tikal's Burial 10 had already shown mixed Maya-Teotihuacan elite culture.",
+        "timeline": [
+          {"date": "c. AD 300-450", "event": "Date range of the La Honradez tombs"},
+          {"date": "AD 378", "event": "Siyaj K'ak' arrives at Tikal, per Maya inscriptions"},
+          {"date": "2025-08", "event": "Tulane team finds two intact tombs at La Honradez"},
+          {"date": "2026-12", "event": "Findings widely reported, with Teotihuacan interpretation"}
+        ],
+        "sources": [
+          {"name": "Archaeology Magazine: early Teotihuacan presence", "url": "https://archaeologymag.com/2026/12/maya-tombs-in-guatemala-early-teotihuacan-presence/"},
+          {"name": "Live Science: looters' tunnels used to reach tombs", "url": "https://livescience.com/archaeology/americas/hes-almost-remedying-a-past-evil-archaeologist-uses-tunnels-made-by-looters-to-find-royal-maya-tombs-in-guatemala"},
+          {"name": "Popular Archaeology: Tulane discoveries", "url": "https://popular-archaeology.com/article/tulane-archaeologists-discoveries-in-guatemala-could-reshape-maya-history/"},
+          {"name": "Smithsonian", "url": "https://www.smithsonianmag.com/smart-news/decades-after-looters-ransakced-these-ancient-maya-sites-in-guatemala-archaeologists-are-using-the-same-tunnels-to-reach-untouched-royal-tombs-180989996/"}
+        ]
+      }
+    ],
+    "notes": "Some figures come from single reports and are marked in the text. Sources conflict on the names and dates of Hamas commanders reported killed, so those are left out. The case count for the Ebola outbreak after July was not confirmed. The 378 AD and 1987-88 precedents come from general historical knowledge."
+  },
+  "exam": {
+    "upsc": {
+      "lenses": [
+        {
+          "story": 1,
+          "papers": ["Prelims", "GS2", "GS3"],
+          "topics": ["Effect of policies and politics of developed and developing countries on India's interests", "Indian Economy: infrastructure - energy", "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests"],
+          "angle": "India imports over 85% of its crude oil, and a large share of that crude and of its LNG comes from the Gulf through Hormuz. Mines, a blockade and tanker strikes raise freight and insurance costs and risk higher inflation and a wider current account deficit. India's strategic petroleum reserve capacity is only about 5.33 million tonnes, so the buffer is thin.",
+          "static": "UNCLOS 1982 regime of straits used for international navigation (transit passage), India's energy security and SPR programme",
+          "facts": [
+            "The Strait of Hormuz links the Persian Gulf with the Gulf of Oman and is about 21 nautical miles wide at its narrowest.",
+            "Roughly one-fifth of global oil consumption passes through Hormuz.",
+            "UNCLOS Part III gives ships and aircraft the right of transit passage through straits used for international navigation.",
+            "Iran signed UNCLOS in 1982 but has not ratified it; the US is not a party."
+          ],
+          "mcq": {
+            "question": "Consider the following statements about the Strait of Hormuz and the law of the sea:\n1. It connects the Persian Gulf with the Gulf of Oman.\n2. Under UNCLOS, transit passage through straits used for international navigation may be suspended by the coastal state at its discretion.\n3. UNCLOS recognises a right of transit passage for foreign ships through such straits.\nWhich of the statements given above is/are correct?",
+            "options": ["1 and 2 only", "1 and 3 only", "2 and 3 only", "1, 2 and 3"],
+            "answer": 1,
+            "explain": "Hormuz joins the Persian Gulf and Gulf of Oman, and UNCLOS Part III grants transit passage. Unlike innocent passage in the territorial sea, transit passage cannot be suspended by the coastal state, so statement 2 is wrong."
+          },
+          "mains": "A blockade and mining of the Strait of Hormuz threaten India's energy and economic security. Examine the vulnerabilities and suggest a multi-pronged response. (150 words)"
+        },
+        {
+          "story": 2,
+          "papers": ["GS2"],
+          "topics": ["Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests", "Effect of policies and politics of developed and developing countries on India's interests"],
+          "angle": "The link is indirect. Iraq is a major crude supplier to India, and Indian pilgrims and workers are present there. A PM moving against Iran-aligned militias is a sign of whether Iraq is stabilising and keeping out of the US-Iran confrontation. That affects oil supply and the safety of Indians in the region.",
+          "static": "Popular Mobilisation Forces (PMF), state monopoly on force, and Iraq's balance between the US and Iran",
+          "facts": [
+            "The PMF was formed in 2014 after Grand Ayatollah Sistani's fatwa calling for resistance to ISIS.",
+            "A 2016 Iraqi law made the PMF a state security body under the prime minister as commander-in-chief.",
+            "The US designated Kataib Hezbollah a Foreign Terrorist Organization in 2009.",
+            "Jurf al-Sakhar (Jurf al-Nasr) lies south of Baghdad; Kataib Hezbollah has long controlled it."
+          ],
+          "mcq": {
+            "question": "Iraq's Popular Mobilisation Forces (PMF) were raised in 2014 following a religious call by which of the following?",
+            "options": ["Grand Ayatollah Ali al-Sistani", "Ayatollah Ali Khamenei", "Muqtada al-Sadr", "Nouri al-Maliki"],
+            "answer": 0,
+            "explain": "Sistani's 2014 fatwa of 'sufficiency jihad' against ISIS led to mass volunteer mobilisation, which became the PMF. Khamenei and Sadr did not issue it, and al-Maliki was the PM at the time."
+          },
+          "mains": "Non-state armed groups embedded in state structures weaken sovereignty. Using the example of Iraq's Popular Mobilisation Forces, discuss the implications for West Asian stability and India's interests. (150 words)"
+        },
+        {
+          "story": 3,
+          "papers": ["GS2"],
+          "topics": ["Effect of policies and politics of developed and developing countries on India's interests", "Important International institutions, agencies and fora - their structure, mandate"],
+          "angle": "India has avoided condemning Russia and has urged dialogue and diplomacy, saying that this 'is not an era of war'. A durable settlement would ease energy, fertiliser and defence-supply pressures and cut sanctions risk. Security guarantees for Ukraine also shape the future European security order, in which India is a partner for both Russia and the West.",
+          "static": "Budapest Memorandum 1994, Minsk agreements, India's strategic autonomy and non-alignment 2.0",
+          "facts": [
+            "Under the 1994 Budapest Memorandum, Russia, the US and the UK gave Ukraine security assurances.",
+            "In return Ukraine gave up its Soviet-era nuclear weapons and joined the NPT as a non-nuclear-weapon state.",
+            "The Minsk agreements of 2014 and 2015 tried to end the Donbas conflict and were not fully implemented.",
+            "Modi told Putin at Samarkand in September 2022 that 'today's era is not an era of war'."
+          ],
+          "mcq": {
+            "question": "The 1994 Budapest Memorandum on Security Assurances is associated with which of the following?",
+            "options": ["Ukraine's accession to the NPT as a non-nuclear-weapon state", "Ukraine's entry into NATO's Partnership for Peace", "Russia's lease of naval bases in Crimea", "Ukraine's membership of the CSTO"],
+            "answer": 0,
+            "explain": "Ukraine gave up the nuclear weapons it inherited from the USSR and joined the NPT, in exchange for assurances from Russia, the US and the UK."
+          },
+          "mains": "Security guarantees are central to ending the Russia-Ukraine war. Analyse the options under discussion and evaluate India's position on the conflict. (250 words)"
+        },
+        {
+          "story": 4,
+          "papers": ["Prelims", "GS2"],
+          "topics": ["Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests", "Effect of policies and politics of developed and developing countries on India's interests"],
+          "angle": "A new Israeli government and continuing Gaza strikes bear on India's balance between its defence and technology partnership with Israel and its support for a two-state solution. They also affect Red Sea and Gulf security and the India-Middle East-Europe Economic Corridor (IMEC), which was announced at the 2023 G20.",
+          "static": "India-Israel relations, India's Palestine policy, Oslo Accords, two-state solution, IMEC",
+          "facts": [
+            "India recognised Israel in 1950 but established full diplomatic relations only in 1992.",
+            "India recognised the State of Palestine in 1988.",
+            "The Oslo Accords of 1993 created the Palestinian Authority.",
+            "IMEC was announced at the G20 Summit in New Delhi in September 2023."
+          ],
+          "mcq": {
+            "question": "India established full diplomatic relations with Israel in which year?",
+            "options": ["1950", "1992", "1999", "2003"],
+            "answer": 1,
+            "explain": "India recognised Israel in 1950 but opened embassies and full diplomatic ties in January 1992, under the Narasimha Rao government."
+          },
+          "mains": "India has moved from a pro-Palestine stance to 'de-hyphenation' of its Israel and Palestine policies. Discuss, in light of the continuing Gaza conflict. (150 words)"
+        },
+        {
+          "story": 5,
+          "papers": ["Prelims", "GS2"],
+          "topics": ["Issues relating to development and management of Social Sector/Services relating to Health", "Important International institutions, agencies and fora - their structure, mandate"],
+          "angle": "India has no direct exposure, but it is a case study in global health governance. Outbreaks in conflict zones show why the International Health Regulations and surveillance matter, and India's airports and the Indian Army's peacekeepers in the DRC (MONUSCO) carry some risk. India also supplies vaccines and medicines to Africa.",
+          "static": "Ebola virus disease, International Health Regulations (2005), PHEIC, WHO",
+          "facts": [
+            "Ebola virus was first identified in 1976 near the Ebola River in what was then Zaire (now DR Congo).",
+            "Ebola belongs to the Filoviridae family; fruit bats are believed to be the natural reservoir.",
+            "The WHO Director-General declares a PHEIC under the International Health Regulations (2005).",
+            "The Kivu-Ituri Ebola outbreak was declared a PHEIC in July 2019; the Ervebo vaccine was licensed later that year."
+          ],
+          "mcq": {
+            "question": "Which one of the following statements about Ebola virus disease is correct?",
+            "options": ["It is transmitted mainly by Aedes mosquitoes", "It is caused by a virus of the family Filoviridae", "It is caused by a bacterium and treated with antibiotics", "It is transmitted by the tsetse fly"],
+            "answer": 1,
+            "explain": "Ebola is a zoonotic filovirus, spread by contact with body fluids of infected people or animals, not by insect vectors or bacteria."
+          },
+          "mains": "Disease outbreaks in conflict zones are hard to contain. Discuss the challenges, and the role of WHO and the International Health Regulations in global health security. (150 words)"
+        },
+        {
+          "story": 6,
+          "papers": ["Prelims", "GS1"],
+          "topics": ["Indian culture - salient aspects of art forms, literature and architecture from ancient to modern times", "Current events of national and international importance"],
+          "angle": "India is a party to the 2003 Convention and has many elements on the lists. The Convention's lists show how a country's soft power is built through cultural diplomacy. Chinese cuisine being recognised shows the political value of heritage, and India can use the same lists for its own food and festival traditions.",
+          "static": "UNESCO 2003 Convention for the Safeguarding of the Intangible Cultural Heritage; Representative List, Urgent Safeguarding List and Register of Good Safeguarding Practices",
+          "facts": [
+            "The 2003 Convention entered into force in 2006; India ratified it in 2005.",
+            "It has three lists: Representative List, Urgent Safeguarding List, Register of Good Safeguarding Practices.",
+            "Kumbh Mela was inscribed on the Representative List in 2017.",
+            "Durga Puja in Kolkata (2021) and Garba of Gujarat (2023) are on the Representative List."
+          ],
+          "mcq": {
+            "question": "Which of the following from India is inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity?",
+            "options": ["Kumbh Mela", "Konark Sun Temple", "Ellora Caves", "Sundarbans National Park"],
+            "answer": 0,
+            "explain": "Kumbh Mela was inscribed on the ICH Representative List in 2017. The other three are World Heritage Sites, which come under the 1972 Convention."
+          },
+          "mains": "Intangible cultural heritage is a living resource for the soft power of a nation. Discuss with reference to the 2003 UNESCO Convention and India's inscriptions. (150 words)"
+        },
+        {
+          "story": 7,
+          "papers": ["Prelims"],
+          "topics": ["Current events of national and international importance"],
+          "angle": "The link to India is indirect. This is a world-history and archaeology story and is more of a Prelims awareness item. The finding of early Teotihuacan links to a Maya city shows how long-distance contacts spread, much like India's contacts with Rome and Southeast Asia, which is useful for comparison.",
+          "static": "Mesoamerican civilisations (Maya, Teotihuacan, Aztec) and UNESCO World Heritage listing",
+          "facts": [
+            "Teotihuacan, near Mexico City, was inscribed as a UNESCO World Heritage Site in 1987.",
+            "In AD 378 Teotihuacan-linked figure Sihyaj K'ahk' arrived at the Maya city of Tikal, according to inscriptions.",
+            "Maya writing is a logo-syllabic script, and the Maya used a Long Count calendar.",
+            "Tikal National Park in Guatemala was inscribed as a World Heritage Site in 1979."
+          ],
+          "mcq": {
+            "question": "The ancient city of Teotihuacan, known for the Pyramid of the Sun, is located in which present-day country?",
+            "options": ["Mexico", "Peru", "Guatemala", "Honduras"],
+            "answer": 0,
+            "explain": "Teotihuacan lies northeast of Mexico City. Its influence reached the Maya region of Guatemala, but the city itself is in Mexico."
+          },
+          "mains": "Early civilisations in different regions interacted through trade and political contact. Illustrate with examples of such contact, including Indian ones. (150 words)"
+        }
+      ],
+      "desk": [
+        {
+          "headline": "Parliament completes passage of Constitution (132nd Amendment) Bill, 2026 on delimitation and women's reservation",
+          "category": "polity",
+          "papers": ["Prelims", "GS2"],
+          "summary": "The Lok Sabha passed the Constitution (132nd) Amendment Bill with 363 votes for and 166 against, meeting the two-thirds special-majority requirement. The Rajya Sabha then passed it on 3 December 2026 by 177 votes to 65. It raises each State's and UT's Lok Sabha seats by a uniform 50% and ties the women's quota to the first delimitation after commencement. A companion Delimitation Bill and a UT laws bill passed with it.",
+          "why": "This is a core GS2 theme: constitutional amendment procedure, delimitation and women's reservation. Revise Articles 81, 82, 170, 368, 330A and 332A, the Delimitation Commission, and the freeze on seats based on the 1971 and 2001 Census.",
+          "facts": [
+            "Lok Sabha vote on the 132nd Amendment Bill: 363 in favour, 166 against, one abstention.",
+            "Rajya Sabha vote on the Bill: 177 in favour, 65 against.",
+            "The Bill gives a uniform 50% increase in Lok Sabha seats for every State and UT."
+          ],
+          "mcq": {
+            "question": "The Constitution (132nd Amendment) Bill, 2026 provides what uniform increase in the Lok Sabha seats allotted to every State and UT?",
+            "options": ["25%", "33%", "50%", "75%"],
+            "answer": 2,
+            "explain": "The Bill provides a uniform 50% increase in Lok Sabha seats for each State and UT. 33% is the women's reservation share, which is a different figure."
+          },
+          "sources": [
+            {"name": "LawBeat: Rajya Sabha passes three bills to expand legislative strength by 50%", "url": "https://lawbeat.in/amp/top-stories/women-reservation-after-lok-sabha-rajya-sabha-passes-three-bills-to-expand-legislative-strength-by-50-1657560"},
+            {"name": "News24: Delimitation Bill clears Rajya Sabha with 177 votes", "url": "https://news24online.com/india/delimitation-bill-clears-rajya-sabha-with-177-votes-in-favour-65-against/959313/"},
+            {"name": "Moneylife: Lok Sabha passes delimitation bills with 363 votes", "url": "https://www.moneylife.in/article/lok-sabha-passes-delimitation-bills-with-363-votes/82330.html"},
+            {"name": "PRS: The Delimitation Bill, 2026", "url": "https://prsindia.org/billtrack/the-delimitation-bill-2026"}
+          ]
+        },
+        {
+          "headline": "RBI raises repo rate by 50 bps to 6.00% as CPI inflation breaches 6%",
+          "category": "economy",
+          "papers": ["Prelims", "GS3"],
+          "summary": "The MPC raised the policy repo rate by 50 basis points to 6.00% on 4 December 2026 and kept a calibrated tightening stance. CPI inflation was 6.1% in October 2026, above the upper tolerance band. The RBI also raised its FY27 GDP growth projection to 7.5%.",
+          "why": "This is a standard Prelims and GS3 topic on monetary policy tools and inflation targeting. Revise the LAF corridor (SDF, repo, MSF), the 4% +/-2% flexible inflation targeting framework and MPC composition.",
+          "facts": [
+            "Policy repo rate is 6.00% after the 50 bps hike.",
+            "The standing deposit facility (SDF) rate is 5.75%.",
+            "The MSF rate and Bank Rate are 6.25%.",
+            "The next MPC meeting is scheduled for 3 to 5 February 2027."
+          ],
+          "mcq": {
+            "question": "After the RBI's December 2026 policy, the Marginal Standing Facility (MSF) rate stands at:",
+            "options": ["5.75%", "6.00%", "6.25%", "6.50%"],
+            "answer": 2,
+            "explain": "The repo rate is 6.00%. The MSF rate and Bank Rate are 6.25%, which is repo plus 25 bps. The SDF rate is 5.75%, which is repo minus 25 bps."
+          },
+          "sources": [
+            {"name": "RBI press release (MPC resolution)", "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116"},
+            {"name": "Moneylife: RBI raises repo rate by 50bps to 6%", "url": "https://www.moneylife.in/article/rbi-raises-repo-rate-by-50bps-to-6-percentage-retains-calibrated-tightening-stance/82355.html"},
+            {"name": "Deccan Herald: RBI MPC live updates", "url": "https://www.deccanherald.com/business/rbi-mpc-meeting-live-updtaes-repo-rate-hiked-by-50-bps-to-6-4241534"}
+          ]
+        },
+        {
+          "headline": "India and EU sign Free Trade Agreement in Brussels",
+          "category": "international",
+          "papers": ["Prelims", "GS2", "GS3"],
+          "summary": "India and the EU signed their FTA in Brussels on 16 December 2026 in the presence of PM Modi, Ursula von der Leyen and Antonio Costa. Negotiations had concluded in January 2026. It is not yet in force and still needs ratification steps, and Brussels is using May 2027 as a reference date. Four cooperation documents were signed alongside it.",
+          "why": "The FTA is relevant to GS2 (bilateral and regional groupings) and GS3 (trade, external sector). Revise FTA versus CEPA, India's other recent trade pacts and the WTO most-favoured-nation exceptions.",
+          "facts": [
+            "Signed in Brussels on 16 December 2026.",
+            "The EU will liberalise trade for over 99% of Indian exports to the EU.",
+            "India will liberalise over 96% of EU exports.",
+            "Four other cooperation documents were signed with it, covering research, climate and maritime security."
+          ],
+          "mcq": {
+            "question": "In the India-EU FTA signed in December 2026, the EU liberalises trade for approximately what share of Indian exports?",
+            "options": ["Around 75%", "Around 85%", "Around 96%", "More than 99%"],
+            "answer": 3,
+            "explain": "Reports say the EU liberalises over 99% of Indian exports. The 96% figure is the share of EU exports to India that India liberalises."
+          },
+          "sources": [
+            {"name": "Gulf Today: EU, India sign FTA to liberalise over 96% of bilateral exports", "url": "https://www.gulftoday.ae/business/2026/12/18/eu-india-sign-free-trade-agreement-to-liberalise-over-96-of-bilateral-exports"},
+            {"name": "AIR News: India and EU sign landmark FTA in Brussels", "url": "https://newsonair.gov.in/india-and-european-union-sign-landmark-free-trade-agreement-in-brussels-in-presence-of-pm-modi-european-commission-president-and-european-council-president/"},
+            {"name": "Brussels Times: Landmark EU-India trade deal", "url": "https://www.brusselstimes.com/2455238/landmark-eu-india-trade-deal-reshapes-ties-for-a-quarter-of-global-economy"}
+          ]
+        },
+        {
+          "headline": "UNESCO inscribes Henna rituals on Intangible Cultural Heritage list; India's tally reaches 17",
+          "category": "culture",
+          "papers": ["Prelims", "GS1"],
+          "summary": "UNESCO's Intergovernmental Committee, in its 21st session at Xiamen, China, inscribed 'Henna: Rituals, Aesthetic and Social Practices' on the Representative List of Intangible Cultural Heritage of Humanity on 3 December 2026. It is a multinational nomination. The Ministry of Culture says India now has 17 elements on UNESCO's ICH lists.",
+          "why": "UNESCO heritage lists are frequent Prelims questions in Art and Culture. Revise the 2003 ICH Convention, the Representative List versus the Urgent Safeguarding List, and the Sangeet Natak Akademi's role in nominations.",
+          "facts": [
+            "Henna was inscribed on 3 December 2026 at the 21st ICH Committee session in Xiamen, China.",
+            "India has 17 elements on UNESCO's ICH lists.",
+            "Deepavali was inscribed in December 2025 at the 20th session, held at the Red Fort, Delhi.",
+            "Henna is a multinational inscription."
+          ],
+          "mcq": {
+            "question": "How many elements from India are now on UNESCO's Intangible Cultural Heritage lists, per the Ministry of Culture after the Henna inscription?",
+            "options": ["15", "16", "17", "18"],
+            "answer": 2,
+            "explain": "Reports citing the Ministry of Culture say Henna took India's count to 17."
+          },
+          "sources": [
+            {"name": "AIR News: UNESCO inscribes henna rituals", "url": "https://newsonair.gov.in/unesco-inscribes-henna-rituals-and-practices-on-representative-list-of-intangible-cultural-heritage-of-humanity/"},
+            {"name": "Swarajya: Henna inscribed, India's tally 17", "url": "https://swarajyamag.com/news-brief/unesco-inscribes-henna-traditions-on-intangible-heritage-list-taking-indias-global-cultural-tally-to-17"},
+            {"name": "Odisha Bytes: Henna, India's ICH count now 17", "url": "https://odishabytes.com/unesco-recognition-for-henna-indias-intangible-cultural-heritage-count-now-17-know-the-others/amp/"}
+          ]
+        },
+        {
+          "headline": "NavIC restored: NVS-03 operational; ISRO to resume PSLV flights after two failures",
+          "category": "science",
+          "papers": ["Prelims", "GS3"],
+          "summary": "A year-end review reports that NVS-03 was launched on 30 October 2026 and became operational on 3 December 2026, restoring NavIC services with four satellites. A 1 December report says ISRO plans to resume PSLV flights after two successive failures. Skyroot Aerospace's Vikram-I reached orbit on 18 July 2026, described as the first private orbital launch from Indian soil.",
+          "why": "Space technology, indigenous navigation and private-sector participation in space are GS3 staples. Revise NavIC (IRNSS) with its 7-satellite design, IN-SPACe, and the 2020 space sector reforms.",
+          "facts": [
+            "NVS-03 was launched on 30 October 2026 and became operational on 3 December 2026.",
+            "NavIC services were restored with four satellites.",
+            "Skyroot's Vikram-I reached orbit on 18 July 2026.",
+            "ISRO plans to resume PSLV flights after two successive failures."
+          ],
+          "mcq": {
+            "question": "Which company built Vikram-I, reported as the first private orbital launch from Indian soil, which reached orbit in July 2026?",
+            "options": ["Agnikul Cosmos", "Skyroot Aerospace", "Pixxel", "Dhruva Space"],
+            "answer": 1,
+            "explain": "Vikram-I is Skyroot Aerospace's orbital rocket. Agnikul builds Agnibaan, Pixxel builds hyperspectral satellites and Dhruva Space builds satellite systems."
+          },
+          "sources": [
+            {"name": "iDRW: ISRO 2026 year-end review", "url": "https://idrw.org/isros-2026-year-end-review-major-space-achievements-and-milestones/"},
+            {"name": "Business Today: ISRO to launch PSLV next month after two successive failures", "url": "https://www.businesstoday.in/india/story/isro-to-launch-pslv-next-month-after-two-successive-failures-says-report-570469-2026-12-01"},
+            {"name": "Policy Edge: India's 2026 space review", "url": "https://www.policyedge.in/p/indias-2026-space-review-satellite-navigation-restored-first-private-rocket-reaches-orbit"}
+          ]
+        }
+      ],
+      "notes": "Coverage for 21-23 December was thin, so the desk draws on items from 1-18 December that remain exam-relevant. Several items rest on news snippets rather than primary sources, and sources differ on some dates, such as the Lok Sabha passage date of the delimitation bills. The RBI repo rate was confirmed against the RBI's own release. The ISRO item rests on secondary sources, so check it before memorising. No verified environment item was found."
+    },
+    "fsot": {
+      "lenses": [
+        {
+          "story": 1,
+          "areas": ["World History and Geography", "Economics", "U.S. Government, History, and Society"],
+          "angle": "Washington's core interest is freedom of navigation and stable energy flows. CENTCOM and its naval component (NAVCENT/Fifth Fleet, Bahrain) lead the maritime response, with Treasury sanctions authorities and State diplomacy running alongside. Mine-clearing, escort and blockade measures raise questions of presidential Article II powers versus congressional war powers (War Powers Resolution 1973).",
+          "static": "Strait of Hormuz chokepoint geography and the UNCLOS transit-passage regime; oil-price transmission to the global economy.",
+          "facts": [
+            "The Strait of Hormuz links the Persian Gulf to the Gulf of Oman; Iran lies to its north and Oman's Musandam peninsula to its south.",
+            "Roughly one-fifth of global oil consumption, plus major Qatari LNG exports, normally transits the strait.",
+            "UNCLOS Part III grants transit passage through international straits, covering overflight and submerged transit; the US is not a party but treats the rules as customary.",
+            "The US Fifth Fleet and NAVCENT are headquartered in Bahrain and fall under CENTCOM."
+          ],
+          "mcq": {
+            "question": "Under the UN Convention on the Law of the Sea, which regime applies to ships and aircraft passing through a strait used for international navigation, and allows submarines to transit submerged?",
+            "options": ["Innocent passage", "Transit passage", "Archipelagic sea lanes passage", "Right of hot pursuit"],
+            "answer": 1,
+            "explain": "UNCLOS Part III establishes transit passage, which permits overflight and submerged transit. Innocent passage requires submarines to navigate on the surface and show their flag."
+          },
+          "essay": "Should the US keep a standing naval presence to guarantee navigation in Hormuz, or shift the burden to Gulf and Asian importers?"
+        },
+        {
+          "story": 2,
+          "areas": ["World History and Geography", "U.S. Government, History, and Society"],
+          "angle": "The US seeks a sovereign, Iraqi-controlled security sector and less Iran-aligned militia influence, while protecting remaining US and coalition personnel. Relevant tools include State's terrorism designations, Treasury sanctions, the 2008 Strategic Framework Agreement and security cooperation through the Defense Department and the Embassy in Baghdad.",
+          "static": "The Popular Mobilization Forces (PMF): origins in the 2014 anti-ISIS mobilization, legal status under Iraq's 2016 PMF law, and Iran's influence in Iraq.",
+          "facts": [
+            "Grand Ayatollah Ali al-Sistani issued the June 2014 fatwa calling Iraqis to fight ISIS, which spurred the PMF's creation.",
+            "Iraq's 2016 law made the PMF a state security body under the prime minister as commander in chief.",
+            "The US designated Kataib Hezbollah a Foreign Terrorist Organization in 2009.",
+            "Iraq's 2005 constitution (Article 9) bars militias operating outside the framework of the armed forces."
+          ],
+          "mcq": {
+            "question": "The Popular Mobilization Forces in Iraq trace their formation to a 2014 call to arms issued by which figure?",
+            "options": ["Ayatollah Ali Khamenei", "Grand Ayatollah Ali al-Sistani", "Muqtada al-Sadr", "Nouri al-Maliki"],
+            "answer": 1,
+            "explain": "After ISIS took Mosul in June 2014, Sistani issued a fatwa of 'sufficient jihad' calling on Iraqis to volunteer. Maliki was prime minister at the time but did not issue the fatwa."
+          },
+          "essay": "Should the US condition security assistance to Baghdad on the integration or disbanding of Iran-aligned militias?"
+        },
+        {
+          "story": 3,
+          "areas": ["World History and Geography", "U.S. Government, History, and Society"],
+          "angle": "US interests span deterring renewed Russian aggression, NATO cohesion and the cost of long-term support. Security guarantees raise legal questions: a binding US commitment would normally need a Senate-ratified treaty (two-thirds consent), while executive arrangements carry less weight. State, the Defense Department and the NSC lead diplomacy, and US envoys have overseen the recent prisoner swaps.",
+          "static": "Security assurances versus guarantees: the 1994 Budapest Memorandum, NATO Article 5, the Minsk agreements and the Geneva Conventions on prisoners of war.",
+          "facts": [
+            "In the 1994 Budapest Memorandum, Ukraine acceded to the NPT as a non-nuclear state in return for assurances from Russia, the US and UK.",
+            "NATO's Article 5 treats an armed attack on one member as an attack on all; Ukraine is not a member.",
+            "Russia annexed Crimea in March 2014 and launched a full-scale invasion on 24 February 2022.",
+            "The Third Geneva Convention (1949) governs treatment and repatriation of prisoners of war."
+          ],
+          "mcq": {
+            "question": "In the 1994 Budapest Memorandum, Ukraine agreed to give up Soviet-era nuclear weapons on its territory and join which treaty?",
+            "options": ["Treaty on Conventional Armed Forces in Europe", "Nuclear Non-Proliferation Treaty", "Intermediate-Range Nuclear Forces Treaty", "Comprehensive Test Ban Treaty"],
+            "answer": 1,
+            "explain": "Ukraine acceded to the NPT as a non-nuclear-weapon state, receiving security assurances (not binding guarantees) from Russia, the US and UK."
+          },
+          "essay": "Should the US offer Ukraine a binding security guarantee requiring Senate ratification, or rely on arms and economic support?"
+        },
+        {
+          "story": 4,
+          "areas": ["World History and Geography", "U.S. Government, History, and Society"],
+          "angle": "The US interest is a durable Gaza ceasefire framework, humanitarian access and Israel's security. Tools include Foreign Military Financing under the 2016 MOU, Arms Export Control Act review, the Leahy Laws, and State and NSC diplomacy.",
+          "static": "Israel's parliamentary system (120-seat Knesset, Basic Laws), state commissions of inquiry, and the structure of US-Israel security assistance.",
+          "facts": [
+            "The Knesset has 120 members; a governing coalition needs at least 61 seats.",
+            "Israel has no single written constitution; Basic Laws serve as constitutional building blocks.",
+            "A state commission of inquiry is established under the Commissions of Inquiry Law (1968).",
+            "The 2016 US-Israel MOU provides $38 billion in military aid over FY2019-2028."
+          ],
+          "mcq": {
+            "question": "The 2016 US-Israel Memorandum of Understanding on security assistance covers FY2019-2028 and provides approximately how much?",
+            "options": ["$20 billion", "$30 billion", "$38 billion", "$50 billion"],
+            "answer": 2,
+            "explain": "The 2016 MOU pledged $38 billion over ten years. The prior 2007 MOU (FY2009-2018) provided about $30 billion."
+          },
+          "essay": "Should US military assistance to Israel carry conditions tied to conduct in Gaza?"
+        },
+        {
+          "story": 5,
+          "areas": ["World History and Geography", "U.S. Government, History, and Society"],
+          "angle": "The US interest is containing a cross-border outbreak, protecting Americans and the homeland, and regional stability in eastern DRC. The CDC provides technical support, and the State Department leads US global health diplomacy. Conflict zones complicate access, so humanitarian pauses matter.",
+          "static": "International Health Regulations (2005), PHEIC declarations, the Ebola vaccine and the history of DRC outbreaks.",
+          "facts": [
+            "Ebola was first identified in 1976 near Yambuku in what is now the DRC.",
+            "The 2014-2016 West Africa outbreak caused about 11,000 deaths, mostly in Guinea, Liberia and Sierra Leone.",
+            "Ervebo (rVSV-ZEBOV), the first FDA-approved Ebola vaccine, was approved in December 2019.",
+            "Under IHR (2005), the WHO Director-General determines whether an event is a Public Health Emergency of International Concern."
+          ],
+          "mcq": {
+            "question": "Under the International Health Regulations (2005), which determination does the WHO Director-General make to signal that an outbreak poses an international risk requiring coordinated response?",
+            "options": ["Public Health Emergency of International Concern", "Chapter VII threat-to-peace finding", "Uniting for Peace resolution", "ICJ advisory opinion"],
+            "answer": 0,
+            "explain": "A PHEIC is declared by the WHO Director-General after consulting an Emergency Committee. Chapter VII findings are made by the UN Security Council, not WHO."
+          },
+          "essay": "Should the US fund health response in conflict zones through multilateral bodies or bilateral channels?"
+        },
+        {
+          "story": 6,
+          "areas": ["World History and Geography", "U.S. Government, History, and Society"],
+          "angle": "This is cultural diplomacy and soft power: China gains prestige from listings, while the US is not a party to the 2003 ICH Convention. State's Bureau of Educational and Cultural Affairs and the US National Park Service handle domestic heritage programs.",
+          "static": "UNESCO's 2003 Convention for the Safeguarding of the Intangible Cultural Heritage, its Representative and Urgent Safeguarding Lists, and the separate 1972 World Heritage Convention.",
+          "facts": [
+            "The 2003 ICH Convention entered into force in 2006.",
+            "Its lists include the Representative List and the List of Intangible Cultural Heritage in Need of Urgent Safeguarding.",
+            "The 1972 World Heritage Convention covers tangible sites; the US ratified it in 1973.",
+            "UNESCO was founded in 1945 and is headquartered in Paris."
+          ],
+          "mcq": {
+            "question": "Which UNESCO instrument established the Representative List of the Intangible Cultural Heritage of Humanity?",
+            "options": ["1972 World Heritage Convention", "2003 Convention for the Safeguarding of the Intangible Cultural Heritage", "2005 Convention on the Diversity of Cultural Expressions", "1954 Hague Convention"],
+            "answer": 1,
+            "explain": "The 2003 Convention created the Representative and Urgent Safeguarding lists. The 1972 Convention covers World Heritage Sites."
+          },
+          "essay": "Should the US take part in UNESCO's cultural conventions, or does staying outside cede cultural influence to China?"
+        },
+        {
+          "story": 7,
+          "areas": ["World History and Geography", "U.S. Government, History, and Society"],
+          "angle": "US interest is limited but real: protecting cultural property from looting and trafficking under the Convention on Cultural Property Implementation Act (1983), which implements the 1970 UNESCO Convention. State's Cultural Heritage Center, the Cultural Property Advisory Committee and customs authorities handle import restrictions, often via bilateral agreements with countries such as Guatemala.",
+          "static": "Classic Maya civilization (c. AD 250-900), Teotihuacan's influence including the 378 CE 'Entrada' at Tikal, and US cultural property protection law.",
+          "facts": [
+            "The Classic period of Maya civilization is conventionally dated c. AD 250-900.",
+            "Teotihuacan, in the Basin of Mexico near modern Mexico City, was a major Mesoamerican city, peaking c. AD 400-500.",
+            "Inscriptions record the arrival at Tikal in AD 378 of Sihyaj K'ahk', linked to Teotihuacan.",
+            "The 1970 UNESCO Convention targets illicit import, export and transfer of cultural property."
+          ],
+          "mcq": {
+            "question": "Which US statute implements the 1970 UNESCO Convention on illicit trafficking in cultural property by allowing import restrictions on archaeological material?",
+            "options": ["Convention on Cultural Property Implementation Act (1983)", "Native American Graves Protection and Repatriation Act (1990)", "Antiquities Act (1906)", "Archaeological Resources Protection Act (1979)"],
+            "answer": 0,
+            "explain": "The CPIA (1983) implements the 1970 Convention for foreign cultural property. NAGPRA, the Antiquities Act and ARPA address domestic and Native American materials or US federal lands."
+          },
+          "essay": "Should the US expand import restrictions on foreign antiquities even if they burden collectors and museums?"
+        }
+      ],
+      "desk": [
+        {
+          "headline": "Fed raises federal funds target range to 4 to 4-1/4 percent in unanimous vote",
+          "category": "Economy",
+          "areas": ["Economics", "Mathematics and Statistics"],
+          "summary": "On December 9, 2026 the FOMC raised the federal funds target range by 1/4 percentage point to 4 to 4-1/4 percent, approved 12-0. The statement said inflation remains elevated and that job gains have matched workforce growth, with unemployment roughly stable. Median projections released the same day show PCE inflation of 3.7% for 2026 falling to 2.4% for 2027.",
+          "why": "The FSOT economics section tests the Fed's dual mandate (maximum employment and stable prices) and how interest rate changes work as a policy tool. Revise the FOMC, the federal funds rate, and the difference between a target range and its midpoint, and practise reading percentage-point changes.",
+          "facts": [
+            "The FOMC raised the target range by 1/4 percentage point to 4 to 4-1/4 percent on December 9, 2026.",
+            "The vote was 12-0.",
+            "Median projections: real GDP growth 2.9% in 2026 and 2.5% in 2027 (Q4-to-Q4).",
+            "Median projections: PCE inflation 3.7% in 2026 and 2.4% in 2027; year-end fed funds midpoint 4.1% (2026) and 4.6% (2027)."
+          ],
+          "mcq": {
+            "question": "The FOMC's median projection puts PCE inflation at 3.7% for 2026 and 2.4% for 2027. By how many percentage points is inflation projected to fall?",
+            "options": ["0.7", "1.3", "2.4", "6.1"],
+            "answer": 1,
+            "explain": "3.7 minus 2.4 equals 1.3 percentage points. A change in a rate is stated in percentage points, not percent."
+          },
+          "sources": [
+            {"name": "Federal Reserve FOMC statement, Dec 9, 2026", "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"},
+            {"name": "Federal Reserve Summary of Economic Projections, Dec 9, 2026", "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"}
+          ]
+        },
+        {
+          "headline": "Senate passes stopgap bill to avert shutdown hours before December 11 deadline",
+          "category": "Government",
+          "areas": ["U.S. Government, History, and Society", "Mathematics and Statistics"],
+          "summary": "The Senate passed a short-term funding bill 82-14 hours before the midnight December 11 deadline. The House had passed it earlier that week, 344-74. Reporting says it funds the government through March 19. NPR notes a lapse would have been the third shutdown of 2026.",
+          "why": "Candidates should know that Congress holds the power of the purse (Article I) and what a continuing resolution is. Revise the appropriations process, the 12 annual bills, the filibuster and cloture, and what a funding lapse does.",
+          "facts": [
+            "The Senate vote on the stopgap was 82-14, hours before the December 11 deadline.",
+            "The House passed the bill 344-74.",
+            "The stopgap is reported to fund the government through March 19.",
+            "NPR says a lapse would have been the third shutdown of 2026."
+          ],
+          "mcq": {
+            "question": "The Senate passed the stopgap 82-14. What share of senators voting supported it, to the nearest whole percent?",
+            "options": ["78%", "82%", "85%", "91%"],
+            "answer": 2,
+            "explain": "82 divided by 96 total votes is about 85.4%, so 85%. The 82% option wrongly treats 82 as a percentage of 100."
+          },
+          "sources": [
+            {"name": "NPR, Senate passes stopgap bill", "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"},
+            {"name": "CNBC, Senate passes funding bill", "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"}
+          ]
+        },
+        {
+          "headline": "State Department loses senior officials as Democrats prepare to take control of Congress",
+          "category": "Foreign policy",
+          "areas": ["U.S. Government, History, and Society"],
+          "summary": "An AP story dated December 3, 2026 reports that at least six senior State Department officials have left since mid-October, most of them Trump appointees. Legal Adviser Brock Dahl plans to resign by the end of December. The departures come as Democrats prepare to take over Congress in January and have promised investigations into the USAID termination and alleged corruption.",
+          "why": "Expect questions on how the State Department is organized and on congressional oversight of foreign policy. Revise the Senate's advice and consent role for ambassadors and senior officials, the Office of the Legal Adviser, and the Foreign Service versus political appointees.",
+          "facts": [
+            "Legal Adviser Brock Dahl plans to resign by the end of December 2026.",
+            "Kimberly Guilfoyle, ambassador to Greece, resigned under pressure in mid-October over corruption allegations.",
+            "Darren Beattie, acting undersecretary for public diplomacy, resigned at the end of November.",
+            "Marco Rubio is Secretary of State; his executive secretary Lisa Kenna announced her retirement in mid-November."
+          ],
+          "mcq": {
+            "question": "Which body confirms ambassadors and senior State Department officials under the Constitution's advice and consent power?",
+            "options": ["The House of Representatives", "The Senate", "The Supreme Court", "The Foreign Service Board"],
+            "answer": 1,
+            "explain": "Article II, Section 2 gives the President power to appoint ambassadors with the advice and consent of the Senate."
+          },
+          "sources": [
+            {"name": "AP via Atlanta Journal-Constitution, Dec 3, 2026", "url": "https://www.ajc.com/news/2026/12/state-department-sees-high-level-departures-before-democrats-take-control-of-congress/"}
+          ]
+        }
+      ],
+      "notes": "Coverage for 21-23 December was thin, so today's desk has three items from 3-11 December rather than five. The Fed items were checked against federalreserve.gov. The funding-bill vote counts and the March 19 end date come from news summaries of NPR and CNBC, so check them against the articles. Supreme Court, society and wider world-affairs items were not covered."
+    }
+  },
+  "counsel": {
+    "overview": "Today's stories share one pattern: pressure applied from outside is reshaping who holds power inside divided places. The US blockade of Iran and the mining of Hormuz are squeezing Tehran, and that pressure helps explain why Baghdad dared to move against Kataib Hezbollah. In Ukraine and Israel, the steps that move forward are procedural ones, a record prisoner swap and a state inquiry into 7 October, while the core disputes stay open. In eastern Congo, fighting has turned an Ebola outbreak into a long emergency. The two heritage stories, UNESCO's lists and the Maya tombs, show that culture and the deep past are also arenas where states claim influence.",
+    "omens": [
+      {"title": "Blockade pressure reaches Baghdad", "detail": "Stories 1 and 2: As the US blockade strains Iran and Hormuz stays contested, Iraq's prime minister disbanded three Kataib Hezbollah-linked brigades. Whether Iran can still protect its allies is the thing to watch."},
+      {"title": "Process moves, substance waits", "detail": "Stories 3 and 4: The largest Russia-Ukraine prisoner swap of the war and Israel's approval of an inquiry into 7 October are real steps, but territory, guarantees and Gaza are unresolved."},
+      {"title": "War turns outbreak into emergency", "detail": "Stories 1, 2 and 5: Fighting, whether at sea, in Iraq or in Ituri, cuts off supply routes and weakens state capacity. In Congo that has made Ebola worse."},
+      {"title": "Heritage as soft power and as evidence", "detail": "Stories 6 and 7: China's cuisine listing at a session it hosted shows states using heritage for prestige, while the La Honradez tombs show archaeology reopening old arguments about conquest and exchange."}
+    ],
+    "method": "Huginn searched today's news first. Muninn then flew one memory flight per story, in parallel, to find what led up to it, while the UPSC and FSOT researchers wrote exam lenses and desks. Odin's counsel combines both ravens' reports. The ravens use live web search, so check early figures against the linked sources."
+  }
+}
