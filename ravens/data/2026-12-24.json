@@ -1,0 +1,1072 @@
+{
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T00:35:23Z",
+ "huginn": {
+  "date": "2026-12-24",
+  "overview": "The world is stuck in long wars that diplomacy has not yet ended. Ukraine, Gaza and the US-Iran confrontation around the Strait of Hormuz all have talks under way and fighting continuing at the same time. The holiday week brings truce offers and summit meetings, but the underlying demands have not moved.",
+  "stories": [
+   {
+    "headline": "Putin reportedly pushes his Donbas deadline to June 2027 as holiday truces are floated",
+    "category": "geopolitics",
+    "region": "Eastern Europe",
+    "summary": "Bloomberg reported on 15 December, citing unnamed people, that Putin now expects to capture the rest of Donbas by about June 2027 and will only then be ready for serious peace talks. The earlier target was the end of 2026. The Kremlin has not confirmed the timetable. Zelenskyy has said Russia has not carried out a single successful offensive in 2026 and has urged that talks not wait until April. Reports also mention short holiday truces, but their terms are unconfirmed and sources conflict.",
+    "analysis": "The reported slipping deadline suggests Russian military planners overestimated what their offensives could do against Ukrainian defences. It also suggests Moscow is treating negotiations as something to hold until the battlefield favours it. Kyiv's push to talk now rests on the opposite calculation: Russia is stalling and Ukraine's position is not weakening. Security guarantees remain the central sticking point. Trump is pressing both sides to make a deal, and Europe is increasingly open to direct contact with Moscow.",
+    "watch": "Whether any Christmas and New Year truces actually hold, and whether a Zelenskyy-Trump meeting reported for late December goes ahead.",
+    "sources": [
+     {
+      "name": "Meduza (citing Bloomberg)",
+      "url": "https://meduza.io/en/news/2026/12/16/bloomberg-putin-confident-russia-will-capture-ukraine-s-donbas-by-june-2027-will-be-ready-for-peace-talks-after-that"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+     },
+     {
+      "name": "Kyiv Independent",
+      "url": "https://kyivindependent.com/russia-wants-to-keep-the-war-going-peace-talks-should-not-be-put-off-until-april-zelensky-says/"
+     }
+    ]
+   },
+   {
+    "headline": "Eisenkot takes his Gaza disarmament plan to Trump as the Board of Peace sets a clock",
+    "category": "geopolitics",
+    "region": "Middle East",
+    "summary": "Israel's new prime minister, Gadi Eisenkot, was due to meet Trump on 22 December on his first US visit in office. On 21 December he met the Board of Peace, including Tony Blair and Gaza high representative Nickolay Mladenov. The Board said that disarming Hamas by diplomacy has a 'genuine, time-bound opportunity' to succeed. Eisenkot says Israel will not accept Hamas staying armed. Reported timelines differ: one account gives 18 months to dismantle Hamas's military capabilities, while Israeli media report an ultimatum of three to four months.",
+    "analysis": "The change of government in Israel has softened the tone toward Washington and the Board of Peace, but not the core demand that Hamas disarm. The differing timelines show that the deadline itself is still contested. A long Israeli presence is implied even as an international stabilisation force is being arranged. Gaza itself is in a bad humanitarian state, with flooding in displacement camps, reported deaths from cold, and continuing Israeli strikes. No report of the outcome of the Trump meeting had appeared at the time of writing.",
+    "watch": "The timetable for deploying the international force in Gaza and any public Hamas response to a disarmament deadline.",
+    "sources": [
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats"
+     },
+     {
+      "name": "Arab News",
+      "url": "https://www.arabnews.pk/middle-east/board-of-peace-says-gaza-demilitarisation-has-chance-to-succeed-after-eisenkot-meeting-3010695"
+     },
+     {
+      "name": "Cyprus Mail",
+      "url": "https://cyprus-mail.com/2026/12/21/board-of-peace-says-gaza-demilitarisation-has-chance-to-succeed-after-eisenkot-meeting"
+     }
+    ]
+   },
+   {
+    "headline": "US blockade and mines keep the Strait of Hormuz in a state of 'neither war nor peace'",
+    "category": "geopolitics",
+    "region": "Persian Gulf",
+    "summary": "In mid-December Iran's armed forces said tankers, including eight in one day, had hit naval mines in the Strait of Hormuz. US Central Command disputes claims of mine strikes in the recognised traffic lanes. Tehran says it is moving to break a US blockade, and on 21 December Foreign Minister Araghchi said Iranians will not kneel despite US sanctions. At home Iran has closed government offices and some schools to save energy. Washington says economic pressure will continue and its forces in the region are growing.",
+    "analysis": "The war has settled into a contest of endurance over the world's key oil chokepoint. The US uses blockade and sanctions, and Iran uses mines and control of shipping lanes. Iran's energy shortages show how much strain the pressure puts on the country. Regional states have publicly urged diplomacy because they carry much of the economic and security risk. Details of individual ship incidents come mostly from IRGC claims and are hard to verify independently.",
+    "watch": "Whether any US-Iran talks restart, and whether more commercial ships are lost to mines.",
+    "sources": [
+     {
+      "name": "Al Jazeera live blog, 21 Dec",
+      "url": "https://aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions"
+     },
+     {
+      "name": "Al Jazeera live blog, 16 Dec",
+      "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out"
+     },
+     {
+      "name": "Al Jazeera live blog, 11 Dec",
+      "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit"
+     }
+    ]
+   },
+   {
+    "headline": "Houthi-Saudi fighting widens the Iran war to the Arabian Peninsula",
+    "category": "geopolitics",
+    "region": "Arabian Peninsula",
+    "summary": "Fighting has intensified between Yemen's Iran-backed Houthis and the Saudi-led coalition. A Houthi attack hit a tower in Riyadh in early December (reported as a missile by Al Jazeera and as a drone attack by AP). Gulf News reported an attack on a gas facility in Jeddah, and a meeting of Iran's and Saudi Arabia's foreign ministers in Doha was reported, but neither was independently confirmed.",
+    "analysis": "The Houthis are showing that the Iran war is not confined to the Gulf waters. Strikes on Saudi cities and energy sites put at risk Riyadh's effort to protect its economic reform plans and its cautious understanding with Tehran. Diplomatic contact between Saudi Arabia and Iran has continued even as their allies fight. The Gulf states are caught between US pressure on Iran and their own exposure to retaliation. Some of these reports date from earlier in December.",
+    "watch": "Whether Saudi Arabia retaliates directly, or a Yemen-specific de-escalation emerges from the Saudi-Iran channel.",
+    "sources": [
+     {
+      "name": "Al Jazeera live blog, 9 Dec",
+      "url": "https://aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh"
+     },
+     {
+      "name": "Gulf News",
+      "url": "https://gulfnews.com/amp/story/uae%2Fmiddle-east-war-saudi-arabia-issues-warning-after-jeddah-gas-facility-attack-israeli-attacks-on-gaza-continue-1.500790113"
+     }
+    ]
+   },
+   {
+    "headline": "Japan and the Philippines pursue maritime boundary talks, and China answers with patrols east of Taiwan",
+    "category": "geopolitics",
+    "region": "East Asia",
+    "summary": "Japan and the Philippines announced talks in late May 2026 to delimit their overlapping maritime zones. Beijing responded from 1 June with coast guard 'law enforcement' patrols in waters east of Taiwan and has called the talks illegal. China-Japan relations remain at a historic low since Prime Minister Sanae Takaichi suggested in November 2025 that Japan could intervene if China attacked Taiwan.",
+    "analysis": "Tokyo and Manila are building a joint maritime-security front, and Beijing reads that as Taiwan and the South China Sea becoming one strategic theatre. Coast guard patrols are a deliberate middle step. They exert pressure and claim jurisdiction without military confrontation. For India, the same dynamics shape its Indo-Pacific partnerships. This is a developing background story, not breaking news, and December developments were not independently verified.",
+    "watch": "Any Chinese coast guard operation east of Taiwan or near Philippine-held shoals in the holiday period.",
+    "sources": [
+     {
+      "name": "South China Morning Post",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3355647/why-have-japan-and-philippines-maritime-boundary-talks-angered-china"
+     },
+     {
+      "name": "South China Morning Post",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3355497/china-responds-japan-philippines-boundary-talks-expanded-sea-patrols"
+     }
+    ]
+   },
+   {
+    "headline": "UNESCO's Xiamen session lists Chinese cuisine and Indian henna as living heritage",
+    "category": "culture",
+    "region": "East Asia / South Asia",
+    "summary": "UNESCO's Intergovernmental Committee for intangible heritage met in Xiamen, China, from 30 November to 5 December 2026. It added Chinese cuisine, henna (mehendi) traditions and Barbadian road tennis, among others. All India Radio reports henna as India's 17th element on the Representative List. Sources differ on the total number of new entries (56 to 60).",
+    "analysis": "Intangible heritage listings have become a form of cultural diplomacy. States use them to claim and showcase traditions. Henna, a practice shared across South Asia, the Middle East and North Africa, was presented jointly by several countries, which shows how listings can work as cooperation as well as competition. Chinese cuisine gives China 46 entries, the most of any country.",
+    "watch": "India's nominations for the next cycle and how many entries other states add to the lists.",
+    "sources": [
+     {
+      "name": "All India Radio (newsonair)",
+      "url": "https://newsonair.gov.in/unesco-inscribes-henna-rituals-and-practices-on-representative-list-of-intangible-cultural-heritage-of-humanity/"
+     },
+     {
+      "name": "Time Out",
+      "url": "https://www.timeout.com/news/these-cultural-traditions-are-now-unesco-protected-from-henna-to-chinese-food-120926"
+     },
+     {
+      "name": "The Star (Malaysia)",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/05/unesco-adds-60-elements-to-intangible-cultural-heritage-lists"
+     }
+    ]
+   },
+   {
+    "headline": "Intact tomb of Teti-Nefer, a 17th Dynasty governor, found near Hatshepsut's temple",
+    "category": "history",
+    "region": "Egypt",
+    "summary": "Egyptian authorities announced on about 12 December the intact tomb of Teti-Nefer, a local governor of the 17th Dynasty. It lies in the Asasif necropolis on Luxor's west bank, near Hatshepsut's temple at Deir el-Bahari. The tomb held a mummy in a feather-patterned coffin, four canopic jars and rare wooden furniture. Reports say the finds are planned for exhibition at the Egyptian Museum in Tahrir Square.",
+    "analysis": "The 17th Dynasty (roughly 1650-1550 BCE, with sources giving different dates) was the Theban line that fought the Hyksos and prepared the ground for the New Kingdom. Its material is rare in museums, so an intact burial with furniture shows how provincial elites lived at the moment Egypt was being reunified. The announcement also fits Egypt's pattern of using high-profile discoveries to promote tourism. This story is about ten days old, but it is still circulating widely.",
+    "watch": "Publication of the inscriptions and any dating studies on the mummy.",
+    "sources": [
+     {
+      "name": "Archaeology magazine",
+      "url": "https://archaeology.org/news/2026/12/15/local-governors-tomb-uncovered-in-egypt/"
+     },
+     {
+      "name": "Greek Reporter",
+      "url": "https://greekreporter.com/2026/12/15/tomb-teti-nefer-rare-egyptian-burial-treasures/"
+     },
+     {
+      "name": "Archaeology Magazine (archaeologymag.com)",
+      "url": "https://archaeologymag.com/2026/12/tomb-of-egyptian-governor-near-hatshepsuts-temple/"
+     }
+    ]
+   }
+  ],
+  "threads_to_watch": [
+   "Ukraine holiday truces and a possible Zelenskyy-Trump meeting",
+   "Putin's June 2027 Donbas target",
+   "Gaza disarmament timetable and international force",
+   "Hormuz blockade and mine incidents",
+   "Houthi strikes on Saudi Arabia",
+   "China coast guard patrols east of Taiwan",
+   "Japan-China relations after Takaichi's Taiwan remarks"
+  ],
+  "notes": "Coverage of the last 48 hours was thin, so most stories date from 10-22 December and are still developing. The outcome of the 22 December Eisenkot-Trump meeting had not been reported at the time of writing. The reported Russian holiday ceasefire and some Middle East details rest on single or conflicting sources, and many ship-incident claims come from the IRGC. Africa, Latin America, South Asia and the EU received no usable current coverage today."
+ },
+ "muninn": {
+  "date": "2026-12-23",
+  "overview": "Several of today's stories involve deadlines that keep slipping, among them Putin's Donbas target, Gaza disarmament and the Hormuz stand-off. History suggests that deadlines set by the strong party tend to move rather than force an end. Wars that spread, from Iran to Yemen to the seas around Taiwan, tend to pull neighbouring disputes into the same contest. Meanwhile, culture and archaeology, from cuisine to a Theban tomb, show how states use the past as a source of prestige.",
+  "on_this_day": {
+   "year": "1914",
+   "event": "On Christmas Eve, 24 December 1914, informal truces began along parts of the Western Front. British and German soldiers stopped firing, exchanged greetings and in places met in no man's land.",
+   "why_it_matters": "It resonates with this year's talk of holiday truces in Ukraine. The 1914 truce was spontaneous, local and brief, and commanders ordered fighting to resume. Pauses at the holidays rarely change the course of a war."
+  },
+  "memories": [
+   {
+    "story": 1,
+    "yesterday": "Bloomberg reported on 15 Dec that Putin has told advisers Russia will take the rest of Donbas by June 2027 and will only then be ready to negotiate. That quietly admits that the end-2026 target will be missed. Kyiv answered that Putin does not want peace. The report rests on anonymous sources, and the Kremlin has not confirmed the timetable.",
+    "backstory": "Moscow has treated full control of Donetsk and Luhansk as a precondition for talks since the 2025 Trump-Putin diplomacy, including the Alaska summit. The deadline has already slipped once. In August 2026 Ukrainian officials said the Russian military had asked to move it from end-2026 to 31 March 2027. Washington's own June 2026 target for a peace deal, which Zelenskyy described in February, has also lapsed. One of Bloomberg's sources said Putin's confidence rests on over-optimistic reports from his commanders. Short holiday truces and prisoner exchanges continue, which shows that limited cooperation is still possible.",
+    "precedent": "Ludendorff's spring 1918 offensives, each billed as the decisive blow, are a parallel for a leader who keeps promising imminent victory. The Korean War of 1951-53 is another case: the fighting dragged on while talks went nowhere until both sides were exhausted. A leader who wants to negotiate only after winning keeps moving the finish line.",
+    "timeline": [
+     {
+      "date": "Aug 2025",
+      "event": "Trump-Putin summit in Alaska; Russia presses for the whole of Donbas"
+     },
+     {
+      "date": "Feb 2026",
+      "event": "Zelenskyy says the US set a June 2026 deadline for a peace deal"
+     },
+     {
+      "date": "Aug 2026",
+      "event": "Ukrainian official says the Russian military asked to move its Donbas deadline to 31 March 2027"
+     },
+     {
+      "date": "15 Dec 2026",
+      "event": "Bloomberg reports Putin now expects to take Donbas by June 2027"
+     }
+    ],
+    "sources": [
+     {
+      "name": "Meduza: Putin's Donbas deadline slips to 2027",
+      "url": "https://meduza.io/en/feature/2026/12/16/putin-s-donbas-deadline-slips-to-2027-bloomberg-reports-as-kyiv-warns-that-he-doesn-t-want-peace"
+     },
+     {
+      "name": "NPR: US gave Ukraine and Russia a June deadline",
+      "url": "https://www.npr.org/2026/02/08/nx-s1-5705967/u-s-gave-ukraine-and-russia-june-deadline-to-reach-peace-agreement-zelenskyy-says"
+     },
+     {
+      "name": "UNN: Putin believes Russia can seize Donbas by June 2027",
+      "url": "https://unn.ua/en/news/putin-believes-that-the-russian-federation-can-seize-donbas-by-june-2027-and-then-may-begin-negotiations-media"
+     }
+    ]
+   },
+   {
+    "story": 2,
+    "yesterday": "On 21 Dec Eisenkot met Board of Peace officials before his first talks with Trump, which Al Jazeera said would be held at Mar-a-Lago. The Board called Gaza's demilitarisation a genuine, time-bound opportunity. It said Israeli withdrawal and reconstruction depend on verified disarmament. Eisenkot said Israel would not accept Hamas staying armed and would act to disarm it if it did not comply. Hamas called his comments a blatant disregard of what had been agreed.",
+    "backstory": "The October 2025 Gaza ceasefire and Trump's 20-point plan left Hamas's weapons as the hardest unresolved issue. Trump's Board of Peace, with figures such as Tony Blair and Nickolay Mladenov, was set up to oversee the transition. Trump announced a deal for Hamas to disarm in July 2026, but many obstacles remained. Eisenkot, a former general and war cabinet member, took office in December after Netanyahu and has pledged to honour the agreements Netanyahu signed. Israeli media report he would give Hamas about four months. At least 47 Palestinians have reportedly been killed by Israeli strikes since he took office.",
+    "precedent": "The Northern Ireland decommissioning stalemate of 1998-2005 is the closest parallel. The Good Friday Agreement left IRA arms to a later phase, and disarmament only happened after years, an independent verification commission and political guarantees. Time limits imposed from outside tend to collapse unless disarmament is paired with credible security and political incentives.",
+    "timeline": [
+     {
+      "date": "Oct 2025",
+      "event": "Gaza ceasefire under Trump's plan; Hamas disarmament deferred"
+     },
+     {
+      "date": "31 Jul 2026",
+      "event": "Trump announces a deal for Hamas to disarm, with many hurdles remaining"
+     },
+     {
+      "date": "Dec 2026",
+      "event": "Eisenkot takes office as Israeli prime minister"
+     },
+     {
+      "date": "21 Dec 2026",
+      "event": "Eisenkot meets Board of Peace; Board calls disarmament a time-bound opportunity"
+     },
+     {
+      "date": "22 Dec 2026",
+      "event": "Planned Eisenkot-Trump meeting"
+     }
+    ],
+    "sources": [
+     {
+      "name": "Arab News: Board of Peace says Gaza demilitarisation has chance after Eisenkot meeting",
+      "url": "https://www.arabnews.com/middle-east/board-of-peace-says-gaza-demilitarisation-has-chance-to-succeed-after-eisenkot-meeting-3017322"
+     },
+     {
+      "name": "Al Jazeera: Eisenkot's Gaza strategy",
+      "url": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats"
+     },
+     {
+      "name": "NPR: Trump announces a deal for Hamas to disarm",
+      "url": "https://npr.org/2026/07/31/g-s1-136500/trump-hamas-gaza"
+     }
+    ]
+   },
+   {
+    "story": 3,
+    "yesterday": "The IRGC Navy announced a new phase in the Strait and said four tankers caught fire, two from mines and two from explosives during ship-to-ship transfers. US Central Command said on 13 Dec that no ships have hit mines in the recognised traffic lanes, so the claims conflict. On 20 Dec Iranian state media announced a ban on vessel traffic, citing severe weather.",
+    "backstory": "The US and Israel launched war on Iran on 28 Feb 2026, and Tehran declared the Strait closed within days. Iran laid mines early on. In April the US announced a blockade of Iranian ports, which Iran's army called piracy, after talks in Islamabad failed. Since then the Strait has stayed in a state of neither war nor peace. Oil flows fell from 11.8 million barrels a day in November to about 10.5 million in December (Kpler). On 30 Nov Araghchi said a two-day proposal to reopen the Strait was still on offer if the US met Iran's demands.",
+    "precedent": "The 1987-88 Tanker War is the closest case. Mines and attacks on shipping prompted the US Operation Earnest Will, with reflagging and escorts, and it ended only when the USS Vincennes shot down an Iranian airliner and Iran accepted a ceasefire. It shows that mining is cheap, hard to clear and tends to drag in the great powers.",
+    "timeline": [
+     {
+      "date": "28 Feb 2026",
+      "event": "US-Israeli war on Iran begins; Iran declares Hormuz closed"
+     },
+     {
+      "date": "Apr 2026",
+      "event": "Islamabad talks fail; US announces a blockade of Iranian ports"
+     },
+     {
+      "date": "Nov 2026",
+      "event": "Hormuz oil traffic down about 40 percent; Araghchi floats a two-day reopening proposal"
+     },
+     {
+      "date": "13 Dec 2026",
+      "event": "CENTCOM rejects Iranian claims that ships struck mines in the traffic lanes"
+     },
+     {
+      "date": "17-18 Dec 2026",
+      "event": "IRGC announces a new phase; four tankers reported on fire"
+     }
+    ],
+    "sources": [
+     {
+      "name": "Al Jazeera: Iran's new phase for the Strait of Hormuz",
+      "url": "https://www.aljazeera.com/news/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like"
+     },
+     {
+      "name": "Al Jazeera: Araghchi's two-day proposal",
+      "url": "https://aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says"
+     },
+     {
+      "name": "Al Jazeera: Iran reasserts control of Hormuz",
+      "url": "https://www.aljazeera.com/news/2026/4/18/iran-reasserts-control-of-hormuz-strait-as-trump-warns-against-blackmail"
+     }
+    ]
+   },
+   {
+    "story": 4,
+    "yesterday": "On 6 Dec a Houthi attack hit an office tower in Riyadh, reported by AP as a drone attack. The Houthis claimed it as retaliation for a Saudi attack on Sanaa. Saudi Arabia is also in urgent consultations with Turkey and Pakistan under their joint defence agreement. Iranian and Saudi diplomats have kept talking, and at the Doha Forum in December a Saudi envoy blamed Iranian support for Houthi behaviour.",
+    "backstory": "After Riyadh and the Houthis stopped fighting in 2022, the truce held until Iran's war widened the front. In September 2026 Saudi Arabia reported the first attempted Houthi strike on Riyadh in this escalation, and emergency alerts covered Mecca, Jeddah and Yanbu. In October the Saudi-led coalition downed more drones and missiles, and Iran's foreign minister urged his Saudi counterpart to pursue diplomacy. A planned Gulf meeting was postponed.",
+    "precedent": "The 2019 Abqaiq-Khurais strike, which cut half of Saudi output, showed how exposed Saudi oil infrastructure is to cheap drones and missiles. The muted response then ended in the quiet Saudi-Iranian talks that led to the 2023 Beijing-brokered rapprochement. Hedging by the Saudis tends to follow demonstrations of their vulnerability.",
+    "timeline": [
+     {
+      "date": "Mar 2022",
+      "event": "Houthi-Saudi truce takes hold"
+     },
+     {
+      "date": "Mar 2023",
+      "event": "China-brokered Saudi-Iran restoration of relations"
+     },
+     {
+      "date": "19 Sep 2026",
+      "event": "Saudi coalition intercepts Houthi missile fired at Riyadh"
+     },
+     {
+      "date": "12 Oct 2026",
+      "event": "Iran's foreign minister urges diplomacy in a call with his Saudi counterpart"
+     },
+     {
+      "date": "6 Dec 2026",
+      "event": "Houthi attack hits a Riyadh skyscraper"
+     }
+    ],
+    "sources": [
+     {
+      "name": "AP via NY1: Riyadh skyscraper hit in Houthi-claimed attack",
+      "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/06/a-skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis"
+     },
+     {
+      "name": "Al Jazeera: Saudi coalition intercepts Houthi missile fired at Riyadh",
+      "url": "https://aljazeera.com/news/2026/9/19/saudi-led-coalition-says-defences-intercept-houthi-missile-fired-at-riyadh"
+     },
+     {
+      "name": "Al Jazeera: Iran urges Saudi Arabia to pursue diplomacy",
+      "url": "https://aljazeera.com/news/2026/10/12/irans-fm-urges-diplomacy-in-call-with-saudi-counterpart"
+     }
+    ]
+   },
+   {
+    "story": 5,
+    "yesterday": "The China Coast Guard has been patrolling east of Taiwan as part of its response to the Japan-Philippines boundary talks. Beijing calls the talks illegal and invalid, and later called them internationally wrongful. Tokyo says any agreement would not bind third parties. Taiwan's coast guard has monitored the Chinese vessels.",
+    "backstory": "Tokyo and Manila announced talks on delimiting their overlapping exclusive economic zones and continental shelves at the end of May 2026, and China reacted on 1 June with coast guard 'law enforcement' patrols east of Taiwan. That area lies between Japan's southern islands and the Philippines' Luzon Strait, so a Japan-Philippines line would implicitly shape the waters around Taiwan. Relations between Japan and China fell sharply after Prime Minister Takaichi said in November 2025 that a Taiwan contingency could be a survival-threatening situation for Japan. Japan and the Philippines have been deepening security ties, including a reciprocal access agreement.",
+    "precedent": "Japan's 2012 purchase of the Senkaku Islands was followed by sustained Chinese coast guard presence around them, which has become routine. Beijing tends to answer legal and diplomatic moves with new patrol patterns that become permanent.",
+    "timeline": [
+     {
+      "date": "Nov 2025",
+      "event": "Takaichi's Taiwan remarks trigger a China-Japan rift"
+     },
+     {
+      "date": "Late May 2026",
+      "event": "Japan and the Philippines announce maritime boundary talks"
+     },
+     {
+      "date": "1 Jun 2026",
+      "event": "China Coast Guard patrols east of Taiwan; Beijing calls the talks illegal"
+     },
+     {
+      "date": "Dec 2026",
+      "event": "Patrols reported to continue; China-Japan ties remain low"
+     }
+    ],
+    "sources": [
+     {
+      "name": "SCMP: China responds to Japan-Philippines boundary talks",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3355497/china-responds-japan-philippines-boundary-talks-expanded-sea-patrols"
+     },
+     {
+      "name": "Nippon.com: China objects to Japan-Philippines maritime boundary talks",
+      "url": "https://www.nippon.com/en/news/yjj2026060100564/"
+     },
+     {
+      "name": "Taipei Times: China patrols east of Taiwan",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/06/01/2003858349"
+     }
+    ]
+   },
+   {
+    "story": 6,
+    "yesterday": "The 21st session of UNESCO's Intergovernmental Committee ran in Xiamen from 30 Nov to 5 Dec. On 1 Dec it inscribed Chinese cuisine, which gives China 46 items, more than any other country. The committee added about 60 elements in all, including Barbadian road tennis and the Arab oud.",
+    "backstory": "UNESCO's 2003 Convention was built to protect living traditions, as a complement to the monument-focused 1972 World Heritage regime. Food has become a flagship category. French gastronomic meal was inscribed in 2010, and Italian cuisine joined in 2025. China has used the lists heavily as an instrument of cultural diplomacy. Hosting the committee in Xiamen, in Fujian across the strait from Taiwan, adds symbolism.",
+    "precedent": "The 2010 inscription of the French gastronomic meal turned national cuisine into heritage and set off a rush of food nominations. Such recognition is mostly about prestige and soft power, and it can bring tourism pressures and disputes over ownership of dishes.",
+    "timeline": [
+     {
+      "date": "2003",
+      "event": "UNESCO Convention for the Safeguarding of Intangible Cultural Heritage adopted"
+     },
+     {
+      "date": "2010",
+      "event": "French gastronomic meal inscribed"
+     },
+     {
+      "date": "Dec 2025",
+      "event": "Italian cuisine inscribed"
+     },
+     {
+      "date": "30 Nov 2026",
+      "event": "Committee session opens in Xiamen"
+     },
+     {
+      "date": "1 Dec 2026",
+      "event": "Chinese cuisine inscribed; session ends 5 Dec"
+     }
+    ],
+    "sources": [
+     {
+      "name": "People's Daily: Chinese cuisine enters UNESCO list",
+      "url": "https://en.people.cn/n3/2026/1202/c90000-20525085.html"
+     },
+     {
+      "name": "SCMP: Chinese cuisine joins UNESCO's top table",
+      "url": "https://www.scmp.com/lifestyle/chinese-culture/article/3376592/chinese-cuisine-joins-unescos-top-table-intangible-cultural-heritage-list"
+     },
+     {
+      "name": "Wanderlust: UNESCO adds 60 living traditions",
+      "url": "https://www.wanderlustmagazine.com/news/from-chinese-cuisine-to-barbadian-road-tennis-unesco-adds-60-living-traditions-to-its-intangible-cultural-heritage-lists/"
+     }
+    ]
+   },
+   {
+    "story": 7,
+    "yesterday": "Egypt's Ministry of Tourism and Antiquities announced the intact rock-cut tomb in the eastern Asasif necropolis, near Hatshepsut's temple at Deir el-Bahari. It belonged to the governor Teti-Nefer. The tomb has a deep shaft leading to a square chamber, a mummy in a feather-style coffin and four canopic jars. Reports say objects will go to the Egyptian Museum in Tahrir Square.",
+    "backstory": "The 17th Dynasty (roughly 1650-1550 BCE) ruled Thebes while the Hyksos held the north and Nubian Kush held the south. Thebes then became the base from which Kamose and Ahmose launched the war of reunification that created the New Kingdom. Because this period left little behind, an intact tomb with its grave goods in place is unusual. The Theban necropolis later filled with the monuments of the New Kingdom, including Hatshepsut's temple. Sources differ on the age, giving about 3,500 or 3,600 years.",
+    "precedent": "Howard Carter's 1922 discovery of Tutankhamun's intact tomb is the famous case. The more useful parallel is a modest, undisturbed burial such as Yuya and Tjuyu's tomb in 1905, which tells us more about ordinary elite life than a royal treasure does.",
+    "timeline": [
+     {
+      "date": "c. 1650 BCE",
+      "event": "Second Intermediate Period: Hyksos rule the north, Thebes holds out in the south"
+     },
+     {
+      "date": "c. 1550 BCE",
+      "event": "Ahmose expels the Hyksos and founds the 18th Dynasty"
+     },
+     {
+      "date": "c. 1470 BCE",
+      "event": "Hatshepsut builds her temple at Deir el-Bahari"
+     },
+     {
+      "date": "c. 12 Dec 2026",
+      "event": "Egypt announces the Teti-Nefer tomb"
+     }
+    ],
+    "sources": [
+     {
+      "name": "The History Blog: Fully furnished tomb of 17th Dynasty official found in Luxor",
+      "url": "https://www.thehistoryblog.com/archives/date/2026/12/13"
+     },
+     {
+      "name": "Archaeology Magazine: Tomb of Egyptian governor near Hatshepsut's temple",
+      "url": "https://archaeologymag.com/2026/12/tomb-of-egyptian-governor-near-hatshepsut-s-temple/"
+     },
+     {
+      "name": "Greek Reporter: Tomb of Teti Nefer",
+      "url": "https://greekreporter.com/2026/12/15/tomb-teti-nefer-rare-egyptian-burial-treasures/"
+     }
+    ]
+   }
+  ],
+  "notes": "Some details in today's stories could not be confirmed in the sources. No report of the 22 December Trump meeting itself was found, and Israeli media give a shorter disarmament ultimatum than the 18 months in some accounts. The CENTCOM position on mine strikes conflicts with Iranian claims. The Japan-Philippines talks and China's patrols date from May-June 2026, with December developments unverified. Background on the Alaska summit, Takaichi's November 2025 remarks, the October 2025 Gaza ceasefire and the 2023 Saudi-Iran deal comes from general knowledge. Teti-Nefer's name spelling and age vary across sources."
+ },
+ "exam": {
+  "upsc": {
+   "lenses": [
+    {
+     "story": 1,
+     "papers": [
+      "GS2",
+      "Prelims"
+     ],
+     "topics": [
+      "Effect of policies and politics of developed and developing countries on India's interests",
+      "Important International institutions, agencies and fora, their structure, mandate"
+     ],
+     "angle": "India has abstained on UN votes on Ukraine and kept buying Russian crude, so any settlement that eases sanctions or ends the war helps its energy and fertiliser security. A deal built on security guarantees also tests India's strategic autonomy and its 'this is not an era of war' line. The Donbas deadline details are press reports and unverified.",
+     "static": "Budapest Memorandum (1994), NPT, UN Charter Art. 2(4) on territorial integrity, and India's strategic autonomy doctrine.",
+     "facts": [
+      "Budapest Memorandum (5 Dec 1994): Ukraine joined the NPT as a non-nuclear state; Russia, the UK and the US gave security assurances.",
+      "The Budapest assurances were political commitments, not a treaty-based mutual defence guarantee like NATO's Article 5.",
+      "Russia annexed Crimea in 2014; Donetsk and Luhansk (the Donbas) have been contested since 2014.",
+      "India has abstained on most UNGA and UNSC resolutions on the Ukraine war since 2022."
+     ],
+     "mcq": {
+      "question": "Consider the following statements about the Budapest Memorandum of 1994:\n1. Ukraine agreed to join the NPT as a non-nuclear-weapon state.\n2. Russia, the United Kingdom and the United States gave Ukraine security assurances.\n3. It obliges signatories to defend Ukraine militarily if attacked.\nWhich of the statements given above are correct?",
+      "options": [
+       "1 and 2 only",
+       "2 and 3 only",
+       "1 and 3 only",
+       "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explain": "Statements 1 and 2 are correct. The memorandum gave assurances on sovereignty and territorial integrity but no automatic military defence obligation, so 3 is wrong."
+     },
+     "mains": "A negotiated settlement in Ukraine that rests on 'security guarantees' will test India's strategic autonomy. Discuss how the end of the war could affect India's energy, defence and diplomatic interests. (150 words)"
+    },
+    {
+     "story": 2,
+     "papers": [
+      "GS2",
+      "Prelims"
+     ],
+     "topics": [
+      "India and its neighbourhood- relations",
+      "Effect of policies and politics of developed and developing countries on India's interests",
+      "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests"
+     ],
+     "angle": "India backs a two-state solution and has large stakes in West Asian stability: a large diaspora in the Gulf, energy imports and the India-Middle East-Europe Economic Corridor (IMEC). A durable Gaza arrangement would help revive IMEC and Israel-Arab normalisation. India could also contribute to stabilisation or reconstruction, as it has in UN peacekeeping. Treat the headline timelines as press reports that differ between outlets.",
+     "static": "Israel-Palestine conflict, Oslo Accords, India's Palestine policy, IMEC and UN peacekeeping/stabilisation mandates.",
+     "facts": [
+      "India recognised the PLO in 1974 and the State of Palestine in 1988.",
+      "IMEC was announced at the G20 Summit in New Delhi in September 2023.",
+      "The Oslo Accords (1993-95) created the Palestinian Authority with limited self-rule in parts of the West Bank and Gaza.",
+      "India voted against the 1947 UN partition plan and later backed Palestinian self-determination at the UN."
+     ],
+     "mcq": {
+      "question": "With reference to the India-Middle East-Europe Economic Corridor (IMEC), consider the following statements:\n1. Its MoU was announced on the sidelines of the G20 Summit in New Delhi in 2023.\n2. Iran is a founding participant of the corridor.\n3. It is designed to pass through the Suez Canal.\nWhich of the statements given above is/are correct?",
+      "options": [
+       "1 only",
+       "1 and 2 only",
+       "2 and 3 only",
+       "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explain": "Only 1 is correct. IMEC links India to Europe via the UAE, Saudi Arabia, Jordan and Israel to Haifa port, and is meant as an alternative to the Suez route. Iran is not a participant."
+     },
+     "mains": "Examine how the post-war governance and security arrangements for Gaza affect India's strategic, economic and diaspora interests in West Asia. (250 words)"
+    },
+    {
+     "story": 3,
+     "papers": [
+      "GS2",
+      "GS3",
+      "Prelims"
+     ],
+     "topics": [
+      "Effect of policies and politics of developed and developing countries on India's interests",
+      "Infrastructure: Energy",
+      "Important International institutions, agencies and fora, their structure, mandate"
+     ],
+     "angle": "India imports about 85 percent of its crude oil, and a large share of crude, LPG and LNG from the Gulf comes through Hormuz. Mines and a blockade raise freight and insurance costs, push up the oil import bill and rupee pressure, and put Indian seafarers at risk. They also expose the case for strategic petroleum reserves, diversified sourcing and Chabahar. The tanker and mine figures are press reports and disputed.",
+     "static": "UNCLOS Part III (transit passage), chokepoints, India's Strategic Petroleum Reserves and energy security.",
+     "facts": [
+      "Hormuz links the Persian Gulf and the Gulf of Oman; Iran lies to its north and Oman to its south.",
+      "Roughly one-fifth of global oil consumption normally passes through the strait.",
+      "UNCLOS grants 'transit passage' through straits used for international navigation; coastal states cannot suspend it.",
+      "The US is not a party to UNCLOS; Iran signed in 1982 but has not ratified it."
+     ],
+     "mcq": {
+      "question": "With reference to straits used for international navigation under UNCLOS, consider the following statements:\n1. Ships and aircraft enjoy the right of transit passage.\n2. A coastal state may temporarily suspend transit passage for security reasons.\n3. The United States is a party to UNCLOS.\nWhich of the statements given above is/are correct?",
+      "options": [
+       "1 only",
+       "1 and 2 only",
+       "2 and 3 only",
+       "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explain": "Only 1 is correct. Transit passage cannot be suspended; only innocent passage in the territorial sea can be, temporarily. The US is not a party to UNCLOS."
+     },
+     "mains": "Disruption of the Strait of Hormuz exposes India's energy vulnerability. Analyse the short-term and long-term measures India should adopt to safeguard its energy security. (250 words)"
+    },
+    {
+     "story": 4,
+     "papers": [
+      "GS2",
+      "Prelims"
+     ],
+     "topics": [
+      "India and its neighbourhood- relations",
+      "Effect of policies and politics of developed and developing countries on India's interests"
+     ],
+     "angle": "Attacks on Saudi Arabia threaten the large Indian diaspora in the Kingdom, a key source of remittances, and the oil and LPG India buys from it. Houthi action also threatens Red Sea and Bab-el-Mandeb shipping, which affects India's trade with Europe, where the Indian Navy has run anti-piracy deployments since 2008. India has ties with both Saudi Arabia and Iran. Treat the Riyadh and Jeddah details as press reports.",
+     "static": "Yemen conflict, UNSC Resolution 2216 (2015), Bab-el-Mandeb, the Saudi-Iran Beijing agreement (2023) and Operation Raahat (2015).",
+     "facts": [
+      "Bab-el-Mandeb connects the Red Sea with the Gulf of Aden; Yemen lies on its eastern side.",
+      "The Houthis (Ansar Allah) seized Sanaa in 2014; a Saudi-led coalition intervened in March 2015.",
+      "China brokered the March 2023 Saudi-Iran agreement to restore diplomatic ties.",
+      "India evacuated about 4,600 Indians (and several hundred foreign nationals) from Yemen in 2015 under Operation Raahat."
+     ],
+     "mcq": {
+      "question": "The Bab-el-Mandeb strait connects which of the following water bodies?",
+      "options": [
+       "Red Sea and Gulf of Aden",
+       "Persian Gulf and Gulf of Oman",
+       "Mediterranean Sea and Red Sea",
+       "Gulf of Aqaba and Gulf of Suez"
+      ],
+      "answer": 0,
+      "explain": "Bab-el-Mandeb lies between Yemen and Djibouti/Eritrea and links the Red Sea to the Gulf of Aden and the Arabian Sea. The Persian Gulf-Gulf of Oman link is Hormuz, and the Suez Canal links the Mediterranean to the Red Sea."
+     },
+     "mains": "Escalating Gulf conflicts directly affect India's economy and diaspora. Discuss how India can balance its relations with Saudi Arabia and Iran while protecting its interests. (150 words)"
+    },
+    {
+     "story": 5,
+     "papers": [
+      "GS2",
+      "Prelims"
+     ],
+     "topics": [
+      "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests",
+      "Important International institutions, agencies and fora, their structure, mandate"
+     ],
+     "angle": "The Indo-Pacific order that India supports, with freedom of navigation under UNCLOS, is tested here. A Japan-Philippines boundary deal shows rule-based delimitation, while Chinese coast guard patrols near Taiwan raise tension on routes carrying much of India's trade. India has Quad ties with Japan, supplied BrahMos missiles to the Philippines and backed the 2016 arbitral award. Support for the Philippines is likely to stay diplomatic.",
+     "static": "UNCLOS (EEZ, continental shelf, delimitation), 2016 South China Sea arbitration, the Quad and India's Act East Policy.",
+     "facts": [
+      "Under UNCLOS a coastal state has a 200 nautical mile EEZ; overlapping claims are settled by agreement.",
+      "The 2016 arbitral tribunal (Philippines v. China) was constituted under Annex VII of UNCLOS, with the PCA as registry.",
+      "The tribunal found no legal basis for China's historic rights within the 'nine-dash line'; China rejected the award.",
+      "India and the Philippines signed a BrahMos missile export deal in January 2022."
+     ],
+     "mcq": {
+      "question": "With reference to the 2016 South China Sea arbitration (Philippines v. China), consider the following statements:\n1. The tribunal was constituted under Annex VII of UNCLOS.\n2. The Permanent Court of Arbitration acted as its registry.\n3. China accepted and complied with the award.\nWhich of the statements given above are correct?",
+      "options": [
+       "1 and 2 only",
+       "2 and 3 only",
+       "1 and 3 only",
+       "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explain": "Statements 1 and 2 are correct. China refused to participate and rejected the award, so 3 is wrong."
+     },
+     "mains": "Maritime boundary agreements and coast guard assertiveness are reshaping the Indo-Pacific. Discuss the implications for India's Act East Policy and its stand on UNCLOS-based order. (250 words)"
+    },
+    {
+     "story": 6,
+     "papers": [
+      "Prelims",
+      "GS1",
+      "GS2"
+     ],
+     "topics": [
+      "Salient aspects of Art Forms, Literature and Architecture from ancient to modern times",
+      "Important International institutions, agencies and fora, their structure, mandate"
+     ],
+     "angle": "India uses UNESCO inscriptions as soft power and cultural diplomacy; Durga Puja (2021) and Garba (2023) are its recent entries, and henna is reported as the 17th. For Prelims, track new inscriptions and the Convention's list structure. Henna was probably a multi-country nomination, but that detail is unconfirmed.",
+     "static": "UNESCO 2003 Convention for the Safeguarding of ICH, its three lists, and the contrast with the 1972 World Heritage Convention.",
+     "facts": [
+      "The 2003 UNESCO Convention for the Safeguarding of the Intangible Cultural Heritage entered into force in 2006; India ratified it in 2005.",
+      "It maintains the Representative List, the List in Need of Urgent Safeguarding and the Register of Good Safeguarding Practices.",
+      "Durga Puja in Kolkata was inscribed on the Representative List in 2021 and Garba of Gujarat in 2023.",
+      "The 1972 World Heritage Convention covers tangible cultural and natural sites; ICH covers practices, rituals and knowledge."
+     ],
+     "mcq": {
+      "question": "Which of the following are inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity?\n1. Durga Puja in Kolkata\n2. Garba of Gujarat\n3. Dholavira\nSelect the correct answer using the code given below.",
+      "options": [
+       "1 and 2 only",
+       "2 and 3 only",
+       "1 and 3 only",
+       "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explain": "Durga Puja (2021) and Garba (2023) are ICH elements. Dholavira is a tangible World Heritage Site inscribed in 2021."
+     },
+     "mains": "Intangible cultural heritage is a tool of soft power as well as a living tradition. Discuss the significance of UNESCO's ICH recognition for India and the challenges in safeguarding such heritage. (150 words)"
+    },
+    {
+     "story": 7,
+     "papers": [
+      "GS1",
+      "Prelims"
+     ],
+     "topics": [
+      "Salient aspects of Art Forms, Literature and Architecture from ancient to modern times"
+     ],
+     "angle": "The link to India is indirect. It is mainly useful as a revision hook for archaeology, heritage conservation and tourism-driven cultural diplomacy. A fair comparison is how India deciphered Brahmi (James Prinsep, 1837) and the Indus script puzzle. The discovery details are press reports.",
+     "static": "Rosetta Stone and hieroglyph decipherment, Egyptian chronology (Second Intermediate Period, New Kingdom), World Heritage Convention (1972) and Indian archaeology (ASI).",
+     "facts": [
+      "Luxor stands on ancient Thebes; 'Ancient Thebes with its Necropolis' became a UNESCO World Heritage Site in 1979.",
+      "Hatshepsut's mortuary temple at Deir el-Bahari dates to the 18th Dynasty, and the 17th Dynasty preceded it.",
+      "The Rosetta Stone (found 1799) carries a decree in hieroglyphic, Demotic and Greek; Champollion deciphered hieroglyphs in 1822.",
+      "Tutankhamun's tomb in the Valley of the Kings was discovered by Howard Carter in 1922."
+     ],
+     "mcq": {
+      "question": "The Rosetta Stone, which helped decode Egyptian hieroglyphs, contains the same decree in which of the following scripts?",
+      "options": [
+       "Hieroglyphic, Demotic and Greek",
+       "Hieroglyphic, Cuneiform and Latin",
+       "Hieratic, Aramaic and Sanskrit",
+       "Demotic, Phoenician and Persian"
+      ],
+      "answer": 0,
+      "explain": "The stone carries a decree of Ptolemy V in Egyptian hieroglyphs, Demotic script and Ancient Greek. The Greek text let scholars, notably Champollion, decipher the hieroglyphs."
+     },
+     "mains": "Archaeological discoveries shape national identity and tourism. Discuss how India can use archaeology and heritage conservation to promote cultural diplomacy and sustainable tourism. (150 words)"
+    }
+   ],
+   "desk": [],
+   "notes": "The India desk is empty today. No India-relevant item from the last 48 hours could be verified from dated sources, so none is listed rather than risk stale or unconfirmed facts. For recent policy context, the RBI's 4 December 2026 monetary policy statement is the latest verified item found (FY27 GDP forecast raised to 7.5% from 7.1%), but it falls outside the 48-hour window."
+  },
+  "fsot": {
+   "lenses": [
+    {
+     "story": 1,
+     "areas": [
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "Washington's interest is a durable end to the war that does not reward territorial conquest or weaken NATO's eastern flank. The President leads diplomacy with the State Department, the Pentagon and the intelligence community. Congress holds the sanctions and appropriations levers. The reported June 2027 Donbas deadline is a press report; treat the details as unconfirmed.",
+     "static": "Post-Soviet security order: the 1994 Budapest Memorandum, the Minsk agreements, the Russian annexation claims of 2022 and the UN Charter Article 2(4) norm against acquiring territory by force.",
+     "facts": [
+      "Donbas is the industrial region made up of Ukraine's Donetsk and Luhansk oblasts, in the east of the country.",
+      "The 1994 Budapest Memorandum gave Ukraine security assurances from the US, UK and Russia when it gave up Soviet nuclear weapons.",
+      "The Minsk agreements of 2014 and 2015 sought a ceasefire in Donbas and were brokered by France and Germany with the OSCE.",
+      "UN Charter Article 2(4) prohibits the threat or use of force against the territorial integrity of any state."
+     ],
+     "mcq": {
+      "question": "Under the 1994 Budapest Memorandum, Ukraine's accession to which treaty as a non-nuclear-weapon state was matched by security assurances from the United States, United Kingdom and Russia?",
+      "options": [
+       "Treaty on the Non-Proliferation of Nuclear Weapons",
+       "Comprehensive Nuclear-Test-Ban Treaty",
+       "Intermediate-Range Nuclear Forces Treaty",
+       "Open Skies Treaty"
+      ],
+      "answer": 0,
+      "explain": "Ukraine acceded to the NPT as a non-nuclear state and gave up the Soviet weapons on its soil. In return it received political assurances, not binding security guarantees."
+     },
+     "essay": "Should the US support a negotiated ceasefire that leaves Russia in control of occupied Ukrainian territory without formal recognition? Argue for or against."
+    },
+    {
+     "story": 2,
+     "areas": [
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "The US wants Gaza stabilized, Hamas disarmed and Israel's normalization with Arab states kept on track. The White House leads, with the State Department, CENTCOM and the Board of Peace framework. Congress influences the process through annual US military aid to Israel. Treat the reported timelines as differing press accounts.",
+     "static": "The Arab-Israeli peace process: the Camp David Accords, Oslo, the Abraham Accords and the post-2023 Gaza ceasefire architecture. Also how a parliamentary system such as Israel's differs from US presidential government.",
+     "facts": [
+      "The 1979 Egypt-Israel peace treaty was signed in Washington, following the 1978 Camp David Accords brokered by President Carter.",
+      "Israel's parliament, the Knesset, has 120 members, and the prime minister leads a coalition government.",
+      "The 1993 Oslo Accords created the Palestinian Authority as an interim self-governing body in parts of the West Bank and Gaza.",
+      "The 2020 Abraham Accords normalized Israel's ties with the UAE and Bahrain, later joined by Morocco and Sudan."
+     ],
+     "mcq": {
+      "question": "Which was the first Arab state to sign a peace treaty with Israel, in 1979?",
+      "options": [
+       "Jordan",
+       "Egypt",
+       "Lebanon",
+       "United Arab Emirates"
+      ],
+      "answer": 1,
+      "explain": "Egypt signed in 1979 after the Camp David Accords. Jordan followed in 1994, and the UAE normalized ties in 2020."
+     },
+     "essay": "Should US support for Gaza reconstruction be conditioned on verified Hamas disarmament within a fixed timeline? Argue for or against."
+    },
+    {
+     "story": 3,
+     "areas": [
+      "Economics",
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "The US interest is freedom of navigation, stable energy flows and pressure on Iran without a wider war. The Navy (NAVCENT and the Fifth Fleet in Bahrain), Treasury (OFAC sanctions) and the State Department are the key actors. A blockade is traditionally an act of war under international law. Under the Constitution, war powers are shared between the President and Congress under the War Powers Resolution.",
+     "static": "Maritime chokepoints, the UNCLOS transit passage regime, and how supply shocks in oil move prices, freight and insurance costs.",
+     "facts": [
+      "The Strait of Hormuz links the Persian Gulf to the Gulf of Oman and is about 21 miles wide at its narrowest.",
+      "Roughly a fifth of global oil consumption and a large share of LNG trade normally transits the strait.",
+      "UNCLOS Part III gives ships and aircraft the right of transit passage through straits used for international navigation.",
+      "The US is not a party to UNCLOS but treats its navigation provisions as customary international law."
+     ],
+     "mcq": {
+      "question": "Under UNCLOS, which regime applies to foreign ships crossing a strait used for international navigation, such as Hormuz, and cannot be suspended by the coastal state?",
+      "options": [
+       "Innocent passage",
+       "Transit passage",
+       "Right of hot pursuit",
+       "Archipelagic sea lanes passage"
+      ],
+      "answer": 1,
+      "explain": "Transit passage under UNCLOS Part III covers straits used for international navigation and cannot be suspended. Innocent passage applies in the territorial sea and can be suspended in some cases."
+     },
+     "essay": "Is economic pressure on Iran that disrupts Hormuz shipping worth the risk of military escalation? Argue for or against."
+    },
+    {
+     "story": 4,
+     "areas": [
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "The US interest is protecting Saudi Arabia, a key partner and energy supplier, and Red Sea shipping, and preventing a regional war. Relevant actors are CENTCOM, the State Department, and Treasury sanctions on Houthi finance. The Houthis were designated a Foreign Terrorist Organization in 2025. Foreign military sales to Riyadh require congressional notification under the Arms Export Control Act. Treat the reported attack details as unconfirmed.",
+     "static": "The Yemen conflict since 2014: the Houthi takeover of Sana'a, the Saudi-led coalition from 2015, the 2022 truce and the 2023 Saudi-Iran normalization.",
+     "facts": [
+      "The Houthis (Ansar Allah) are a Zaidi Shia movement that seized Yemen's capital, Sana'a, in 2014.",
+      "A Saudi-led coalition intervened in Yemen in March 2015 to support the internationally recognized government.",
+      "China brokered the March 2023 Saudi-Iran agreement in Beijing to restore diplomatic relations.",
+      "The Bab el-Mandeb strait links the Red Sea to the Gulf of Aden and is a key shipping chokepoint."
+     ],
+     "mcq": {
+      "question": "Which country brokered the March 2023 agreement that restored diplomatic relations between Saudi Arabia and Iran?",
+      "options": [
+       "Qatar",
+       "Oman",
+       "China",
+       "Turkey"
+      ],
+      "answer": 2,
+      "explain": "The deal was announced in Beijing in March 2023. Oman and Iraq had hosted earlier talks, but China brokered the agreement."
+     },
+     "essay": "Should the US treat Houthi attacks on Saudi Arabia as grounds for direct US military action? Argue for or against."
+    },
+    {
+     "story": 5,
+     "areas": [
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "The US interest is deterring coercion around Taiwan and the first island chain by strengthening allied networks. The State Department and INDOPACOM work with Tokyo and Manila. The legal anchors are the Taiwan Relations Act, the 1951 US-Philippines Mutual Defense Treaty and the US-Japan Security Treaty. Washington has long said the Japan treaty's Article 5 covers the Senkaku Islands.",
+     "static": "The law of the sea (EEZs, continental shelf delimitation, UNCLOS), the 2016 South China Sea arbitral ruling, and US treaty alliances and policy toward Taiwan.",
+     "facts": [
+      "The Taiwan Relations Act of 1979 governs unofficial US ties with Taiwan and provides for supplying defensive arms.",
+      "The US-Philippines Mutual Defense Treaty was signed in 1951; the US-Japan Security Treaty dates from 1960 in its current form.",
+      "The 2016 arbitral tribunal under UNCLOS Annex VII rejected China's nine-dash-line historic rights claims; China rejects the ruling.",
+      "The Japan-Philippines Reciprocal Access Agreement was signed in July 2024 and entered into force in September 2025."
+     ],
+     "mcq": {
+      "question": "Which US law, enacted in 1979, governs unofficial relations with Taiwan and provides for supplying it with defensive arms?",
+      "options": [
+       "Taiwan Relations Act",
+       "Taiwan Travel Act",
+       "Shanghai Communique",
+       "Mutual Security Act"
+      ],
+      "answer": 0,
+      "explain": "The Taiwan Relations Act followed the 1979 switch of US recognition to Beijing. The Shanghai Communique was a 1972 joint statement, not a US statute."
+     },
+     "essay": "Should the US encourage Japan and the Philippines to deepen defense cooperation, even if China sees it as encirclement? Argue for or against."
+    },
+    {
+     "story": 6,
+     "areas": [
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "The US is a UNESCO member only until 31 December 2026. Washington announced in July 2025 that it would withdraw, and the State Department manages that process. The US is not a party to the 2003 Intangible Heritage Convention, though it joined the 1972 World Heritage Convention. The inscription also shows China's growing soft power in UN bodies.",
+     "static": "UNESCO's cultural conventions: the 1972 World Heritage Convention (sites) versus the 2003 Convention for Safeguarding Intangible Cultural Heritage (traditions, crafts, practices), and the history of US withdrawals.",
+     "facts": [
+      "The 2003 UNESCO Convention for the Safeguarding of the Intangible Cultural Heritage entered into force in 2006.",
+      "The US first left UNESCO in 1984 under President Reagan and rejoined in 2003 under President George W. Bush.",
+      "The US withdrew again in 2018, rejoined in July 2023, and announced a new withdrawal in July 2025 effective 31 December 2026.",
+      "The US is a party to the 1972 World Heritage Convention but has not joined the 2003 intangible heritage convention."
+     ],
+     "mcq": {
+      "question": "The United States first withdrew from UNESCO in 1984 under which President?",
+      "options": [
+       "Jimmy Carter",
+       "Ronald Reagan",
+       "George H. W. Bush",
+       "Bill Clinton"
+      ],
+      "answer": 1,
+      "explain": "The Reagan administration left UNESCO at the end of 1984, citing mismanagement and political bias. The US rejoined in 2003 under George W. Bush."
+     },
+     "essay": "Does US withdrawal from UNESCO advance American interests or cede cultural influence to rivals such as China? Argue for or against."
+    },
+    {
+     "story": 7,
+     "areas": [
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "The US connection is cultural diplomacy and heritage protection. Egypt is a major US partner, and a bilateral 2016 memorandum of understanding under the Cultural Property Implementation Act of 1983 restricts imports of certain Egyptian antiquities. The State Department's Cultural Heritage Center and the Ambassadors Fund for Cultural Preservation support such work. Treat the reported find details as press reports.",
+     "static": "Ancient Egyptian periods: the Second Intermediate Period (Hyksos rule in the north, Theban 17th Dynasty in the south), reunification under Ahmose I and the New Kingdom, and Theban necropolis geography.",
+     "facts": [
+      "The 17th Dynasty ruled from Thebes during the Second Intermediate Period, roughly 1580 to 1550 BCE by one common dating, while the Hyksos held the north.",
+      "Ahmose I, who followed the last 17th Dynasty king Kamose, expelled the Hyksos and founded the 18th Dynasty and the New Kingdom.",
+      "Hatshepsut's mortuary temple at Deir el-Bahari on Luxor's west bank dates from the 18th Dynasty.",
+      "The US-Egypt cultural property MOU of 2016 restricts import of certain Egyptian archaeological material into the US."
+     ],
+     "mcq": {
+      "question": "Which pharaoh expelled the Hyksos from Egypt and founded the 18th Dynasty, beginning the New Kingdom?",
+      "options": [
+       "Ahmose I",
+       "Thutmose III",
+       "Ramesses II",
+       "Mentuhotep II"
+      ],
+      "answer": 0,
+      "explain": "Ahmose I drove out the Hyksos and reunified Egypt around 1550 BCE. Mentuhotep II reunified Egypt earlier, at the start of the Middle Kingdom."
+     },
+     "essay": "Should the US prioritize repatriating looted antiquities to source countries over museum and collector access? Argue for or against."
+    }
+   ],
+   "desk": [
+    {
+     "headline": "Senate adjourns the 119th Congress: Section 702 extended, NDAA stalls, college sports bill sent to the president",
+     "category": "Government",
+     "areas": [
+      "U.S. Government, History, and Society"
+     ],
+     "summary": "The Senate worked overnight into Sunday, Dec. 20, and confirmed more than 100 executive nominees in a group. It approved a six-month extension of FISA Section 702, which runs to mid-June 2027, and passed a federal college sports overhaul that now goes to President Trump. The annual defense authorization bill (NDAA) did not pass, largely because of a dispute over funding restrictions tied to the Iran war.",
+     "why": "Congressional procedure, the confirmation power and the NDAA's role are core US government topics. Revise Senate simple-majority rules for nominees, the sunset and reauthorization cycle for surveillance law, and how a new Congress convenes on Jan. 3.",
+     "facts": [
+      "Section 702 of FISA, from 2008, covers surveillance of people outside the US.",
+      "The extension runs to mid-June 2027.",
+      "Trump nominees confirmed by the GOP-led Senate now exceed 700.",
+      "The NDAA had passed 65 consecutive years before this stall."
+     ],
+     "mcq": {
+      "question": "FISA Section 702, extended by the Senate in December 2026, authorizes intelligence surveillance of which group?",
+      "options": [
+       "US citizens inside the United States",
+       "People located outside the United States",
+       "Only members of Congress",
+       "Only foreign diplomats in the US"
+      ],
+      "answer": 1,
+      "explain": "Section 702, enacted in 2008, permits surveillance targeting people outside the US. The extension runs to mid-June 2027."
+     },
+     "sources": [
+      {
+       "name": "NPR (via HPPR): Senate burns the midnight oil in last gasp of 119th Congress",
+       "url": "https://www.hppr.org/npr-news/2026-12-20/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress"
+      }
+     ]
+    },
+    {
+     "headline": "Fed's December projections: 2.9% GDP growth and 3.7% PCE inflation for 2026",
+     "category": "Economy",
+     "areas": [
+      "Economics",
+      "Mathematics and Statistics"
+     ],
+     "summary": "The FOMC released its Summary of Economic Projections on Dec. 9, 2026, after its Dec. 8-9 meeting. Median projections show 2026 real GDP growth of 2.9%, unemployment of 4.1% and PCE inflation of 3.7%. PCE inflation is projected to fall to 2.4% in 2027, and the median year-end federal funds rate rises from 4.1% in 2026 to 4.6% in 2027.",
+     "why": "The FSOT economics area tests monetary policy and the Fed's dual mandate. Revise PCE versus CPI, how the SEP medians are built, and why the Fed raises rates when inflation runs above target.",
+     "facts": [
+      "GDP and PCE inflation projections are fourth-quarter-over-fourth-quarter changes.",
+      "The median longer-run PCE inflation projection is 2.0%.",
+      "The median 2027 unemployment projection is 4.2%.",
+      "The median year-end federal funds rate is 4.1% for 2026 and 4.6% for 2027."
+     ],
+     "mcq": {
+      "question": "The Fed's median projection puts 2026 PCE inflation at 3.7% against a longer-run 2.0%. By how many percentage points does 2026 exceed the longer-run figure?",
+      "options": [
+       "1.0",
+       "1.7",
+       "2.7",
+       "3.7"
+      ],
+      "answer": 1,
+      "explain": "3.7 minus 2.0 equals 1.7 percentage points."
+     },
+     "sources": [
+      {
+       "name": "Federal Reserve: FOMC Projection Materials, Dec. 9, 2026",
+       "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+      }
+     ]
+    },
+    {
+     "headline": "Supreme Court in Salazar v. Paramount Global: broad reading of 'consumer' under the Video Privacy Protection Act",
+     "category": "Government",
+     "areas": [
+      "U.S. Government, History, and Society"
+     ],
+     "summary": "On Dec. 9, 2026, the Supreme Court decided Salazar v. Paramount Global (No. 25-459). It held that a person can be a 'consumer' under the Video Privacy Protection Act if they rent, buy or subscribe to any good or service from a video tape service provider, not only video goods or services.",
+     "why": "Statutory interpretation cases show how the Court reads Congress's text. Revise the judicial role in interpreting statutes and how the Court's opinions and emergency-docket orders differ.",
+     "facts": [
+      "The decision is dated Dec. 9, 2026, docket number 25-459.",
+      "The statute at issue is the Video Privacy Protection Act.",
+      "The Court's Nov. 9 order in Mullin v. Friends of the Ruidosa Church stayed an injunction against border-barrier construction."
+     ],
+     "mcq": {
+      "question": "In Salazar v. Paramount Global (Dec. 2026), the Supreme Court held that a 'consumer' under the Video Privacy Protection Act may be someone who:",
+      "options": [
+       "Only rents video tapes",
+       "Rents, buys or subscribes to any good or service from a video tape service provider",
+       "Is a federal employee",
+       "Only streams films online"
+      ],
+      "answer": 1,
+      "explain": "The Court read 'consumer' to cover any good or service from such a provider, not only video goods."
+     },
+     "sources": [
+      {
+       "name": "Supreme Court of the United States (Recent Decisions)",
+       "url": "https://www.supremecourt.gov/"
+      }
+     ]
+    },
+    {
+     "headline": "BEA raises Q3 2026 GDP growth to 4.3% in second estimate",
+     "category": "Economy",
+     "areas": [
+      "Economics",
+      "Mathematics and Statistics"
+     ],
+     "summary": "BEA's second estimate puts Q3 2026 real GDP growth at an annual rate of 4.3%, up from 3.4% in the advance estimate. Investment was revised up, led by software and other intellectual property, and goods consumption was revised up. Services spending, mostly health care, was revised down, and exports fell.",
+     "why": "GDP components (consumption, investment, government spending, net exports) and annualized growth rates are standard FSOT economics and statistics topics. Revise why GDP estimates are revised and what an annualized rate means.",
+     "facts": [
+      "Advance estimate of Q3 2026 real GDP growth: 3.4%.",
+      "Second estimate: 4.3%, a 0.9 percentage point upward revision.",
+      "Imports rose, which subtracts from GDP in the calculation."
+     ],
+     "mcq": {
+      "question": "Q3 2026 real GDP growth was revised from 3.4% to 4.3%. What was the revision in percentage points?",
+      "options": [
+       "0.7",
+       "0.9",
+       "1.1",
+       "9.0"
+      ],
+      "answer": 1,
+      "explain": "4.3 minus 3.4 equals 0.9 percentage points. This is not a 0.9% relative change."
+     },
+     "sources": [
+      {
+       "name": "BEA: GDP second estimate and corporate profits, 3rd quarter 2026",
+       "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026"
+      }
+     ]
+    },
+    {
+     "headline": "Russia and Ukraine hold their largest prisoner swap of the war, overseen by US envoys",
+     "category": "World",
+     "areas": [
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "summary": "Russia and Ukraine exchanged prisoners of war on Dec. 15 and 16, 2026, in the largest swap of the war. Ukraine brought home 500 POWs on day one and 502 on day two. The exchange took place in the Homel region of Belarus, with the US and the UAE as mediators, following talks in Abu Dhabi in November.",
+     "why": "US diplomatic mediation in the Russia-Ukraine war is a likely foreign policy topic. Revise the Geneva Conventions' rules on POWs and the geography of Belarus and its borders with Ukraine and Russia.",
+     "facts": [
+      "Ukraine brought home 500 POWs on Dec. 15 and 502 on Dec. 16.",
+      "Ukraine received 1,002 people over the two days.",
+      "The exchange took place in Belarus's Homel region.",
+      "Trump had said on Dec. 11 that about 1,702 prisoners each were expected, and the actual swap was smaller."
+     ],
+     "mcq": {
+      "question": "Ukraine received 500 POWs on Dec. 15 and 502 on Dec. 16, 2026. How many did it receive in total?",
+      "options": [
+       "1,000",
+       "1,002",
+       "1,052",
+       "1,702"
+      ],
+      "answer": 1,
+      "explain": "500 plus 502 equals 1,002. The figure 1,702 was Trump's earlier expectation, not the actual total."
+     },
+     "sources": [
+      {
+       "name": "Al Jazeera: Russia and Ukraine conduct largest prisoner swap of war",
+       "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war"
+      },
+      {
+       "name": "OPB (AP): Russia and Ukraine swap hundreds more prisoners in biggest release overseen by US envoys",
+       "url": "https://opb.org/article/2026/12/16/russia-and-ukraine-swap-hundreds-more-prisoners-in-biggest-release-overseen-by-us-envoys"
+      }
+     ]
+    }
+   ],
+   "notes": "Coverage was thin for 22-24 December, so most desk items are 4 to 15 days old: the Fed and Supreme Court items are from 9 December, the prisoner swap from 15-16 December, the Senate item from 20 December, and the BEA second estimate from late November. No State Department item was verified, so foreign policy is covered only through the Ukraine item. Check the BEA release calendar for a third GDP estimate."
+  }
+ },
+ "counsel": {
+  "overview": "Today's stories share one pattern: every major conflict has a negotiating track and a deadline, and each deadline is moving or contested. Putin's Donbas target has slipped to June 2027, Eisenkot's Gaza disarmament clock is reported as anywhere from three months to 18 months, and the Hormuz stand-off has settled into neither war nor peace. Wars are also spreading sideways, from Iran into Yemen and Saudi Arabia, and from the South China Sea into the waters east of Taiwan. Muninn's precedents, the Tanker War, Northern Ireland's decommissioning and the 1914 Christmas truce, suggest that pauses and deadlines set by one side rarely end a war on their own. Meanwhile UNESCO's list and a Theban tomb show states and scholars using the past as a source of prestige.",
+  "omens": [
+   {
+    "title": "Deadlines that keep moving",
+    "detail": "Stories 1, 2 and 3: Putin's Donbas timetable has slipped from end-2026 to June 2027, Gaza disarmament is reported on timelines from three to 18 months, and the Hormuz blockade has no agreed end date. Watch whether holiday truces change anything."
+   },
+   {
+    "title": "The Iran war spreads outward",
+    "detail": "Stories 3 and 4: mines and a blockade in Hormuz are matched by Houthi strikes on Saudi Arabia. Both sides still keep diplomatic channels open, which makes de-escalation possible but fragile."
+   },
+   {
+    "title": "Maritime law as the new front line",
+    "detail": "Stories 3 and 5: Hormuz and the Japan-Philippines boundary talks both turn on how the law of the sea (transit passage, exclusive economic zones) is applied under pressure, with coast guards and mines as the tools."
+   },
+   {
+    "title": "Heritage as soft power",
+    "detail": "Stories 6 and 7: China's 46 UNESCO entries and Egypt's publicised discovery show states using culture and archaeology to build prestige and tourism."
+   }
+  ],
+  "method": "Huginn searched today's news first. Muninn then flew one memory flight per story, in parallel, to find what led up to it, while the UPSC and FSOT researchers wrote exam lenses and desks. Odin's counsel combines both ravens' reports. The ravens use live web search, so check early figures against the linked sources."
+ }
+}
