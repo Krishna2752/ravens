@@ -1,0 +1,1234 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T00:34:51Z",
+ "huginn": {
+  "date": "2026-12-25",
+  "overview": "On Christmas Day 2026 the world is in a fragile, conditional calm. A holiday pause in Ukraine is the main hope, while the US-Iran war and its Hormuz energy squeeze, Gaza's winter misery and attacks on Christian sites in the Levant keep the mood tense. Culture and heritage offer a counterweight: new UNESCO inscriptions and an intact 3,500-year-old Egyptian tomb.",
+  "stories": [
+   {
+    "headline": "Russia and Ukraine back a Christmas-window holiday pause, with peace talks pencilled in for after New Year",
+    "category": "geopolitics",
+    "region": "Eastern Europe",
+    "summary": "After Trump announced on 11 December that Putin and Zelenskyy had agreed to short holiday truces, Moscow confirmed a pause covering 24-26 December. Reports describe further 48-hour pauses planned for 31 Dec-2 Jan and 6-8 Jan (Orthodox Christmas). The Kremlin's Dmitry Peskov says Russia hopes to resume trilateral talks with Ukraine and the US after the New Year holidays.",
+    "analysis": "Short truces are cheap, reversible gestures that let Moscow and Kyiv show Washington they are cooperating without conceding on the hard issues: territory, security guarantees and the future European security architecture. Russia first offered dates that skipped 25 December, which suggests the pause is partly a bargaining and image exercise with the Trump administration. Last year's Christmas period saw heavy strikes and a rejected ceasefire, so any breach today would reinforce Ukrainian and European doubts about Russian good faith. Note the pattern of US-brokered, personalised mediation (Witkoff, Kushner) replacing multilateral formats.",
+    "watch": "Whether the 24-26 December pause holds, and whether a date is set for trilateral talks in early January.",
+    "sources": [
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
+     },
+     {
+      "name": "Free Press Journal",
+      "url": "https://freepressjournal.in/world/russia-welcomes-us-mediation-eyes-fresh-trilateral-ukraine-peace-talks-after-christmas-new-year-holiday-ceasefires"
+     }
+    ]
+   },
+   {
+    "headline": "US-Iran war grinds on: mines in Hormuz, energy shortages in Tehran, mediators urge diplomacy",
+    "category": "geopolitics",
+    "region": "Middle East / Gulf",
+    "summary": "Al Jazeera's mid-December live coverage reports Iran's IRGC saying two 'rogue' tankers exploded in the Strait of Hormuz after hitting mines, and Tehran closing some schools and government offices to save energy. Iran says the US is still reinforcing its forces in the region, and Secretary of State Rubio says economic pressure will continue. Saudi Arabia, Iran, Qatar, Turkey, Pakistan and Egypt have urged diplomacy, and Pakistan has offered to host fresh talks in Islamabad.",
+    "analysis": "The war, which began on 28 February 2026, has turned the Strait of Hormuz into a bargaining chip: shipping traffic is reported far below the roughly 130 daily crossings before the war. Sanctions plus war damage now show up as domestic energy rationing in Iran, increasing pressure for a deal. Pakistan's role as host of the 'Islamabad Process' shows how middle powers gain leverage as mediators. The US appears to prefer pressure over a deal that leaves Iran's nuclear programme unresolved. Figures come from party sources (IRGC and Iranian media) and should be treated cautiously.",
+    "watch": "Whether Pakistan convenes a second Islamabad round and whether Hormuz traffic recovers.",
+    "sources": [
+     {
+      "name": "Al Jazeera live blog, 11 Dec",
+      "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit"
+     },
+     {
+      "name": "Al Jazeera live blog, 10 Dec",
+      "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue"
+     },
+     {
+      "name": "CBS News",
+      "url": "https://www.cbsnews.com/amp/news/iran-war-pakistan-islamabad-process-round-2"
+     }
+    ]
+   },
+   {
+    "headline": "Israel's new Eisenkot-led government approves an October 7 inquiry",
+    "category": "geopolitics",
+    "region": "Israel / Palestine",
+    "summary": "Israel's new government under Gadi Eisenkot has approved an inquiry into the 7 October 2023 attacks and vowed to dismantle Hamas. Headlines also describe Eisenkot promising 'repair and healing' for Israel, ending the Netanyahu era. Separately, on 1 December Eisenkot, then prime minister-designate, condemned arson at Christian sites in the West Bank as terrorism.",
+    "analysis": "A state inquiry into October 7 is the accountability step the previous government resisted, and it will shape the legacy of Netanyahu-era security policy. Eisenkot, a former army chief, signals continuity on Hamas but a different tone on institutions and on settler violence. How he handles coalition partners, Gaza and the Iran war will test whether the change of leadership means a change of policy. Details come from early reports, so treat specifics as provisional.",
+    "watch": "The inquiry's mandate and composition, and any shift in Gaza or West Bank policy.",
+    "sources": [
+     {
+      "name": "Associated Press via Audacy",
+      "url": "https://www.audacy.com/kmbz/news/world/mideast-jordan-church-attack-gaza-israel-eisenkot-december-20-2026-0efe534fcfd665b91bb13676cf8f85ee"
+     },
+     {
+      "name": "Anadolu Agency",
+      "url": "https://www.anews.com.tr/world/2026/12/01/israels-eisenkot-calls-church-attacks-in-west-bank-acts-of-terrorism-that-inflame-the-region"
+     }
+    ]
+   },
+   {
+    "headline": "Gaza's winter emergency: storms, hypothermia deaths and hospital fuel running low",
+    "category": "geopolitics",
+    "region": "Gaza",
+    "summary": "A severe storm tore through fragile shelters in Gaza. Gaza's Health Ministry reports a 38-day-old girl died of hypothermia, the fourth cold-related death this winter, and says fuel reserves at the main hospitals could run out within days. Israeli strikes are continuing, including one in Gaza City reported by Wafa that killed four people.",
+    "analysis": "The humanitarian emergency persists despite the ceasefire framework, because shelter, fuel and aid access remain restricted and strikes continue. Winter weather turns displacement into a direct killer, and fuel shortages threaten hospitals and water systems at once. This puts pressure on the new Israeli government and on mediators to show the ceasefire delivers for civilians, not only for the security tracks. Figures come from the Gaza Health Ministry and are not independently verified.",
+    "watch": "Fuel and shelter deliveries over the next week, and whether strikes escalate.",
+    "sources": [
+     {
+      "name": "Drop Site News, 14 Dec",
+      "url": "https://dropsitenews.com/p/israel-kills-29-palestinians-eisenkot-democrats-war-funding-saudi-hospital-strike-yemen"
+     },
+     {
+      "name": "Associated Press via Audacy",
+      "url": "https://www.audacy.com/kmbz/news/world/mideast-jordan-church-attack-gaza-israel-eisenkot-december-20-2026-0efe534fcfd665b91bb13676cf8f85ee"
+     }
+    ]
+   },
+   {
+    "headline": "A Christmas under threat for Levant Christians after the Jordan church shooting and West Bank arsons",
+    "category": "geopolitics",
+    "region": "Levant",
+    "summary": "On 23 October gunmen opened fire at a funeral at St. George's Greek Orthodox Church in Hammoud, Karak governorate, Jordan, killing at least seven; later reports put the toll at nine, with at least 34 wounded. King Abdullah vowed the 'harshest retaliation'. In early December arson attacks on Christian sites in the West Bank drew condemnation from Eisenkot.",
+    "analysis": "Attacks on Christian communities in Jordan and the West Bank cut against the Hashemite state's role as custodian of Jerusalem's holy sites and its image as a stable, minority-protecting kingdom. A Hudson Institute analysis frames the incidents as part of Islamic State's attempt to reposition in the Levant. They also expose pressure on shrinking Christian communities already squeezed by war. The Jordan attack dates from October, not this week; it is included for context at Christmas.",
+    "watch": "Security measures around Christmas services in Jordan, Bethlehem and Jerusalem.",
+    "sources": [
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/10/23/at-least-seven-killed-after-gunmen-open-fire-at-church-in-jordan"
+     },
+     {
+      "name": "EWTN News",
+      "url": "https://www.ewtnnews.com/world/middle-east/jordan-church-attack-death-toll-rises-to-9-as-christian-leaders-call-for-unity"
+     },
+     {
+      "name": "Anadolu Agency",
+      "url": "https://www.anews.com.tr/world/2026/12/01/israels-eisenkot-calls-church-attacks-in-west-bank-acts-of-terrorism-that-inflame-the-region"
+     }
+    ]
+   },
+   {
+    "headline": "UNESCO adds new traditions to the Intangible Cultural Heritage lists at Xiamen session",
+    "category": "culture",
+    "region": "Global / China",
+    "summary": "UNESCO's Intergovernmental Committee held its 21st session in Xiamen, China, from 30 November to 5 December, and announced new inscriptions on 1 December. They include the pilgrimage to the Black Christ of Esquipulas, nominated jointly by Guatemala and Panama. Coverage also mentions henna and Chinese food among newly protected traditions.",
+    "analysis": "Intangible heritage listing is a soft-power arena: states use it to assert cultural identity and tourism appeal, and multinational nominations like Esquipulas show heritage as a tool of regional cooperation. Hosting the session gives China visibility in UNESCO governance at a time when the US has reduced its engagement. Listings protect living practices rather than monuments, so the focus is on community transmission, not preservation of fabric. The full inscription list was not checked here.",
+    "watch": "Follow-up debate on nominations, and the next World Heritage cycle.",
+    "sources": [
+     {
+      "name": "GKToday",
+      "url": "https://www.gktoday.in/unesco-adds-cultural-traditions-to-its-intangible-heritage-lists/"
+     },
+     {
+      "name": "Time Out",
+      "url": "https://www.timeout.com/news/these-cultural-traditions-are-now-unesco-protected-from-henna-to-chinese-food-120926"
+     }
+    ]
+   },
+   {
+    "headline": "Intact tomb of 17th Dynasty governor Teti-Nefer found near Hatshepsut's temple in Luxor",
+    "category": "history",
+    "region": "Egypt",
+    "summary": "Egypt's Ministry of Tourism and Antiquities announced around 12-13 December an intact tomb of Teti-Nefer, a local governor of the 17th Dynasty, in the Asasif area near Hatshepsut's temple at Deir el-Bahari. It held a probable mummy in a feather-style coffin, a wooden box with canopic jars and funerary objects bearing his name and title. Items are slated for display at the Egyptian Museum.",
+    "analysis": "The 17th Dynasty (Thebes, c. 1600s-1550 BCE) fought the Hyksos rulers of the Delta, and its successors founded the 18th Dynasty and the New Kingdom, so its material remains are rare and valuable. An intact burial of a provincial official gives evidence on elite life and burial practice during Egypt's period of division. Egypt also uses such announcements to boost tourism. Dating varies by outlet (3,500 to 3,600 years) and no link to a specific king is published.",
+    "watch": "Scientific study of the mummy and inscriptions, and the museum display date.",
+    "sources": [
+     {
+      "name": "Greek Reporter",
+      "url": "https://greekreporter.com/2026/12/15/tomb-teti-nefer-rare-egyptian-burial-treasures/"
+     },
+     {
+      "name": "Archaeology Magazine",
+      "url": "https://archaeologymag.com/2026/12/tomb-of-egyptian-governor-near-hatshepsuts-temple/"
+     },
+     {
+      "name": "The History Blog",
+      "url": "https://www.thehistoryblog.com/archives/date/2026/12/13"
+     }
+    ]
+   }
+  ],
+  "threads_to_watch": [
+   "Ukraine holiday truces and January trilateral talks",
+   "Islamabad Process round 2 on US-Iran",
+   "Strait of Hormuz shipping and Iran energy rationing",
+   "Eisenkot government and October 7 inquiry",
+   "Gaza winter aid and hospital fuel",
+   "Security of Christian communities in the Levant",
+   "UNESCO heritage politics and China's role",
+   "Teti-Nefer tomb study and the 17th Dynasty"
+  ],
+  "notes": "Most stories are dated 1-20 December and are still developing; few items are strictly dated 25 December. Details rest largely on search summaries rather than the original articles, and whether the Ukraine pause held today is unconfirmed. There was no reliably dated story from Asia, Africa, Latin America or Europe's domestic politics, so those regions are not covered. Gaza and Iran figures come from party sources and should be treated cautiously."
+ },
+ "muninn": {
+  "date": "2026-12-24",
+  "overview": "Several of today's stories are about pauses: short ones in Russia and Ukraine, longer unresolved ones in the Iran war, and Gaza's winter. Pauses in fighting have tended to produce talks only when a political track already exists. The Hormuz closure links the Iran war to fuel shortages in Gaza. Israel's inquiry shows a new government settling accounts with an earlier failure, while the Esquipulas listing and the Teti-Nefer tomb show how cultures preserve what outlasts wars.",
+  "on_this_day": {
+   "year": 1914,
+   "event": "On Christmas Day 1914, British and German troops along parts of the Western Front stopped fighting, exchanged greetings and in places played football in no man's land.",
+   "why_it_matters": "It is the best-known holiday truce in history and echoes this year's Christmas pause in Ukraine. It also shows how fragile such pauses are, since the war resumed within days."
+  },
+  "memories": [
+   {
+    "story": 1,
+    "yesterday": "Moscow has laid out three holiday windows: 24-26 Dec (Catholic/Protestant Christmas), 31 Dec-2 Jan and 6-8 Jan (Orthodox Christmas). Kirill Dmitriev framed the first as a response to Trump's request. Peskov says Russia hopes trilateral talks with the US and Ukraine resume after the New Year holidays, though earlier in December the Kremlin had said no round was planned before year-end.",
+    "backstory": "The last trilateral round was in Abu Dhabi on 10-11 November. It produced a large prisoner exchange but left territory and security guarantees unresolved. Trump announced on 11 December that Putin had agreed to holiday pauses in a call, and Zelenskyy publicly backed the idea. In December 2025 the Kremlin had rejected a Christmas truce, so this year's acceptance is a change of posture, though it commits Moscow to little beyond a few days.",
+    "precedent": "The best parallel is the Christmas Truce of 1914, when soldiers on the Western Front paused spontaneously and then went back to fighting, and commanders worked to prevent a repeat. Short holiday pauses can show that contact is possible, but without a political settlement they rarely change the war's course.",
+    "timeline": [
+     {
+      "date": "2025-12",
+      "event": "Kremlin rejects a proposed Christmas truce"
+     },
+     {
+      "date": "2026-11-10/11",
+      "event": "Trilateral talks in Abu Dhabi bring a big prisoner swap but no settlement"
+     },
+     {
+      "date": "2026-12-11",
+      "event": "Trump announces Putin agreed to holiday pauses; Zelenskyy backs the proposal"
+     },
+     {
+      "date": "2026-12-14",
+      "event": "Russia agrees an additional holiday pause (Al Jazeera)"
+     },
+     {
+      "date": "2026-12-24",
+      "event": "Catholic/Protestant Christmas pause begins, due to run to 26 Dec"
+     }
+    ],
+    "sources": [
+     {
+      "name": "Al Jazeera: Putin and Zelenskyy support holiday ceasefire proposal",
+      "url": "https://aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
+     },
+     {
+      "name": "Al Jazeera: Russia agrees additional holiday pause",
+      "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"
+     },
+     {
+      "name": "Free Press Journal: Russia eyes fresh trilateral talks after holiday ceasefires",
+      "url": "https://freepressjournal.in/world/russia-welcomes-us-mediation-eyes-fresh-trilateral-ukraine-peace-talks-after-christmas-new-year-holiday-ceasefires"
+     }
+    ]
+   },
+   {
+    "story": 2,
+    "yesterday": "Pakistan and other mediators are again urging both sides back to the table while mines and energy shortages hit Iran and the region. Specific events from the last 72 hours could not be confirmed.",
+    "backstory": "The war began on 28 February 2026, and Iran closed the Strait of Hormuz in early March, which disrupted fuel supplies far beyond the Gulf. Pakistan became the main mediator and hosted the Islamabad talks in April, the first face-to-face US-Iran meeting in about four decades. They stalled over control of Hormuz, and the US imposed a naval blockade on Iranian shipping. A June memorandum, brokered with Qatar, tried to start an exit from the war, but trust broke down again by July and August. Oman runs a parallel track on Hormuz itself.",
+    "precedent": "The 1980s Tanker War in the Gulf is the closest parallel. Attacks and mines on shipping drew in outside navies, and only exhaustion and a ceasefire ended the pressure. It shows that mine-clearing and shipping security usually take far longer to resolve than the political deal.",
+    "timeline": [
+     {
+      "date": "2026-02-28",
+      "event": "US-Iran war begins"
+     },
+     {
+      "date": "2026-03",
+      "event": "Iran closes the Strait of Hormuz"
+     },
+     {
+      "date": "2026-04",
+      "event": "Islamabad talks; they stall over Hormuz and a US blockade follows"
+     },
+     {
+      "date": "2026-06",
+      "event": "US-Iran memorandum signed after Pakistani and Qatari mediation"
+     },
+     {
+      "date": "2026-08",
+      "event": "Pakistan invites senior Iranian officials in a renewed mediation push"
+     }
+    ],
+    "sources": [
+     {
+      "name": "CBS News: Pakistan pushing for Round 2 of Islamabad Process",
+      "url": "https://www.cbsnews.com/amp/news/iran-war-pakistan-islamabad-process-round-2"
+     },
+     {
+      "name": "Al Jazeera: Can Pakistan keep US-Iran diplomacy alive",
+      "url": "https://aljazeera.com/news/2026/8/4/can-pakistan-keep-us-iran-diplomacy-alive-as-mistrust-deepens"
+     },
+     {
+      "name": "Arab News: US, Iran hold talks in Islamabad",
+      "url": "https://www.arabnews.com/node/2639573/pakistan"
+     }
+    ]
+   },
+   {
+    "story": 3,
+    "yesterday": "Gadi Eisenkot took office about four days before the cabinet's first formal meeting on Monday 14 December. At that meeting the cabinet unanimously approved a state commission of inquiry into the failures around 7 October 2023. Likud called it a biased, political commission.",
+    "backstory": "Netanyahu's governments resisted a state commission for more than three years. His government had instead moved toward a government-appointed inquiry, which critics said would not be independent. Eisenkot, a former chief of staff, campaigned on a state inquiry and now leads a minority government in the Knesset. The commission will operate under the 1968 Commissions of Inquiry Law, with powers to summon witnesses and compel documents. Its mandate reaches back about a decade, to the end of the 2014 Gaza war.",
+    "precedent": "The Agranat Commission after the 1973 Yom Kippur War found intelligence and military failures and led to the resignation of the chief of staff, and Golda Meir resigned soon afterwards. It shows that a state inquiry can reshape political life even when its formal remit is limited.",
+    "timeline": [
+     {
+      "date": "2014",
+      "event": "End of Operation Protective Edge, the start of the inquiry's look-back period"
+     },
+     {
+      "date": "2023-10-07",
+      "event": "Hamas-led attack on southern Israel"
+     },
+     {
+      "date": "2026-12-10",
+      "event": "Eisenkot government sworn in (about four days before the vote)"
+     },
+     {
+      "date": "2026-12-14",
+      "event": "Cabinet unanimously approves a state commission of inquiry"
+     }
+    ],
+    "sources": [
+     {
+      "name": "CTV News / AP: New government approves official inquiry",
+      "url": "https://www.ctvnews.ca/world/article/israels-new-government-approves-official-inquiry-into-security-failures-around-the-oct-7-attacks/"
+     },
+     {
+      "name": "ITV News: Israel's new government launches inquiry",
+      "url": "https://www.itv.com/news/2026-12-14/israels-new-government-launches-inquiry-into-oct-7-security-failures"
+     },
+     {
+      "name": "Middle East Monitor: Israel approves state inquiry",
+      "url": "https://www.middleeastmonitor.com/20261214-israel-approves-state-inquiry-into-october-2023-events/"
+     }
+    ]
+   },
+   {
+    "story": 4,
+    "yesterday": "On 20 December Gaza's health ministry reported a fourth infant death from severe cold, after a baby girl arrived at Al-Rantisi children's hospital with hypothermia. Gaza's Media Office counts 18 weather-related deaths this winter, at least 10 from extreme cold.",
+    "backstory": "Most of Gaza's population has been displaced into tents and damaged buildings since the war began, and winter storms have repeatedly collapsed walls and flooded camps. Hospitals depend on diesel generators, and fuel has become scarcer since the Hormuz closure in March. One report says only about 13 percent of needed fuel enters Gaza. Previous winters killed infants in the same way, so this is a recurring emergency.",
+    "precedent": "The Siege of Leningrad winter of 1941-42, and more recently the Syrian refugee winters, show that cold and fuel shortages kill the youngest and oldest first. Humanitarian outcomes depend on access, so aid has to be allowed in before the storms, not after.",
+    "timeline": [
+     {
+      "date": "2024-12",
+      "event": "Earlier winter of infant hypothermia deaths in Gaza reported"
+     },
+     {
+      "date": "2026-01",
+      "event": "Storms collapse walls on tents; deaths from cold reported"
+     },
+     {
+      "date": "2026-03",
+      "event": "Hormuz closure tightens fuel supplies"
+     },
+     {
+      "date": "2026-12-20",
+      "event": "Fourth infant cold death this season reported; 18 weather deaths counted"
+     }
+    ],
+    "sources": [
+     {
+      "name": "Al Jazeera: Fourth baby dies from severe cold in Gaza",
+      "url": "https://aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza"
+     },
+     {
+      "name": "Think Global Health: When hypothermia hit Gaza",
+      "url": "https://www.thinkglobalhealth.org/article/when-hypothermia-hit-gaza"
+     },
+     {
+      "name": "OCHA oPt: Winter weather results in casualties and flooding",
+      "url": "https://ochaopt.org/content/winter-weather-results-casualties-flooding-and-additional-displacement-gaza-strip"
+     }
+    ]
+   },
+   {
+    "story": 5,
+    "yesterday": "Church leaders across Jordan have cancelled Christmas celebrations to mourn the victims of the Karak attack, according to the Jordan Times. No specific new events from the last 72 hours could be verified.",
+    "backstory": "On 23 October gunmen fired on a Greek Orthodox church in Hamoud village, Karak governorate, during a funeral. Eight people died by one count (other reports say nine) and dozens were injured. King Abdullah called it terrorism and vowed the harshest retaliation. Attacks on Christians are rare in Jordan, a majority-Sunni kingdom that presents itself as a protector of Christian communities and Jerusalem's holy sites. No claim of responsibility appears in the sources reviewed. The West Bank arsons mentioned in today's story were not independently verified.",
+    "precedent": "The 2011 Alexandria New Year's Eve church bombing in Egypt is the closest parallel. A single attack on Christians led to cancelled celebrations, security deployments and a wider debate about minority protection. It suggests the effect on public life outlasts the attack itself.",
+    "timeline": [
+     {
+      "date": "2026-10-23",
+      "event": "Gunmen attack Hamoud church during a funeral; 7 killed at the scene and more later"
+     },
+     {
+      "date": "2026-10-24",
+      "event": "Attackers still unidentified; King vows retaliation"
+     },
+     {
+      "date": "2026-12",
+      "event": "Jordanian churches scale back Christmas events in mourning"
+     }
+    ],
+    "sources": [
+     {
+      "name": "Al Jazeera: Seven killed at church in Jordan",
+      "url": "https://www.aljazeera.com/news/2026/10/23/at-least-seven-killed-after-gunmen-open-fire-at-church-in-jordan"
+     },
+     {
+      "name": "Al Jazeera: Who was behind the church shooting",
+      "url": "https://aljazeera.com/news/2026/10/24/who-was-behind-the-deadly-church-shooting-in-jordan"
+     },
+     {
+      "name": "Jordan Times: Church leaders call off Christmas celebrations",
+      "url": "https://jordantimes.com/news/local/church-leaders-call-christmas-celebrations-mourn-karak-attack-victims"
+     }
+    ]
+   },
+   {
+    "story": 6,
+    "yesterday": "News coverage around 1-3 December reported the inscription of the Black Christ of Esquipulas pilgrimage (Guatemala and Panama). Costa Rica's Santa Cruz de Guanacaste festivities for the same Christ were also inscribed.",
+    "backstory": "UNESCO's Intergovernmental Committee for the Intangible Cultural Heritage held its 21st session in Xiamen, China. The 2003 Convention protects living practices such as ritual, music and food, not monuments. The Esquipulas devotion centres on a dark-wood crucifix carved in the 16th century and housed in a basilica in eastern Guatemala. The pilgrimage draws people from across Central America and Mexico. Reports say Guatemala now has seven entries and Panama six.",
+    "precedent": "The listings of the Day of the Dead and Mexican cuisine show how heritage designation can lift tourism and national pride. Critics note that it can also freeze or commercialise living traditions.",
+    "timeline": [
+     {
+      "date": "2003",
+      "event": "UNESCO adopts the Convention for the Safeguarding of the Intangible Cultural Heritage"
+     },
+     {
+      "date": "2026-11-30",
+      "event": "21st committee session opens in Xiamen"
+     },
+     {
+      "date": "2026-12-01",
+      "event": "Esquipulas pilgrimage nomination approved (EWTN)"
+     },
+     {
+      "date": "2026-12-05",
+      "event": "Session ends"
+     }
+    ],
+    "sources": [
+     {
+      "name": "UNESCO ICH: Pilgrimage to the Black Christ of Esquipulas",
+      "url": "https://ich.unesco.org/en/RL/pilgrimage-to-the-black-christ-of-esquipulas-and-its-cultural-manifestations-guatemala-pilgrimage-and-manifestations-of-the-festivity-of-the-holy-christ-of-esquipulas-panama-02252?RL=02252"
+     },
+     {
+      "name": "Catholic World Report: Pilgrimage sites in Guatemala, Panama receive UNESCO designations",
+      "url": "https://www.catholicworldreport.com/2026/12/03/pilgrimage-sites-in-guatemala-panama-receive-unesco-heritage-of-humanity-designations/"
+     },
+     {
+      "name": "La Nacion: UNESCO adds Black Christ pilgrimage and Maya cooking traditions",
+      "url": "https://www.lanacion.com.ar/usa/unesco-adds-black-christ-pilgrimage-and-maya-cooking-traditions-to-cultural-heritage-list-nid01122026/"
+     }
+    ]
+   },
+   {
+    "story": 7,
+    "yesterday": "The tomb was announced on 12 December by Egypt's Ministry of Tourism and Antiquities. Its objects have been moved to the Egyptian Museum in Cairo for conservation, with an exhibition planned.",
+    "backstory": "The tomb lies in the Eastern Asasif necropolis on Luxor's west bank, close to Hatshepsut's temple at Deir el-Bahari. A mission led by Zahi Hawass, working with the Supreme Council of Antiquities, began digging there in October 2022. Inscriptions name the owner as Haty-a (governor) Teti-Nefer. The burial held a coffin of rishi type damaged by damp, a chest with four canopic jars, and rare wooden furniture, including a carved chair, an offering table and a washing seat. He lived in the 17th Dynasty, when Theban rulers were fighting the Hyksos before Ahmose I reunified Egypt and founded the 18th Dynasty. One outlet places the tomb near the Valley of the Kings, but most place it at Asasif.",
+    "precedent": "Tutankhamun's tomb in 1922 showed how an intact burial can reveal everyday material culture that looted tombs lose. Teti-Nefer's furniture does the same for a poorly documented period of Theban history.",
+    "timeline": [
+     {
+      "date": "c. 1580-1550 BC",
+      "event": "17th Dynasty Theban rulers fight the Hyksos; Teti-Nefer lives in this period"
+     },
+     {
+      "date": "c. 1550 BC",
+      "event": "Ahmose I reunifies Egypt, starting the 18th Dynasty"
+     },
+     {
+      "date": "2022-10",
+      "event": "Hawass-led excavation begins at the site"
+     },
+     {
+      "date": "2026-12-12",
+      "event": "Ministry announces the intact tomb"
+     }
+    ],
+    "sources": [
+     {
+      "name": "Archaeology Magazine: Tomb of Egyptian governor near Hatshepsut's temple",
+      "url": "https://archaeologymag.com/2026/12/tomb-of-egyptian-governor-near-hatshepsuts-temple/"
+     },
+     {
+      "name": "The History Blog: Fully furnished tomb of 17th Dynasty official found in Luxor",
+      "url": "https://www.thehistoryblog.com/archives/date/2026/12/13"
+     },
+     {
+      "name": "Greek Reporter: Tomb of Teti Nefer",
+      "url": "https://greekreporter.com/2026/12/15/tomb-teti-nefer-rare-egyptian-burial-treasures/"
+     }
+    ]
+   }
+  ],
+  "notes": "Coverage of the last 72 hours was thin for several stories. Not verified: the West Bank arsons, whether the 24-26 Dec pause is holding, the current status of Hormuz mines and any Islamabad round after August, and the exact date Eisenkot was sworn in (about 10 Dec, inferred). Death tolls for the Jordan attack vary between seven and nine across sources. Gaza figures come from the Gaza Health Ministry and Media Office. Historical precedents (1914 truce, Agranat Commission, Alexandria bombing, Tutankhamun, Tanker War, Leningrad) come from general knowledge, not fresh searches. One source places the tomb near the Valley of the Kings, but most say Asasif."
+ },
+ "exam": {
+  "upsc": {
+   "lenses": [
+    {
+     "story": 1,
+     "papers": [
+      "GS2",
+      "Prelims"
+     ],
+     "topics": [
+      "Effect of policies and politics of developed and developing countries on India's interests",
+      "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests"
+     ],
+     "angle": "A pause or peace track lowers risk to Indian energy, fertiliser and defence-supply chains tied to Russia, and eases pressure on India's 'strategic autonomy' balancing between Moscow and the West. A durable settlement could also reduce sanctions risk on Indian purchases of Russian oil. The pause itself is short and symbolic, so treat the impact as indirect.",
+     "static": "Budapest Memorandum (1994); India's neutrality doctrine and 'Special and Privileged Strategic Partnership' with Russia; UNGA vs UNSC voting on Ukraine.",
+     "facts": [
+      "Under the 1994 Budapest Memorandum, Ukraine acceded to the NPT as a non-nuclear-weapon state and received security assurances.",
+      "India and Russia upgraded ties to a 'Special and Privileged Strategic Partnership' in 2010.",
+      "At the Samarkand SCO summit (Sept 2022) Modi told Putin 'today's era is not of war'.",
+      "India abstained on the March 2022 UNGA resolution deploring Russia's aggression against Ukraine."
+     ],
+     "mcq": {
+      "question": "The 1994 Budapest Memorandum is associated with which of the following?",
+      "options": [
+       "Ukraine's accession to the NPT as a non-nuclear-weapon state, in return for security assurances",
+       "Establishment of the NATO-Russia Council",
+       "Withdrawal of Soviet troops from Afghanistan",
+       "The Minsk agreements on the Donbas conflict"
+      ],
+      "answer": 0,
+      "explain": "In 1994 Ukraine gave up the Soviet nuclear weapons on its soil and joined the NPT as a non-nuclear state, receiving assurances from Russia, the US and the UK. The Minsk agreements date from 2014-15."
+     },
+     "mains": "India has described its Ukraine policy as 'strategic autonomy' rather than neutrality. Examine how a negotiated settlement would affect India's energy, defence and diplomatic interests. (150 words)"
+    },
+    {
+     "story": 2,
+     "papers": [
+      "GS2",
+      "GS3",
+      "Prelims"
+     ],
+     "topics": [
+      "India and its neighbourhood- relations",
+      "Effect of policies and politics of developed and developing countries on India's interests",
+      "Infrastructure: Energy"
+     ],
+     "angle": "India imports most of its crude oil and a large share of its LNG and LPG, and much of it transits the Strait of Hormuz, so mines or closure hit prices, inflation, the rupee and the fiscal deficit. Around 9 million Indians live in the Gulf, which makes evacuation and remittance risks serious. Chabahar and INSTC plans are also exposed to the war.",
+     "static": "Strait of Hormuz as a chokepoint; UNCLOS transit passage (Part III); Chabahar port; International North-South Transport Corridor (INSTC); India's strategic petroleum reserves.",
+     "facts": [
+      "The Strait of Hormuz links the Persian Gulf with the Gulf of Oman; Iran and Oman border it.",
+      "Roughly a fifth of global oil consumption passes through Hormuz, and it is about 33 km wide at its narrowest.",
+      "Iran has signed but not ratified UNCLOS; the US has not ratified it either.",
+      "INSTC was launched in 2000 by India, Iran and Russia; Chabahar's Shahid Beheshti terminal is operated by India."
+     ],
+     "mcq": {
+      "question": "The Strait of Hormuz connects which of the following water bodies?",
+      "options": [
+       "Persian Gulf and Gulf of Oman",
+       "Red Sea and Gulf of Aden",
+       "Red Sea and Mediterranean Sea",
+       "Persian Gulf and Red Sea"
+      ],
+      "answer": 0,
+      "explain": "Hormuz lies between Iran and Oman and links the Persian Gulf to the Gulf of Oman and the Arabian Sea. Bab-el-Mandeb links the Red Sea and Gulf of Aden."
+     },
+     "mains": "A prolonged US-Iran conflict with disruption in the Strait of Hormuz poses multidimensional risks for India. Analyse the impact and suggest a policy response. (250 words)"
+    },
+    {
+     "story": 3,
+     "papers": [
+      "GS2"
+     ],
+     "topics": [
+      "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests",
+      "Indian Diaspora and Parliament and State Legislatures- structure, functioning, conduct of business"
+     ],
+     "angle": "India-Israel ties cover defence technology, agriculture, water and cyber, so a new Israeli government's accountability and security choices matter to Delhi. The inquiry is mostly a domestic Israeli matter, so the Indian link is indirect. It is a useful comparison for how democracies hold the executive accountable after intelligence failures.",
+     "static": "India-Israel relations (recognition 1950, full ties 1992); India's two-state position; Commissions of Inquiry Act, 1952 in India.",
+     "facts": [
+      "India recognised Israel in 1950; full diplomatic relations were established in January 1992.",
+      "India recognised the State of Palestine in 1988 and supports a negotiated two-state solution.",
+      "India's Commissions of Inquiry Act was enacted in 1952.",
+      "The Hamas attack of 7 October 2023 began the current Gaza war."
+     ],
+     "mcq": {
+      "question": "In which year did India and Israel establish full diplomatic relations?",
+      "options": [
+       "1950",
+       "1992",
+       "1999",
+       "2017"
+      ],
+      "answer": 1,
+      "explain": "India recognised Israel in 1950 but opened embassies only in 1992, under the Narasimha Rao government. 2017 was Modi's first prime ministerial visit to Israel."
+     },
+     "mains": "Independent inquiries after security failures strengthen democratic accountability. Discuss with reference to the Commissions of Inquiry Act, 1952 and its limitations in India. (150 words)"
+    },
+    {
+     "story": 4,
+     "papers": [
+      "GS2",
+      "Prelims"
+     ],
+     "topics": [
+      "Important International institutions, agencies and fora, their structure, mandate",
+      "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests"
+     ],
+     "angle": "India backs a two-state solution and sends humanitarian aid to Gaza, so Gaza's winter crisis tests its balance of humanitarian and strategic interests. It also bears on India's West Asia connectivity plans such as IMEC and on Indian public opinion. UNRWA's work and international humanitarian law are recurring exam themes.",
+     "static": "UNRWA (UNGA Resolution 302, 1949); Fourth Geneva Convention 1949 (obligations of an occupying power); India's Palestine policy and humanitarian aid.",
+     "facts": [
+      "UNRWA was created by UN General Assembly Resolution 302 (IV) in December 1949.",
+      "The Fourth Geneva Convention (1949) protects civilians in occupied territory and requires the occupying power to ensure supplies of food and medicine.",
+      "India has contributed to UNRWA annually and sent relief material to Gaza since 2023.",
+      "India recognised the State of Palestine in 1988."
+     ],
+     "mcq": {
+      "question": "The United Nations Relief and Works Agency for Palestine Refugees (UNRWA) was established by which of the following?",
+      "options": [
+       "UN General Assembly, 1949",
+       "UN Security Council, 1948",
+       "UN Economic and Social Council, 1950",
+       "UN Human Rights Council, 2006"
+      ],
+      "answer": 0,
+      "explain": "UNRWA was set up by UNGA Resolution 302 (IV) in 1949 and began operating in 1950. The Human Rights Council was created only in 2006."
+     },
+     "mains": "Humanitarian crises in conflict zones test the limits of international humanitarian law. Examine India's approach to the Gaza humanitarian situation. (150 words)"
+    },
+    {
+     "story": 5,
+     "papers": [
+      "GS2",
+      "GS1"
+     ],
+     "topics": [
+      "Effect of policies and politics of developed and developing countries on India's interests",
+      "Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies"
+     ],
+     "angle": "The link to India is indirect. It concerns minority protection in West Asia, where India has about 9 million diaspora and a long record of balancing relations with Israel, Jordan and the Arab states. It also invites comparison with India's constitutional secularism and how it treats minority safety. Details of the Karak and West Bank incidents are as reported and not independently verified.",
+     "static": "Constitution Articles 25-30 (religious freedom, minority rights); Hashemite custodianship of Jerusalem's holy sites; India's West Asia policy ('Link West').",
+     "facts": [
+      "Article 25 of the Indian Constitution guarantees freedom of conscience and free profession, practice and propagation of religion.",
+      "Articles 29 and 30 protect minorities' cultural and educational rights.",
+      "Jordan's Hashemite monarchy is the custodian of Muslim and Christian holy sites in Jerusalem.",
+      "Christians are among India's oldest communities; the Syrian Christian tradition in Kerala dates to the early centuries CE."
+     ],
+     "mcq": {
+      "question": "Which Article of the Indian Constitution guarantees freedom of conscience and the right freely to profess, practise and propagate religion?",
+      "options": [
+       "Article 19",
+       "Article 25",
+       "Article 29",
+       "Article 30"
+      ],
+      "answer": 1,
+      "explain": "Article 25 covers freedom of conscience and religion, subject to public order, morality and health. Articles 29 and 30 deal with minority cultural and educational rights."
+     },
+     "mains": "Protection of religious minorities is a test of both domestic secularism and foreign-policy credibility. Discuss with reference to India's constitutional provisions and its West Asia diplomacy. (150 words)"
+    },
+    {
+     "story": 6,
+     "papers": [
+      "Prelims",
+      "GS1"
+     ],
+     "topics": [
+      "Indian culture will cover the salient aspects of Art Forms, Literature and Architecture from ancient to modern times",
+      "Important International institutions, agencies and fora, their structure, mandate"
+     ],
+     "angle": "India has a large stake in UNESCO's ICH lists: Kolkata's Durga Puja (2021) and Gujarat's Garba (2023) are among its inscribed elements, and India nominates new ones almost every cycle. This story shows the process and criteria for those nominations. The Guatemala-Panama joint nomination also shows how shared multinational traditions are listed, a model for transboundary Indian traditions.",
+     "static": "UNESCO 2003 Convention for the Safeguarding of the Intangible Cultural Heritage; Representative List vs Urgent Safeguarding List; India's inscribed elements (Yoga 2016, Kumbh Mela 2017, Durga Puja 2021, Garba 2023).",
+     "facts": [
+      "The UNESCO Convention for the Safeguarding of the Intangible Cultural Heritage was adopted in 2003 and entered into force in 2006.",
+      "India ratified the 2003 Convention in 2005.",
+      "Durga Puja in Kolkata was inscribed on the Representative List in 2021, and Garba of Gujarat in 2023.",
+      "The Intergovernmental Committee for the Safeguarding of ICH decides inscriptions on the Representative List and Urgent Safeguarding List."
+     ],
+     "mcq": {
+      "question": "Consider the following statements.\n1. The UNESCO Convention for the Safeguarding of the Intangible Cultural Heritage was adopted in 2003.\n2. Inscriptions on the Representative List of the Intangible Cultural Heritage of Humanity are made under the World Heritage Convention, 1972.\nWhich of the statements is/are correct?",
+      "options": [
+       "1 only",
+       "2 only",
+       "Both 1 and 2",
+       "Neither 1 nor 2"
+      ],
+      "answer": 0,
+      "explain": "The ICH Convention was adopted in 2003. ICH lists come under that Convention, while the 1972 Convention governs the World Heritage List of tangible sites."
+     },
+     "mains": "Intangible cultural heritage is a living resource, not a museum exhibit. Discuss the significance of UNESCO's ICH recognition for India's cultural diplomacy and community livelihoods. (150 words)"
+    },
+    {
+     "story": 7,
+     "papers": [
+      "GS1",
+      "Prelims"
+     ],
+     "topics": [
+      "Indian culture will cover the salient aspects of Art Forms, Literature and Architecture from ancient to modern times"
+     ],
+     "angle": "The link to India is indirect. The find is useful as comparative world-history background: Egypt's Second Intermediate Period and New Kingdom overlap with the Late Harappan and early Vedic phases. It also relates to heritage conservation, archaeological methods and cultural tourism, which matter for India's ASI and its own heritage economy. It is not a core syllabus item.",
+     "static": "Egyptian dynasties and Theban necropolis (Deir el-Bahari, Valley of the Kings); Archaeological Survey of India; UNESCO World Heritage Convention 1972; Harappan-Mesopotamian trade links.",
+     "facts": [
+      "Hatshepsut ruled in the 18th Dynasty (New Kingdom); her mortuary temple is at Deir el-Bahari on Luxor's west bank.",
+      "The 17th Dynasty was a Theban dynasty of the Second Intermediate Period, when the Hyksos held northern Egypt.",
+      "Ancient Thebes, including its necropolis, is a UNESCO World Heritage Site (inscribed 1979).",
+      "The mature Harappan phase (about 2600-1900 BCE) predates the 17th Dynasty, which dates to around 1650-1550 BCE."
+     ],
+     "mcq": {
+      "question": "The mortuary temple of Queen Hatshepsut at Deir el-Bahari, near Luxor, belongs to which dynasty of ancient Egypt?",
+      "options": [
+       "12th Dynasty",
+       "18th Dynasty",
+       "19th Dynasty",
+       "26th Dynasty"
+      ],
+      "answer": 1,
+      "explain": "Hatshepsut was a pharaoh of Egypt's 18th Dynasty (New Kingdom). The 17th Dynasty, to which the new tomb belongs, came shortly before it."
+     },
+     "mains": "Archaeological discoveries reshape our understanding of ancient societies, but they also pose conservation and ethical challenges. Discuss with examples from India. (150 words)"
+    }
+   ],
+   "desk": [
+    {
+     "headline": "Winter Session 2026 (21-30 Dec) lists Delhi unauthorised-colony protection Bill, Corporate Laws Bill and Banking governance Bill",
+     "category": "polity",
+     "papers": [
+      "Prelims",
+      "GS2"
+     ],
+     "summary": "Parliament's Winter Session runs from 21 to 30 December 2026 with seven sittings. PRS lists the Corporate Laws (Amendment) Bill, 2026 for passage after a Joint Parliamentary Committee report of 3 August 2026. It also lists the Banking Corporate Governance Reforms Bill, 2026 and the NCT of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026.",
+     "why": "Legislative procedure (introduction, JPC referral, passage) and the Centre's powers over Delhi are staple Prelims and GS2 material. Revise Articles 107-111 (ordinary bills), parliamentary committees and Article 239AA (Delhi's special status).",
+     "facts": [
+      "Winter Session 2026: 21 to 30 December, seven sittings (PRS).",
+      "Corporate Laws (Amendment) Bill amends the Companies Act 2013 and the LLP Act 2008.",
+      "The Delhi Bill would extend the 2011 Act's validity from 31 Dec 2026 to 31 Dec 2030.",
+      "PRS notes 29 bills are pending in Parliament overall."
+     ],
+     "mcq": {
+      "question": "Which pair of Acts does the Corporate Laws (Amendment) Bill, 2026 amend, as listed by PRS?",
+      "options": [
+       "Companies Act, 2013 and LLP Act, 2008",
+       "Companies Act, 2013 and SEBI Act, 1992",
+       "LLP Act, 2008 and Insolvency and Bankruptcy Code, 2016",
+       "Competition Act, 2002 and Companies Act, 2013"
+      ],
+      "answer": 0,
+      "explain": "PRS states the Bill amends the Companies Act, 2013 and the LLP Act, 2008 to decriminalise offences and simplify compliance."
+     },
+     "sources": [
+      {
+       "name": "PRS Legislative Research - Winter Session 2026 Session Alert",
+       "url": "https://prsindia.org/sessiontrack/winter-session-2026/session-alert"
+      }
+     ]
+    },
+    {
+     "headline": "Three GST (Amendment) Bills 2026 introduced in Lok Sabha: arrest provisions to be removed, prosecution threshold raised",
+     "category": "economy",
+     "papers": [
+      "Prelims",
+      "GS3"
+     ],
+     "summary": "The Central GST, Integrated GST and Union Territory GST (Amendment) Bills, 2026 follow the GST Council's 57th meeting on 8 October 2026. Per PRS, they remove arrest provisions, raise the prosecution threshold and revise input tax credit and refund rules. The Quint reports they were introduced in the Lok Sabha on 22 December 2026.",
+     "why": "GST architecture and Council recommendations feature regularly in Prelims and GS3 (tax reform, ease of doing business). Revise Article 279A (GST Council) and the 101st Amendment.",
+     "facts": [
+      "The Bills amend the CGST Act 2017, IGST Act 2017 and UTGST Act 2017.",
+      "They are based on the GST Council's 57th meeting held on 8 October 2026.",
+      "Changes include removing arrest provisions and raising the prosecution threshold.",
+      "The Quint reports introduction in Lok Sabha on 22 December 2026."
+     ],
+     "mcq": {
+      "question": "Which constitutional provision provides for the GST Council whose recommendations underlie these Bills?",
+      "options": [
+       "Article 246A",
+       "Article 268A",
+       "Article 279A",
+       "Article 280"
+      ],
+      "answer": 2,
+      "explain": "Article 279A, inserted by the 101st Amendment, creates the GST Council. Article 246A gives the power to levy GST, and Article 280 is the Finance Commission."
+     },
+     "sources": [
+      {
+       "name": "PRS Legislative Research - Winter Session 2026 Session Alert",
+       "url": "https://prsindia.org/sessiontrack/winter-session-2026/session-alert"
+      },
+      {
+       "name": "The Quint - Six bills tabled in Winter Session 2026",
+       "url": "https://www.thequint.com/news/breaking-news/six-bills-tabled-parliament-winter-session-2026"
+      }
+     ]
+    },
+    {
+     "headline": "ISRO validates new two-stage reefing main parachute for Gaganyaan at Sheopur",
+     "category": "science",
+     "papers": [
+      "Prelims",
+      "GS3"
+     ],
+     "summary": "ISRO tested a new main parachute design for the Gaganyaan crew module on 15 December 2026 in Sheopur, Madhya Pradesh. A test article of about 5.25 tonnes was released from an Indian Air Force IL-76 at 2.5 km. The effort involved ISRO, DRDO, the IAF and the Army.",
+     "why": "Gaganyaan is India's flagship human spaceflight programme and a frequent Prelims and GS3 topic. Revise the ISRO launch vehicles and Gaganyaan architecture (crew module, service module, abort system).",
+     "facts": [
+      "Test held 15 December 2026 at Sheopur, Madhya Pradesh.",
+      "Joint effort of ISRO, DRDO, Indian Air Force and Indian Army.",
+      "Reports describe a two-stage reefing design to reduce opening shock.",
+      "Reports on the G1 uncrewed flight date conflict: Q1 2027 or February 2027."
+     ],
+     "mcq": {
+      "question": "The December 2026 Gaganyaan parachute test at Sheopur was conducted to validate which system?",
+      "options": [
+       "Crew escape system motor",
+       "Main parachute with two-stage reefing",
+       "Cryogenic upper stage",
+       "Docking mechanism"
+      ],
+      "answer": 1,
+      "explain": "ISRO described a validation of a new main parachute design, reported as a two-stage reefing system for safe crew module landing."
+     },
+     "sources": [
+      {
+       "name": "ISRO - New design parachute validation",
+       "url": "https://www.isro.gov.in/new_design_Parachute_for_Gaganyaan_Mission.html"
+      },
+      {
+       "name": "The Week",
+       "url": "https://www.theweek.in/news/sci-tech/2026/12/16/gaganyaan-two-stage-parachute-test.amp.html"
+      }
+     ]
+    },
+    {
+     "headline": "India-EU Free Trade Agreement signed in Brussels as part of Modi's four-nation tour",
+     "category": "international",
+     "papers": [
+      "Prelims",
+      "GS2"
+     ],
+     "summary": "Per press reports, the India-EU FTA was signed in Brussels on 16 December 2026 during PM Modi's 10-17 December tour of the Czech Republic, Canada, the US and Belgium. India and Canada concluded CEPA negotiations, and India and the US announced substantial conclusion of the first phase of a trade deal. EAM Jaishankar called this a hat-trick of FTAs in the Lok Sabha on 21 December.",
+     "why": "Trade agreements and India's strategic partnerships are core GS2 and GS3 topics. Revise FTA versus CEPA versus interim agreements, and WTO-consistency (GATT Article XXIV).",
+     "facts": [
+      "Modi's tour ran 10-17 December 2026: Czech Republic, Canada, US, Belgium.",
+      "India-EU FTA signed in Brussels, reported date 16 December 2026.",
+      "India-Canada CEPA negotiations concluded; signature aimed for 2027.",
+      "India-US first-phase trade deal: substantial conclusion announced, not signed."
+     ],
+     "mcq": {
+      "question": "Per reports on Modi's December 2026 tour, which agreement was actually signed rather than only concluded in negotiation?",
+      "options": [
+       "India-Canada CEPA",
+       "India-US interim trade agreement",
+       "India-EU FTA",
+       "None of the above"
+      ],
+      "answer": 2,
+      "explain": "The India-EU FTA was signed in Brussels. The Canada CEPA talks were concluded and the US deal was only substantially concluded."
+     },
+     "sources": [
+      {
+       "name": "Indian Defence News - Jaishankar hails hat-trick of FTAs",
+       "url": "https://www.indiandefensenews.in/2026/12/eam-jaishankar-hails-hat-trick-of-ftas.html"
+      },
+      {
+       "name": "Deccan Herald - Jaishankar on Modi's four-nation tour",
+       "url": "https://deccanherald.com/india/we-did-not-choose-between-partners-jaishankar-tells-rajya-sabha-on-outcome-of-pm-modis-visit-trade-deals-4263691"
+      }
+     ]
+    },
+    {
+     "headline": "UNESCO inscribes henna rituals on Representative List of Intangible Cultural Heritage; India's tally reported at 17",
+     "category": "culture",
+     "papers": [
+      "Prelims",
+      "GS1"
+     ],
+     "summary": "UNESCO's Intergovernmental Committee, at its 21st session in Xiamen (30 Nov-5 Dec 2026), inscribed Henna: Rituals, Aesthetic and Social Practices. It is a multinational element led by the UAE, and India is reported to be part of the extension. Reports put India's ICH elements at 17.",
+     "why": "UNESCO heritage lists are a perennial Prelims topic. Revise the 2003 ICH Convention, the Representative List versus the Urgent Safeguarding List, and India's earlier inscriptions such as Deepavali (2025).",
+     "facts": [
+      "Henna inscribed at the 21st ICH Committee session, Xiamen, China.",
+      "Multinational element led by the UAE; first inscribed December 2024.",
+      "Deepavali was inscribed at the 20th session in New Delhi, December 2025.",
+      "India's count of 17 comes from media reports, not UNESCO."
+     ],
+     "mcq": {
+      "question": "Deepavali was inscribed on UNESCO's Intangible Cultural Heritage list at a committee session held in which city?",
+      "options": [
+       "Paris",
+       "New Delhi",
+       "Xiamen",
+       "Addis Ababa"
+      ],
+      "answer": 1,
+      "explain": "The 20th session was held at the Red Fort, New Delhi, in December 2025. The 21st session (henna) was in Xiamen."
+     },
+     "sources": [
+      {
+       "name": "All India Radio News - UNESCO inscribes henna",
+       "url": "https://newsonair.gov.in/unesco-inscribes-henna-rituals-and-practices-on-representative-list-of-intangible-cultural-heritage-of-humanity/"
+      },
+      {
+       "name": "Swarajya - Henna on ICH list",
+       "url": "https://swarajyamag.com/news-brief/unesco-inscribes-henna-traditions-on-intangible-heritage-list-taking-indias-global-cultural-tally-to-17"
+      }
+     ]
+    }
+   ],
+   "notes": "The India desk's newest verified items date from 3-22 December; the henna and EU FTA items fall outside the usual 48-hour window, and nothing verifiable from 23-25 December was found. Check the EU FTA signing date (16 December, from press reports) and India's ICH count (17, media-reported) against MEA and UNESCO before memorising. The GST Bills' introduction date (22 December) is from The Quint and their content from PRS; passage status is unknown. No environment item was found, so the science slot is Gaganyaan. PIB was not accessed."
+  },
+  "fsot": {
+   "lenses": [
+    {
+     "story": 1,
+     "areas": [
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "Washington's interests are ending the war on terms that deter further Russian aggression, sustaining European alliance cohesion, and keeping sanctions leverage. The White House, NSC and State Department lead diplomacy, while Treasury's OFAC administers Russia sanctions under IEEPA and statutes such as CAATSA. Congress controls appropriations for Ukraine aid, and the Senate must ratify any treaty. The administration's stated line, per the story, is that Trump announced the holiday pause on 11 Dec and wants talks to resume.",
+     "static": "Post-Soviet security order: Ukraine's 1991 independence, the 1994 Budapest Memorandum, the 2014 annexation of Crimea, the Minsk agreements, and the 2022 full-scale invasion. Distinguish a truce or ceasefire (temporary, military) from a peace settlement (political, legal).",
+     "facts": [
+      "Ukraine became independent in 1991 and inherited Soviet nuclear weapons, which it gave up in the 1990s.",
+      "In the 1994 Budapest Memorandum, the US, UK and Russia gave Ukraine security assurances in exchange for it joining the NPT as a non-nuclear state.",
+      "Russia annexed Crimea in March 2014; the Minsk agreements of 2014-2015 tried and failed to end the Donbas fighting.",
+      "A treaty needs two-thirds Senate approval for ratification; executive agreements do not."
+     ],
+     "mcq": {
+      "question": "In 1994 Ukraine gave up the Soviet-era nuclear weapons on its soil and joined the NPT as a non-nuclear state, receiving security assurances from the US, UK and Russia. This arrangement is known as:",
+      "options": [
+       "The Budapest Memorandum",
+       "The Helsinki Final Act",
+       "The Minsk II agreement",
+       "The Treaty of Tlatelolco"
+      ],
+      "answer": 0,
+      "explain": "The Budapest Memorandum on Security Assurances (1994) tied Ukraine's NPT accession to assurances of sovereignty and territorial integrity. Minsk II (2015) concerned Donbas, Helsinki (1975) the CSCE, and Tlatelolco a Latin American nuclear-free zone."
+     },
+     "essay": "Should the US support a short holiday ceasefire in Ukraine as a stepping stone to talks, or does a pause mainly let both sides regroup? Argue one side."
+    },
+    {
+     "story": 2,
+     "areas": [
+      "U.S. Government, History, and Society",
+      "Economics",
+      "World History and Geography"
+     ],
+     "angle": "US interests are freedom of navigation through Hormuz, protecting forces and Gulf partners, preventing an Iranian nuclear weapon, and limiting energy-price shocks. CENTCOM and the Navy's Fifth Fleet in Bahrain run operations, Treasury's OFAC runs sanctions, and State and the NSC handle diplomacy with mediators. The War Powers Resolution (1973) requires reporting to Congress within 48 hours of introducing forces into hostilities and sets a 60-day clock. Rubio's stated position, per the story, is that economic pressure continues.",
+     "static": "Strait of Hormuz as a chokepoint linking the Persian Gulf and Gulf of Oman. Short-run oil demand is price-inelastic, so supply disruptions cause large price spikes. Transit passage through straits is a core navigation principle of the law of the sea.",
+     "facts": [
+      "The Strait of Hormuz connects the Persian Gulf to the Gulf of Oman and is roughly 21 nautical miles wide at its narrowest.",
+      "About one-fifth of global oil consumption, plus major Qatari LNG volumes, normally passes through the Strait of Hormuz.",
+      "The War Powers Resolution of 1973 was passed over President Nixon's veto.",
+      "The US Fifth Fleet is headquartered in Manama, Bahrain, and falls under US Central Command."
+     ],
+     "mcq": {
+      "question": "A military closure of the Strait of Hormuz sharply raises world oil prices in the short run. Which economic concept best explains why prices rise so steeply?",
+      "options": [
+       "Short-run demand for oil is highly price-elastic",
+       "Short-run demand for oil is highly price-inelastic",
+       "Oil supply is perfectly elastic",
+       "Comparative advantage shifts to oil importers"
+      ],
+      "answer": 1,
+      "explain": "Consumers cannot quickly cut oil use or switch fuels, so demand is inelastic. A leftward supply shift therefore causes a large price rise for a small fall in quantity."
+     },
+     "essay": "Should Washington prioritize economic pressure or negotiated de-escalation to secure the Strait of Hormuz? Argue one side, addressing congressional war powers."
+    },
+    {
+     "story": 3,
+     "areas": [
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "The US treats Israel as a major partner, with a 10-year, $38 billion security assistance MOU covering FY2019-2028. Congress sets military aid through appropriations, and State's Bureau of Near Eastern Affairs and the embassy handle the relationship. An Israeli inquiry is a domestic matter, but it bears on US debates over accountability, aid conditions and regional policy. Washington's reaction is not reported in the story.",
+     "static": "Israel's parliamentary system: a 120-seat unicameral Knesset, Basic Laws instead of a single written constitution, and coalition governments. State commissions of inquiry are established under Israel's 1968 Commissions of Inquiry Law.",
+     "facts": [
+      "The Knesset has 120 members, so a governing coalition needs at least 61 seats for a majority.",
+      "Israel has no single written constitution; its Basic Laws serve a constitutional function.",
+      "The 1968 Commissions of Inquiry Law governs Israeli state commissions of inquiry.",
+      "The 2016 US-Israel MOU provides $38 billion in military assistance over FY2019-2028."
+     ],
+     "mcq": {
+      "question": "How many Knesset seats does a coalition need to command a majority in Israel's parliament?",
+      "options": [
+       "51",
+       "61",
+       "66",
+       "71"
+      ],
+      "answer": 1,
+      "explain": "The Knesset has 120 seats, and a majority is 61."
+     },
+     "essay": "Should the US publicly press an ally to hold an independent inquiry into a national security failure, or leave it to the ally? Argue one side."
+    },
+    {
+     "story": 4,
+     "areas": [
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "US interests include humanitarian access, regional stability and the hostage and ceasefire diplomacy. Since USAID was folded into State in 2025, humanitarian assistance runs mainly through State, including its refugee and migration bureau (PRM), working with UN agencies and NGOs. Congress has restricted UNRWA funding by law. Washington's current position on aid access is not given in the story.",
+     "static": "International humanitarian law: the Fourth Geneva Convention (1949) protects civilians, and an occupying power must ensure food and medical supplies. Distinguish humanitarian aid, which is neutral, from development aid.",
+     "facts": [
+      "The four Geneva Conventions were adopted in 1949; the Fourth protects civilians in wartime and under occupation.",
+      "UNRWA was created by the UN General Assembly in 1949 to aid Palestinian refugees.",
+      "The US formally ratified the 1949 Geneva Conventions in 1955.",
+      "In 2025 the State Department took over most USAID functions, and USAID's remaining operations were folded into State."
+     ],
+     "mcq": {
+      "question": "Which of the four 1949 Geneva Conventions primarily protects civilians in time of war and in occupied territory?",
+      "options": [
+       "First Convention",
+       "Second Convention",
+       "Third Convention",
+       "Fourth Convention"
+      ],
+      "answer": 3,
+      "explain": "The Fourth Convention covers civilians. The First covers wounded on land, the Second the shipwrecked at sea, and the Third prisoners of war."
+     },
+     "essay": "Should US humanitarian aid for Gaza be routed through UN agencies or through alternative mechanisms? Argue one side."
+    },
+    {
+     "story": 5,
+     "areas": [
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "Protecting religious minorities is a statutory US foreign policy goal under the International Religious Freedom Act of 1998. State's Office of International Religious Freedom, led by an Ambassador-at-Large, issues the annual report and can recommend Country of Particular Concern designations. Jordan is a key US security partner, with a 2022 MOU of $1.45 billion a year for seven years. Washington's stated reaction to the attacks is not given in the story.",
+     "static": "IRFA 1998 tools: annual reports, CPC designations, USCIRF as an advisory commission. Levant Christian communities (Greek Orthodox, Catholic, others) are ancient and shrinking through emigration. Jordan is a constitutional monarchy with reserved parliamentary seats for Christians.",
+     "facts": [
+      "The International Religious Freedom Act of 1998 created the Ambassador-at-Large for International Religious Freedom and USCIRF.",
+      "USCIRF is an independent, bipartisan advisory commission and makes recommendations; it does not set policy.",
+      "A Country of Particular Concern is a designation for governments engaged in or tolerating severe violations of religious freedom.",
+      "Jordan's constitution reserves some parliamentary seats for Christians."
+     ],
+     "mcq": {
+      "question": "Which US law created the Ambassador-at-Large for International Religious Freedom and the US Commission on International Religious Freedom?",
+      "options": [
+       "The Foreign Assistance Act of 1961",
+       "The International Religious Freedom Act of 1998",
+       "The Foreign Service Act of 1980",
+       "The Helms-Burton Act of 1996"
+      ],
+      "answer": 1,
+      "explain": "IRFA (1998) established both the Ambassador-at-Large position and USCIRF, and created the Country of Particular Concern mechanism."
+     },
+     "essay": "Should the US link security assistance to a partner government's protection of religious minorities? Argue one side."
+    },
+    {
+     "story": 6,
+     "areas": [
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "US cultural diplomacy and soft power are at stake, as is Washington's changing relationship with UNESCO. The US left in 1984 under Reagan, rejoined in 2003, left again in 2018, rejoined in 2023, and announced another withdrawal in 2025, effective 31 Dec 2026. The State Department's Bureau of International Organization Affairs handles UN agency policy. The US is not a party to the 2003 Intangible Heritage Convention.",
+     "static": "UNESCO's 2003 Convention for the Safeguarding of the Intangible Cultural Heritage (in force 2006) differs from the 1972 World Heritage Convention, which protects natural and cultural sites. The 2003 Convention maintains the Representative List and the Urgent Safeguarding List.",
+     "facts": [
+      "The Convention for the Safeguarding of the Intangible Cultural Heritage was adopted in 2003 and entered into force in 2006.",
+      "The 1972 World Heritage Convention covers sites; the 2003 Convention covers living traditions such as crafts, rituals and performing arts.",
+      "The US withdrew from UNESCO in 1984 under President Reagan and rejoined in 2003 under President George W. Bush.",
+      "The US announced in July 2025 that it would leave UNESCO again, effective 31 December 2026."
+     ],
+     "mcq": {
+      "question": "Under which US president did the United States withdraw from UNESCO in 1984, citing mismanagement and politicization?",
+      "options": [
+       "Jimmy Carter",
+       "Ronald Reagan",
+       "George H. W. Bush",
+       "Bill Clinton"
+      ],
+      "answer": 1,
+      "explain": "The Reagan administration announced withdrawal in December 1983, effective at the end of 1984. The US rejoined in 2003 under George W. Bush."
+     },
+     "essay": "Should the US stay in UNESCO to shape its agenda, or withdraw over policy disagreements? Argue one side."
+    },
+    {
+     "story": 7,
+     "areas": [
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "Egypt is a major US partner, and cultural heritage protection is a diplomatic tool. State's Cultural Heritage Center, with the Cultural Property Advisory Committee, negotiates import-restriction agreements under the Convention on Cultural Property Implementation Act (1983). The US and Egypt have such a bilateral cultural property agreement. The story gives no US reaction.",
+     "static": "Egyptian chronology: the 17th Dynasty (Theban rulers) belongs to the Second Intermediate Period. It ended with the expulsion of the Hyksos and began the New Kingdom with the 18th Dynasty under Ahmose I. Hatshepsut was an 18th Dynasty ruler whose temple is at Deir el-Bahari on the Nile's west bank at Thebes (Luxor).",
+     "facts": [
+      "The 17th Dynasty ruled from Thebes during the Second Intermediate Period, when the Hyksos controlled northern Egypt.",
+      "Ahmose I expelled the Hyksos and founded the 18th Dynasty, beginning the New Kingdom.",
+      "Hatshepsut, an 18th Dynasty pharaoh, built her mortuary temple at Deir el-Bahari on the Nile's west bank.",
+      "The 1970 UNESCO Convention on illicit trafficking of cultural property was implemented in US law by the 1983 CPIA."
+     ],
+     "mcq": {
+      "question": "The 17th Dynasty's Theban rulers fought the Hyksos. Which dynasty, founded by Ahmose I after the Hyksos were expelled, began Egypt's New Kingdom?",
+      "options": [
+       "12th Dynasty",
+       "16th Dynasty",
+       "18th Dynasty",
+       "26th Dynasty"
+      ],
+      "answer": 2,
+      "explain": "Ahmose I expelled the Hyksos and founded the 18th Dynasty, the first of the New Kingdom. Hatshepsut ruled in this dynasty."
+     },
+     "essay": "Should the US use bilateral cultural property agreements as a foreign policy tool with partners like Egypt? Argue for or against."
+    }
+   ],
+   "desk": [
+    {
+     "headline": "Fed raises federal funds target range a quarter point to 4.00%-4.25%",
+     "category": "Economy",
+     "areas": [
+      "Economics",
+      "Mathematics and Statistics"
+     ],
+     "summary": "The FOMC voted unanimously on December 9, 2026 to raise the target range by 25 basis points to 4.00%-4.25%. This was the second hike in three meetings. The statement said inflation 'remains elevated', and projections show more hikes in 2027.",
+     "why": "The FSOT economics section tests the Fed's dual mandate and how policy rates affect inflation, growth and exchange rates. Revise the FOMC, the federal funds rate, the neutral rate and the dot plot.",
+     "facts": [
+      "The FOMC decision was announced December 9, 2026 and was unanimous.",
+      "Nine of 18 participants expect two more hikes in 2027, and eight expect three.",
+      "The Fed's estimate of the neutral rate rose to 3.4% from 3.2%.",
+      "Participants do not expect PCE inflation to return to 2% until 2029."
+     ],
+     "mcq": {
+      "question": "The FOMC raised the target range by 0.25 percentage point to 4.00%-4.25% in December 2026. What was the range before the hike?",
+      "options": [
+       "3.50%-3.75%",
+       "3.75%-4.00%",
+       "4.25%-4.50%",
+       "4.00%-4.25%"
+      ],
+      "answer": 1,
+      "explain": "Subtracting 0.25 points from both ends of 4.00%-4.25% gives 3.75%-4.00%."
+     },
+     "sources": [
+      {
+       "name": "KPMG, December 2026 FOMC meeting",
+       "url": "https://kpmg.com/us/en/articles/2026/december-2026-fomc-meeting.html"
+      }
+     ]
+    },
+    {
+     "headline": "House passes bill barring stock purchases by Congress, president, VP and Supreme Court justices",
+     "category": "Government",
+     "areas": [
+      "U.S. Government, History, and Society",
+      "Mathematics and Statistics"
+     ],
+     "summary": "On December 9, 2026 the House passed 296-126 a new version of the Stop Insider Trading Act, sponsored by Rep. Bryan Steil. It covers members of Congress, the president, the vice president and justices. Spouses and dependent children could not buy stocks and would have to give 7 days' notice before selling. The bill now goes to the Senate.",
+     "why": "Questions on how a bill becomes law, the separation of powers and ethics rules for the branches come up often. Revise the House suspension procedure, which needs a two-thirds vote, and the Senate's role.",
+     "facts": [
+      "The House vote was 296-126 on Wednesday, December 9, 2026.",
+      "The bill is a new version of the Stop Insider Trading Act, sponsored by Rep. Bryan Steil.",
+      "Covered people could still own stocks but could not buy them.",
+      "Rep. Anna Paulina Luna's broader bill failed a two-thirds fast-track vote, 242-177."
+     ],
+     "mcq": {
+      "question": "Of the 422 members voting, 296 voted yes. To the nearest whole percent, what share voted yes, and does that meet a two-thirds threshold?",
+      "options": [
+       "70%, yes",
+       "70%, no",
+       "66%, no",
+       "74%, yes"
+      ],
+      "answer": 0,
+      "explain": "296/422 is about 70.1%, above 66.7% (two-thirds of 422 is about 281.3)."
+     },
+     "sources": [
+      {
+       "name": "NBC New York",
+       "url": "https://www.nbcnewyork.com/news/national-international/house-passes-bill-ban-stock-purchases-lawmakers-president-vice-president-supreme-court-justices/"
+      }
+     ]
+    },
+    {
+     "headline": "Supreme Court declines Ten Commandments classroom display challenges",
+     "category": "Society",
+     "areas": [
+      "U.S. Government, History, and Society"
+     ],
+     "summary": "In the week of December 14, 2026 the Court declined to hear challenges to Texas and Louisiana laws requiring Ten Commandments displays in classrooms. The cases were Nathan v. Alamo Heights ISD, Dier v. Landry and Brumley v. Roake. Denying review is not a ruling on the merits.",
+     "why": "The First Amendment's Establishment Clause is a core civics topic. Revise Stone v. Graham (1980), the Lemon test and what a cert denial means.",
+     "facts": [
+      "The Court declined the Ten Commandments petitions on Monday of the week SCOTUSblog covered on December 18, 2026.",
+      "The cases were Nathan v. Alamo Heights ISD, Dier v. Landry and Brumley v. Roake.",
+      "The Court also agreed to hear a large-capacity magazine case, Davenport v. Association of New Jersey Rifle and Pistol Clubs.",
+      "The Court agreed to review United States v. Carroll, on the government substituting itself for President Trump in a defamation suit."
+     ],
+     "mcq": {
+      "question": "What does the Supreme Court's denial of certiorari mean for the Ten Commandments petitions?",
+      "options": [
+       "The Court upheld the laws on the merits",
+       "The Court struck the laws down",
+       "The Court declined review and set no nationwide precedent on the merits",
+       "The Court sent the cases to Congress"
+      ],
+      "answer": 2,
+      "explain": "A cert denial leaves the lower-court outcome in place and is not a merits ruling."
+     },
+     "sources": [
+      {
+       "name": "SCOTUSblog",
+       "url": "https://scotusblog.com/2026/12/a-very-significant-week-at-scotus/"
+      }
+     ]
+    },
+    {
+     "headline": "Kagan pauses order blocking end of Venezuelan TPS in Mullin v. National TPS Alliance",
+     "category": "Government",
+     "areas": [
+      "U.S. Government, History, and Society"
+     ],
+     "summary": "On December 10, 2026 the administration asked the Supreme Court to let it end Temporary Protected Status for Venezuelans. Justice Kagan issued an administrative stay on December 11, pausing a lower-court order that blocked the change. The TPS holders' response was due December 18. The outcome was not found.",
+     "why": "This shows the executive's immigration powers, judicial review and the Court's interim (emergency) docket. Revise how TPS is designated under the Immigration and Nationality Act and what an administrative stay does.",
+     "facts": [
+      "The government applied to the Court on December 10, 2026.",
+      "Justice Kagan issued an administrative stay on December 11, 2026.",
+      "The response from TPS holders was due December 18, 2026.",
+      "An administrative stay is temporary and is not a ruling on the merits."
+     ],
+     "mcq": {
+      "question": "What is the effect of an administrative stay on a lower-court order?",
+      "options": [
+       "It permanently overturns the order",
+       "It temporarily pauses the order while the Court considers the request",
+       "It dismisses the case",
+       "It remands the case to Congress"
+      ],
+      "answer": 1,
+      "explain": "An administrative stay is a short-term pause that gives the Court time to consider the application."
+     },
+     "sources": [
+      {
+       "name": "SCOTUSblog",
+       "url": "https://scotusblog.com/2026/12/a-very-significant-week-at-scotus/"
+      }
+     ]
+    },
+    {
+     "headline": "US, Ukraine and Europe coordinate on talks with Russia; Rubio says war not close to resolution",
+     "category": "Foreign policy",
+     "areas": [
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "summary": "US, Ukrainian, European and NATO officials met virtually on December 9, 2026. Ukraine's negotiator Rustem Umerov said they agreed positions on the talks process. Security guarantees were discussed. Kushner cited 'significant challenges', and Rubio said a quick end is unlikely. Russia's Zakharova said Moscow would put a no-attack pledge in a binding document.",
+     "why": "Transatlantic security, NATO and security guarantees are staple FSOT world-affairs themes. Revise NATO Article 5, the Budapest Memorandum and the role of special envoys versus the Secretary of State.",
+     "facts": [
+      "The virtual meeting was held Wednesday, December 9, 2026.",
+      "Rustem Umerov is Ukraine's chief negotiator.",
+      "Rubio called Zelenskyy's remarks to Politico 'ungrateful'.",
+      "A Macron-Zelenskyy meeting in Paris on December 11 was postponed."
+     ],
+     "mcq": {
+      "question": "Which Ukrainian official said positions had been agreed on 'the future of the talks process' after the December 9 meeting?",
+      "options": [
+       "Rustem Umerov",
+       "Jared Kushner",
+       "Maria Zakharova",
+       "Mark Rutte"
+      ],
+      "answer": 0,
+      "explain": "Al Jazeera quotes Umerov, Kyiv's chief negotiator. Kushner is a US envoy, Zakharova speaks for Russia and Rutte heads NATO."
+     },
+     "sources": [
+      {
+       "name": "Al Jazeera, 10 Dec 2026",
+       "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+      }
+     ]
+    }
+   ],
+   "notes": "None of the Washington desk items fall inside the last 48 hours; the newest verified items date from 9-18 December, and 25 December is a holiday. The Venezuela TPS outcome is unknown. FOMC figures come from KPMG's summary rather than the Fed's own tables, and no state.gov, congress.gov or supremecourt.gov pages were reached, so recheck figures against primary sources. The Ukraine item is labelled Foreign policy and counts toward world affairs."
+  }
+ },
+ "counsel": {
+  "overview": "Today's stories are about pauses and the limits of what a pause can do. The Christmas truce in Ukraine, the stalled Islamabad Process over Iran and Hormuz, and Gaza's winter emergency all show fighting or crisis that holiday gestures and mediation have not resolved. Muninn's memory flights link them: the Hormuz closure of March feeds fuel shortages in Gaza, and the 1914 Christmas truce is a reminder that such pauses are fragile. Israel's approved October 7 inquiry and the attacks on Levant Christians show how accountability and minority protection become tests of new and old governments alike. The UNESCO listings and the Teti-Nefer tomb offer a counterweight, showing cultures preserving what outlasts wars.",
+  "omens": [
+   {
+    "title": "Pauses are cheap; settlements are not",
+    "detail": "Stories 1, 2 and 4: the Ukraine holiday pause, the Islamabad mediation and Gaza's ceasefire framework all show short-term gestures without a political deal behind them. Muninn's 1914 precedent says such truces rarely change a war's course."
+   },
+   {
+    "title": "Hormuz is the thread through the Gulf and Gaza",
+    "detail": "Stories 2 and 4: Iran's March closure of the Strait of Hormuz disrupted fuel far beyond the Gulf, and Muninn links it to Gaza's hospital fuel shortages."
+   },
+   {
+    "title": "Accountability and protection of minorities test governments",
+    "detail": "Stories 3 and 5: Eisenkot's cabinet approved a state inquiry into October 7, echoing the Agranat Commission after 1973, while attacks on Christians in Jordan and the West Bank test the Hashemite and Israeli claims to protect minorities."
+   },
+   {
+    "title": "Heritage as soft power and memory",
+    "detail": "Stories 6 and 7: UNESCO's Xiamen listings, including the Esquipulas pilgrimage, and the Teti-Nefer tomb show states using culture for identity and tourism, while the finds preserve evidence of the 17th Dynasty's war against the Hyksos."
+   }
+  ],
+  "method": "Huginn searched today's news first. Muninn then flew one memory flight per story, in parallel, to find what led up to it, while the UPSC and FSOT researchers wrote exam lenses and desks. Odin's counsel combines both ravens' reports. The ravens use live web search, so check early figures against the linked sources."
+ }
+}
