@@ -1,0 +1,1144 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T00:35:12Z",
+  "huginn": {
+    "date": "2026-12-26",
+    "overview": "The world is in a holiday-season pause that is only partly real. Ukraine has short holiday truces and talk of new negotiations, but Iran's Hormuz mine claims, Gaza's unfinished stabilisation force and a US-China truce held together by extensions show how many settlements are provisional. In Europe the postwar German political firewall has cracked, while culture and archaeology supply the day's more settled news.",
+    "stories": [
+      {
+        "headline": "Ukraine's Christmas ceasefire runs its last day as Abu Dhabi talks are floated",
+        "category": "geopolitics",
+        "region": "Europe / Russia-Ukraine",
+        "summary": "Trump announced on 11 December, after a call with Putin, that Russia had agreed to holiday truces. A pause for 24-26 December is the first, and further pauses are described for 31 December-2 January and 6-8 January. The Kremlin has clearly confirmed only the New Year truce. A prisoner exchange was announced alongside the truces, and Ukraine has floated a new round of US-mediated talks in Abu Dhabi after the holidays.",
+        "analysis": "Short holiday truces cost Moscow little and let Washington show progress. They test whether either side will accept a longer pause. Security guarantees remain the main sticking point for Kyiv, while Russia says it will pursue its aims militarily if its demands are refused. Zelensky argues talks should not wait until April, which signals that Kyiv wants to lock in US engagement.",
+        "watch": "Whether the truce holds through 26 December and whether Abu Dhabi talks are scheduled for early January.",
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+          },
+          {
+            "name": "Eurointegration (Zelensky on Abu Dhabi talks)",
+            "url": "https://www.eurointegration.com.ua/eng/news/2026/12/18/7252466/"
+          },
+          {
+            "name": "Kyiv Independent",
+            "url": "https://kyivindependent.com/russia-wants-to-keep-the-war-going-peace-talks-should-not-be-put-off-until-april-zelensky-says/"
+          }
+        ]
+      },
+      {
+        "headline": "Iran claims more tankers hit mines near the Strait of Hormuz; the US disputes such claims",
+        "category": "geopolitics",
+        "region": "Middle East / Gulf",
+        "summary": "Around 22-23 December Iran's Revolutionary Guards Navy said two more oil tankers caught fire after hitting naval mines south of the strait, following an earlier claim of four. It said they were on an unauthorised route. Past IRGC claims have been denied by CENTCOM and lack independent confirmation, so this should be treated as an unverified Iranian statement.",
+        "analysis": "Hormuz carries a large share of the world's seaborne oil, and Iran uses mine claims to assert control over who may transit. The dispute over transit fees and management of the strait has been the main obstacle in US-Iran talks since the April ceasefire and the June memorandum. Unverified claims also raise insurance costs and pressure oil prices whether or not the incidents happened.",
+        "watch": "Whether any independent or CENTCOM confirmation emerges, and whether Qatar- and Pakistan-led mediation resumes.",
+        "sources": [
+          {
+            "name": "gCaptain",
+            "url": "https://gcaptain.com/iran-claims-more-tankers-hit-mines-in-hormuz-but-evidence-remains-elusive/"
+          },
+          {
+            "name": "Maritime Executive",
+            "url": "https://maritime-executive.com/article/as-diplomacy-picks-up-iran-claims-mine-strike-on-ship-in-strait-of-hormuz"
+          },
+          {
+            "name": "Al Jazeera (earlier mine claim, October 2026)",
+            "url": "https://www.aljazeera.com/news/2026/10/18/iran-says-two-tankers-catch-fire-after-hitting-mines-in-strait-of-hormuz"
+          }
+        ]
+      },
+      {
+        "headline": "Gaza stabilisation force still awaiting deployment as ceasefire blame trades",
+        "category": "geopolitics",
+        "region": "Middle East / Gaza",
+        "summary": "The International Stabilisation Force had not entered Gaza by late December. Its commander said on 3 December that up to 500 troops could arrive within about 60 days, starting in Rafah. Reports say Israel cleared the force in late November. The Board of Peace has agreements with Morocco, Kosovo and Albania, and an Egypt MOU on training a civilian police force was reported on 17 December.",
+        "analysis": "The force is central to the second phase of Trump's 20-point plan. US officials say it will not fight Hamas, so how Hamas is disarmed is unresolved. The Board of Peace head told the UN Security Council that both Hamas and Israel bear responsibility for delays. Slow contributor commitments reflect reluctance to risk troops in an unresolved security setting. Details differ across sources.",
+        "watch": "The first ISF troop arrivals in Rafah and any concrete Hamas disarmament steps.",
+        "sources": [
+          {
+            "name": "AJC / AP",
+            "url": "https://www.ajc.com/news/2026/12/international-force-could-enter-gaza-in-a-month-board-of-peace-head-tells-the-ap/"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/30/israel-clears-stabilisation-force-to-enter-gaza-what-happens-next"
+          },
+          {
+            "name": "The Defense Post",
+            "url": "https://thedefensepost.com/2026/12/23/gaza-stabilization-force-guide/"
+          }
+        ]
+      },
+      {
+        "headline": "AfD takes power in Saxony-Anhalt, Germany's first far-right state government since WWII",
+        "category": "geopolitics",
+        "region": "Europe / Germany",
+        "summary": "On 8 December Ulrich Siegmund of the AfD was elected state premier of Saxony-Anhalt, a state of about 2 million people. He fell one vote short in the first ballot and won the second with 44 votes in the 83-seat legislature.",
+        "analysis": "The result breaks the post-1945 cordon sanitaire (the 'firewall') against the far right. Domestic intelligence classes the AfD's Saxony-Anhalt branch as right-wing extremist. The party now influences policing, schools and deportation enforcement at state level, and sees it as a step toward national power in 2029. The context is an unpopular federal coalition and the eastern states' economic and cultural grievances.",
+        "watch": "How the AfD uses state powers and whether CDU parties elsewhere in the east keep refusing to cooperate with it.",
+        "sources": [
+          {
+            "name": "NPR/KUOW",
+            "url": "https://www.kuow.org/npr-news/2026-12-08/a-far-right-party-will-lead-a-german-state-for-the-first-time-since-the-nazi-era"
+          },
+          {
+            "name": "Arab News",
+            "url": "https://www.arabnews.pk/world/afd-forms-germanys-first-far-right-state-government-since-world-war-ii-3009375"
+          },
+          {
+            "name": "Korea JoongAng Daily",
+            "url": "https://www.koreajoongangdaily.com/world/afd-breaks-germanys-postwwii-political-firewall/13015748"
+          }
+        ]
+      },
+      {
+        "headline": "US and China extend trade truce six months to July 2027",
+        "category": "geopolitics",
+        "region": "East Asia / United States",
+        "summary": "On 23 December the Trump administration said the US and China agreed to extend their trade truce by six months, to 10 July 2027. The truce, from the Busan agreement, was due to lapse on 10 January 2027. Congress has passed a bill tightening China's access to advanced chips that Trump has not yet signed, and Beijing has warned of countermeasures.",
+        "analysis": "The extension removes a near-term tariff cliff for both economies. Truces of this kind are renewed repeatedly while structural disputes over technology controls, rare earths and chips remain open. The unsigned chip bill is the likeliest source of rupture because Beijing treats export controls as a threat to its development.",
+        "watch": "Whether Trump signs the chip bill and how Beijing responds.",
+        "sources": [
+          {
+            "name": "BNN Bloomberg",
+            "url": "https://www.bnnbloomberg.ca/business/international/2026/12/23/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china"
+          }
+        ]
+      },
+      {
+        "headline": "Chinese cuisine inscribed on UNESCO's Intangible Cultural Heritage list",
+        "category": "culture",
+        "region": "East Asia / China",
+        "summary": "At the 21st session of UNESCO's Intergovernmental Committee in Xiamen (30 November-5 December), Chinese cuisine was inscribed on 1 December on the Representative List of the Intangible Cultural Heritage of Humanity. China now has 46 entries, the most of any country. It joins Japan's washoku, the Mediterranean diet and the French gastronomic meal.",
+        "analysis": "Food is a form of soft power. The listing recognises practices and knowledge, not just dishes, which is what the 2003 Convention protects. It reflects China's long push to shape UNESCO's heritage agenda. The same session also added other entries, such as the pilgrimage to the Black Christ of Esquipulas (Guatemala and Panama).",
+        "watch": "Whether China's lead in intangible heritage entries draws criticism over how heritage is used for national branding.",
+        "sources": [
+          {
+            "name": "People's Daily",
+            "url": "https://en.people.cn/n3/2026/1202/c90000-20525085.html"
+          },
+          {
+            "name": "SCMP",
+            "url": "https://www.scmp.com/lifestyle/chinese-culture/article/3376592/chinese-cuisine-joins-unescos-top-table-intangible-cultural-heritage-list"
+          },
+          {
+            "name": "Asia News Network",
+            "url": "https://asianews.network/chinese-cuisine-inscribed-on-unesco-intangible-cultural-heritage-list/"
+          }
+        ]
+      },
+      {
+        "headline": "Intact 17th Dynasty tomb of governor Teti-Nefer found near Hatshepsut's temple, Luxor",
+        "category": "history",
+        "region": "Egypt / North Africa",
+        "summary": "A joint mission of Egypt's antiquities authorities and the Zahi Hawass Foundation announced in mid-December an intact tomb of the governor Teti-Nefer at East Asasif, near Deir el-Bahari. It held a feather-patterned coffin, canopic jars and rare wooden furniture including a chair and a bathing seat. The tomb is dated to the 17th Dynasty, c. 1580-1550 BCE. An exhibition at the Egyptian Museum in Tahrir Square is planned.",
+        "analysis": "Few 17th Dynasty finds survive in good archaeological context. The dynasty ruled Thebes during the struggle against the Hyksos, which led to the 18th Dynasty and the New Kingdom. An intact local-governor burial helps show how provincial elites lived and were buried in a divided Egypt.",
+        "watch": "Study of the coffin and remains, which may fix the burial date and the governor's town.",
+        "sources": [
+          {
+            "name": "Greek Reporter",
+            "url": "https://greekreporter.com/2026/12/15/tomb-teti-nefer-rare-egyptian-burial-treasures/"
+          },
+          {
+            "name": "The History Blog",
+            "url": "https://www.thehistoryblog.com/archives/date/2026/12/13"
+          },
+          {
+            "name": "Archaeology Magazine",
+            "url": "https://archaeologymag.com/2026/12/tomb-of-egyptian-governor-near-hatshepsuts-temple/"
+          }
+        ]
+      }
+    ],
+    "threads_to_watch": [
+      "Ukraine holiday truces and Abu Dhabi talks",
+      "Hormuz mine claims and US-Iran mediation",
+      "Gaza ISF deployment in Rafah",
+      "AfD in Saxony-Anhalt and the German firewall",
+      "US-China chip bill and truce to July 2027",
+      "South Sudan election delay to February 2027",
+      "Sahel (AES) re-engagement by ECOWAS and the EU",
+      "Thailand-Cambodia border ceasefire"
+    ],
+    "notes": "Coverage for 26 December itself was thin, so the stories are dated mid-to-late December 2026. Details of the Ukraine truce come from secondary reports, and the Hormuz claims are unverified Iranian statements. Africa, South Asia and Latin America were thinly covered."
+  },
+  "muninn": {
+    "date": "2026-12-25",
+    "overview": "Almost every story this week is a temporary arrangement made without a settlement behind it. Short truces in Ukraine and between the US and China, the unresolved Hormuz transit-fee dispute and a Gaza force that is announced but not deployed all follow the same pattern. The AfD's rise in Saxony-Anhalt shows that long-held political taboos can give way when other options run out.",
+    "on_this_day": {
+      "year": 1991,
+      "event": "The Soviet Union was formally dissolved on 26 December, when the upper chamber of the Supreme Soviet voted it out of existence, one day after Gorbachev resigned.",
+      "why_it_matters": "It created today's independent Ukraine and Russia, and the unresolved questions of borders and security that the current war and truces try to manage."
+    },
+    "memories": [
+      {
+        "story": 1,
+        "yesterday": "On 11 December Trump said after a call with Putin that Russia had agreed to holiday truces on 31 December-2 January and 6-8 January, with a 24-26 December pause also discussed. The Kremlin confirmed the New Year truce but not clearly the Christmas one. A prisoner exchange was announced alongside, and strikes continued around the announcement.",
+        "backstory": "The Istanbul talks of May 2025 produced a 1,000-for-1,000 swap, then the largest of the war. US-mediated talks in Abu Dhabi followed, including an early-February 2026 round that produced a swap of about 300 prisoners each. Kyiv moved its official Christmas to 25 December in 2023, while Russia keeps 7 January, so each side wants a different holiday pause.",
+        "precedent": "The Christmas Truce of 1914 was informal and soldier-led, and it faded once commanders forbade it. The Orthodox Easter truce of 2025 was announced by Putin and broken by both sides, so short holiday pauses tend to show intent more than they change the course of a war.",
+        "timeline": [
+          {
+            "date": "May 2025",
+            "event": "Istanbul talks produce a 1,000-for-1,000 prisoner exchange"
+          },
+          {
+            "date": "Feb 2026",
+            "event": "Abu Dhabi talks produce a swap of about 300 prisoners each"
+          },
+          {
+            "date": "11 Dec 2026",
+            "event": "Trump announces Putin agreed to holiday truces and a prisoner exchange"
+          },
+          {
+            "date": "24-26 Dec 2026",
+            "event": "Proposed Christmas pause reaches its last day"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera, holiday ceasefire",
+            "url": "https://aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
+          },
+          {
+            "name": "Khaleej Times",
+            "url": "https://www.khaleejtimes.com/trump-putin-holiday-ceasefire-russia-ukraine-prisoner-exchange"
+          },
+          {
+            "name": "Moscow Times, Abu Dhabi swap",
+            "url": "https://www.themoscowtimes.com/2026/02/05/russia-and-ukraine-exchange-prisoners-after-second-round-of-abu-dhabi-talks-a91857"
+          }
+        ]
+      },
+      {
+        "story": 2,
+        "yesterday": "Iran's claims of mine strikes on tankers on 22-23 December fit a pattern. Iranian state media has said 'violating' tankers strayed outside its approved lanes and hit mines. CENTCOM has disputed such claims and says it cleared mines, though it acknowledges Iran laid some.",
+        "backstory": "A US-Israeli war with Iran led Iran to effectively close Hormuz. An April ceasefire (with Pakistan-hosted talks) and a June memorandum followed but did not settle the strait. Iran claims sovereignty over Hormuz and demands a transit fee; the US calls such a fee unlawful under transit-passage rules. The US resumed a blockade in mid-July, and strikes were exchanged in September.",
+        "precedent": "The 1980s Tanker War saw mines, such as the one that hit USS Samuel B. Roberts in 1988, and US escorts under Operation Earnest Will. It shows that mining is cheap, deniable leverage that is hard to end without a political deal.",
+        "timeline": [
+          {
+            "date": "Apr 2026",
+            "event": "US-Iran ceasefire, with talks mediated by Pakistan"
+          },
+          {
+            "date": "Jun 2026",
+            "event": "Memorandum reached, but tolls and mines remain unresolved"
+          },
+          {
+            "date": "Jul 2026",
+            "event": "The US resumes its blockade of Iran"
+          },
+          {
+            "date": "Sep 2026",
+            "event": "US and Iran trade strikes in the strait"
+          },
+          {
+            "date": "22-23 Dec 2026",
+            "event": "Iran claims more tankers hit mines; CENTCOM has disputed such claims"
+          }
+        ],
+        "sources": [
+          {
+            "name": "NPR, blockade resumes",
+            "url": "https://www.npr.org/2026/07/14/nx-s1-5893257"
+          },
+          {
+            "name": "Marine Insight, toll claim and CENTCOM",
+            "url": "https://www.marineinsight.com/strait-of-hormuz-toll-claim-iran-centcom/"
+          },
+          {
+            "name": "USNI News",
+            "url": "https://news.usni.org/2026/09/04/u-s-iran-trade-strikes-in-strait-of-hormuz-as-both-battle-on-social"
+          }
+        ]
+      },
+      {
+        "story": 3,
+        "yesterday": "On 3 December the force's commander said up to 500 troops could deploy within 60 days, starting in the IDF-held Rafah sector. An Egypt MOU on police training was reported on 17 December.",
+        "backstory": "Trump's 20-point plan led to UN Security Council Resolution 2803 (November 2025), which authorised the ISF under the Board of Peace. The force is US-commanded, but US troops are not to enter Gaza. Contributors named include Morocco, Kosovo, Albania, Egypt and Jordan. Israel approved only a limited force, and there is no timeline for Hamas disarmament.",
+        "precedent": "The Multinational Force in Beirut (1982-84) entered a ceasefire that was not holding and withdrew after the 1983 barracks bombings. A force sent without a settled disarmament deal risks becoming a target.",
+        "timeline": [
+          {
+            "date": "Oct 2025",
+            "event": "Gaza ceasefire under Trump's 20-point plan"
+          },
+          {
+            "date": "Nov 2025",
+            "event": "UNSC Resolution 2803 authorises the ISF and Board of Peace"
+          },
+          {
+            "date": "Jul 2026",
+            "event": "Israel approves a limited force"
+          },
+          {
+            "date": "3 Dec 2026",
+            "event": "Commander says up to 500 troops within 60 days, starting in Rafah"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Times of Israel",
+            "url": "https://www.timesofisrael.com/chief-of-international-gaza-force-says-500-troops-to-deploy-to-rafah-within-60-days/"
+          },
+          {
+            "name": "Military Times",
+            "url": "https://militarytimes.com/news/2026/12/03/us-general-outlines-gaza-peacekeeping-deployment-of-500-troops"
+          },
+          {
+            "name": "Al Jazeera, limited force",
+            "url": "https://www.aljazeera.com/amp/news/2026/7/27/israels-approval-of-limited-gaza-force-a-calculated-manoeuvre-experts-say"
+          }
+        ]
+      },
+      {
+        "story": 4,
+        "yesterday": "On 8 December Siegmund fell one vote short in the first round, then won the second with 44 votes and 5 abstentions. He succeeds the CDU's Sven Schulze. Reports note votes from outside the AfD, and CDU veterans are joining his government.",
+        "backstory": "The AfD became the strongest party in Saxony-Anhalt's 2026 election, and the CDU's firewall (Brandmauer) had held until now. The domestic intelligence service has classified the AfD's regional branches as extremist, which fuels the debate over banning the party.",
+        "precedent": "Thuringia in 1930, when Wilhelm Frick of the Nazi Party became a state interior minister, was the first Nazi entry into state government and a rehearsal for 1933. The lesson is that state power gives a party patronage and legitimacy, though today's democratic safeguards are far stronger.",
+        "timeline": [
+          {
+            "date": "2026",
+            "event": "AfD becomes the strongest party in the Saxony-Anhalt election"
+          },
+          {
+            "date": "8 Dec 2026",
+            "event": "First ballot fails by one vote"
+          },
+          {
+            "date": "8 Dec 2026",
+            "event": "Siegmund elected in the second round"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Stuttgarter Zeitung, second round",
+            "url": "https://www.stuttgarter-zeitung.de/politik/ergebnis-des-2-wahlganges-in-sachsen-anhalt-ulrich-siegmund-ist-ministerpraesident-79832012.html"
+          },
+          {
+            "name": "blue News",
+            "url": "https://www.bluewin.ch/en/news/siegmund-elected-as-germany-s-first-afd-minister-president-li.3703473"
+          },
+          {
+            "name": "Brussels Signal",
+            "url": "https://brusselssignal.eu/2026/12/sovereigntist-milestone-afds-siegmund-takes-saxony-anhalt-as-cdu-veterans-join-his-government/"
+          }
+        ]
+      },
+      {
+        "story": 5,
+        "yesterday": "On 23 December Bessent and Greer announced the Busan truce is extended six months to 10 July 2027. It had been due to lapse on 10 January 2027. Trump had said on about 10 December that he would extend it.",
+        "backstory": "Trump and Xi struck the Busan agreement in October 2025, freezing tariff escalation and Chinese rare-earth controls. It was extended in September 2026 to 10 January 2027. Each extension has bought time without settling the structural disputes over technology and export controls.",
+        "precedent": "The 1990s-2000s annual MFN renewal fights over China showed that a trade relationship can be kept going through repeated short renewals. Short deadlines keep leverage alive for both sides.",
+        "timeline": [
+          {
+            "date": "Oct 2025",
+            "event": "Busan agreement"
+          },
+          {
+            "date": "Sep 2026",
+            "event": "Truce extended to 10 Jan 2027"
+          },
+          {
+            "date": "10 Dec 2026",
+            "event": "Trump says the US will extend"
+          },
+          {
+            "date": "23 Dec 2026",
+            "event": "Extension to 10 Jul 2027 announced"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Korea Times",
+            "url": "https://www.koreatimes.co.kr/world/20261224/us-says-china-trade-truce-extended-until-july-10"
+          },
+          {
+            "name": "ABC News/AP",
+            "url": "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china"
+          }
+        ]
+      },
+      {
+        "story": 6,
+        "yesterday": "This is a milestone rather than a fresh event. The 1 December listing has since drawn commentary framing it as Chinese soft power.",
+        "backstory": "The inscribed item is 'Chinese cuisine: knowledge and practices of the Chinese people regarding the preparation and enjoyment of food', approved at the 21st Intergovernmental Committee session in Xiamen. China now holds 46 entries, the most of any country. Earlier Chinese entries include tea-processing techniques (2022) and the Spring Festival (2024).",
+        "precedent": "France's gastronomic meal (2010) and Japan's washoku (2013) were also inscribed as national-cuisine entries. Both were as much about national branding as preservation.",
+        "timeline": [
+          {
+            "date": "2010",
+            "event": "France's gastronomic meal inscribed"
+          },
+          {
+            "date": "2013",
+            "event": "Japan's washoku inscribed"
+          },
+          {
+            "date": "2022",
+            "event": "Tea-processing techniques inscribed"
+          },
+          {
+            "date": "2024",
+            "event": "Spring Festival inscribed"
+          },
+          {
+            "date": "1 Dec 2026",
+            "event": "Chinese cuisine inscribed in Xiamen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "People's Daily",
+            "url": "https://en.people.cn/n3/2026/1202/c90000-20525085.html"
+          },
+          {
+            "name": "SCMP",
+            "url": "https://www.scmp.com/lifestyle/chinese-culture/article/3376592/chinese-cuisine-joins-unescos-top-table-intangible-cultural-heritage-list"
+          },
+          {
+            "name": "Asia News Network",
+            "url": "https://asianews.network/chinese-cuisine-inscribed-on-unesco-intangible-cultural-heritage-list/"
+          }
+        ]
+      },
+      {
+        "story": 7,
+        "yesterday": "Egypt's tourism and antiquities authorities and a joint mission led by Zahi Hawass announced the intact tomb in mid-December. Analysis of the finds is ongoing, and an exhibition at the Egyptian Museum in Tahrir Square is planned.",
+        "backstory": "Excavation at East Asasif began in October 2022. The chamber held a feather-pattern (rishi) coffin, canopic jars and rare wooden furniture. Teti-Nefer held the title haty-a (local governor). He lived in the Second Intermediate Period, when Theban 17th Dynasty rulers were fighting the Hyksos, and the war was finished by Ahmose I, who founded the New Kingdom.",
+        "precedent": "Tutankhamun's tomb (1922) is the classic intact find, though it belongs to a later and wealthier era. Teti-Nefer's untouched burial gives rare evidence of provincial elite life in the poorly documented Theban resistance period.",
+        "timeline": [
+          {
+            "date": "c. 1580-1550 BCE",
+            "event": "Teti-Nefer's life and burial, 17th Dynasty"
+          },
+          {
+            "date": "Oct 2022",
+            "event": "Excavation begins at East Asasif"
+          },
+          {
+            "date": "Mid-Dec 2026",
+            "event": "Tomb announced"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Archaeology Magazine",
+            "url": "https://archaeologymag.com/2026/12/tomb-of-egyptian-governor-near-hatshepsuts-temple/"
+          },
+          {
+            "name": "Gizmodo",
+            "url": "https://gizmodo.com/archaeologists-found-a-3500-year-old-egyptian-governors-tomb-heres-whats-inside-2000852308"
+          },
+          {
+            "name": "The History Blog",
+            "url": "https://www.thehistoryblog.com/archives/date/2026/12/13"
+          }
+        ]
+      }
+    ],
+    "notes": "Several background details rest on a limited number of sources; precedents and the 'on this day' entry draw on general historical knowledge. The Ukraine prisoner-swap figures and the Christmas truce's exact terms differ between sources, so check the linked reports."
+  },
+  "exam": {
+    "upsc": {
+      "lenses": [
+        {
+          "story": 1,
+          "papers": [
+            "GS2",
+            "Prelims"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests"
+          ],
+          "angle": "A durable Russia-Ukraine truce would ease India's energy, fertiliser and defence-supply worries, and test its 'strategic autonomy' balancing between Moscow and Washington. India has abstained on most UN votes and urged dialogue. The temporary, holiday-linked ceasefires here are fragile, so treat the impact as indirect.",
+          "static": "Budapest Memorandum 1994, Minsk agreements 2014-15, India's strategic autonomy, ceasefire vs armistice vs peace treaty, role of mediators and neutral venues.",
+          "facts": [
+            "Budapest Memorandum (1994): Ukraine joined the NPT as a non-nuclear state; Russia, the UK and the US gave security assurances.",
+            "The memorandum is a political assurance, not a binding mutual-defence treaty like NATO's Article 5.",
+            "Russia annexed Crimea in 2014, breaching Ukraine's territorial integrity, which Russia had pledged to respect in 1994.",
+            "India has abstained on UNGA/UNSC resolutions on the war while calling for diplomacy and dialogue."
+          ],
+          "mcq": {
+            "question": "Consider the following statements about the Budapest Memorandum (1994): 1. Ukraine agreed to accede to the NPT as a non-nuclear-weapon state. 2. It gave Ukraine a legally binding collective-defence guarantee similar to NATO's Article 5. Which is/are correct?",
+            "options": [
+              "1 only",
+              "2 only",
+              "Both 1 and 2",
+              "Neither 1 nor 2"
+            ],
+            "answer": 0,
+            "explain": "Ukraine gave up Soviet-era nuclear weapons and joined the NPT in return for security assurances from Russia, the UK and the US. These were assurances, not a mutual-defence commitment."
+          },
+          "mains": "India has refused to take sides in the Russia-Ukraine war yet claims a role as a peace facilitator. Critically examine the limits and opportunities of this stance. (150 words)"
+        },
+        {
+          "story": 2,
+          "papers": [
+            "GS2",
+            "GS3",
+            "Prelims"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Indian Diaspora and West Asia relations",
+            "Infrastructure: Energy"
+          ],
+          "angle": "A large share of India's crude oil and LNG imports, and the safety of millions of Indians in the Gulf, depend on open passage through Hormuz. Mine incidents, disputed attribution and talk of transit fees raise insurance costs and supply risk. The claims here are contested between Iran and CENTCOM and are not independently verified.",
+          "static": "UNCLOS 1982 regimes: innocent passage, transit passage (Part III), EEZ; Hormuz geography; India's energy security and strategic reserves.",
+          "facts": [
+            "Hormuz links the Persian Gulf with the Gulf of Oman and is about 21 nautical miles wide at its narrowest.",
+            "Under UNCLOS Part III, ships and aircraft enjoy transit passage in straits used for international navigation; it cannot be suspended.",
+            "Coastal states cannot levy charges on ships merely for passage; UNCLOS Article 26 permits charges only for specific services rendered.",
+            "The US has not ratified UNCLOS."
+          ],
+          "mcq": {
+            "question": "Which of the following is a feature of 'transit passage' through straits used for international navigation under UNCLOS, but NOT of 'innocent passage' through the territorial sea?",
+            "options": [
+              "Passage must be continuous and expeditious",
+              "Right of overflight for aircraft, and submarines may pass submerged",
+              "Passage must not prejudice the peace, good order or security of the coastal state",
+              "Coastal state may suspend passage temporarily for security"
+            ],
+            "answer": 1,
+            "explain": "Transit passage includes overflight, and submarines need not surface. In innocent passage submarines must navigate on the surface and show their flag, and there is no overflight right."
+          },
+          "mains": "The Strait of Hormuz is a chokepoint for India's energy security. Discuss the legal and strategic dimensions of any attempt to restrict or tax passage, and suggest how India should respond. (250 words)"
+        },
+        {
+          "story": 3,
+          "papers": [
+            "GS2",
+            "Prelims"
+          ],
+          "topics": [
+            "Important International institutions, agencies and fora - their structure, mandate",
+            "Effect of policies and politics of developed and developing countries on India's interests"
+          ],
+          "angle": "India backs a two-state solution and humanitarian access to Gaza, and has a stake in West Asian stability through its diaspora, energy and the IMEC corridor. India has contributed to UN peacekeeping for decades, so debates on who deploys and under what mandate are relevant. The Gaza force is not a UN peacekeeping mission, and India's participation is not indicated.",
+          "static": "UN Charter Chapter VI vs Chapter VII, UN peacekeeping principles (consent, impartiality, minimal force), SOFA, UNSC Resolution 2803 (Nov 2025), India as a top troop contributor.",
+          "facts": [
+            "Chapter VII of the UN Charter covers action on threats to the peace, breaches of the peace and acts of aggression.",
+            "UN peacekeeping rests on consent of parties, impartiality and non-use of force except in self-defence and mandate defence.",
+            "A Status of Forces Agreement defines the legal status, jurisdiction and privileges of foreign troops in a host or partner state.",
+            "India has historically been among the largest troop contributors to UN peacekeeping operations."
+          ],
+          "mcq": {
+            "question": "Which Chapter of the UN Charter deals with 'Action with respect to threats to the peace, breaches of the peace, and acts of aggression'?",
+            "options": [
+              "Chapter VI",
+              "Chapter VII",
+              "Chapter VIII",
+              "Chapter XI"
+            ],
+            "answer": 1,
+            "explain": "Chapter VII empowers the Security Council to authorise sanctions and force. Chapter VI is pacific settlement of disputes, VIII is regional arrangements and XI concerns non-self-governing territories."
+          },
+          "mains": "Distinguish between UN peacekeeping and Security Council-authorised multinational stabilisation forces. What challenges does a force like the one proposed for Gaza face, and what should be India's position on participation? (250 words)"
+        },
+        {
+          "story": 4,
+          "papers": [
+            "GS2"
+          ],
+          "topics": [
+            "Comparison of the Indian constitutional scheme with that of other countries",
+            "Salient features of the Representation of People's Act"
+          ],
+          "angle": "The link to India is indirect. It is a comparative case of a federal system letting a party that the national establishment treats as extremist take state power, relevant to debates on Centre-state relations, party registration and constitutional morality.",
+          "static": "German Basic Law (1949), federalism (16 Länder, Bundesrat), 'militant democracy' and Article 21 party bans, 'cordon sanitaire'; contrast with India's Section 29A RPA and Tenth Schedule.",
+          "facts": [
+            "Germany's Basic Law (1949) created a federal republic of 16 states (Länder).",
+            "Article 21 of the Basic Law lets the Federal Constitutional Court ban parties that seek to abolish the free democratic order.",
+            "The Bundesrat represents the state governments in federal legislation; the Bundestag is directly elected.",
+            "India has no outright party-ban power; parties are registered under Section 29A of the Representation of the People Act, 1951."
+          ],
+          "mcq": {
+            "question": "In Germany's federal system, which body represents the governments of the 16 Länder at the federal level?",
+            "options": [
+              "Bundestag",
+              "Bundesrat",
+              "Bundesversammlung",
+              "Bundesverfassungsgericht"
+            ],
+            "answer": 1,
+            "explain": "The Bundesrat is made up of members of state governments. The Bundestag is the directly elected lower house, and the Bundesverfassungsgericht is the Federal Constitutional Court."
+          },
+          "mains": "Compare how the German Basic Law and the Indian Constitution deal with parties that threaten constitutional values. Is a 'militant democracy' approach suitable for India? (250 words)"
+        },
+        {
+          "story": 5,
+          "papers": [
+            "GS2",
+            "GS3",
+            "Prelims"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Important International institutions, agencies and fora - WTO"
+          ],
+          "angle": "US-China trade stability affects India through supply-chain diversion ('China+1'), electronics and pharma export opportunities, and access to Chinese rare earths and inputs. A lasting truce may reduce the relative advantage India gains from US tariffs on China, while easing global demand risks. Details of the extension are as reported and not independently verified.",
+          "static": "WTO principles (MFN, national treatment), GATT 1947 to WTO 1995, Section 301 tariffs, export controls on critical minerals, supply-chain resilience.",
+          "facts": [
+            "The WTO was established on 1 January 1995, succeeding the GATT of 1947.",
+            "The MFN principle (GATT Article I) requires a member to extend any trade advantage to all WTO members.",
+            "Bilateral tariff truces between two members sit uneasily with MFN unless covered by exceptions such as free-trade agreements.",
+            "China dominates global rare-earth refining, making export controls a lever in trade negotiations."
+          ],
+          "mcq": {
+            "question": "Which WTO principle requires a member to give any trade advantage granted to one member to all other members?",
+            "options": [
+              "National treatment",
+              "Most-favoured-nation treatment",
+              "Special and differential treatment",
+              "Reciprocity"
+            ],
+            "answer": 1,
+            "explain": "MFN (GATT Article I) bars discrimination among trading partners. National treatment concerns equal treatment of imported and domestic goods once inside the market."
+          },
+          "mains": "How do US-China trade truces and tariff cycles affect India's manufacturing and export prospects? Suggest policy measures to take advantage of supply-chain realignment. (250 words)"
+        },
+        {
+          "story": 6,
+          "papers": [
+            "GS1",
+            "Prelims"
+          ],
+          "topics": [
+            "Indian culture - salient aspects of Art Forms, Literature and Architecture from ancient to modern times",
+            "Important International institutions, agencies and fora - UNESCO"
+          ],
+          "angle": "The link is indirect but useful for Prelims, since UNESCO lists and India's entries are asked often. India's ICH elements include Kumbh Mela, Durga Puja and Garba, and inscriptions bring soft power and tourism.",
+          "static": "UNESCO 2003 Convention for the Safeguarding of ICH; Representative List vs Urgent Safeguarding List; 1972 World Heritage Convention; Indian inscriptions.",
+          "facts": [
+            "The Convention for the Safeguarding of the Intangible Cultural Heritage was adopted by UNESCO in 2003.",
+            "The 1972 World Heritage Convention covers tangible cultural and natural sites; it is a separate treaty.",
+            "Kumbh Mela (2017), Durga Puja in Kolkata (2021) and Garba of Gujarat (2023) are inscribed ICH elements from India.",
+            "India hosted the Intergovernmental Committee for ICH in New Delhi in December 2025."
+          ],
+          "mcq": {
+            "question": "Intangible cultural heritage lists are maintained under which UNESCO instrument?",
+            "options": [
+              "Convention concerning the Protection of the World Cultural and Natural Heritage, 1972",
+              "Convention for the Safeguarding of the Intangible Cultural Heritage, 2003",
+              "Convention on the Protection and Promotion of the Diversity of Cultural Expressions, 2005",
+              "Hague Convention for the Protection of Cultural Property, 1954"
+            ],
+            "answer": 1,
+            "explain": "The Representative List and Urgent Safeguarding List arise from the 2003 Convention. The 1972 Convention governs World Heritage Sites."
+          },
+          "mains": "What is the significance of UNESCO's Intangible Cultural Heritage recognition for countries like India? Discuss the challenges in safeguarding living traditions. (150 words)"
+        },
+        {
+          "story": 7,
+          "papers": [
+            "GS1",
+            "Prelims"
+          ],
+          "topics": [
+            "Indian culture - salient aspects of Art Forms, Literature and Architecture from ancient to modern times"
+          ],
+          "angle": "The link to India is indirect. Egypt and the Indus-Mesopotamian world were contemporary Bronze Age cultures with trade links, and the discovery is mainly of use for Prelims awareness and for discussing archaeology and conservation, which matter for the ASI.",
+          "static": "Ancient Egypt chronology (Middle, New Kingdom), Theban necropolis, Hyksos expulsion, Hatshepsut's temple at Deir el-Bahari; ASI and AMASR Act 1958 for India.",
+          "facts": [
+            "The 17th Dynasty ruled Thebes during the Second Intermediate Period, when the Hyksos controlled northern Egypt.",
+            "Ahmose I expelled the Hyksos and founded the 18th Dynasty, beginning the New Kingdom, c. 1550 BCE.",
+            "Hatshepsut's mortuary temple at Deir el-Bahari, on Luxor's west bank, dates from the 18th Dynasty.",
+            "India's Ancient Monuments and Archaeological Sites and Remains Act, 1958 protects monuments over 100 years old."
+          ],
+          "mcq": {
+            "question": "Hatshepsut's mortuary temple at Deir el-Bahari near Luxor belongs to which period of Egyptian history?",
+            "options": [
+              "Old Kingdom, 4th Dynasty",
+              "Middle Kingdom, 12th Dynasty",
+              "New Kingdom, 18th Dynasty",
+              "Late Period, 26th Dynasty"
+            ],
+            "answer": 2,
+            "explain": "Hatshepsut ruled in the 18th Dynasty of the New Kingdom, about 1479-1458 BCE. Her temple lies on the Theban west bank."
+          },
+          "mains": "Archaeological discoveries preserve a society's history but also expose sites to risk. Discuss how India can improve scientific excavation and conservation of its archaeological heritage. (150 words)"
+        }
+      ],
+      "desk": [
+        {
+          "headline": "Parliament reported to pass delimitation legislation; Supreme Court dismisses plea over MPs' votes",
+          "category": "polity",
+          "papers": [
+            "Prelims",
+            "GS2"
+          ],
+          "summary": "A weekly legal roundup reports that Parliament passed the Constitution (132nd Amendment) Bill 2026, the Delimitation (Second) Bill and the Union Territories Laws (Amendment) Second Bill. On 3 December the Supreme Court dismissed a writ petition seeking to invalidate the votes of MPs facing disqualification proceedings. A separate challenge to the delimitation law is listed for hearing on 6 January 2027.",
+          "why": "Delimitation, the size of the Lok Sabha and federal representation are recurring themes in GS2 and Prelims polity. Revise Articles 81, 82 and 170, the Delimitation Commission, and the Tenth Schedule (anti-defection).",
+          "facts": [
+            "Parliament passed the Constitution (132nd Amendment) Bill, 2026 and the Delimitation (Second) Bill (per a weekly legal roundup).",
+            "On 3 December the Supreme Court dismissed a plea to invalidate delimitation votes of MPs facing disqualification proceedings.",
+            "The challenge to the delimitation law is listed for hearing on 6 January 2027.",
+            "The Supreme Court is closed for the winter break from 21 December to 1 January."
+          ],
+          "mcq": {
+            "question": "Under which Article of the Constitution is the readjustment of Lok Sabha seat allocation and territorial division done after each Census?",
+            "options": [
+              "Article 81",
+              "Article 82",
+              "Article 83",
+              "Article 170"
+            ],
+            "answer": 1,
+            "explain": "Article 82 provides for readjustment of the allocation of seats and division into constituencies after each Census. Article 81 deals with the composition of the Lok Sabha, Article 83 with the duration of Houses and Article 170 with the composition of Legislative Assemblies."
+          },
+          "sources": [
+            {
+              "name": "Deccan Herald: Supreme Court rejects plea concerning voting on delimitation bill by disputed MPs",
+              "url": "https://www.deccanherald.com/india/supreme-court-rejects-plea-concerning-voting-on-delimitation-bill-by-disputed-mps-4240461"
+            },
+            {
+              "name": "LawBeat: Law and Justice This Week, 30 Nov to 6 Dec 2026",
+              "url": "https://lawbeat.in/legal-spotlight/law-justice-this-week-big-wins-court-orders-legal-milestones-november-30-december-6-2026-1658469"
+            }
+          ]
+        },
+        {
+          "headline": "NavIC services restored as NVS-03 turns operational; Gaganyaan parachute test and Department of Space year-end review",
+          "category": "science",
+          "papers": [
+            "Prelims",
+            "GS3"
+          ],
+          "summary": "The Department of Space year-end review 2026 was released on 17 December. Reports say NVS-03 became operational on 3 December 2026, restoring NavIC positioning, navigation and timing services. ISRO also tested a new two-stage reefing parachute design on 15 December ahead of the uncrewed Gaganyaan G1 mission.",
+          "why": "Space technology and indigenisation of navigation are staple GS3 and Prelims topics. Revise NavIC (IRNSS) coverage and the Gaganyaan programme.",
+          "facts": [
+            "The Department of Space released its 2026 year-end review on 17 December 2026.",
+            "NVS-03 became operational on 3 December 2026, restoring NavIC services (per reports).",
+            "ISRO tested a new two-stage reefing parachute design on 15 December 2026 for Gaganyaan.",
+            "A 1 December report said PSLV flights are expected to resume in early 2027."
+          ],
+          "mcq": {
+            "question": "NavIC is best described as which of the following?",
+            "options": [
+              "A global navigation system with 24 satellites in medium Earth orbit",
+              "India's regional navigation satellite system, developed and operated by ISRO",
+              "A satellite augmentation system operated by the Airports Authority of India",
+              "A European-led navigation system with Indian ground stations"
+            ],
+            "answer": 1,
+            "explain": "NavIC (Navigation with Indian Constellation) is India's independent regional navigation system developed by ISRO. GAGAN is the augmentation system run by AAI and ISRO. NavIC is not global and is not European."
+          },
+          "sources": [
+            {
+              "name": "Drishti IAS: Department of Space Year End Review 2026",
+              "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/department-of-space-year-end-review-2026"
+            },
+            {
+              "name": "Deccan Herald: Yearender 2026, ISRO and private space sector",
+              "url": "https://www.deccanherald.com/science/space/yearender-2026-isro-indian-private-space-sector-push-new-frontiers-4264936"
+            }
+          ]
+        },
+        {
+          "headline": "PM Modi's four-nation tour (10-17 December) covers Czech Republic, Canada, G20 Miami and Belgium",
+          "category": "international",
+          "papers": [
+            "Prelims",
+            "GS2"
+          ],
+          "summary": "The MEA announced that PM Modi would visit the Czech Republic, Canada, the United States and Belgium from 10 to 17 December, with a focus on trade and investment. The tour included the 21st G20 Leaders' Summit in Miami on 14-15 December. A Drishti IAS note dated 14 December headlines the conclusion of India-Canada CEPA negotiations as a strategic reset.",
+          "why": "Bilateral trade pacts and India's role in the G20 are core GS2 international relations content. Revise India-Canada relations, the CEPA versus FTA distinction, and G20 structure and troika.",
+          "facts": [
+            "The MEA announced the Prime Minister's visit to the Czech Republic, Canada, the US and Belgium from 10 to 17 December 2026.",
+            "The 21st G20 Leaders' Summit was held in Miami on 14-15 December 2026 (per MEA-based reports).",
+            "Drishti IAS reports conclusion of India-Canada CEPA negotiations (14 December 2026)."
+          ],
+          "mcq": {
+            "question": "Which of the following was a leg of PM Modi's 10-17 December 2026 tour, as announced by the MEA?",
+            "options": [
+              "Japan",
+              "Belgium",
+              "Brazil",
+              "South Africa"
+            ],
+            "answer": 1,
+            "explain": "The MEA announced a four-nation tour of the Czech Republic, Canada, the United States (G20, Miami) and Belgium."
+          },
+          "sources": [
+            {
+              "name": "Morung Express: PM Modi's Dec 10-17 four-nation tour (MEA)",
+              "url": "https://www.morungexpress.com/pm-modis-dec-10-17-four-nation-tour-to-deepen-indias-bilateral-partnerships-mea"
+            },
+            {
+              "name": "Drishti IAS: India-Canada Strategic Reset, Conclusion of CEPA Negotiations",
+              "url": "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/14-12-2026/print/manual"
+            }
+          ]
+        }
+      ],
+      "notes": "Coverage of the last 48 hours was thin, so the desk has three items, dated from 3 to 17 December. Several come from secondary reports, so check the linked sources and PIB before relying on figures. Items on RBI policy and the climate finance taxonomy were left out because their figures could not be confirmed."
+    },
+    "fsot": {
+      "lenses": [
+        {
+          "story": 1,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "Washington's interest is ending the war without a wider NATO-Russia confrontation, and it is acting as mediator. The President leads diplomacy through the NSC, State Department and special envoys, while Congress controls sanctions law and security assistance funding. Any durable deal would need sanctions and aid decisions that run through Congress.",
+          "static": "Ukraine's post-Cold War security guarantees (Budapest Memorandum), the 2014 Crimea annexation, the Minsk agreements, and the laws of war on prisoners of war (Geneva Convention III).",
+          "facts": [
+            "Under the 1994 Budapest Memorandum, Ukraine gave up Soviet-era nuclear weapons for assurances of its sovereignty and borders.",
+            "Russia annexed Crimea in March 2014 and backed separatists in Donbas, leading to the Minsk agreements of 2014 and 2015.",
+            "The Third Geneva Convention (1949) requires humane treatment of prisoners of war and their release after active hostilities end.",
+            "Russia launched its full-scale invasion of Ukraine on 24 February 2022."
+          ],
+          "mcq": {
+            "question": "In the 1994 Budapest Memorandum, what did Ukraine agree to do in exchange for security assurances from the United States, United Kingdom and Russia?",
+            "options": [
+              "Join NATO as a non-nuclear member",
+              "Accede to the Nuclear Non-Proliferation Treaty as a non-nuclear-weapon state and give up Soviet nuclear weapons on its soil",
+              "Lease the Sevastopol naval base to Russia permanently",
+              "Join the Commonwealth of Independent States collective security treaty"
+            ],
+            "answer": 1,
+            "explain": "Ukraine joined the NPT as a non-nuclear state and transferred its inherited warheads to Russia. In return it received assurances of its independence and territorial integrity."
+          },
+          "essay": "Should the US push Ukraine to accept a ceasefire along current lines to end the fighting, or insist on firmer security guarantees first? Argue one side."
+        },
+        {
+          "story": 2,
+          "areas": [
+            "World History and Geography",
+            "Economics",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "Freedom of navigation and stable oil flows through Hormuz are core US interests. CENTCOM, with the Fifth Fleet in Bahrain, handles maritime security, while the State Department and Treasury (sanctions) run the diplomacy and economic pressure. Washington disputes Iran's mining claims and rejects any fee for transit, which it sees as inconsistent with international law.",
+          "static": "Choke points and the law of the sea: UNCLOS transit passage through international straits, which cannot be suspended, and why fees on transit would restrict it.",
+          "facts": [
+            "The Strait of Hormuz links the Persian Gulf to the Gulf of Oman and lies between Iran and Oman.",
+            "It is about 21 miles wide at its narrowest point.",
+            "Roughly a fifth of world oil consumption normally passes through the strait.",
+            "US Central Command is headquartered in Tampa, Florida, and the US Fifth Fleet is based in Bahrain."
+          ],
+          "mcq": {
+            "question": "Under the UN Convention on the Law of the Sea, which passage regime applies to ships and aircraft crossing an international strait such as Hormuz, and may not be suspended by the coastal state?",
+            "options": [
+              "Innocent passage",
+              "Transit passage",
+              "Archipelagic sea lanes passage",
+              "Hot pursuit"
+            ],
+            "answer": 1,
+            "explain": "Part III of UNCLOS gives transit passage through straits used for international navigation, and coastal states cannot suspend it. Innocent passage, by contrast, can be temporarily suspended in territorial waters."
+          },
+          "essay": "Should the US keep naval escorts in the Gulf even if that raises the risk of direct clashes with Iran? Argue for or against."
+        },
+        {
+          "story": 3,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "The stabilisation force is central to the US-brokered Gaza ceasefire plan. It lets Washington limit its own troop commitment while others provide security. The State Department and Pentagon work on force generation and coordination, and the White House leads diplomacy for the Board of Peace.",
+          "static": "Peacekeeping and stabilisation mandates: UN Security Council authorisation, status-of-forces agreements, and Gaza geography (Rafah crossing on the Egypt border).",
+          "facts": [
+            "UN Security Council Resolution 2803 (November 2025) endorsed the Board of Peace and authorised an international stabilisation force in Gaza.",
+            "The Rafah crossing connects Gaza with Egypt's Sinai Peninsula.",
+            "Egypt and Israel signed a peace treaty in 1979, the first between Israel and an Arab state.",
+            "A status-of-forces agreement sets the legal status and jurisdiction over foreign troops in a host territory."
+          ],
+          "mcq": {
+            "question": "What is the main purpose of a status-of-forces agreement (SOFA)?",
+            "options": [
+              "To set the legal status, privileges and jurisdiction rules for foreign troops operating in a host territory",
+              "To authorise the use of force under Chapter VII of the UN Charter",
+              "To commit signatories to mutual defence if attacked",
+              "To fix the rules of origin for military equipment trade"
+            ],
+            "answer": 0,
+            "explain": "A SOFA defines how a host state's law applies to visiting forces, covering matters such as criminal jurisdiction, taxes and customs. Authorising force is a Security Council function, not a SOFA's."
+          },
+          "essay": "Should the US contribute troops to a Gaza stabilisation force, or limit itself to funding and coordination? Argue for or against."
+        },
+        {
+          "story": 4,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "Germany is a treaty ally and the largest European economy, so the US cares about the stability of its government. The Bureau of European and Eurasian Affairs and Embassy Berlin follow the story, and American engagement with the AfD would be politically sensitive. State governments do not conduct foreign policy, so formal US policy toward Berlin is unchanged.",
+          "static": "German federalism under the 1949 Basic Law: 16 Länder, state Landtage elect minister-presidents, and the Bundesrat represents state governments at federal level. Also the postwar 'Brandmauer' and militant democracy.",
+          "facts": [
+            "Germany has 16 federal states (Länder), each with its own parliament (Landtag) and government.",
+            "The Bundesrat represents the state governments in federal legislation.",
+            "Under Article 21 of the Basic Law, only the Federal Constitutional Court can ban a political party.",
+            "In 1930 Wilhelm Frick became Thuringia's interior minister, the first Nazi to hold a state ministerial post."
+          ],
+          "mcq": {
+            "question": "Which German federal body directly represents the governments of the 16 states in federal lawmaking?",
+            "options": [
+              "Bundestag",
+              "Bundesrat",
+              "Federal Constitutional Court",
+              "Bundesversammlung"
+            ],
+            "answer": 1,
+            "explain": "The Bundesrat is composed of members of state governments. The Bundestag is directly elected by voters."
+          },
+          "essay": "Should the US government engage with elected AfD officials at the state level, or keep the same distance as other mainstream parties? Argue for or against."
+        },
+        {
+          "story": 5,
+          "areas": [
+            "Economics",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "The US wants to reduce the trade deficit and curb Chinese leverage over critical minerals and technology. USTR leads trade negotiations and Section 301 actions, Commerce handles export controls and Section 232, and Treasury is involved in finance and sanctions. Congress holds the constitutional power over foreign commerce but has delegated much tariff authority to the President. The unsigned chip bill is a reminder of the presentment process.",
+          "static": "Tariffs and trade truces; Article I, Section 8 gives Congress power to regulate foreign commerce; statutory tariff authorities (Section 301, Section 232); the presentment clause (10 days, Sundays excepted).",
+          "facts": [
+            "Article I, Section 8 of the Constitution gives Congress the power to regulate commerce with foreign nations and to lay tariffs.",
+            "Section 301 of the Trade Act of 1974 lets USTR act against unfair foreign trade practices.",
+            "Section 232 of the Trade Expansion Act of 1962 allows tariffs on imports that threaten national security.",
+            "China dominates global rare-earth processing, which is why export controls are a key bargaining chip."
+          ],
+          "mcq": {
+            "question": "A bill passed by Congress is presented to the President, who neither signs nor vetoes it. If Congress remains in session, what happens after 10 days (Sundays excepted)?",
+            "options": [
+              "The bill dies automatically",
+              "The bill becomes law without the President's signature",
+              "The bill returns to Congress for a new vote",
+              "The Supreme Court must review the bill"
+            ],
+            "answer": 1,
+            "explain": "Article I, Section 7 says an unsigned bill becomes law after 10 days (Sundays excepted) unless Congress adjourns and blocks its return, which is a pocket veto."
+          },
+          "essay": "Is a short-term trade truce with China a sound strategy, or does it only postpone a harder reckoning over technology and critical minerals? Argue one side."
+        },
+        {
+          "story": 6,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "Cultural recognition is a soft-power arena where Beijing gains prestige through UNESCO. The US announced in 2025 that it would withdraw from UNESCO, with the withdrawal due to take effect at the end of 2026. The State Department's Bureau of International Organization Affairs handles US participation in such bodies. Critics say withdrawal cedes influence over UNESCO's agenda to China.",
+          "static": "UNESCO's cultural conventions: the 1972 World Heritage Convention (sites) versus the 2003 Convention for the Safeguarding of the Intangible Cultural Heritage (traditions, crafts, cuisines, practices), plus US-UNESCO membership history.",
+          "facts": [
+            "UNESCO is headquartered in Paris and was founded in 1945.",
+            "The Convention for the Safeguarding of the Intangible Cultural Heritage was adopted in 2003 and underpins the Representative List.",
+            "The US left UNESCO in 1984, rejoined in 2003, withdrew again in 2018, and rejoined in 2023.",
+            "The 2025 announcement of a further US withdrawal takes effect on 31 December 2026."
+          ],
+          "mcq": {
+            "question": "Which international instrument underpins UNESCO's Representative List of the Intangible Cultural Heritage of Humanity?",
+            "options": [
+              "1972 Convention Concerning the Protection of the World Cultural and Natural Heritage",
+              "2003 Convention for the Safeguarding of the Intangible Cultural Heritage",
+              "1954 Hague Convention for the Protection of Cultural Property in Armed Conflict",
+              "1970 Convention on illicit import and export of cultural property"
+            ],
+            "answer": 1,
+            "explain": "The 2003 Convention created the Representative List and related lists. The 1972 Convention covers World Heritage sites."
+          },
+          "essay": "Should the US remain in UNESCO to counter Chinese influence, or leave over concerns about politicisation? Argue for or against."
+        },
+        {
+          "story": 7,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "Egypt's antiquities discoveries matter to US policy through cultural diplomacy and protection of cultural property. The Cultural Property Implementation Act (1983) implements the 1970 UNESCO Convention, and the State Department, with its Cultural Property Advisory Committee, negotiates import-restriction agreements with partner countries, including Egypt.",
+          "static": "Ancient Egyptian chronology: Middle Kingdom, Second Intermediate Period (Hyksos in the Delta; Theban 17th Dynasty), New Kingdom beginning with Ahmose I, and Theban necropolis geography.",
+          "facts": [
+            "The 17th Dynasty ruled from Thebes (modern Luxor) during the Second Intermediate Period, while the Hyksos controlled the Nile Delta.",
+            "Ahmose I expelled the Hyksos and founded the 18th Dynasty, beginning the New Kingdom, around 1550 BCE.",
+            "Deir el-Bahari, on Luxor's west bank, is the site of Queen Hatshepsut's mortuary temple.",
+            "The 1970 UNESCO Convention targets illicit trafficking in cultural property; the US implemented it through the 1983 Cultural Property Implementation Act."
+          ],
+          "mcq": {
+            "question": "Which pharaoh drove out the Hyksos and founded the 18th Dynasty, beginning the New Kingdom?",
+            "options": [
+              "Ahmose I",
+              "Akhenaten",
+              "Ramesses II",
+              "Mentuhotep II"
+            ],
+            "answer": 0,
+            "explain": "Ahmose I expelled the Hyksos from Egypt and reunified it around 1550 BCE. Mentuhotep II reunified Egypt earlier, starting the Middle Kingdom."
+          },
+          "essay": "Should the US make import restrictions on antiquities stricter to deter looting, even if this burdens museums and collectors? Argue for or against."
+        }
+      ],
+      "desk": [
+        {
+          "headline": "PCE inflation eases to 3.8% as the Fed signals more rate hikes",
+          "category": "Economy",
+          "areas": [
+            "Economics",
+            "Mathematics and Statistics"
+          ],
+          "summary": "The Commerce Department reported on 23 December 2026 that November PCE prices rose 3.8% year over year, down from 3.9% in October. Core PCE rose 3.4% year over year, the largest annual rise since November 2023. Unemployment was 4%, and Q3 GDP grew at a 4.3% annual pace.",
+          "why": "The FSOT Economics area tests inflation measures, the Fed's dual mandate and the difference between headline and core indices. Revise PCE versus CPI, the Fed's 2% target and how annual percentage changes are computed.",
+          "facts": [
+            "November 2026 PCE inflation was 3.8% year over year, down from 3.9% in October.",
+            "Core PCE, which excludes food and energy, rose 3.4% from November 2025.",
+            "The unemployment rate was 4% in November 2026.",
+            "GDP grew at a 4.3% annual pace from July through September 2026."
+          ],
+          "mcq": {
+            "question": "A price index was 3.9% higher than a year earlier in October and 3.8% higher in November. What does this show?",
+            "options": [
+              "Prices fell between October and November",
+              "The annual inflation rate slowed slightly but prices were still rising",
+              "Deflation began in November",
+              "The index fell by 0.1% over the year"
+            ],
+            "answer": 1,
+            "explain": "A year-over-year rate of 3.8% still means prices are higher than a year earlier. Only the pace of increase slowed, by 0.1 percentage point."
+          },
+          "sources": [
+            {
+              "name": "WSMV (AP report), Dec 23, 2026",
+              "url": "https://www.wsmv.com/2026/12/23/inflation-eases-slightly-prices-remain-high-fed-signals-more-rate-hikes/?outputType=amp"
+            }
+          ]
+        },
+        {
+          "headline": "FOMC raises federal funds target range to 4 to 4-1/4 percent",
+          "category": "Economy",
+          "areas": [
+            "Economics",
+            "U.S. Government, History, and Society"
+          ],
+          "summary": "On 9 December 2026 the Federal Open Market Committee voted 12-0 to raise the target range for the federal funds rate by 1/4 percentage point, to 4 to 4-1/4 percent. The statement describes activity as expanding at a strong pace and inflation as elevated. This is the policy backdrop to the PCE report.",
+          "why": "The FSOT can test the Fed's structure, its dual mandate and how the FOMC uses interest rates. Revise the Fed's tools and contractionary versus expansionary policy.",
+          "facts": [
+            "The FOMC vote on 9 December 2026 was 12-0.",
+            "The target range was raised by 1/4 percentage point to 4 to 4-1/4 percent.",
+            "The Fed's inflation goal is 2 percent.",
+            "The statement says inflation remains elevated."
+          ],
+          "mcq": {
+            "question": "Why would the FOMC raise the federal funds target range while inflation is elevated?",
+            "options": [
+              "To make borrowing cheaper and stimulate spending",
+              "To make borrowing costlier and reduce inflationary pressure",
+              "To increase the federal budget deficit",
+              "To weaken the dollar deliberately"
+            ],
+            "answer": 1,
+            "explain": "Higher policy rates raise borrowing costs, cool demand and help bring inflation back toward the 2% goal."
+          },
+          "sources": [
+            {
+              "name": "Federal Reserve press release, Dec 9, 2026",
+              "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+            }
+          ]
+        },
+        {
+          "headline": "US and China extend trade truce six months to July 10, 2027",
+          "category": "Foreign policy",
+          "areas": [
+            "Economics",
+            "World History and Geography"
+          ],
+          "summary": "On 23 December 2026 the administration announced that the US-China trade truce would be extended six months, to 10 July 2027. It had been due to expire on 10 January 2027. Under the truce both sides keep tariffs low and ease export restrictions, including on rare earths.",
+          "why": "Trade diplomacy with China is central to US foreign and economic policy and a frequent FSOT topic. Revise tariffs, export controls, rare earths and the supply-chain implications of the Busan truce.",
+          "facts": [
+            "The extension runs to 10 July 2027.",
+            "The previous deadline was 10 January 2027.",
+            "The original truce was agreed in Busan, South Korea, in late 2025.",
+            "Bessent and Greer said the extension avoids unnecessary disruption to the economy."
+          ],
+          "mcq": {
+            "question": "Roughly how long is the extension of the US-China trade truce announced on 23 December 2026?",
+            "options": [
+              "Three months",
+              "Six months",
+              "Twelve months",
+              "Eighteen months"
+            ],
+            "answer": 1,
+            "explain": "The truce moved from 10 January 2027 to 10 July 2027, which is six months."
+          },
+          "sources": [
+            {
+              "name": "ABC News (AP wire)",
+              "url": "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848"
+            },
+            {
+              "name": "BNN Bloomberg, Dec 23, 2026",
+              "url": "https://www.bnnbloomberg.ca/business/international/2026/12/23/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/"
+            }
+          ]
+        },
+        {
+          "headline": "Congress passes stopgap bill funding government through March 19",
+          "category": "Government",
+          "areas": [
+            "U.S. Government, History, and Society"
+          ],
+          "summary": "The Senate voted 82-14 on 11 December 2026 to approve the House-passed stopgap, averting a shutdown. It extends most funding at current levels for three months and gives full-year funding for veterans affairs, military construction and the legislative branch. It did not include the Iran war supplemental sought by the White House.",
+          "why": "The FSOT tests the appropriations process, Congress's power of the purse and shutdown mechanics. Revise continuing resolutions versus full-year appropriations and Article I, Section 9.",
+          "facts": [
+            "The Senate vote was 82-14 on 11 December 2026.",
+            "The House passed its measure 344-74 earlier that week.",
+            "The stopgap runs through 19 March 2027.",
+            "It excluded a defense supplemental for the Iran war."
+          ],
+          "mcq": {
+            "question": "Which constitutional power is exercised when Congress passes appropriations bills?",
+            "options": [
+              "The war power",
+              "The power of the purse",
+              "The treaty power",
+              "The impeachment power"
+            ],
+            "answer": 1,
+            "explain": "Article I gives Congress the power of the purse; federal spending requires appropriations."
+          },
+          "sources": [
+            {
+              "name": "NPR via KUOW, Dec 11, 2026",
+              "url": "https://www.kuow.org/npr-news/2026-12-11/senate-passes-stopgap-bill-to-extend-government-funding-averting-a-shutdown"
+            },
+            {
+              "name": "Korea Times",
+              "url": "https://koreatimes.co.kr/world/20261212/us-congress-passes-funding-bill-to-avert-christmas-shutdown"
+            }
+          ]
+        }
+      ],
+      "notes": "Little news from the last 48 hours was available, so some items are from earlier in December (the Fed decision on 9 December and the stopgap funding bill on 11 December) and are included as policy background. Items not confirmed against a source were left out."
+    }
+  },
+  "counsel": {
+    "overview": "Almost every story today is a temporary arrangement made without a settlement behind it. Holiday truces in Ukraine and a six-month extension of the US-China trade truce buy time, while the Hormuz transit-fee dispute and the Gaza stabilisation force remain unresolved. In Germany, the AfD's election as state premier in Saxony-Anhalt shows a long-held political taboo giving way. Culture and archaeology supply the day's more settled news, with Chinese cuisine's UNESCO listing and an intact Egyptian tomb. Taken together, the pattern is deadlines extended and hard questions deferred.",
+    "omens": [
+      {
+        "title": "Pauses are not settlements",
+        "detail": "Stories 1, 2 and 5: the Ukraine holiday truces, the contested Hormuz claims and the trade truce extended to 10 July 2027 all postpone the core disputes over guarantees, transit and technology controls."
+      },
+      {
+        "title": "Forces and mandates lag the ceasefires",
+        "detail": "Stories 2 and 3: the Gaza stabilisation force has not deployed and the Hormuz dispute turns on who controls transit, so the practical arrangements trail the political announcements."
+      },
+      {
+        "title": "Taboos give way",
+        "detail": "Story 4 with Story 1: the AfD's government in Saxony-Anhalt breaks the post-1945 firewall, as the Ukraine talks test whether positions held for years can shift."
+      },
+      {
+        "title": "Heritage as soft power",
+        "detail": "Stories 6 and 7: China's 46 UNESCO entries and Egypt's publicised tomb discovery show states using the past to build prestige and attract attention."
+      }
+    ],
+    "method": "Huginn searched today's news first. Muninn then flew one memory flight per story, in parallel, to find what led up to it, while the UPSC and FSOT researchers wrote exam lenses and desks. Odin's counsel combines both ravens' reports. The ravens use live web search, so check early figures against the linked sources."
+  }
+}
