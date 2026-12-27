@@ -1,0 +1,1180 @@
+{
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T00:35:09Z",
+ "huginn": {
+  "date": "2026-12-27",
+  "overview": "The world is ending 2026 in a hard-edged mood. The US-Israel war on Iran has become an energy and economic siege. The Gaza ceasefire holds only loosely while an international force waits to deploy. Ukraine talks drift without a date for the next round. Great-power diplomacy, from the Trump-Xi dinner to Japan's rearmament, is shaped by disputes over Taiwan, chips and burden-sharing. In culture and history, Chinese cuisine's UNESCO listing and an intact 3,500-year-old Egyptian tomb are the standout items.",
+  "stories": [
+   {
+    "headline": "Iran, under war and blockade, shuts government and cuts household power to save fuel",
+    "category": "geopolitics",
+    "region": "Middle East",
+    "summary": "Iran declared a nationwide public holiday on 9 December to conserve fuel. Officials have also announced about two hours of scheduled daily household power cuts this winter, and schools and universities have moved online. Washington announced new sanctions on Iran's petroleum and petrochemical trade on 18 December. Reports say a car bomb killed two people at Safadasht, west of Tehran, on 20 December.",
+    "analysis": "The war began on 28 February with US and Israeli strikes, and reports say Supreme Leader Ali Khamenei was killed. It has since become a contest over energy: naval pressure and sanctions are squeezing Iran's gas and fuel supply just as winter demand peaks. Al Jazeera analysts say the US and Israel may now lean on sanctions, assassinations and sabotage rather than large-scale strikes. The IEA's Fatih Birol argues the war has permanently reshaped global energy markets. For UPSC purposes, note the Hormuz chokepoint and its effect on India's oil imports.",
+    "watch": "Whether winter gas shortages trigger domestic unrest in Iran, or push Tehran toward talks or escalation.",
+    "sources": [
+     {
+      "name": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/markets/oil/2026/12/09/iran-shuts-government-to-conserve-fuel-as-war-strains-energy-supplies/"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran"
+     },
+     {
+      "name": "SCMP",
+      "url": "https://scmp.com/news/world/middle-east/article/3377465/iran-shuts-government-conserve-fuel-war-strains-energy-supplies"
+     }
+    ]
+   },
+   {
+    "headline": "Gaza stabilisation force due to deploy by February as ceasefire violations mount",
+    "category": "geopolitics",
+    "region": "Middle East",
+    "summary": "A Board of Peace official said the International Stabilisation Force should deploy to Gaza by February 2027, starting in Rafah. Israel has signed the Status of Forces Agreement for the force. Morocco, Kosovo and Albania have formal agreements with the Board, and Washington says no US troops will go in. The IDF reported 33 ceasefire violations between 25 November and 22 December, and Al Jazeera cites at least 1,700 Palestinians killed since the truce began.",
+    "analysis": "The force is the main bridge between the ceasefire and the harder phases: Hamas disarmament, Israeli withdrawal and a new Palestinian police force. Board envoy Nickolay Mladenov told the UN that both Hamas and Israel share blame for the delays. Contributor countries are cautious because they do not want to fight Hamas. The deployment also depends on Israel's new government agreeing to empower the Board.",
+    "watch": "Which countries actually commit troops, and whether Hamas disarmament begins before the force arrives.",
+    "sources": [
+     {
+      "name": "Al Jazeera",
+      "url": "https://aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official"
+     },
+     {
+      "name": "The Defense Post",
+      "url": "https://thedefensepost.com/2026/12/23/gaza-stabilization-force-guide/"
+     },
+     {
+      "name": "Long War Journal",
+      "url": "https://www.longwarjournal.org/archives/2026/12/new-israeli-pm-moves-to-empower-gaza-board-of-peace-idf-reports-33-ceasefire-violations-nov-25-to-dec-22.php"
+     }
+    ]
+   },
+   {
+    "headline": "Ukraine, US and Europe seek a common line while Russia talks stall",
+    "category": "geopolitics",
+    "region": "Europe",
+    "summary": "Officials from Ukraine, the US and Europe met around 9-10 December to discuss how to advance a settlement, security guarantees and reconstruction. The last US-mediated round with Russia, in Abu Dhabi on 10-11 November, ended without a breakthrough but with an agreement on a large prisoner exchange. Jared Kushner has said significant challenges remain, and no date has been set for the next round.",
+    "analysis": "The war's diplomacy now runs on two tracks: Western allies coordinating their position, and US-brokered contacts with Moscow. Europe is working on a sanctions snapback mechanism and security guarantees, while Washington has voiced frustration with Kyiv. Russia gains from a slow process because it keeps pressing on the front. The gap on territory and guarantees is the core obstacle.",
+    "watch": "Whether a new trilateral round is scheduled, likely in Abu Dhabi, in early 2027.",
+    "sources": [
+     {
+      "name": "Al Jazeera",
+      "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+     },
+     {
+      "name": "The Star (Reuters)",
+      "url": "https://www.thestar.com.my/news/world/2026/12/10/ukraine-us-and-european-negotiators-discuss-further-peace-talks-security-guarantees"
+     },
+     {
+      "name": "Times Free Press (AP)",
+      "url": "https://www.timesfreepress.com/news/2026/nov/11/russia-and-ukraine-agree-to-a-large-prisoner-exchange-as-talks-end-with-no-major-breakthrough/"
+     }
+    ]
+   },
+   {
+    "headline": "Trump-Xi Doral dinner leaves Taiwan and chip-export accounts in dispute",
+    "category": "geopolitics",
+    "region": "East Asia / US",
+    "summary": "Trump hosted Xi Jinping for a roughly 2.5-hour private dinner at Trump National Doral on 15 December, at the close of the G20 summit in Florida. Beijing's readout said Trump told Xi the US does not support the views and actions of the Taiwan leader. Trump later said Taiwan hardly came up, and a US official said US policy and chip-export restrictions had not changed. AP found little substance came out of their meetings.",
+    "analysis": "The mismatched readouts show how Beijing uses summit language to pull Washington toward its Taiwan formula, while Washington keeps ambiguity. Reports also suggest Trump signalled openness to more chip exports to China. That worries Taiwan and US hawks, because Taiwan has a reported $29.7 billion backlog of undelivered US arms. Taiwan's defence ministry recorded 294 PLA sorties in November.",
+    "watch": "Any White House statement clarifying Taiwan wording, and any change in chip-export licensing.",
+    "sources": [
+     {
+      "name": "SCMP",
+      "url": "https://scmp.com/news/china/diplomacy/article/3378269/xi-trump-talk-chip-exports-and-taiwan-dinner-our-g20-takeaways"
+     },
+     {
+      "name": "Radio Free Asia",
+      "url": "https://rfa.org/english/china/2026/12/16/china-trump-taiwan-leader-action/"
+     },
+     {
+      "name": "Korea Times (AP)",
+      "url": "https://koreatimes.co.kr/world/20261216/trump-gives-xi-vip-treatment-at-g20-but-little-substance-followed-meetings"
+     }
+    ]
+   },
+   {
+    "headline": "Japan's $410 billion five-year defence plan draws US pressure to do more",
+    "category": "geopolitics",
+    "region": "East Asia",
+    "summary": "Prime Minister Sanae Takaichi's government set out a five-year defence plan of 66.3 trillion yen (about $410 billion) in mid-December, about 54% more than the previous plan. It still averages roughly 1.9% of GDP, well short of the 3.5% Washington is urging allies to reach. Takaichi has not ruled out corporate tax rises to pay for it, and a weak yen and tax cuts complicate funding.",
+    "analysis": "Japan is moving further from its postwar restraint, driven by China's military growth, North Korea and US demands for burden-sharing. The sum is large but falls short of the 80 trillion yen some in the ruling LDP and the US wanted, which shows the limits set by public finances. It also bears on India, since Japan is a Quad partner and a major investor in Indian infrastructure.",
+    "watch": "How Takaichi pays for the plan, and whether Washington accepts 1.9% of GDP as enough.",
+    "sources": [
+     {
+      "name": "Internazionale (Reuters)",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/11/japan-sets-410-billion-defence-plan-as-us-presses-allies-for-more"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china"
+     },
+     {
+      "name": "CSIS",
+      "url": "https://www.csis.org/analysis/new-defense-budget-expands-japans-buildup-highlights-domestic-constraints"
+     }
+    ]
+   },
+   {
+    "headline": "Chinese cuisine enters UNESCO's intangible heritage list",
+    "category": "culture",
+    "region": "East Asia / Global",
+    "summary": "UNESCO's Intergovernmental Committee, meeting in Xiamen from 30 November to 5 December, inscribed Chinese cuisine on the Representative List of the Intangible Cultural Heritage of Humanity on 1 December. The session added 60 elements across the lists, including 56 to the Representative List. Other additions reported include Arabic oud, Barbadian road tennis and Guatemala and Panama's pilgrimage to the Black Christ of Esquipulas.",
+    "analysis": "Intangible heritage covers living practices, knowledge and skills, not monuments, under the 2003 Convention. Hosting the session gave China a showcase for food as soft power. Inscriptions also serve as diplomatic prestige, and several are joint nominations by neighbouring states. Whether any Indian element was inscribed at this session was not confirmed.",
+    "watch": "The next nominations cycle, and whether other cuisines follow.",
+    "sources": [
+     {
+      "name": "UNESCO ICH decision 21.COM 7.B.47",
+      "url": "https://ich.unesco.org/en/decisions/21.COM/7.B.47"
+     },
+     {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/05/unesco-adds-60-elements-to-intangible-cultural-heritage-lists"
+     },
+     {
+      "name": "SCMP",
+      "url": "https://www.scmp.com/lifestyle/chinese-culture/article/3376592/chinese-cuisine-joins-unescos-top-table-intangible-cultural-heritage-list"
+     }
+    ]
+   },
+   {
+    "headline": "Intact tomb of 17th Dynasty governor Teti-Nefer found near Hatshepsut's temple",
+    "category": "history",
+    "region": "Egypt",
+    "summary": "Egypt announced in mid-December the discovery of the intact tomb of Teti-Nefer, a haty-a (local governor) of the 17th Dynasty, at East Asasif on Luxor's west bank. A joint mission of the Supreme Council of Antiquities and the Zahi Hawass Foundation found a feather-patterned rishi coffin, four canopic jars and wooden furniture including a bed frame and a chair. The finds are due to be displayed at the Egyptian Museum.",
+    "analysis": "The 17th Dynasty (about 1580-1550 BCE) was the Theban line that fought the Hyksos and set up the New Kingdom. Intact provincial burials are rare, so this one can show how officials lived and were buried in that transition. The tomb lies near Hatshepsut's temple, which was built about a century later. Egypt also uses such announcements to support tourism and the Grand Egyptian Museum.",
+    "watch": "Publication of the tomb's inscriptions, which may reveal which city he governed and under which king.",
+    "sources": [
+     {
+      "name": "Archaeology magazine",
+      "url": "https://archaeology.org/news/2026/12/15/local-governors-tomb-uncovered-in-egypt/"
+     },
+     {
+      "name": "Greek Reporter",
+      "url": "https://greekreporter.com/2026/12/15/tomb-teti-nefer-rare-egyptian-burial-treasures/"
+     },
+     {
+      "name": "The History Blog",
+      "url": "https://www.thehistoryblog.com/archives/date/2026/12/13"
+     }
+    ]
+   }
+  ],
+  "threads_to_watch": [
+   "Iran winter energy crisis and sanctions",
+   "Gaza stabilisation force deployment in February",
+   "Hamas disarmament verification",
+   "Next Russia-Ukraine round in Abu Dhabi",
+   "Trump-Xi Taiwan wording and chip exports",
+   "Japan defence financing and tax rises",
+   "Sudan: Burhan rejects truce unless the RSF disarms",
+   "UNESCO 2026 inscriptions and Indian nominations"
+  ],
+  "notes": "Few reports were dated exactly 27 December, so most stories come from 9-23 December and are included because they are still developing. Details rest on search summaries rather than full articles. Some Iran sources gave inconsistent dates, so the war's start date and reports of Khamenei's death should be checked against primary sources. Coverage of Africa, Latin America, South Asia and the Sahel was thin."
+ },
+ "muninn": {
+  "date": "2026-12-26",
+  "overview": "Several of today's stories are about systems under strain without a settlement. Iran is squeezed by blockade and Gaza has a ceasefire but no force on the ground. Ukraine talks are stuck on territory, and Washington and Beijing are describing the same dinner differently. Japan's rearmament and China's cultural and diplomatic assertiveness show the wider rebalancing of Asia.",
+  "on_this_day": {
+   "year": "1979",
+   "event": "On 27 Dec 1979 Soviet forces stormed the presidential palace in Kabul, killing Afghan leader Hafizullah Amin, as the Soviet invasion of Afghanistan got under way.",
+   "why_it_matters": "It is a reminder that outside powers often enter a country expecting a short operation and stay for years. That echoes today's stabilisation force in Gaza and the stalled Ukraine war."
+  },
+  "memories": [
+   {
+    "story": 1,
+    "yesterday": "Iran ordered another nationwide government shutdown on 22 December, after earlier closures in the month. Officials first cited a flu outbreak, but the shutdowns are also meant to save energy. The energy ministry has scheduled about two hours of household power cuts a day this winter, and may extend them if gas for power plants runs short.",
+    "backstory": "The war began on 28 Feb 2026 with US-Israeli strikes. A US naval blockade then choked Iran's crude exports and the government revenue they provide. Iran has long had a structural gas and power deficit, with winter shortages and office closures in earlier years, but war damage and lost oil income have made it much worse. Fuel stocks at power plants have fallen sharply, and further US sanctions were announced on 18 Dec. Analysts expect a large revenue gap in the budget for March 2027 to March 2028.",
+    "precedent": "Iran in the 1980s tanker war and the 2012-13 oil-embargo years also had to ration under pressure on its oil exports, yet the state survived both. The lesson is that economic strangulation raises the cost of war for ordinary people much faster than it forces political change.",
+    "timeline": [
+     {
+      "date": "2026-02-28",
+      "event": "US-Israeli strikes begin the war on Iran"
+     },
+     {
+      "date": "2026-11-25",
+      "event": "Al Jazeera reports Iran rationing electricity under sanctions and blockade"
+     },
+     {
+      "date": "2026-12-09",
+      "event": "Nationwide government shutdown to save fuel"
+     },
+     {
+      "date": "2026-12-18",
+      "event": "New US sanctions announced"
+     },
+     {
+      "date": "2026-12-22",
+      "event": "Another shutdown; 2-hour daily household power cuts planned"
+     }
+    ],
+    "sources": [
+     {
+      "name": "Al Jazeera: Iran undergoes another shutdown",
+      "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak"
+     },
+     {
+      "name": "Al Jazeera: How severe is Iran's energy crisis",
+      "url": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in"
+     },
+     {
+      "name": "Al Jazeera: Iran rations electricity",
+      "url": "https://aljazeera.com/features/2026/11/25/iran-rations-electricity-how-deeply-are-us-sanctions-blockade-biting"
+     }
+    ]
+   },
+   {
+    "story": 2,
+    "yesterday": "The Gaza stabilisation force still has no troops inside Gaza. Its US commander said in early December that up to 500 troops could enter within 60 days, starting in a narrow area of Rafah. The IDF reports 33 ceasefire violations between 25 Nov and 22 Dec, and Hamas disarmament and Israeli withdrawal remain unresolved.",
+    "backstory": "The October 2025 ceasefire under Trump's plan created a Board of Peace and an International Stabilization Force. UN Security Council Resolution 2803 gave it a mandate. Israel's cabinet approved only a limited pilot deployment, reportedly with conditions on which countries may contribute. The Board of Peace says it has agreements with Morocco, Kosovo and Albania, and talks with other countries continue. The Palestinian technocratic committee says it will take over Gaza only after the Security Council approves the force and Israel fully withdraws. The US commands the force but says it will send no American troops.",
+    "precedent": "The Multinational Force in Lebanon in 1982-84 entered a ceasefire that had not settled its core disputes and was hit by the 1983 Beirut barracks bombing. It shows that peacekeepers sent without agreement among the parties tend to become targets rather than guarantors.",
+    "timeline": [
+     {
+      "date": "2025-10",
+      "event": "Gaza ceasefire under the Trump plan"
+     },
+     {
+      "date": "2025-11",
+      "event": "UNSC Resolution 2803 backs the Board of Peace and stabilisation force"
+     },
+     {
+      "date": "2026-07",
+      "event": "Israel approves a limited stabilisation force deployment in Rafah"
+     },
+     {
+      "date": "2026-12-03",
+      "event": "US commander says up to 500 troops could deploy within 60 days"
+     },
+     {
+      "date": "2026-12-22",
+      "event": "End of the IDF count of 33 violations since 25 Nov"
+     }
+    ],
+    "sources": [
+     {
+      "name": "Military Times: US general outlines Gaza peacekeeping deployment",
+      "url": "https://militarytimes.com/news/2026/12/03/us-general-outlines-gaza-peacekeeping-deployment-of-500-troops"
+     },
+     {
+      "name": "Defense Post: Gaza stabilization force guide",
+      "url": "https://thedefensepost.com/2026/12/23/gaza-stabilization-force-guide/"
+     },
+     {
+      "name": "Al Jazeera: Israel's approval of limited Gaza force",
+      "url": "https://www.aljazeera.com/news/2026/7/27/israels-approval-of-limited-gaza-force-a-calculated-manoeuvre-experts-say"
+     }
+    ]
+   },
+   {
+    "story": 3,
+    "yesterday": "Ukrainian, US and European officials met on 9-10 Dec to try to align positions before the next contact with Moscow. Talks with Russia have stalled over territory.",
+    "backstory": "US-brokered trilateral talks began in Abu Dhabi in January 2026, with a second round in February. Territory, especially Moscow's demand for the Donbas, has been the main obstacle. A further Abu Dhabi round in November, with a prisoner exchange, was the first US-mediated meeting in some time. Washington has pushed for a deal, and Kyiv and the European capitals worry about security guarantees and about terms being set over their heads.",
+    "precedent": "The 1953 Korean armistice talks lasted two years while fighting continued, because each side tried to improve its position on the ground during the negotiations. It suggests that talks can run alongside war for a long time when territory is the central issue.",
+    "timeline": [
+     {
+      "date": "2026-01-23",
+      "event": "First trilateral talks in Abu Dhabi end with no breakthrough"
+     },
+     {
+      "date": "2026-02-04",
+      "event": "Second round opens in Abu Dhabi"
+     },
+     {
+      "date": "2026-11",
+      "event": "Further Abu Dhabi round and prisoner exchange"
+     },
+     {
+      "date": "2026-12-09",
+      "event": "US-Ukraine-European consultations begin"
+     }
+    ],
+    "sources": [
+     {
+      "name": "Al Jazeera: US-brokered talks close with no breakthrough",
+      "url": "https://www.aljazeera.com/news/2026/1/24/us-brokered-talks-on-ukraine-close-with-no-breakthrough"
+     },
+     {
+      "name": "Al Jazeera: second round in Abu Dhabi",
+      "url": "https://aljazeera.com/news/2026/2/4/russia-ukraine-war-second-round-of-peace-talks-set-to-begin-in-abu-dhabi"
+     },
+     {
+      "name": "Times Free Press: talks in Abu Dhabi",
+      "url": "https://www.timesfreepress.com/news/2026/nov/10/russia-and-ukraine-hold-nearly-4-hours-of-us-mediated-talks-in-abu-dhabi/"
+     }
+    ]
+   },
+   {
+    "story": 4,
+    "yesterday": "After the 15 Dec dinner, Beijing said Trump told Xi the US is willing to export more chips to China and does not support the Taiwan leader's views and actions. A US official denied that policy on Taiwan or chip controls had changed.",
+    "backstory": "The private dinner at Trump National Doral closed the G20 summit and lasted about two and a half hours. Xi was the only foreign leader Trump hosted privately. Little substance came out of the summit's four meetings, apart from a possible extension of a trade truce due to expire next month. Taiwan says it is in close contact with Washington.",
+    "precedent": "The 1972 Shanghai Communique let each side state its own position on Taiwan, and the ambiguity lasted decades. Readouts that differ in public can be a deliberate way to avoid a break.",
+    "timeline": [
+     {
+      "date": "2026-12-15",
+      "event": "Trump-Xi private dinner; competing readouts follow"
+     },
+     {
+      "date": "2027-01",
+      "event": "Trade truce due to expire"
+     }
+    ],
+    "sources": [
+     {
+      "name": "SCMP: Xi, Trump talk chip exports and Taiwan",
+      "url": "https://scmp.com/news/china/diplomacy/article/3378269/xi-trump-talk-chip-exports-and-taiwan-dinner-our-g20-takeaways"
+     },
+     {
+      "name": "AP via Boston 25: little substance followed",
+      "url": "https://www.boston25news.com/news/politics/trump-gives-xi-vip/OZVZRBTSG452LLZSWUFAASRQOM/"
+     },
+     {
+      "name": "Fox News: China says Trump told Xi US willing to export more chips",
+      "url": "https://www.foxnews.com/politics/china-says-trump-told-xi-us-willing-export-more-chips.amp"
+     }
+    ]
+   },
+   {
+    "story": 5,
+    "yesterday": "Takaichi announced the roughly 66.3 trillion yen plan around 11-12 Dec. It covers FY2027-2031, and one outlet dates the formal cabinet approval to 18 Dec. The US wants Japan to spend more.",
+    "backstory": "The plan is more than 50 percent above the current 43 trillion yen five-year plan. The documents name China as the greatest threat, and a nuclear-submarine study was reported alongside them. It is a planning framework, not an appropriation. It follows the 2022 decision to double defence spending toward 2 percent of GDP. Washington has asked allies to reach 3.5 percent.",
+    "precedent": "Germany's 'Zeitenwende' announced in February 2022 was a one-off special fund that reset a long-held policy and then became a sustained rearmament debate. Japan's step is similar in scale, but it builds on a pacifist constitution.",
+    "timeline": [
+     {
+      "date": "2022-12",
+      "event": "Japan adopts plan to double defence spending"
+     },
+     {
+      "date": "2026-12-11",
+      "event": "Takaichi's government announces the plan (reports differ on the exact date)"
+     },
+     {
+      "date": "2026-12-18",
+      "event": "Cabinet approval, per one outlet"
+     }
+    ],
+    "sources": [
+     {
+      "name": "PBS: Japan's cabinet approves record defense budget",
+      "url": "https://www.pbs.org/newshour/world/japans-cabinet-approves-record-defense-budget-aiming-to-deter-china-as-tensions-grow"
+     },
+     {
+      "name": "Korea Times: Japan announces record defense spending",
+      "url": "https://koreatimes.co.kr/world/20261212/japan-announces-record-defense-spending-to-build-up-its-military"
+     },
+     {
+      "name": "Nation Thailand: PM Takaichi announces plan",
+      "url": "https://www.nationthailand.com/news/world/40074565"
+     }
+    ]
+   },
+   {
+    "story": 6,
+    "yesterday": "UNESCO's committee inscribed Chinese cuisine on 1 Dec, with the decision text listing it as knowledge and practices on preparing and enjoying food. The session was in Xiamen.",
+    "backstory": "China holds 46 items across UNESCO's intangible heritage lists, the most of any country. Earlier Chinese listings include traditional tea-processing techniques in 2022 and Spring Festival in 2024. Past UNESCO food listings include French gastronomic meal (2010), Mediterranean diet (2013) and Korean kimjang (2013). The same session also added the Arabic oud tradition.",
+    "precedent": "The 2010 listing of the French gastronomic meal showed that a cuisine can be named as a social practice rather than as recipes. It also gives national food a soft-power value.",
+    "timeline": [
+     {
+      "date": "2010",
+      "event": "French gastronomic meal inscribed"
+     },
+     {
+      "date": "2022",
+      "event": "Tea-processing techniques inscribed"
+     },
+     {
+      "date": "2024",
+      "event": "Spring Festival inscribed"
+     },
+     {
+      "date": "2026-12-01",
+      "event": "Chinese cuisine inscribed at Xiamen (21.COM 7.B.47)"
+     }
+    ],
+    "sources": [
+     {
+      "name": "UNESCO decision 21.COM 7.B.47",
+      "url": "https://ich.unesco.org/en/decisions/21.COM/7.B.47"
+     },
+     {
+      "name": "People's Daily: Chinese cuisine enters UNESCO list",
+      "url": "https://en.people.cn/n3/2026/1202/c90000-20525085.html"
+     },
+     {
+      "name": "SCMP: Chinese cuisine joins UNESCO list",
+      "url": "https://www.scmp.com/lifestyle/chinese-culture/article/3376592/chinese-cuisine-joins-unescos-top-table-intangible-cultural-heritage-list"
+     }
+    ]
+   },
+   {
+    "story": 7,
+    "yesterday": "Egypt's Ministry of Tourism and Antiquities announced the tomb on 12 Dec. The finds were moved to the Egyptian Museum in Cairo for conservation and a future exhibition.",
+    "backstory": "A joint mission of the Supreme Council of Antiquities and the Zahi Hawass Foundation found it in the East Asasif necropolis, near Hatshepsut's temple at Deir el-Bahari. Excavation there began in October 2022. Inscriptions name the owner as the local governor (haty-a) Teti-Nefer. A rock-cut shaft leads to a square chamber, with the burial chamber off its western wall. The mummy lay in a feather-patterned (rishi) coffin damaged by moisture. The finds include a wooden bathing seat, a wooden chair, an offering table and four canopic jars.",
+    "precedent": "Howard Carter's 1922 discovery of Tutankhamun's tomb showed how a largely intact burial can transform understanding of an era. This one is far smaller, but intact 17th Dynasty burials are rare, and the period was one of Theban resistance to the Hyksos.",
+    "timeline": [
+     {
+      "date": "2022-10",
+      "event": "Excavation at East Asasif begins"
+     },
+     {
+      "date": "2026-12-12",
+      "event": "Ministry announces the Teti-Nefer tomb"
+     },
+     {
+      "date": "2026-12-15",
+      "event": "International coverage of the finds"
+     }
+    ],
+    "sources": [
+     {
+      "name": "The History Blog: Fully furnished tomb",
+      "url": "https://www.thehistoryblog.com/archives/date/2026/12/13"
+     },
+     {
+      "name": "Archaeology Magazine: tomb of Egyptian governor",
+      "url": "https://archaeologymag.com/2026/12/tomb-of-egyptian-governor-near-hatshepsuts-temple/"
+     },
+     {
+      "name": "Greek Reporter: Tomb of Teti Nefer",
+      "url": "https://greekreporter.com/2026/12/15/tomb-teti-nefer-rare-egyptian-burial-treasures/"
+     }
+    ]
+   }
+  ],
+  "notes": "Reports disagree on some dates: Japan's plan is dated 11-12 December (announcement) and 18 December (cabinet, one outlet), and the November Abu Dhabi round could not be fully confirmed. The 33 IDF violations and the 18 December sanctions date come from Huginn's reporting. Dates for the Gaza ceasefire and Resolution 2803, the 2022 Japan plan, and the historical precedents come from general knowledge rather than today's searches. Dating of the Teti-Nefer tomb varies by source (roughly 1635-1550 or 1580-1550 BCE)."
+ },
+ "exam": {
+  "upsc": {
+   "lenses": [
+    {
+     "story": 1,
+     "papers": [
+      "GS2",
+      "GS3",
+      "Prelims"
+     ],
+     "topics": [
+      "Effect of policies and politics of developed and developing countries on India's interests",
+      "Infrastructure: Energy",
+      "Indian Diaspora and West Asia relations"
+     ],
+     "angle": "Iran sits next to the Strait of Hormuz, through which a large share of India's crude and LNG passes. Prolonged war and blockade raise oil prices, freight and insurance costs, and put the Chabahar connectivity project at risk. Indian diaspora safety and remittances from the wider Gulf are secondary exposures.",
+     "static": "Energy security: India's import dependence, Strategic Petroleum Reserves (ISPRL), Strait of Hormuz chokepoint, Chabahar port and the INSTC, and the sanctions regime (secondary sanctions).",
+     "facts": [
+      "About one-fifth of global oil consumption transits the Strait of Hormuz, which links the Persian Gulf to the Gulf of Oman.",
+      "India imports roughly 85 percent of its crude oil requirement, so Gulf disruptions feed directly into its import bill and inflation.",
+      "India's SPR caves are at Visakhapatnam, Mangaluru and Padur, with a combined capacity of about 5.33 million tonnes.",
+      "Chabahar is on Iran's Makran coast and gives India sea access to Afghanistan and Central Asia bypassing Pakistan."
+     ],
+     "mcq": {
+      "question": "Which one of the following correctly lists the locations of India's operational Strategic Petroleum Reserve (SPR) facilities?",
+      "options": [
+       "Visakhapatnam, Mangaluru and Padur",
+       "Mumbai, Kandla and Haldia",
+       "Jamnagar, Kochi and Paradip",
+       "Visakhapatnam, Kandla and Haldia"
+      ],
+      "answer": 0,
+      "explain": "India's SPR underground rock caverns, managed by Indian Strategic Petroleum Reserves Ltd, are at Visakhapatnam (Andhra Pradesh) and Mangaluru and Padur (Karnataka). The other lists include sites that have no SPR caverns."
+     },
+     "mains": "West Asian conflicts expose the vulnerability of India's energy security. Examine how a prolonged Iran war and blockade affects India's economy and strategic interests, and suggest a medium-term response. (150 words)"
+    },
+    {
+     "story": 2,
+     "papers": [
+      "GS2",
+      "Prelims"
+     ],
+     "topics": [
+      "Effect of policies and politics of developed and developing countries on India's interests",
+      "Important International institutions, agencies and fora, their structure, mandate",
+      "India and its neighbourhood relations (West Asia)"
+     ],
+     "angle": "India has backed a two-state solution and is a big contributor to UN peacekeeping, so the design and mandate of any Gaza stabilisation force bears on its diplomacy. A durable ceasefire also protects the India-Middle East-Europe Economic Corridor, Red Sea shipping and Indian workers in the region. Whether India contributes troops is an open policy question.",
+     "static": "UN peacekeeping versus ad hoc multinational forces; UNSC Resolution 2803 (Nov 2025) endorsing the Gaza peace plan and Board of Peace; India's Palestine policy; Rafah crossing.",
+     "facts": [
+      "India recognised the State of Palestine in November 1988 and opened a representative office in Gaza in 1996, later moved to Ramallah.",
+      "Rafah is the Gaza Strip's crossing with Egypt, and it is central to aid flows and movement of people.",
+      "UNSC Resolution 2803, adopted in November 2025, endorsed the Gaza peace plan and authorised an International Stabilisation Force.",
+      "India supports a negotiated two-state solution with a sovereign, viable Palestine living alongside a secure Israel."
+     ],
+     "mcq": {
+      "question": "In which year did India formally recognise the State of Palestine?",
+      "options": [
+       "1947",
+       "1950",
+       "1988",
+       "1992"
+      ],
+      "answer": 2,
+      "explain": "India recognised Palestine in 1988, soon after the PLO's declaration of statehood. In 1992 India established full diplomatic relations with Israel, and in 1950 it recognised Israel."
+     },
+     "mains": "Critically evaluate India's balancing approach towards the Israel-Palestine conflict. What role can India play in post-war Gaza stabilisation and reconstruction? (250 words)"
+    },
+    {
+     "story": 3,
+     "papers": [
+      "GS2",
+      "Prelims"
+     ],
+     "topics": [
+      "Effect of policies and politics of developed and developing countries on India's interests",
+      "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests"
+     ],
+     "angle": "India has avoided condemning Russia, buys discounted Russian crude and relies on Russian defence supplies, while stressing dialogue and diplomacy. A US-Europe-Ukraine common line, and any sanctions linked to a settlement, would directly affect India's oil purchases and rupee-rouble trade. A settlement would also ease fertiliser, edible oil and commodity price pressures.",
+     "static": "Budapest Memorandum 1994, Minsk agreements, NATO expansion debate, India's strategic autonomy and abstentions in the UNGA/UNSC, secondary sanctions.",
+     "facts": [
+      "Under the 1994 Budapest Memorandum, Ukraine joined the NPT as a non-nuclear state and received security assurances from Russia, the UK and the US.",
+      "Modi told Putin at the 2022 SCO Samarkand summit that 'today's era is not of war'.",
+      "India has abstained on most UN votes on the Ukraine war while urging dialogue and diplomacy.",
+      "The Minsk agreements of 2014-15 aimed to end fighting in Donbas and were brokered through the Normandy format."
+     ],
+     "mcq": {
+      "question": "The Budapest Memorandum of 1994 is associated with which one of the following?",
+      "options": [
+       "Ukraine's accession to the NPT as a non-nuclear-weapon state in return for security assurances",
+       "Russia's admission to the G8",
+       "Ceasefire in Donbas mediated by France and Germany",
+       "Expansion of NATO to include Ukraine"
+      ],
+      "answer": 0,
+      "explain": "In 1994 Ukraine gave up the Soviet nuclear weapons on its soil and joined the NPT. Russia, the UK and the US gave assurances on its sovereignty and borders. The Donbas ceasefire arrangements were the later Minsk agreements."
+     },
+     "mains": "India's 'strategic autonomy' has been tested by the Russia-Ukraine war. Discuss how a negotiated settlement would affect India's energy, defence and diplomatic interests. (250 words)"
+    },
+    {
+     "story": 4,
+     "papers": [
+      "GS2",
+      "GS3",
+      "Prelims"
+     ],
+     "topics": [
+      "Effect of policies and politics of developed and developing countries on India's interests",
+      "Indian Economy: technology missions, science and technology developments",
+      "Important International institutions, agencies and fora, their structure, mandate"
+     ],
+     "angle": "US-China bargaining on Taiwan and chip export controls shapes India's chances in electronics and semiconductor supply chains and its Indo-Pacific security environment. A US-China thaw could dilute the 'China plus one' advantage, while a breakdown could disrupt rare earths and chips. India also keeps a seat at the G20 as a major voice of the Global South.",
+     "static": "G20 structure (troika, no permanent secretariat), One China policy, Taiwan Relations Act 1979, export controls, India Semiconductor Mission, Quad.",
+     "facts": [
+      "The African Union became a permanent G20 member at the 2023 New Delhi summit under India's presidency.",
+      "The US Taiwan Relations Act of 1979 provides for continued arms sales and unofficial relations with Taiwan.",
+      "India Semiconductor Mission was launched in December 2021 with an outlay of about Rs 76,000 crore.",
+      "India follows its own one-China stance and has no formal diplomatic ties with Taiwan, though it has trade and cultural offices there."
+     ],
+     "mcq": {
+      "question": "Which one of the following was admitted as a permanent member of the G20 at the New Delhi Summit in 2023?",
+      "options": [
+       "African Union",
+       "ASEAN",
+       "Shanghai Cooperation Organisation",
+       "BRICS"
+      ],
+      "answer": 0,
+      "explain": "The African Union was granted permanent membership at the New Delhi summit in September 2023, joining the EU as the only regional bodies in the G20. ASEAN, SCO and BRICS are not G20 members."
+     },
+     "mains": "Technology controls and the Taiwan question have become central to US-China rivalry. Analyse the opportunities and risks this creates for India's semiconductor ambitions and Indo-Pacific strategy. (250 words)"
+    },
+    {
+     "story": 5,
+     "papers": [
+      "GS2",
+      "Prelims"
+     ],
+     "topics": [
+      "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests",
+      "Effect of policies and politics of developed and developing countries on India's interests"
+     ],
+     "angle": "Japan is one of India's closest partners, linked through the Quad, the Special Strategic and Global Partnership, 2+2 talks and the Malabar exercise. A bigger Japanese military and a firmer China-deterrence posture strengthen the Indo-Pacific balance India wants. It also invites Chinese backlash and may push Japan towards more defence-industrial cooperation with India.",
+     "static": "Article 9 of Japan's Constitution, Japan's 2022 National Security Strategy, Quad, India-Japan Special Strategic and Global Partnership, Malabar, Acquisition and Cross-Servicing Agreement.",
+     "facts": [
+      "Article 9 of Japan's 1947 Constitution renounces war as a sovereign right and the maintenance of war potential.",
+      "Japan's 2022 security strategy set a goal of defence-related spending at 2 percent of GDP, ending a long-held informal 1 percent norm.",
+      "India and Japan upgraded ties to a Special Strategic and Global Partnership in 2014.",
+      "Japan is a member of the Quad along with India, the US and Australia."
+     ],
+     "mcq": {
+      "question": "Which Article of the Japanese Constitution renounces war as a sovereign right of the nation?",
+      "options": [
+       "Article 1",
+       "Article 9",
+       "Article 21",
+       "Article 96"
+      ],
+      "answer": 1,
+      "explain": "Article 9 renounces war and the threat or use of force to settle disputes, and says land, sea and air forces will not be maintained. Article 1 deals with the Emperor, and Article 96 with amendment."
+     },
+     "mains": "Japan's military normalisation is reshaping the Indo-Pacific. Discuss its implications for India and how the India-Japan partnership can be deepened. (150 words)"
+    },
+    {
+     "story": 6,
+     "papers": [
+      "Prelims",
+      "GS1"
+     ],
+     "topics": [
+      "Indian culture: salient aspects of Art Forms, Literature and Architecture",
+      "Important International institutions, agencies and fora, their structure, mandate"
+     ],
+     "angle": "The link to India is indirect, but the listing shows how UNESCO's intangible heritage system works and why India lobbies for its own entries. India's recent entries include Garba in 2023 and Deepavali in 2025, and the Intergovernmental Committee met in New Delhi in 2025. Cuisine listings also show how food becomes a form of cultural diplomacy.",
+     "static": "UNESCO 2003 Convention for the Safeguarding of the Intangible Cultural Heritage, Representative List, Urgent Safeguarding List, India's inscribed elements, differences from World Heritage Convention 1972.",
+     "facts": [
+      "UNESCO's Convention for Safeguarding of Intangible Cultural Heritage was adopted in 2003 and India ratified it in 2005.",
+      "Durga Puja in Kolkata was inscribed on UNESCO's Representative List of Intangible Cultural Heritage of Humanity in 2021.",
+      "Garba of Gujarat was inscribed in 2023, and Deepavali in 2025 at the session held in New Delhi.",
+      "Yoga (2016) and Kumbh Mela (2017) are also on the Representative List."
+     ],
+     "mcq": {
+      "question": "In which year was Durga Puja in Kolkata inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity?",
+      "options": [
+       "2008",
+       "2016",
+       "2021",
+       "2023"
+      ],
+      "answer": 2,
+      "explain": "Durga Puja in Kolkata was inscribed in December 2021. Yoga was inscribed in 2016 and Garba in 2023."
+     },
+     "mains": "How does recognition of intangible cultural heritage by UNESCO help preserve living traditions? Illustrate with Indian examples. (150 words)"
+    },
+    {
+     "story": 7,
+     "papers": [
+      "GS1",
+      "Prelims"
+     ],
+     "topics": [
+      "Indian culture: salient aspects of Art Forms, Literature and Architecture",
+      "History of the world: events from 18th century (and ancient civilisations for Prelims awareness)"
+     ],
+     "angle": "The link to India is indirect, since this is an Egyptian archaeological find. It is useful for Prelims as a current-affairs hook on ancient Egypt, and for Mains as a case of how archaeology, conservation and heritage tourism work. It also shows the contrast with India's own heritage protection regime under the ASI.",
+     "static": "Ancient Egypt chronology (Second Intermediate Period, Hyksos, New Kingdom), Valley of the Kings, Rosetta Stone, ASI and the Ancient Monuments and Archaeological Sites and Remains Act 1958.",
+     "facts": [
+      "The 17th Dynasty ruled Thebes during the Second Intermediate Period, when the Hyksos ruled northern Egypt.",
+      "Ahmose I, last of the Theban line, expelled the Hyksos and founded the 18th Dynasty and the New Kingdom.",
+      "The Rosetta Stone, found in 1799, helped Champollion decipher hieroglyphs in 1822.",
+      "Asasif is a necropolis on Luxor's west bank, near Deir el-Bahari, and holds many tombs of officials."
+     ],
+     "mcq": {
+      "question": "Which Egyptian ruler is credited with expelling the Hyksos and founding the New Kingdom?",
+      "options": [
+       "Ahmose I",
+       "Ramesses II",
+       "Akhenaten",
+       "Tutankhamun"
+      ],
+      "answer": 0,
+      "explain": "Ahmose I, who came from the Theban 17th Dynasty line, drove out the Hyksos and began the 18th Dynasty. Akhenaten, Tutankhamun and Ramesses II ruled later."
+     },
+     "mains": "Why is the protection of archaeological heritage important for national identity and the economy? Discuss with reference to India's institutional framework. (150 words)"
+    }
+   ],
+   "desk": [
+    {
+     "headline": "Lok Sabha passes Constitution (132nd Amendment) Bill, 2026 linking women's reservation to delimitation",
+     "category": "polity",
+     "papers": [
+      "Prelims",
+      "GS2"
+     ],
+     "summary": "Lok Sabha passed the Constitution (132nd Amendment) Bill, 2026 on 1 December 2026 with 363 votes for and 166 against, clearing the two-thirds threshold. It ties 33% women's reservation to the first delimitation after the amendment and a 50% rise in legislative seats. The Delimitation (Second) Bill, 2026 and a Union Territories Laws (Amendment) Second Bill were also cleared.",
+     "why": "Delimitation, women's reservation and the amendment procedure are staple polity topics, and the failed April 2026 attempt shows how the special-majority rule works in practice. Revise Art. 368, Arts. 81/82/170/330/332, the Delimitation Commission and the 106th Amendment (Nari Shakti Vandan Adhiniyam).",
+     "facts": [
+      "Lok Sabha vote on the 132nd Amendment Bill: 363 in favour, 166 against.",
+      "The Delimitation (Second) Bill seeks to raise the maximum Lok Sabha strength to 850.",
+      "The earlier Constitution (131st Amendment) Bill failed in Lok Sabha on 17 April 2026 (298 for, 230 against).",
+      "The Rajya Sabha outcome was not confirmed in the sources."
+     ],
+     "mcq": {
+      "question": "A Constitution amendment bill under Article 368 that affects representation of states in Parliament must be passed by:",
+      "options": [
+       "Simple majority of members present and voting in each House",
+       "Two-thirds of members present and voting, plus a majority of total membership of each House",
+       "Two-thirds of total membership of each House only",
+       "Majority of total membership of Lok Sabha only"
+      ],
+      "answer": 1,
+      "explain": "Art. 368 requires a majority of total membership plus two-thirds of members present and voting in each House. Representation of states in Parliament falls under the proviso, so it also needs ratification by half the states. Option B is the only statement that is correct for any amendment bill."
+     },
+     "sources": [
+      {
+       "name": "All India Radio (newsonair)",
+       "url": "https://newsonair.gov.in/lok-sabha-passes-historic-constitution-132nd-amendment-bill-providing-33-reservation-for-women-in-ls-also-passes-uts-laws-amendment-2nd-bill/"
+      },
+      {
+       "name": "Swarajya (vote counts)",
+       "url": "https://swarajyamag.com/news-brief/lok-sabha-passes-delimitation-bill-with-363-votes-in-favour-166-against-after-two-days-of-intense-debate"
+      }
+     ]
+    },
+    {
+     "headline": "1996 India-Bangladesh Ganga Water Treaty lapses on 12 December without a successor",
+     "category": "international",
+     "papers": [
+      "Prelims",
+      "GS2"
+     ],
+     "summary": "The 30-year Ganga (Ganges) Water Sharing Treaty expired on 12 December 2026 with no agreed renewal. Bangladesh has formally asked for renewal talks and wants a minimum-flow guarantee. India says the matter will be taken up through bilateral mechanisms such as the Joint Rivers Commission, and one expert says India wants a fresh agreement rather than a renewal.",
+     "why": "Water-sharing treaties and neighbourhood relations are recurring GS2 themes. Revise the Farakka Barrage, the Teesta dispute, the Joint Rivers Commission and the Indus Waters Treaty for comparison.",
+     "facts": [
+      "The Ganga treaty was signed in 1996 and ran for 30 years.",
+      "Article XII allows renewal only by mutual consent.",
+      "Bangladesh's water minister wrote to India on 17 November; India replied on 4 December without addressing renewal.",
+      "The Joint Rivers Commission is the bilateral body India cites for these talks."
+     ],
+     "mcq": {
+      "question": "The 1996 Ganga Water Sharing Treaty between India and Bangladesh is primarily concerned with sharing of water at:",
+      "options": [
+       "Farakka",
+       "Tipaimukh",
+       "Teesta barrage at Gajoldoba",
+       "Kishanganga"
+      ],
+      "answer": 0,
+      "explain": "The treaty governs the sharing of Ganga dry-season flows at Farakka in West Bengal. Tipaimukh is on the Barak, Teesta is a separate unresolved dispute, and Kishanganga is in the Indus system."
+     },
+     "sources": [
+      {
+       "name": "Deccan Chronicle",
+       "url": "https://www.deccanchronicle.com/amp/nation/with-no-consensus-ganga-water-treaty-expires-on-dec-12-2012665"
+      },
+      {
+       "name": "Down To Earth",
+       "url": "https://www.downtoearth.org.in/rivers/india-bangladesh-ganga-treaty-experts-differ-on-terms-but-agree-talks-cannot-wait"
+      }
+     ]
+    },
+    {
+     "headline": "RBI: forex reserves at $737.78 billion at end-September 2026; April-June fall was mostly valuation loss",
+     "category": "economy",
+     "papers": [
+      "Prelims",
+      "GS3"
+     ],
+     "summary": "The RBI's half-yearly report on foreign exchange operations (published 25 November 2026) says reserves rose from $691.11 bn at end-March 2026 to $737.78 bn at end-September 2026. In April-June 2026 reserves fell by $22.5 bn in nominal terms, of which $14.4 bn was valuation loss. The RBI's annual report puts FY2025-26 growth at 7.6%.",
+     "why": "Forex reserves, valuation effects and the external sector come up often in Prelims and GS3. Revise the components of forex reserves (FCA, gold, SDRs, reserve tranche position) and the RBI's role in managing them.",
+     "facts": [
+      "Reserves: $691.11 bn (end-March 2026) to $737.78 bn (end-September 2026).",
+      "April-June 2026 nominal fall: $22.5 bn; valuation loss: $14.4 bn.",
+      "RBI annual report: India's growth was 7.6% in 2025-26, against 7.1% a year earlier.",
+      "The RBI links the volatility to the West Asia conflict, energy prices and a stronger US dollar."
+     ],
+     "mcq": {
+      "question": "A fall in India's forex reserves caused by a rise of the US dollar against other reserve currencies held is best described as:",
+      "options": [
+       "Intervention sales by the RBI",
+       "A valuation effect",
+       "A drawdown of SDRs",
+       "Sterilisation"
+      ],
+      "answer": 1,
+      "explain": "Reserves are reported in US dollars, so a stronger dollar lowers the dollar value of non-dollar assets such as euro and gold holdings. That is a valuation change, not RBI selling. Intervention sales are deliberate, and sterilisation concerns liquidity offsets."
+     },
+     "sources": [
+      {
+       "name": "RBI",
+       "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?Id=24125"
+      },
+      {
+       "name": "RBI Annual Report",
+       "url": "https://rbi.org.in/Scripts/AnnualReportPublications.aspx?Id=1462"
+      }
+     ]
+    },
+    {
+     "headline": "NavIC restored with four satellites after NVS-03 is operationalised; Gaganyaan G1 slips to 2027",
+     "category": "science",
+     "papers": [
+      "Prelims",
+      "GS3"
+     ],
+     "summary": "ISRO's NVS-03, launched on GSLV-F18 on 30 October 2026, was operationalised on 3 December 2026, restoring NavIC services with four satellites. The uncrewed Gaganyaan G1 mission, earlier planned for December 2026, has slipped to the first half of 2027, and PSLV flights are expected to resume in early 2027 after two failures.",
+     "why": "Space technology, indigenous navigation and Gaganyaan are high-yield for Prelims and GS3. Revise NavIC's regional coverage, the launch vehicles (PSLV, GSLV, LVM3) and the Gaganyaan programme.",
+     "facts": [
+      "NVS-03 launched on GSLV-F18 on 30 October 2026.",
+      "NVS-03 was operationalised on 3 December 2026, restoring NavIC services with four satellites.",
+      "Skyroot's Vikram-I made the first private orbital launch from India on 18 July 2026.",
+      "ISRO's chairman targets Gaganyaan G1 within Q1 2027; other reports say April 2027 or later."
+     ],
+     "mcq": {
+      "question": "NavIC, India's regional navigation satellite system, is a constellation operated by:",
+      "options": [
+       "DRDO",
+       "ISRO",
+       "NRSC",
+       "Indian Navy"
+      ],
+      "answer": 1,
+      "explain": "NavIC (Navigation with Indian Constellation) is built and operated by ISRO. NRSC handles remote-sensing data, and DRDO and the Navy are not NavIC operators."
+     },
+     "sources": [
+      {
+       "name": "Policy Edge: India's 2026 space review",
+       "url": "https://www.policyedge.in/p/indias-2026-space-review-satellite-navigation-restored-first-private-rocket-reaches-orbit"
+      },
+      {
+       "name": "Business Today (PSLV resumption)",
+       "url": "https://www.businesstoday.in/india/story/isro-to-launch-pslv-next-month-after-two-successive-failures-says-report-570469-2026-12-01"
+      },
+      {
+       "name": "Drishti IAS: Department of Space year-end review 2026",
+       "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/department-of-space-year-end-review-2026"
+      }
+     ]
+    },
+    {
+     "headline": "India and Canada conclude CEPA negotiations; 21 outcomes announced during PM Modi's visit",
+     "category": "international",
+     "papers": [
+      "Prelims",
+      "GS2",
+      "GS3"
+     ],
+     "summary": "A 13 December 2026 report says PM Modi's Canada visit concluded negotiations on the India-Canada Comprehensive Economic Partnership Agreement and produced 21 agreements, arrangements and initiatives. These include a Defence Cooperation Arrangement for a standing dialogue on defence policy and military cooperation, and a classified-information agreement for defence industry collaboration. India also invited Canada to post a liaison officer at the Information Fusion Centre - Indian Ocean Region.",
+     "why": "Trade agreements and bilateral ties are core GS2 and GS3 material. Revise CEPA versus FTA, the IFC-IOR (Gurugram) and India's Indo-Pacific outreach.",
+     "facts": [
+      "The visit concluded CEPA negotiations and yielded 21 outcomes.",
+      "A Defence Cooperation Arrangement sets up a permanent defence dialogue mechanism.",
+      "India invited Canada to station a liaison officer at the IFC-IOR.",
+      "The source is a 13 December report, so it is older than the 48-hour window."
+     ],
+     "mcq": {
+      "question": "Compared with a basic free trade agreement, a Comprehensive Economic Partnership Agreement (CEPA) typically also covers:",
+      "options": [
+       "Only tariff reduction on goods",
+       "Only defence cooperation",
+       "Services, investment and other economic cooperation in addition to goods trade",
+       "Only currency swap arrangements"
+      ],
+      "answer": 2,
+      "explain": "A CEPA is broader than a goods-only FTA and typically includes services, investment and economic cooperation. The other options describe components that are not the defining feature."
+     },
+     "sources": [
+      {
+       "name": "All India Radio (newsonair): MEA, India-Canada",
+       "url": "https://newsonair.gov.in/mea-india-canada-agree-to-expand-strategic-engagement/"
+      }
+     ]
+    }
+   ],
+   "notes": "Little dated material from 25-27 December 2026 was available, so the five items are the most recent verifiable items from late November and December 2026 rather than strictly the last 48 hours. No environment or culture item could be verified, so those slots carry international and science items instead. Rajya Sabha's outcome on the 132nd Amendment Bill is unconfirmed, and NavIC and Gaganyaan details come partly from secondary sources, so check ISRO or PIB. Check the UNSC Resolution 2803 and 2025 UNESCO session details in the lenses against primary sources. MCQ explanations use standard static knowledge."
+  },
+  "fsot": {
+   "lenses": [
+    {
+     "story": 1,
+     "areas": [
+      "U.S. Government, History, and Society",
+      "Economics",
+      "World History and Geography"
+     ],
+     "angle": "Washington's tools against Iran are economic (Treasury's OFAC sanctions under IEEPA), military and diplomatic (State, Defense, NSC). Congress's role runs through the War Powers Resolution and sanctions statutes. Energy-market stability, Gulf partners' security and Hormuz shipping are the core US interests, and a prolonged war puts all three at risk.",
+     "static": "Sanctions architecture (IEEPA, OFAC, primary versus secondary sanctions), War Powers Resolution, and the Strait of Hormuz as an oil chokepoint.",
+     "facts": [
+      "IEEPA, enacted in 1977, lets the president regulate economic transactions after declaring a national emergency over an unusual and extraordinary foreign threat.",
+      "Treasury's Office of Foreign Assets Control (OFAC) administers and enforces most US economic sanctions programs.",
+      "The Strait of Hormuz carries roughly a fifth of global petroleum liquids consumption, making it a key chokepoint.",
+      "The 1979 Islamic Revolution ended the monarchy; the US and Iran have had no formal diplomatic relations since 1980."
+     ],
+     "mcq": {
+      "question": "Which US law requires the president to notify Congress within 48 hours of introducing US armed forces into hostilities?",
+      "options": [
+       "War Powers Resolution of 1973",
+       "2001 Authorization for Use of Military Force",
+       "Neutrality Act of 1794",
+       "Case-Zablocki Act of 1972"
+      ],
+      "answer": 0,
+      "explain": "The 1973 War Powers Resolution requires 48-hour notification and sets a 60-day clock (plus 30 days for withdrawal) absent congressional authorization. The Case-Zablocki Act concerns reporting international agreements."
+     },
+     "essay": "Should Congress take a more active role in authorizing or limiting US military action against Iran? Argue for or against."
+    },
+    {
+     "story": 2,
+     "areas": [
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "The US sponsors the ceasefire framework and the Board of Peace and wants a stabilisation force so that US troops are not deployed inside Gaza. State (Near Eastern Affairs), Defense (CENTCOM) and the NSC coordinate with Israel, Egypt, Qatar and contributor states. Washington's stated position, as reported, is to keep the ceasefire holding while building a new security and governance arrangement.",
+     "static": "UN Security Council authority to mandate international forces, peacekeeping versus stabilisation missions, and Egypt-Israel-Gaza border arrangements including the Rafah crossing.",
+     "facts": [
+      "Rafah is the Gaza Strip's crossing point with Egypt; Israel withdrew from Gaza in 2005 and Hamas took control in 2007.",
+      "The UN Security Council has five permanent members with vetoes: US, UK, France, Russia, China.",
+      "The Egypt-Israel peace treaty of 1979 followed the 1978 Camp David Accords brokered by President Carter.",
+      "Chapter VII of the UN Charter allows the Security Council to authorize binding measures, including force, in response to threats to peace."
+     ],
+     "mcq": {
+      "question": "Which UN organ can adopt a binding resolution authorizing an international force under Chapter VII of the UN Charter?",
+      "options": [
+       "General Assembly",
+       "Security Council",
+       "International Court of Justice",
+       "Economic and Social Council"
+      ],
+      "answer": 1,
+      "explain": "Only the Security Council can adopt binding decisions authorizing force under Chapter VII. General Assembly resolutions are recommendatory."
+     },
+     "essay": "Should the United States contribute troops to a Gaza stabilisation force or limit its role to funding and coordination? Argue your position."
+    },
+    {
+     "story": 3,
+     "areas": [
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "Washington balances Ukraine's defence, European allies' demands for security guarantees and its own interest in ending the war and managing Russia. State, Defense, the NSC and the president's envoys lead diplomacy; Congress controls aid appropriations and sanctions legislation. Transatlantic coordination is central to keeping sanctions pressure and any guarantees credible.",
+     "static": "Post-Soviet security architecture: the 1994 Budapest Memorandum, NATO Article 5, the 2014 annexation of Crimea, and sanctions regimes.",
+     "facts": [
+      "In 1994 Ukraine acceded to the Non-Proliferation Treaty as a non-nuclear state; the Budapest Memorandum gave it security assurances.",
+      "NATO's Article 5 treats an armed attack on one member as an attack on all, with each choosing its response.",
+      "Russia annexed Crimea in March 2014, which most UN member states did not recognize.",
+      "Russia's full-scale invasion of Ukraine began on 24 February 2022."
+     ],
+     "mcq": {
+      "question": "The 1994 Budapest Memorandum accompanied Ukraine's accession to which treaty as a non-nuclear-weapon state?",
+      "options": [
+       "Comprehensive Nuclear-Test-Ban Treaty",
+       "Treaty on the Non-Proliferation of Nuclear Weapons",
+       "INF Treaty",
+       "Open Skies Treaty"
+      ],
+      "answer": 1,
+      "explain": "Ukraine joined the NPT as a non-nuclear state, giving up Soviet-era weapons on its soil in return for assurances from the US, UK and Russia."
+     },
+     "essay": "Should the US offer Ukraine binding security guarantees as part of a settlement with Russia? Argue for or against."
+    },
+    {
+     "story": 4,
+     "areas": [
+      "Economics",
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "US-China policy blends leader diplomacy with agency tools: Commerce's Bureau of Industry and Security sets chip export controls under the Export Administration Regulations, USTR handles tariffs, and State manages Taiwan policy. Congress shapes Taiwan policy through the Taiwan Relations Act and export-control legislation. The core tension is protecting technological advantage while stabilising trade.",
+     "static": "One China policy versus One China principle, Taiwan Relations Act, Three Communiqués, Six Assurances, export controls and dual-use technology.",
+     "facts": [
+      "The Taiwan Relations Act (1979) commits the US to provide Taiwan with defensive arms and to maintain capacity to resist coercion.",
+      "The US established diplomatic relations with the PRC on 1 January 1979 and ended formal ties with Taipei.",
+      "Commerce's Bureau of Industry and Security administers the Export Administration Regulations covering dual-use items such as advanced chips.",
+      "The G20 is an informal forum of major economies with no permanent secretariat; the presidency rotates annually."
+     ],
+     "mcq": {
+      "question": "Which US statute governs the unofficial relationship with Taiwan and provides for the sale of defensive arms?",
+      "options": [
+       "Taiwan Relations Act",
+       "Sino-American Mutual Defense Treaty",
+       "Shanghai Communiqué",
+       "Foreign Sovereign Immunities Act"
+      ],
+      "answer": 0,
+      "explain": "The 1979 Taiwan Relations Act is the domestic statute. The Mutual Defense Treaty ended in 1980, and the Shanghai Communiqué is a joint statement, not a statute."
+     },
+     "essay": "Should the US trade easing of chip export controls for Chinese concessions? Argue for or against."
+    },
+    {
+     "story": 5,
+     "areas": [
+      "World History and Geography",
+      "Economics",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "Washington has long urged Japan to spend more on defence and to deepen interoperability under the US-Japan alliance, which State, Defense (INDOPACOM) and the NSC manage. A larger Japanese budget supports the deterrence goals vis-a-vis China and North Korea, though burden-sharing pressure can strain ties. Congress and the executive also weigh co-production and arms sales to Japan.",
+     "static": "US-Japan Security Treaty (1960), Article 9 of Japan's constitution, and burden sharing in alliances.",
+     "facts": [
+      "Article 9 of Japan's 1947 constitution renounces war as a sovereign right and the maintenance of war potential.",
+      "The 1960 US-Japan Treaty of Mutual Cooperation and Security obliges the US to defend territories under Japanese administration.",
+      "Japan's 2022 strategy set a goal of defence-related spending at 2 percent of GDP by fiscal 2027.",
+      "Roughly 50,000 US military personnel are stationed in Japan, the largest US forward presence in Asia."
+     ],
+     "mcq": {
+      "question": "Article 9 of Japan's postwar constitution does which of the following?",
+      "options": [
+       "Renounces war as a sovereign right of the nation",
+       "Requires universal military conscription",
+       "Grants the emperor command of the armed forces",
+       "Prohibits any alliance with foreign powers"
+      ],
+      "answer": 0,
+      "explain": "Article 9 renounces war as a sovereign right and the threat or use of force to settle disputes, which is why the forces are called Self-Defense Forces."
+     },
+     "essay": "Should the US press allies like Japan to meet specific defence-spending targets? Argue for or against."
+    },
+    {
+     "story": 6,
+     "areas": [
+      "World History and Geography"
+     ],
+     "angle": "Washington's link is mainly institutional: the US announced in 2025 that it would withdraw from UNESCO, effective at the end of 2026, citing political bias. State's Bureau of International Organization Affairs handles UN agencies, and soft-power and cultural-diplomacy tools remain with State's educational and cultural programs. The listing shows UNESCO continuing to shape global cultural norms with China prominent.",
+     "static": "UNESCO's 2003 Convention on the Safeguarding of Intangible Cultural Heritage versus the 1972 World Heritage Convention, and US membership history.",
+     "facts": [
+      "UNESCO is headquartered in Paris and was founded in 1945.",
+      "The Convention for the Safeguarding of the Intangible Cultural Heritage was adopted in 2003.",
+      "The US left UNESCO in 1984 and rejoined in 2003 under President George W. Bush.",
+      "The US left again in 2018 and rejoined in 2023."
+     ],
+     "mcq": {
+      "question": "The United States rejoined UNESCO in 2003 under which president?",
+      "options": [
+       "Bill Clinton",
+       "George W. Bush",
+       "Barack Obama",
+       "Ronald Reagan"
+      ],
+      "answer": 1,
+      "explain": "Reagan withdrew the US in 1984; George W. Bush announced the return in 2002 and the US rejoined in 2003."
+     },
+     "essay": "Does US withdrawal from UNESCO advance or harm US interests in shaping global cultural and educational norms? Argue your view."
+    },
+    {
+     "story": 7,
+     "areas": [
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "The US interest is cultural-property protection and bilateral ties with Egypt, a major partner. State's Cultural Heritage Center and the Cultural Property Advisory Committee implement the 1983 Convention on Cultural Property Implementation Act, and US-Egypt import restrictions on antiquities exist. Discoveries also feed tourism, archaeology partnerships and Egypt's economy.",
+     "static": "Ancient Egyptian periodization: Second Intermediate Period (Hyksos) and the 17th Dynasty in Thebes, followed by the 18th Dynasty and New Kingdom.",
+     "facts": [
+      "The 17th Dynasty ruled from Thebes during the Second Intermediate Period, roughly 1650 to 1550 BCE.",
+      "Ahmose I expelled the Hyksos and founded the 18th Dynasty, beginning the New Kingdom.",
+      "The 1970 UNESCO Convention targets illicit import, export and transfer of ownership of cultural property.",
+      "The Cultural Property Implementation Act of 1983 implements the 1970 UNESCO Convention in US law."
+     ],
+     "mcq": {
+      "question": "Which pharaoh is credited with expelling the Hyksos and founding the 18th Dynasty?",
+      "options": [
+       "Ahmose I",
+       "Ramesses II",
+       "Akhenaten",
+       "Mentuhotep II"
+      ],
+      "answer": 0,
+      "explain": "Ahmose I, of Thebes, drove out the Hyksos and began the New Kingdom. Mentuhotep II reunified Egypt earlier, in the Middle Kingdom."
+     },
+     "essay": "Should the US do more to restrict imports of antiquities to protect foreign archaeological heritage? Argue for or against."
+    }
+   ],
+   "desk": [
+    {
+     "headline": "FOMC raises federal funds target range by 25 bp to 4%-4.25% in unanimous vote",
+     "category": "Economy",
+     "areas": [
+      "Economics",
+      "Mathematics and Statistics"
+     ],
+     "summary": "On December 9, 2026 the Federal Open Market Committee voted 12-0 to raise the federal funds target range by one quarter point, to 4 to 4-1/4 percent. The statement says inflation remains elevated and that the action should help return inflation to the 2 percent goal in a timely way. It also says job gains have matched workforce growth and the unemployment rate has changed little.",
+     "why": "The Fed's dual mandate (maximum employment, stable prices) and its tools are core FSOT economics content. Revise how the federal funds rate transmits to borrowing costs, and the difference between nominal and real rates.",
+     "facts": [
+      "FOMC vote on December 9, 2026 was 12-0.",
+      "New target range for the federal funds rate is 4 to 4-1/4 percent.",
+      "The Fed's stated inflation goal is 2 percent.",
+      "The statement describes inflation as 'elevated'."
+     ],
+     "mcq": {
+      "question": "The FOMC raised the target range by 0.25 percentage points to 4%-4.25%. What was the upper bound of the range before the hike?",
+      "options": [
+       "3.75%",
+       "4.00%",
+       "4.25%",
+       "4.50%"
+      ],
+      "answer": 1,
+      "explain": "Subtracting 0.25 points from the new 4.00%-4.25% range gives 3.75%-4.00%, so the previous upper bound was 4.00%."
+     },
+     "sources": [
+      {
+       "name": "Federal Reserve, FOMC statement, Dec 9 2026",
+       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+      }
+     ]
+    },
+    {
+     "headline": "State Department imposes visa restrictions on individuals acting for the CCP in four Western Hemisphere countries",
+     "category": "Foreign policy",
+     "areas": [
+      "U.S. Government, History, and Society",
+      "World History and Geography"
+     ],
+     "summary": "A December 21, 2026 State Department press statement announced visa restrictions on individuals described as acting on behalf of the Chinese Communist Party in the hemisphere. The statement names nationals of Belize, Jamaica, Panama and Trinidad and Tobago, and cites INA Section 212(a)(3)(C). It calls the four countries steadfast partners and promises to use every tool to counter Chinese coercion and corruption.",
+     "why": "It shows visa policy used as a foreign-policy tool and the department's focus on the Western Hemisphere. Revise the Immigration and Nationality Act inadmissibility grounds and the Secretary of State's foreign-policy-based authority over visas.",
+     "facts": [
+      "Announcement dated December 21, 2026.",
+      "Cited authority is INA Section 212(a)(3)(C).",
+      "Countries named: Belize, Jamaica, Panama, Trinidad and Tobago.",
+      "The statement lists nine individuals whose visas were revoked."
+     ],
+     "mcq": {
+      "question": "Which statutory provision did the State Department cite for the December 2026 visa restrictions on individuals acting for the CCP?",
+      "options": [
+       "Section 212(a)(3)(C) of the Immigration and Nationality Act",
+       "The Magnitsky Act, Section 7031(c)",
+       "Section 1 of the Logan Act",
+       "Article II, Section 3 of the Constitution"
+      ],
+      "answer": 0,
+      "explain": "The statement, as quoted on a mirror of the State release, invokes INA 212(a)(3)(C), the foreign policy ground of inadmissibility."
+     },
+     "sources": [
+      {
+       "name": "State Department press statement (mirror: defconlevel.com)",
+       "url": "https://www.defconlevel.com/alert/2026-12-21-us-state-department-press-releases-additional-visa-restrictions-to-protect-u-s-interests-in-our-hemisphere"
+      }
+     ]
+    },
+    {
+     "headline": "Russia strikes Kyiv after Christmas truce expires",
+     "category": "World",
+     "areas": [
+      "World History and Geography"
+     ],
+     "summary": "NPR reported on December 26, 2026 that Russia hit Kyiv with ballistic missiles and drones just after a Christmas truce ended. Water service was cut to large parts of the city, and Ukrainian authorities reported one person killed and more than a dozen wounded. Two further pauses were reported as due Dec 31-Jan 2 and Jan 6-8.",
+     "why": "Russia-Ukraine is a recurring FSOT world-affairs theme, along with US mediation and NATO burden-sharing. Revise the war's timeline since 2014 and 2022 and the main negotiation issues, including security guarantees.",
+     "facts": [
+      "NPR report dated December 26, 2026.",
+      "The attack came just after a Christmas truce expired.",
+      "Reported pauses: Dec 31-Jan 2 and Jan 6-8.",
+      "Ukrainian authorities reported one killed and over a dozen wounded."
+     ],
+     "mcq": {
+      "question": "Russia launched its full-scale invasion of Ukraine in which year?",
+      "options": [
+       "2014",
+       "2018",
+       "2022",
+       "2024"
+      ],
+      "answer": 2,
+      "explain": "The full-scale invasion began in February 2022. Russia annexed Crimea in 2014."
+     },
+     "sources": [
+      {
+       "name": "NPR: Russia hits Kyiv with missiles after Christmas truce ends",
+       "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
+      }
+     ]
+    }
+   ],
+   "notes": "Three items are included. The Fed decision (9 December) and the visa statement (21 December) are older than 48 hours, and the visa statement was read on a mirror site rather than state.gov. The Kyiv item rests on a search summary of an NPR report, so check details against the article. Two other NPR items from 26 December (a reported Export Controls Modernization Act and a temporary UN Secretary-General) were left out because their details could not be verified. No Supreme Court or courts item was found for the period."
+  }
+ },
+ "counsel": {
+  "overview": "Today's stories share one pattern: pressure without settlement. Iran's economy is being squeezed by war, blockade and sanctions (story 1), while Gaza's ceasefire waits on a stabilisation force that has no troops inside yet (story 2). Ukraine's diplomacy runs on two tracks but has no date for its next round (story 3), and the Trump-Xi dinner produced two conflicting accounts of Taiwan and chips (story 4). Japan's large defence plan still falls short of what Washington wants (story 5), and even the cultural and historical stories, Chinese cuisine's UNESCO listing and the Teti-Nefer tomb, show states using heritage for prestige and tourism (stories 6 and 7).",
+  "omens": [
+   {
+    "title": "Energy is the new front line",
+    "detail": "Stories 1 and 5: Iran's fuel rationing and Japan's debate over how to pay for rearmament show how energy and public finances now limit what states can do in war and defence."
+   },
+   {
+    "title": "Ceasefires and talks without end-states",
+    "detail": "Stories 2 and 3: the Gaza force and the Ukraine talks both depend on parties who have not agreed on disarmament, territory or guarantees, so deployment dates and meetings are not the same as settlement."
+   },
+   {
+    "title": "Rival readouts, one dinner",
+    "detail": "Story 4 with 5: Beijing and Washington told different stories about Taiwan and chips, while Washington presses Japan for more spending. Alliance and rivalry messaging both matter as much as the facts."
+   },
+   {
+    "title": "Heritage as soft power",
+    "detail": "Stories 6 and 7: UNESCO's listing of Chinese cuisine in Xiamen and Egypt's announcement of an intact tomb both turn the past into prestige, diplomacy and tourism."
+   }
+  ],
+  "method": "Huginn searched today's news first. Muninn then flew one memory flight per story, in parallel, to find what led up to it, while the UPSC and FSOT researchers wrote exam lenses and desks. Odin's counsel combines both ravens' reports. The ravens use live web search, so check early figures against the linked sources."
+ }
+}
