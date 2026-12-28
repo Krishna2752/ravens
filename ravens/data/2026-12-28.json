@@ -1,0 +1,1033 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T00:34:52.135Z",
+ "huginn": {
+  "date": "2026-12-28",
+  "overview": "The year ends with the big wars in diplomatic limbo. Ukraine talks have no date, the US-Iran standoff over Hormuz is stuck on sequencing, and Sudan's army rejects a ceasefire. Outside the war zones, the news is about influence and recognition: Asian states hedging between powers, Europe splitting over Venezuela, and UNESCO and Egypt's antiquities service using heritage as soft power.",
+  "stories": [
+   {
+    "headline": "Ukraine peace diplomacy stalls with no new Russia-US-Ukraine round scheduled before year's end",
+    "category": "geopolitics",
+    "region": "Europe / Eastern Europe",
+    "summary": "The Kremlin said in early December that no new trilateral round with the US and Ukraine is planned before the end of 2026. Peskov added that it was too early to call the process stalled. The last US-mediated round, in Abu Dhabi on 10-11 November, produced a large prisoner exchange but no breakthrough. Ukraine, the US and European states met on 9-10 December to align positions, with technical talks to follow in Brussels and Berlin. Zelensky is pressing for 'Article 5-like' security guarantees.",
+    "analysis": "Moscow gains from process without concessions. Talks let it keep Washington engaged while its drone and missile campaign continues. Kyiv and the Europeans are trying to lock in a joint position first, so that any US-Russia understanding cannot be struck over their heads. The central unresolved question is the security guarantee. Ukraine wants something close to NATO's collective-defence clause, and Russia has long rejected any Western troop presence. The pattern is an old one in diplomatic history: negotiation as a continuation of war by other means.",
+    "watch": "Whether a date for a fresh trilateral round is announced in January, and what Europe offers on guarantees.",
+    "sources": [
+     {
+      "name": "Al Jazeera",
+      "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+     },
+     {
+      "name": "War History (Kremlin statement, 7 Dec)",
+      "url": "https://warhistory.org/maps/ukraine/2026-12-07/kremlin-in-moscow-says-there-are-no-plans-for-talks-with-ukraine-and-the-us-before-the-end-of-2026?amp=1"
+     },
+     {
+      "name": "Times Free Press (Abu Dhabi talks, 10 Nov)",
+      "url": "https://www.timesfreepress.com/news/2026/nov/10/russia-and-ukraine-hold-nearly-4-hours-of-us-mediated-talks-in-abu-dhabi/"
+     }
+    ]
+   },
+   {
+    "headline": "Iran and the US deadlocked over who moves first on the Strait of Hormuz",
+    "category": "geopolitics",
+    "region": "Middle East",
+    "summary": "Iran says messages are being exchanged with Washington but no serious negotiation is under way. Tehran wants the US to meet seven conditions tied to a June interim agreement before the strait reopens. On 15 December its foreign minister floated a two-day sequence: the US meets commitments on day one, and the strait opens on day two. Those commitments reportedly include ending the US naval blockade, easing oil sanctions and releasing frozen assets. Qatar says it is still trying to revive talks, and many vessels remain stranded.",
+    "analysis": "This is a sequencing dispute: each side wants the other to act first. Hormuz carries a large share of the world's seaborne oil, so Iran's control of it is its main leverage, and the US blockade is Washington's. Pakistan and Qatar are acting as mediators, which shows how far the Gulf's diplomatic centre of gravity has moved from the traditional Western channels. The April ceasefire has held, but the unresolved nuclear file sits behind the shipping issue.",
+    "watch": "Any Qatari or Pakistani announcement of a new round, and whether the ceasefire framework is renewed.",
+    "sources": [
+     {
+      "name": "Africanews (15 Dec)",
+      "url": "https://www.africanews.com/amp/2026/12/15/iran-says-strait-of-hormuz-could-reopen-if-us-abides-by-pakistan-brokered-deal/"
+     },
+     {
+      "name": "Khaleej Times",
+      "url": "https://www.khaleejtimes.com/mena/us-iran-war-no-negotiations-underway-abbas-araghchi"
+     },
+     {
+      "name": "Khaleej Times (Qatar mediation)",
+      "url": "https://www.khaleejtimes.com/mena/mediator-qatar-efforts-to-revive-us-iran-talks-ongoing"
+     }
+    ]
+   },
+   {
+    "headline": "Sudan's army chief rejects ceasefire proposals while drone strikes and displacement continue",
+    "category": "geopolitics",
+    "region": "Africa / Sudan",
+    "summary": "On 10 December army chief Abdel Fattah al-Burhan rejected international ceasefire proposals unless the Rapid Support Forces disarm first. A drone strike on a trade convoy in North Darfur on 7 December reportedly killed more than ten people, mostly traders. Refugees are still crossing into South Sudan, with more than 210 arriving at Wedweil settlement on 21 December. Critical Threats reports an RSF buildup near the Ethiopian border at Metema.",
+    "analysis": "Burhan's precondition makes a truce close to impossible, because the RSF will not disarm before a political settlement. The war is also regionalising. Neighbouring states, Gulf backers and border zones are drawn in, and the Heglig oilfield and the Ethiopian frontier are flashpoints. The humanitarian toll is among the world's largest, but it gets far less diplomatic attention than Ukraine or the Gulf.",
+    "watch": "RSF movements near Metema and any new Quad or African Union mediation push in January.",
+    "sources": [
+     {
+      "name": "War History (Burhan rejects ceasefire, 10 Dec)",
+      "url": "https://warhistory.org/maps/sudan/2026-12-10/in-omdurman-army-chief-burhan-rejects-ceasefire-proposals-unless-the-rsf-disarms-first"
+     },
+     {
+      "name": "War History (refugees, 21 Dec)",
+      "url": "https://warhistory.org/maps/sudan/2026-12-21/more-than-210-sudanese-refugees-reach-wedweil-settlement-in-south-sudan-after-about-15-days-on-the-road-the-darfur-network-for-human-rights-says"
+     },
+     {
+      "name": "Critical Threats",
+      "url": "https://www.criticalthreats.org/analysis/iran-libya-aes-niger-ghana-sudan-rsf-ethiopia-egypt-saudi-arabia-jubbaland-puntland-somalia-haftar-russia-france-turkey-algeria-drc-iscap-adf-ecowas-eu"
+     }
+    ]
+   },
+   {
+    "headline": "Asia hedges: Chatham House warns security fears are mounting while the world looks elsewhere",
+    "category": "geopolitics",
+    "region": "Asia-Pacific",
+    "summary": "A Chatham House analysis of 14 December says Russian-flagged tankers transiting the Malacca Strait tripled between January and August 2026. It cites a 2026 State of Southeast Asia survey in which respondents split 52 to 48 per cent between aligning with China and with the US. A Taipei Times editorial of 21 December contests Beijing's historical claim to Taiwan.",
+    "analysis": "Southeast Asian states are refusing to choose. They trade with China, rely on US security, and now see Russia's shadow fleet using their chokepoints. The Malacca Strait is the classic 'Malacca dilemma' for China, which depends on it for energy imports. Taiwan's own historical argument is increasingly part of the information contest alongside the military one.",
+    "watch": "Chinese military drills around Taiwan and any ASEAN statement on shadow-fleet shipping.",
+    "sources": [
+     {
+      "name": "Chatham House",
+      "url": "https://chathamhouse.org/publications/the-world-today/2026-12/asias-security-fears-mount-while-world-looks-elsewhere"
+     },
+     {
+      "name": "Taipei Times",
+      "url": "https://taipeitimes.com/News/editorials/archives/2026/12/21/2003869815"
+     }
+    ]
+   },
+   {
+    "headline": "EU splits over lifting sanctions on Venezuela's acting president Delcy Rodriguez",
+    "category": "geopolitics",
+    "region": "Europe / Latin America",
+    "summary": "EU ambassadors agreed in principle on 16 December to extend Venezuela sanctions temporarily, to 31 January, after Spain asked for a delay on lifting measures against Rodriguez. Kaja Kallas confirmed the postponement. The EU also welcomed Venezuelan presidential pardons and the release of political prisoners, and asked for the releases to continue. Without a decision the sanctions were due to lapse on 10 January.",
+    "analysis": "The EU needs unanimity on sanctions, so a single member state can force a delay. The bloc is weighing whether easing sanctions rewards Caracas's prisoner releases or removes its main leverage too early. Spain has both historical ties to Venezuela and a large Venezuelan diaspora, which shapes its caution. This shows the limits of EU foreign policy when interests differ.",
+    "watch": "Whether the formal extension passes and what the EU requires in return for delisting.",
+    "sources": [
+     {
+      "name": "Reuters via Internazionale",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/16/eu-ambassadors-agree-to-temporarily-extend-venezuela-sanctions"
+     },
+     {
+      "name": "Anadolu Agency",
+      "url": "https://aa.com.tr/en/europe/eu-postpones-decision-on-lifting-sanctions-against-venezuela-s-acting-president/4158451"
+     },
+     {
+      "name": "EEAS",
+      "url": "https://www.eeas.europa.eu/eeas/venezuela-statement-spokesperson-presidential-pardons-and-release-political-prisoners_en"
+     }
+    ]
+   },
+   {
+    "headline": "UNESCO lists Chinese cuisine, the Arabic oud and dozens more living traditions",
+    "category": "culture",
+    "region": "Global / China",
+    "summary": "At its 21st session in Xiamen (30 November to 5 December), UNESCO's Intergovernmental Committee inscribed Chinese cuisine on the Representative List of the Intangible Cultural Heritage of Humanity on 1 December. Reports put the session's additions at about 56 elements on the Representative List. Others include the Arabic oud (a joint nomination by 16 Arab states), Barbadian road tennis and the Esquipulas Black Christ pilgrimage. China now holds 46 elements, the most of any country.",
+    "analysis": "Intangible heritage is protected under the 2003 UNESCO Convention, which covers practices, skills and knowledge rather than monuments. Listing brings prestige, tourism and soft power, and the host country winning a marquee inscription at its own session is a notable coincidence. Joint nominations like the oud show states using heritage to build shared identity across borders. Critics note that listing can freeze or commercialise living traditions.",
+    "watch": "How the inscribed communities and states use the listings in tourism and cultural diplomacy in 2027.",
+    "sources": [
+     {
+      "name": "UNESCO ICH wrap-up",
+      "url": "https://ich.unesco.org/en/news/21com-wrap-up-13625"
+     },
+     {
+      "name": "UNESCO decision 21.COM 7.b.47",
+      "url": "https://ich.unesco.org/en/Decisions/21.COM/7.b.47"
+     },
+     {
+      "name": "People's Daily / Xinhua",
+      "url": "https://en.people.cn/n3/2026/1201/c90000-20524947.html"
+     }
+    ]
+   },
+   {
+    "headline": "Intact 17th Dynasty tomb of governor Teti-Nefer found near Hatshepsut's temple in Luxor",
+    "category": "history",
+    "region": "Egypt / North Africa",
+    "summary": "Egypt's antiquities authorities announced around 12-13 December the intact tomb of Teti-Nefer, a local governor of the 17th Dynasty, in Eastern Asasif at Deir el-Bahari on Luxor's West Bank. The tomb is about 3,500 years old. It held a mummy in a rishi coffin, jars with lids showing the Four Sons of Horus, and wooden furniture. Preparations are reportedly under way to display finds at the Egyptian Museum in Tahrir Square.",
+    "analysis": "The 17th Dynasty (c. 1580-1550 BCE) ruled Thebes while the Hyksos held the north, and its kings began the wars that led to the New Kingdom. Finds from this period are rare in museums, so an intact burial of a provincial official shows how Theban society worked during the divided era. Egypt also uses major announcements to support tourism and its heritage diplomacy.",
+    "watch": "Scholarly publication of inscriptions and the timeline for display in Cairo.",
+    "sources": [
+     {
+      "name": "Greek Reporter",
+      "url": "https://greekreporter.com/2026/12/15/tomb-teti-nefer-rare-egyptian-burial-treasures/"
+     },
+     {
+      "name": "Archaeology Magazine",
+      "url": "https://archaeologymag.com/2026/12/tomb-of-egyptian-governor-near-hatshepsuts-temple/"
+     },
+     {
+      "name": "The History Blog",
+      "url": "https://www.thehistoryblog.com/archives/date/2026/12/13"
+     }
+    ]
+   }
+  ],
+  "threads_to_watch": [
+   "Ukraine trilateral talks date and security guarantees",
+   "Hormuz reopening sequence and Qatar/Pakistan mediation",
+   "Sudan ceasefire and RSF buildup at Metema",
+   "EU Venezuela sanctions vote before 31 January",
+   "Malacca Strait and Russian shadow-fleet shipping",
+   "UNESCO heritage as soft power",
+   "17th Dynasty finds and Egyptian museum displays"
+  ],
+  "notes": "News coverage dated 27-28 December itself was thin, so no story is strictly dated today; each is dated within roughly the last three weeks and is still developing. Several sources are secondary outlets and aggregators, so casualty and other figures should be checked against primary reporting."
+ },
+ "muninn": {
+  "date": "2026-12-27",
+  "overview": "Most of today's stories are about sequencing, with each side demanding that the other move first: in Ukraine over guarantees and territory, in Hormuz over blockade and reopening, and in Sudan over truce and disarmament. Past cases suggest that such deadlocks usually break only when military balance or costs change. Meanwhile, soft power in the UNESCO lists, archaeology and Asian hedging goes on, and the EU's Venezuela delay shows how one capital's politics can stall a collective decision.",
+  "on_this_day": {
+   "year": "1895",
+   "event": "On 28 December 1895 the Lumiere brothers held the first paid public film screening at the Grand Cafe in Paris.",
+   "why_it_matters": "It marks the start of cinema as a commercial, shared public culture. That is a reminder that cultural forms recognised today, like those on UNESCO's lists, often begin as ordinary social practices."
+  },
+  "memories": [
+   {
+    "story": 1,
+    "yesterday": "The Kremlin has signalled that no new trilateral Russia-US-Ukraine round will be held before the year ends, so the diplomatic calendar has gone quiet after the Abu Dhabi round of 10-11 November. Kyiv is using the pause to press for Article 5-like security guarantees, and Moscow still treats control of the Donbas as the price of serious talks.",
+    "backstory": "Direct trilateral contact began in Abu Dhabi in late January 2026, the first US-Russia-Ukraine meeting since the full-scale invasion of February 2022. A second round followed there in early February. Both Moscow and Kyiv called the talks constructive but hard. The US-drafted framework has stalled on two linked issues: Russia demands the rest of the Donbas, and Ukraine refuses territorial concessions without binding allied guarantees. Rounds since then have produced process but no settlement.",
+    "precedent": "The Korean War armistice talks (July 1951 to July 1953) show how negotiations can run for two years beside active fighting, with the final deal arriving only once battlefield positions and the question of guarantees hardened. A pause in talks often means each side is waiting on the front line, not that diplomacy has ended.",
+    "timeline": [
+     {
+      "date": "2022-02-24",
+      "event": "Russia launches full-scale invasion of Ukraine"
+     },
+     {
+      "date": "2026-01 (late)",
+      "event": "First trilateral US-Russia-Ukraine talks held in Abu Dhabi"
+     },
+     {
+      "date": "2026-02-04",
+      "event": "Second trilateral round opens in Abu Dhabi"
+     },
+     {
+      "date": "2026-11-10/11",
+      "event": "Latest Abu Dhabi round: prisoner exchange, no breakthrough"
+     },
+     {
+      "date": "2026-12",
+      "event": "Kremlin says no trilateral round before year-end"
+     }
+    ],
+    "sources": [
+     {
+      "name": "NBC News: first joint talks",
+      "url": "https://www.nbcnews.com/world/ukraine/russia-ukraine-triateral-peace-talks-trump-envoy-putin-kremlin-rcna255546?rand=315"
+     },
+     {
+      "name": "Moscow Times: second round in Abu Dhabi",
+      "url": "https://www.themoscowtimes.com/2026/02/05/russian-ukrainian-and-us-negotiators-gather-in-abu-dhabi-for-second-round-of-talks-a91857"
+     },
+     {
+      "name": "Moscow Times: UAE talks constructive, Kremlin says",
+      "url": "https://www.themoscowtimes.com/2026/01/26/trilateral-talks-in-uae-constructive-kremlin-says-but-more-work-needed-a91775"
+     }
+    ]
+   },
+   {
+    "story": 2,
+    "yesterday": "Around 15 December Iran put forward a two-day sequence. Washington would meet its commitments on day one, and Hormuz would open on day two. Tehran is also drawing up a list of reopening conditions, reportedly seven. Talks are at a standstill, with many ships and tankers stranded.",
+    "backstory": "A Pakistan-brokered framework announced in mid-June 2026 (with Qatar also mediating) aimed to extend the ceasefire, reopen the strait and start nuclear talks. Israel opposed the deal. The arrangement later broke down amid mutual accusations of violations, renewed attacks on shipping, and the return of the US naval blockade and sanctions. The dispute is now about sequencing: Iran wants US steps first, and Washington wants the strait open first.",
+    "precedent": "The 1987-88 Tanker War and the US Operation Earnest Will escort effort in the Gulf ended only when Iran accepted a ceasefire in August 1988, after costly naval clashes. Reopening a chokepoint has usually followed a face-saving sequence for both sides, which is what the two-day plan tries to supply.",
+    "timeline": [
+     {
+      "date": "2026-05-06",
+      "event": "Debate over Iran's demand to settle Hormuz first and the nuclear issue later"
+     },
+     {
+      "date": "2026-06-14",
+      "event": "US-Iran interim deal announced to extend the ceasefire and reopen the strait"
+     },
+     {
+      "date": "2026 (summer-autumn)",
+      "event": "Deal breaks down amid violation claims, attacks on shipping and reimposed blockade and sanctions"
+     },
+     {
+      "date": "2026-12-15",
+      "event": "Iran says the strait could reopen if the US abides by the Pakistan-brokered deal; two-day plan floated"
+     }
+    ],
+    "sources": [
+     {
+      "name": "Axios: US and Iran extend ceasefire, open strait (14 Jun)",
+      "url": "https://www.axios.com/2026/06/14/us-iran-ceasefire-extended-hormuz-reopen-trump"
+     },
+     {
+      "name": "Africanews: Iran says Hormuz could reopen (15 Dec)",
+      "url": "https://www.africanews.com/amp/2026/12/15/iran-says-strait-of-hormuz-could-reopen-if-us-abides-by-pakistan-brokered-deal/"
+     },
+     {
+      "name": "Al Jazeera: Hormuz first, nuclear later?",
+      "url": "https://aljazeera.com/news/2026/5/6/has-the-us-accepted-irans-demand-to-settle-hormuz-first-nuclear-later"
+     }
+    ]
+   },
+   {
+    "story": 3,
+    "yesterday": "On about 10 December, at a military graduation in Omdurman, army chief Abdel Fattah al-Burhan said Sudan does not oppose a humanitarian truce but rejects one imposed from outside. He said the RSF must hand over its weapons and gather in designated areas, or the fighting will go on. Washington is pushing a humanitarian ceasefire first, and the army wants disarmament first.",
+    "backstory": "The war between the army and the Rapid Support Forces began in April 2023. Since then Sudan has seen mass displacement, famine conditions and the RSF's capture of large areas of Darfur. US-led Quad mediation (US, Saudi Arabia, UAE, Egypt) proposed a humanitarian truce in late 2025, and Burhan had already called a US-led plan 'the worst yet'. The UAE is widely accused of backing the RSF. Fighting has continued in Darfur and Kordofan, with refugees spilling into South Sudan and Chad.",
+    "precedent": "In Bosnia in 1992-95, repeated ceasefires failed because they froze unfavourable lines. Only a shift in the military balance and outside pressure produced Dayton. Burhan's disarm-first demand shows the same belief that a truce now would only lock in the RSF's gains.",
+    "timeline": [
+     {
+      "date": "2023-04-15",
+      "event": "War between the army and the RSF erupts"
+     },
+     {
+      "date": "2025-12",
+      "event": "Burhan rejects US-led ceasefire plan as 'the worst yet' and demands RSF surrender"
+     },
+     {
+      "date": "2026-12-07",
+      "event": "Drone strike on a trade convoy in North Darfur"
+     },
+     {
+      "date": "2026-12-10",
+      "event": "Burhan rejects imposed truce, demands RSF disarm first"
+     }
+    ],
+    "sources": [
+     {
+      "name": "War History: Burhan rejects ceasefire unless RSF disarms (10 Dec)",
+      "url": "https://warhistory.org/maps/sudan/2026-12-10/in-omdurman-army-chief-burhan-rejects-ceasefire-proposals-unless-the-rsf-disarms-first"
+     },
+     {
+      "name": "Rio Times: Sudan army chief rejects imposed truce",
+      "url": "https://www.riotimesonline.com/sudan-army-chief-rejects-imposed-truce/"
+     },
+     {
+      "name": "Al Jazeera (Dec 2025): Burhan demands RSF surrender",
+      "url": "https://www.aljazeera.com/amp/news/2025/12/29/starvation-ghost-towns-plague-sudan-as-al-burhan-demands-rsf-surrender"
+     },
+     {
+      "name": "Outlook India: Burhan rejects US-led plan as 'worst yet'",
+      "url": "https://www.outlookindia.com/international/sudans-burhan-rejects-us-led-ceasefire-plan-as-worst-yet"
+     }
+    ]
+   },
+   {
+    "story": 4,
+    "yesterday": "A Chatham House analysis published on 14 December says Russian-flagged tanker traffic through the Malacca Strait tripled between January and August 2026. A regional survey puts Southeast Asian opinion at 52-48 between China and the US. Both figures point to a region that avoids choosing a side.",
+    "backstory": "After the 2022 invasion of Ukraine and the Western oil price cap, Russian crude moved increasingly to Asia, and a 'shadow fleet' of ageing, poorly insured tankers grew up to carry it. Research by CREA found that in January-August 2024, 5.7 million tonnes of Russian crude transited Malacca, 72 per cent of it on shadow tankers. Southeast Asian states benefit from the trade and from Chinese investment but stay wary of spill risk and of great-power coercion, so they hedge.",
+    "precedent": "The 1955 Bandung Conference, where newly independent Asian and African states refused to be sorted into Cold War blocs, is the best parallel. Hedging is a long-standing regional strategy to extract benefits from rival powers.",
+    "timeline": [
+     {
+      "date": "2022-12",
+      "event": "G7 oil price cap on Russian crude takes effect, boosting the shadow fleet"
+     },
+     {
+      "date": "2024-10",
+      "event": "CREA report warns of shadow-tanker spill risk in Malacca"
+     },
+     {
+      "date": "2026-12-14",
+      "event": "Chatham House analysis published"
+     }
+    ],
+    "sources": [
+     {
+      "name": "Chatham House: Will the oil-tanker shadow fleet ever be brought back into line?",
+      "url": "https://www.chathamhouse.org/publications/the-world-today/2026-09/will-oil-tanker-shadow-fleet-ever-be-brought-back-line"
+     },
+     {
+      "name": "CREA: Shadow tanker spill could cost coastal states USD 1.6 bn",
+      "url": "https://energyandcleanair.org/publication/ensuring-an-ecological-disaster-shadow-tanker-spill-could-cost-coastal-states-usd-1-6-bn/"
+     },
+     {
+      "name": "SCMP: Russian shadow tankers and oil spill risks in Asia",
+      "url": "https://www.scmp.com/week-asia/economics/article/3281912/dark-side-how-russian-shadow-tankers-skirt-sanctions-raise-oil-spill-risks-asia"
+     }
+    ]
+   },
+   {
+    "story": 5,
+    "yesterday": "EU ambassadors agreed on 16 December to keep the Venezuela sanctions in force temporarily, and the Council formally adopted a three-week extension to 31 January 2027 on 21 December. This came after Spain's request to postpone a decision on delisting Delcy Rodriguez. Foreign ministers are due to revisit the issue around 25 January.",
+    "backstory": "Rodriguez, now acting president, has been under EU sanctions for years as a senior figure of the Maduro system. EU foreign policy chief Kallas proposed lifting her listing while renewing measures on other officials, with the arms embargo kept. Spain had earlier urged the lift after a Venezuelan amnesty bill, but then asked for a pause. Sanctions renewals need unanimity, so one capital can force delay.",
+    "precedent": "The EU's gradual suspension of Myanmar sanctions in 2012-13 after reforms shows the usual path: delist in steps as a regime opens, while keeping an arms embargo as leverage. It also showed how quickly such steps can be questioned if conduct changes.",
+    "timeline": [
+     {
+      "date": "2026-12-14",
+      "event": "Madrid puts brakes on delisting (Euronews)"
+     },
+     {
+      "date": "2026-12-16",
+      "event": "EU ambassadors agree to a temporary extension"
+     },
+     {
+      "date": "2026-12-21",
+      "event": "Council adopts extension to 31 January 2027"
+     },
+     {
+      "date": "2027-01-25",
+      "event": "Foreign ministers expected to revisit the file"
+     }
+    ],
+    "sources": [
+     {
+      "name": "Euronews: Madrid puts brakes on sanctions relief",
+      "url": "https://www.euronews.com/2026/12/14/madrid-puts-brakes-on-eu-sanctions-relief-for-venezuelas-delcy-rodriguez"
+     },
+     {
+      "name": "TimesLIVE: EU ambassadors agree temporary extension",
+      "url": "https://www.timeslive.co.za/news/2026-12-16-eu-ambassadors-agree-to-temporarily-extend-venezuela-sanctions/"
+     },
+     {
+      "name": "Anadolu: EU postpones decision on lifting sanctions",
+      "url": "https://aa.com.tr/en/europe/eu-postpones-decision-on-lifting-sanctions-against-venezuela-s-acting-president/4158451"
+     },
+     {
+      "name": "Lovguiden: EU extends Venezuela sanctions to 31 January 2027",
+      "url": "https://www.lovguiden.dk/en/det-offentlige/eur-lex-lovgivning/2026-12-21-eu-extends-venezuela-sanctions-by-three-weeks-to-31-january-2027"
+     }
+    ]
+   },
+   {
+    "story": 6,
+    "yesterday": "The 21st session of UNESCO's Intergovernmental Committee closed on 5 December in Xiamen, where the committee had inscribed Chinese cuisine on 1 December. Reports put the additions at about 56 elements on the Representative List, and China now holds 46 items across UNESCO's intangible heritage lists, more than any other country.",
+    "backstory": "The 2003 UNESCO Convention recognises living traditions such as foods, crafts and rituals, and has become a quiet arena of cultural diplomacy. Food has been a particular soft-power theme since the French gastronomic meal and traditional Mexican cuisine were listed in 2010. China's hosting of the session in Xiamen and the success of its own nomination show how far heritage politics can serve national image. The oud listing reflects the Arab world's own heritage push.",
+    "precedent": "The 2010 listing of 'the gastronomic meal of the French' showed that a cuisine can be recognised as a social practice and not merely a menu. It set the template that China's 2026 nomination follows.",
+    "timeline": [
+     {
+      "date": "2003",
+      "event": "UNESCO Convention for the Safeguarding of the Intangible Cultural Heritage adopted"
+     },
+     {
+      "date": "2010",
+      "event": "French gastronomic meal and traditional Mexican cuisine inscribed"
+     },
+     {
+      "date": "2026-11-30",
+      "event": "21st committee session opens in Xiamen"
+     },
+     {
+      "date": "2026-12-01",
+      "event": "Chinese cuisine inscribed on the Representative List"
+     },
+     {
+      "date": "2026-12-05",
+      "event": "Session ends"
+     }
+    ],
+    "sources": [
+     {
+      "name": "People's Daily: Chinese cuisine enters UNESCO list",
+      "url": "https://en.people.cn/n3/2026/1202/c90000-20525085.html"
+     },
+     {
+      "name": "UNESCO decision 21.COM 7.b.47",
+      "url": "https://ich.unesco.org/en/Decisions/21.COM/7.b.47"
+     },
+     {
+      "name": "SCMP: Chinese cuisine joins UNESCO's top table",
+      "url": "https://www.scmp.com/lifestyle/chinese-culture/article/3376592/chinese-cuisine-joins-unescos-top-table-intangible-cultural-heritage-list"
+     },
+     {
+      "name": "Travel Extra: Chinese Cuisine leads list of 56 additions",
+      "url": "https://www.travelextra.ie/unesco-chinese-cuisine-intangible-cultural-heritage/"
+     }
+    ]
+   },
+   {
+    "story": 7,
+    "yesterday": "Egypt's Ministry of Tourism and Antiquities announced on about 12 December that a joint mission of the Supreme Council of Antiquities and the Zahi Hawass Foundation had found the tomb of Teti-Nefer. He was a local governor of the 17th Dynasty, and his tomb lies in the Asasif necropolis near Hatshepsut's temple at Deir el-Bahari. Reports describe the burial as intact, with a rishi coffin, canopic equipment, a wooden bathing seat and a carved chair.",
+    "backstory": "The 17th Dynasty (c. 1580-1550 BCE) was the Theban line that ruled Upper Egypt while the Hyksos held the north. Its last kings, Seqenenre Tao and Kamose, began the war of liberation that Ahmose I finished, founding the New Kingdom. Grave goods from this brief, turbulent period are rare, and few have been found where they were placed. A governor's tomb with its furniture in place therefore gives unusual detail on provincial elites during the wars of reunification.",
+    "precedent": "The 1905 discovery of the tomb of Yuya and Tjuyu in the Valley of the Kings was the great earlier case of an almost intact elite burial. It showed how much daily-life material, such as furniture and chariots, survives only in undisturbed tombs.",
+    "timeline": [
+     {
+      "date": "c. 1650 BCE",
+      "event": "Hyksos rule the Egyptian north, Theban rulers hold the south"
+     },
+     {
+      "date": "c. 1580-1550 BCE",
+      "event": "17th Dynasty at Thebes; Teti-Nefer's lifetime"
+     },
+     {
+      "date": "c. 1550 BCE",
+      "event": "Ahmose I expels the Hyksos and founds the 18th Dynasty"
+     },
+     {
+      "date": "1905",
+      "event": "Intact tomb of Yuya and Tjuyu found in the Valley of the Kings"
+     },
+     {
+      "date": "2026-12-12",
+      "event": "Egypt announces the Teti-Nefer tomb"
+     }
+    ],
+    "sources": [
+     {
+      "name": "Archaeology Magazine: tomb near Hatshepsut's temple",
+      "url": "https://archaeologymag.com/2026/12/tomb-of-egyptian-governor-near-hatshepsuts-temple/"
+     },
+     {
+      "name": "The History Blog: fully furnished tomb of 17th Dynasty official",
+      "url": "https://www.thehistoryblog.com/archives/date/2026/12/13"
+     },
+     {
+      "name": "Gizmodo: 3,500-year-old governor's tomb",
+      "url": "https://gizmodo.com/archaeologists-found-a-3500-year-old-egyptian-governors-tomb-heres-whats-inside-2000852308"
+     },
+     {
+      "name": "Greek Reporter: tomb of Teti Nefer",
+      "url": "https://greekreporter.com/2026/12/15/tomb-teti-nefer-rare-egyptian-burial-treasures/"
+     }
+    ]
+   }
+  ],
+  "notes": "Coverage of the last 24 hours was thin, so several memories rest on mid-December reporting. Dates for the Hyksos and the 17th Dynasty are approximate scholarly dates, and the precedents draw on general historical knowledge. The Kremlin's year-end statement, the 10-11 November Abu Dhabi round, the Chatham House figures and the Sudan details come from secondary outlets and are worth checking against the linked sources."
+ },
+ "exam": {
+  "upsc": {
+   "lenses": [
+    {
+     "story": 1,
+     "papers": [
+      "Prelims",
+      "GS2"
+     ],
+     "topics": [
+      "Effect of policies and politics of developed and developing countries on India's interests",
+      "Important International institutions, agencies and fora - their structure, mandate"
+     ],
+     "angle": "India has abstained on UN votes on Ukraine and urges dialogue, while buying discounted Russian crude and defence supplies. A stalled peace process prolongs risks to fertiliser, edible oil and energy prices, and keeps Western pressure on India's Russia ties. Any NATO-style guarantee for Ukraine also shapes the wider European security order India must engage with.",
+     "static": "North Atlantic Treaty (Washington Treaty, 1949), Article 5 collective defence; Budapest Memorandum (1994) on Ukraine's denuclearisation; India's strategic autonomy.",
+     "facts": [
+      "NATO was founded by the North Atlantic Treaty, signed in Washington in April 1949.",
+      "Article 5 has been invoked once, after the September 2001 attacks on the US.",
+      "Under the 1994 Budapest Memorandum, Ukraine gave up Soviet-era nuclear weapons for security assurances from Russia, the UK and the US.",
+      "Article 5 requires each member to take action it deems necessary, not automatic military force."
+     ],
+     "mcq": {
+      "question": "With reference to Article 5 of the North Atlantic Treaty, consider the following statements:\n1. It provides that an armed attack against one member shall be considered an attack against all members.\n2. It obliges every member to respond with automatic military force.\n3. It has been invoked only once in NATO's history.\nWhich of the statements given above are correct?",
+      "options": [
+       "1 and 2 only",
+       "1 and 3 only",
+       "2 and 3 only",
+       "1, 2 and 3"
+      ],
+      "answer": 1,
+      "explain": "Article 5 is the collective defence clause, and members take 'such action as it deems necessary', so force is not automatic. It was invoked once, after the 2001 attacks on the US."
+     },
+     "mains": "Security guarantees for Ukraine are being debated as an 'Article 5-like' arrangement. Examine how a prolonged Russia-Ukraine conflict and its uncertain settlement affect India's strategic autonomy and economic interests. (150 words)"
+    },
+    {
+     "story": 2,
+     "papers": [
+      "Prelims",
+      "GS2",
+      "GS3"
+     ],
+     "topics": [
+      "Effect of policies and politics of developed and developing countries on India's interests; Indian diaspora",
+      "Infrastructure: Energy"
+     ],
+     "angle": "India imports around 85 percent of its crude oil, and a large share of crude and LNG (notably from Qatar) transits Hormuz. Disruption raises oil and LNG prices, the import bill, inflation and rupee pressure. Millions of Indians work in the Gulf, so evacuation and remittance risks are also at stake.",
+     "static": "Strait of Hormuz as a chokepoint; JCPOA (2015) and US withdrawal (2018); India's energy security and Chabahar; West Asia diaspora.",
+     "facts": [
+      "The Strait of Hormuz links the Persian Gulf with the Gulf of Oman; Iran lies to its north and Oman to its south.",
+      "Roughly one-fifth of world oil consumption passes through Hormuz, making it the key oil chokepoint.",
+      "India imports about 85 percent of its crude oil requirement."
+     ],
+     "mcq": {
+      "question": "The Strait of Hormuz directly connects which of the following pairs of water bodies?",
+      "options": [
+       "Red Sea and Gulf of Aden",
+       "Persian Gulf and Gulf of Oman",
+       "Persian Gulf and Red Sea",
+       "Arabian Sea and Bay of Bengal"
+      ],
+      "answer": 1,
+      "explain": "Hormuz lies between Iran and Oman and joins the Persian Gulf to the Gulf of Oman. The Red Sea-Gulf of Aden link is the Bab-el-Mandeb."
+     },
+     "mains": "The Strait of Hormuz remains the world's most critical energy chokepoint. Analyse the implications of a US-Iran standoff over it for India's energy security and suggest a mitigation strategy. (250 words)"
+    },
+    {
+     "story": 3,
+     "papers": [
+      "GS2"
+     ],
+     "topics": [
+      "Effect of policies and politics of developed and developing countries on India's interests",
+      "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests"
+     ],
+     "angle": "India's link is indirect but real: it evacuated its nationals through Operation Kaveri in 2023 and has a large Indian community and trade interests in Africa. The conflict also tests the African Union and IGAD, and India's Africa outreach through humanitarian aid and UN peacekeeping.",
+     "static": "Sudan's civil war between the Sudanese Armed Forces and Rapid Support Forces; South Sudan (independent 2011); African Union and IGAD; Operation Kaveri.",
+     "facts": [
+      "The SAF-RSF war began on 15 April 2023 in Khartoum.",
+      "South Sudan became independent from Sudan in July 2011.",
+      "India evacuated its citizens from Sudan in April 2023 under Operation Kaveri.",
+      "Sudan's neighbours include Egypt, Libya, Chad, Central African Republic, South Sudan, Ethiopia and Eritrea."
+     ],
+     "mcq": {
+      "question": "Which one of the following countries does NOT share a land border with Sudan?",
+      "options": [
+       "Eritrea",
+       "Chad",
+       "Uganda",
+       "Ethiopia"
+      ],
+      "answer": 2,
+      "explain": "Uganda borders South Sudan, not Sudan. Eritrea, Chad and Ethiopia all border Sudan."
+     },
+     "mains": "Civil wars in Africa increasingly produce regional refugee and security spillovers. Using the Sudan conflict, discuss the limits of regional organisations in conflict resolution and India's role in Africa. (150 words)"
+    },
+    {
+     "story": 4,
+     "papers": [
+      "Prelims",
+      "GS2"
+     ],
+     "topics": [
+      "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests",
+      "Effect of policies and politics of developed and developing countries on India's interests"
+     ],
+     "angle": "The Malacca Strait is India's eastern maritime gateway, and the Andaman and Nicobar Islands sit at its western mouth. Rising Russian shipping and Asian hedging between China and the US shape the Indo-Pacific environment in which India pursues ASEAN ties, Quad and Act East. It also shows how sanctions-hit oil trade reroutes through Indian Ocean lanes.",
+     "static": "Strait of Malacca and chokepoints; 'Malacca dilemma'; Andaman & Nicobar Command; Indo-Pacific, Quad, Act East; ASEAN centrality.",
+     "facts": [
+      "The Strait of Malacca separates the Malay Peninsula from Sumatra and links the Andaman Sea with the South China Sea.",
+      "Indonesia, Malaysia and Singapore are the main littoral states of the strait.",
+      "The Andaman and Nicobar Command at Port Blair, set up in 2001, is India's first tri-service theatre command.",
+      "China's 'Malacca dilemma' refers to its dependence on this strait for energy imports."
+     ],
+     "mcq": {
+      "question": "The Strait of Malacca, a key chokepoint for global trade, connects which of the following?",
+      "options": [
+       "Java Sea and Banda Sea",
+       "Celebes Sea and Sulu Sea",
+       "Andaman Sea (Indian Ocean) and South China Sea",
+       "Gulf of Thailand and Gulf of Tonkin"
+      ],
+      "answer": 2,
+      "explain": "Malacca runs between Peninsular Malaysia and Sumatra, linking the Andaman Sea in the Indian Ocean with the South China Sea via the Singapore Strait."
+     },
+     "mains": "Southeast and East Asian states are increasingly hedging between China and the US. Examine the opportunities and challenges this creates for India's Indo-Pacific and Act East policies. (250 words)"
+    },
+    {
+     "story": 5,
+     "papers": [
+      "GS2"
+     ],
+     "topics": [
+      "Important International institutions, agencies and fora - their structure, mandate",
+      "Effect of policies and politics of developed and developing countries on India's interests"
+     ],
+     "angle": "The link to India is indirect. India recognises only UN-mandated sanctions and opposes unilateral, extraterritorial ones. Venezuela matters to India as a past supplier of heavy crude, and sanctions policy affects Indian refiners and banks. The story is also a case study of how the EU's unanimity rule shapes foreign policy.",
+     "static": "EU Common Foreign and Security Policy (CFSP); Council decisions on restrictive measures by unanimity (TEU Art. 29, TFEU Art. 215); UN vs unilateral sanctions.",
+     "facts": [
+      "EU restrictive measures under CFSP are adopted by the Council of the EU, generally by unanimity.",
+      "The EU High Representative for Foreign Affairs and Security Policy coordinates CFSP; the post is held by Kaja Kallas.",
+      "India does not recognise unilateral sanctions and follows only those adopted by the UN Security Council.",
+      "Unanimity lets a single member state block, delay or force renewal of EU sanctions regimes."
+     ],
+     "mcq": {
+      "question": "Within the European Union, restrictive measures (sanctions) under the Common Foreign and Security Policy are normally adopted by which of the following?",
+      "options": [
+       "The European Commission by qualified majority",
+       "The European Parliament by simple majority",
+       "The Council of the EU by unanimity",
+       "The Court of Justice of the EU on a referral"
+      ],
+      "answer": 2,
+      "explain": "CFSP decisions, including sanctions, are taken by the Council acting unanimously; the Commission and Parliament have no power to adopt them."
+     },
+     "mains": "Distinguish between UN sanctions and unilateral sanctions. Why does India oppose the latter, and how do they affect its economic and strategic interests? (150 words)"
+    },
+    {
+     "story": 6,
+     "papers": [
+      "Prelims",
+      "GS1"
+     ],
+     "topics": [
+      "Indian culture - salient aspects of Art Forms, Literature and Architecture from ancient to modern times",
+      "Important International institutions, agencies and fora - their structure, mandate"
+     ],
+     "angle": "India is a regular beneficiary of the ICH list: Yoga, Kumbh Mela, Durga Puja and Garba are inscribed, so each session is a template for India's own nominations. China's push on cuisine and heritage diplomacy also shows how intangible heritage becomes soft power.",
+     "static": "UNESCO Convention for the Safeguarding of the Intangible Cultural Heritage (2003); Representative List vs Urgent Safeguarding List; vs World Heritage Convention (1972).",
+     "facts": [
+      "The ICH Convention was adopted in 2003 and entered into force in 2006; India ratified it in 2005.",
+      "Yoga was inscribed in 2016 and the Kumbh Mela in 2017.",
+      "Durga Puja in Kolkata was inscribed in 2021 and Garba of Gujarat in 2023.",
+      "The Taj Mahal and Konark Sun Temple are World Heritage sites (1972 Convention), not ICH elements."
+     ],
+     "mcq": {
+      "question": "Which one of the following is inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity?",
+      "options": [
+       "Taj Mahal",
+       "Konark Sun Temple",
+       "Kumbh Mela",
+       "Ellora Caves"
+      ],
+      "answer": 2,
+      "explain": "Kumbh Mela was inscribed on the ICH Representative List in 2017. The others are tangible World Heritage sites."
+     },
+     "mains": "What is Intangible Cultural Heritage? Discuss how its UNESCO recognition helps India's cultural diplomacy and what challenges arise in safeguarding living traditions. (150 words)"
+    },
+    {
+     "story": 7,
+     "papers": [
+      "Prelims",
+      "GS1"
+     ],
+     "topics": [
+      "Indian culture - salient aspects of Art Forms, Literature and Architecture from ancient to modern times",
+      "Heritage conservation and archaeology (comparative)"
+     ],
+     "angle": "The link to India is indirect: ancient Egypt is not a syllabus topic, so this is a general-awareness story. It is useful as a comparison of archaeological practice, conservation and heritage tourism with ASI work, and for Indian-Egyptian cultural ties.",
+     "static": "Archaeology and dating; Egyptian dynasties and kingdoms; UNESCO World Heritage Convention (1972); ASI.",
+     "facts": [
+      "Deir el-Bahari lies on the west bank of the Nile at Luxor, ancient Thebes.",
+      "Hatshepsut belonged to Egypt's 18th Dynasty (New Kingdom) and ruled around 1479-1458 BCE.",
+      "The 17th Dynasty ended around 1550 BCE, the close of the Second Intermediate Period.",
+      "Ancient Thebes with its Necropolis is a UNESCO World Heritage Site, inscribed in 1979."
+     ],
+     "mcq": {
+      "question": "The temple at Deir el-Bahari near Luxor was built for the pharaoh Hatshepsut. To which dynasty did she belong?",
+      "options": [
+       "12th Dynasty",
+       "18th Dynasty",
+       "19th Dynasty",
+       "26th Dynasty"
+      ],
+      "answer": 1,
+      "explain": "Hatshepsut ruled in the 18th Dynasty of the New Kingdom. Ramesses II belonged to the 19th."
+     },
+     "mains": "Archaeological discoveries are important for national identity and tourism. Discuss the challenges of preserving excavated heritage, with reference to India's experience. (150 words)"
+    }
+   ],
+   "desk": [
+    {
+     "headline": "Core sector growth slows to 4.5% in November 2026 from 11.6% in October",
+     "category": "economy",
+     "papers": [
+      "Prelims",
+      "GS3"
+     ],
+     "summary": "The Index of Core Industries rose 4.5% year-on-year in November 2026, against a revised 11.6% in October. Cumulative growth for April-November 2026 was 5.9%. Electricity grew 12.1%, while fertilisers, natural gas, crude oil and cement contracted. Data was released on 21 December 2026.",
+     "why": "Core-industry data is a recurring Prelims and GS3 topic on industrial output and infrastructure. Revise the IIP, the base-year revision and the weights of core industries.",
+     "facts": [
+      "Core sector growth in November 2026 was 4.5%.",
+      "October 2026 growth was revised to 11.6%.",
+      "April-November 2026 cumulative growth was 5.9%.",
+      "Electricity output rose 12.1% in November 2026."
+     ],
+     "mcq": {
+      "question": "According to data released on 21 December 2026, which core-industry segment recorded the strongest growth in November 2026 among those reported?",
+      "options": [
+       "Electricity",
+       "Cement",
+       "Natural gas",
+       "Fertilisers"
+      ],
+      "answer": 0,
+      "explain": "Electricity grew 12.1%, while fertilisers, natural gas, crude oil and cement contracted."
+     },
+     "sources": [
+      {
+       "name": "Free Press Journal",
+       "url": "https://freepressjournal.in/business/indias-core-sector-growth-slows-to-45-in-november-electricity-iron-ore-production-lead-expansion"
+      },
+      {
+       "name": "DD India",
+       "url": "https://ddindia.co.in/2026/12/core-sector-growth-slows-to-4-5-in-november-electricity-output-rises-12-1/"
+      }
+     ]
+    },
+    {
+     "headline": "Tamil Nadu declares 24 districts drought-affected after Northeast Monsoon failure; Rs 1,000 crore relief",
+     "category": "environment",
+     "papers": [
+      "Prelims",
+      "GS1",
+      "GS3"
+     ],
+     "summary": "Tamil Nadu declared 24 of its 38 districts drought-affected after deficient 2026 Northeast Monsoon rainfall. It allocated Rs 1,000 crore as initial relief for farmers. Reports say the state will seek recognition and approval from the Centre, and assess the remaining districts after the monsoon ends on 31 December.",
+     "why": "Drought, monsoon variability and disaster management come up in GS1 geography and GS3 disaster management. Revise the Northeast (retreating) monsoon and the SDRF/NDRF funding framework.",
+     "facts": [
+      "24 of Tamil Nadu's 38 districts were declared drought-affected.",
+      "Initial relief allocated was Rs 1,000 crore.",
+      "The cause cited was Northeast Monsoon failure in 2026.",
+      "Reports say further assessment follows after the monsoon ends on 31 December 2026."
+     ],
+     "mcq": {
+      "question": "Tamil Nadu receives most of its annual rainfall from which season's monsoon?",
+      "options": [
+       "Southwest monsoon",
+       "Northeast (retreating) monsoon",
+       "Western disturbances",
+       "Pre-monsoon mango showers"
+      ],
+      "answer": 1,
+      "explain": "Coastal Tamil Nadu gets most of its rain from the Northeast monsoon in October-December. The Southwest monsoon contributes less there."
+     },
+     "sources": [
+      {
+       "name": "DT Next",
+       "url": "https://www.dtnext.in/news/tamilnadu/tamil-nadu-declares-24-districts-drought-hit-allocates-rs-1000-crore-for-farmers"
+      },
+      {
+       "name": "The South First",
+       "url": "https://thesouthfirst.com/tamilnadu/tamil-nadu-declares-24-districts-drought-hit-allocates-rs-1000-crore-for-relief/"
+      }
+     ]
+    },
+    {
+     "headline": "India and Canada conclude CEPA negotiations during PM Modi's Ottawa visit",
+     "category": "international",
+     "papers": [
+      "Prelims",
+      "GS2",
+      "GS3"
+     ],
+     "summary": "During PM Modi's visit to Ottawa on 12-13 December 2026, India and Canada announced that negotiations on a Comprehensive Economic Partnership Agreement had concluded. Indian reports list 21 outcomes, including defence, energy, critical minerals, civil nuclear, space and technology. Reports differ on how many were formally signed agreements and on the value of commercial deals.",
+     "why": "Trade agreements and India's bilateral ties are core GS2 material, and the Canada reset matters after the earlier strain in relations. Revise the types of trade pacts (FTA, CEPA, CECA) and India's other FTAs.",
+     "facts": [
+      "The visit was part of a 10-17 December tour of the Czech Republic, Canada, the US and Belgium.",
+      "CEPA negotiations were announced as concluded in Ottawa.",
+      "Indian reports list 21 outcomes, but counts of signed agreements differ.",
+      "Reports cite a goal of doubling bilateral trade by 2030."
+     ],
+     "mcq": {
+      "question": "Which of the following was announced as concluded during PM Modi's December 2026 visit to Canada?",
+      "options": [
+       "Negotiations on a Comprehensive Economic Partnership Agreement",
+       "A Free Trade Agreement with the European Union",
+       "A Comprehensive Economic Cooperation Agreement with Japan",
+       "Negotiations on a Bilateral Investment Treaty with the US"
+      ],
+      "answer": 0,
+      "explain": "Both governments announced that CEPA negotiations concluded. The other options were not reported as concluded during the visit."
+     },
+     "sources": [
+      {
+       "name": "Business Today",
+       "url": "https://www.businesstoday.in/india/story/modis-ottawa-visit-india-canada-seal-landmark-cepa-trade-deal-21-bilateral-pacts-572942-2026-12-13"
+      },
+      {
+       "name": "All India Radio (newsonair)",
+       "url": "https://newsonair.gov.in/21-agreements-signed-in-trade-investment-energy-critical-minerals-defence-and-technology/"
+      },
+      {
+       "name": "MEA via newsonair",
+       "url": "https://newsonair.gov.in/mea-india-canada-agree-to-expand-strategic-engagement/"
+      }
+     ]
+    }
+   ],
+   "notes": "Today's India desk has three items rather than five, because verifiable coverage of the last 48 hours was thin. The core-sector and Tamil Nadu items date from 21-24 December and the Canada item from 12-13 December, so they fall outside a strict 48-hour window. Sources are mostly secondary outlets, so check figures against PIB, The Hindu or Indian Express before memorising. Counts of Canada agreements and of core industries vary between reports. No polity or culture item could be verified."
+  },
+  "fsot": {
+   "lenses": [
+    {
+     "story": 1,
+     "areas": [
+      "U.S. Government, History, and Society",
+      "World History and Geography"
+     ],
+     "angle": "Washington's interest is ending the war on terms that deter renewed Russian aggression without direct US-Russia conflict. The State Department and the White House envoys lead mediation, while DoD and Congress shape support through appropriations and any binding commitment. A security guarantee 'like Article 5' raises the question of whether it would be a treaty needing Senate consent or an executive policy.",
+     "static": "Collective defense and security assurances: NATO Article 5 versus the 1994 Budapest Memorandum, which gave Ukraine political assurances, not binding guarantees. Treaty power: the President negotiates, and two-thirds of the Senate must consent.",
+     "facts": [
+      "NATO's North Atlantic Treaty was signed in 1949; Article 5 treats an armed attack on one member as an attack on all.",
+      "Article 5 has been invoked once, by NATO on 12 September 2001 after the 9/11 attacks.",
+      "Under the 1994 Budapest Memorandum, Ukraine gave up Soviet-era nuclear weapons in exchange for assurances from Russia, the US and the UK.",
+      "Article II of the Constitution requires two-thirds of Senators present to give advice and consent to a treaty."
+     ],
+     "mcq": {
+      "question": "A binding US treaty commitment to defend another country would, under the Constitution, require which step before ratification?",
+      "options": [
+       "Approval by a simple majority of the House of Representatives",
+       "Advice and consent by two-thirds of Senators present",
+       "Approval by the Supreme Court",
+       "A three-fourths vote of the state legislatures"
+      ],
+      "answer": 1,
+      "explain": "Article II, Section 2 gives the President treaty-making power with the advice and consent of two-thirds of Senators present. The House and states have no formal role."
+     },
+     "essay": "Should the United States offer Ukraine a legally binding, treaty-based security guarantee as part of a peace settlement? Argue for or against."
+    },
+    {
+     "story": 2,
+     "areas": [
+      "Economics",
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "The US interest is freedom of navigation and stable oil flows, plus limiting Iran's nuclear and missile programs. Treasury (OFAC) administers sanctions under IEEPA and statutes, so easing them is partly an executive choice, while State leads diplomacy. CENTCOM and the Navy's Fifth Fleet (Bahrain) handle the maritime posture. The reported sequencing dispute is typical of coercive diplomacy: each side wants the other to move first.",
+     "static": "Maritime chokepoints and the law of the sea: UNCLOS transit passage, freedom of navigation, and the oil-price effects of supply shocks. Sanctions relief mechanics and frozen assets.",
+     "facts": [
+      "The Strait of Hormuz links the Persian Gulf with the Gulf of Oman; Iran lies to its north, Oman to its south.",
+      "About one-fifth of global oil consumption passes through Hormuz, according to US Energy Information Administration estimates.",
+      "The strait is about 21 nautical miles wide at its narrowest point.",
+      "UNCLOS Part III grants ships and aircraft the right of transit passage through straits used for international navigation."
+     ],
+     "mcq": {
+      "question": "Economically, a sudden closure of the Strait of Hormuz would most directly be an example of which shock?",
+      "options": [
+       "A negative supply shock raising oil prices",
+       "A positive demand shock raising oil prices",
+       "A positive supply shock lowering oil prices",
+       "A negative demand shock lowering oil prices"
+      ],
+      "answer": 0,
+      "explain": "Closure sharply reduces the oil available to world markets, shifting supply left and raising prices. Demand is not what changes first."
+     },
+     "essay": "Should the United States lift some sanctions or end its naval pressure before Iran reopens the Strait of Hormuz, or should Iran move first? Argue for or against."
+    },
+    {
+     "story": 3,
+     "areas": [
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "The US seeks a humanitarian ceasefire, civilian protection and an end to external arms flows, working through State's Bureau of African Affairs and the Quad (US, Saudi Arabia, UAE, Egypt). USAID's functions have moved into State, so aid delivery and refugee support run through State and its partners. Washington has used sanctions on commanders on both sides, and in January 2025 determined that the RSF committed genocide.",
+     "static": "Sudan's civil war began on 15 April 2023 between the Sudanese Armed Forces and the Rapid Support Forces. Revise the history: the 2005 Comprehensive Peace Agreement, South Sudan's 2011 independence and Darfur 2003.",
+     "facts": [
+      "South Sudan became independent from Sudan on 9 July 2011 after a January 2011 referendum.",
+      "The current war began on 15 April 2023, pitting the army under al-Burhan against the RSF under Hemedti.",
+      "The conflict in Darfur began in 2003; the US declared it genocide in 2004.",
+      "Metema is an Ethiopian town on the border with Sudan, opposite Gallabat."
+     ],
+     "mcq": {
+      "question": "In what year did South Sudan become an independent state, receiving many Sudanese war refugees today?",
+      "options": [
+       "2005",
+       "2011",
+       "2003",
+       "2013"
+      ],
+      "answer": 1,
+      "explain": "South Sudan became independent on 9 July 2011 after voters chose secession. 2005 was the Comprehensive Peace Agreement and 2013 the start of South Sudan's own civil war."
+     },
+     "essay": "Should the US make a ceasefire in Sudan conditional on the RSF disarming first, as the army demands, or press for an unconditional truce? Argue for or against."
+    },
+    {
+     "story": 4,
+     "areas": [
+      "World History and Geography",
+      "Economics",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "Washington's interest is a free and open Indo-Pacific: freedom of navigation, deterrence of coercion over Taiwan, and strong partners and allies. State, DoD (INDOPACOM) and USTR/Commerce use alliances, the Quad, defense cooperation and trade tools to compete for influence. Hedging by Southeast Asian states limits how far they will side openly with the US, and sanctions evasion by shipping, such as Russian tankers, is an enforcement issue for Treasury.",
+     "static": "Hedging versus balancing and bandwagoning in international relations. The Taiwan Relations Act (1979) and the 'one China' policy based on the three US-PRC communiques. Taiwan was ceded to Japan in 1895 and came under ROC control after 1945.",
+     "facts": [
+      "The Strait of Malacca separates the Malay Peninsula from Sumatra and links the Indian Ocean with the South China Sea.",
+      "The Taiwan Relations Act, enacted in 1979, governs unofficial US-Taiwan ties and the provision of arms of a defensive character.",
+      "The 1895 Treaty of Shimonoseki ceded Taiwan from Qing China to Japan.",
+      "The US-ROC Mutual Defense Treaty ended as of 1 January 1980, after US recognition of the PRC."
+     ],
+     "mcq": {
+      "question": "Which 1979 US statute governs unofficial relations with Taiwan and provides for supplying it with defensive arms?",
+      "options": [
+       "The Taiwan Travel Act",
+       "The Taiwan Relations Act",
+       "The Mutual Defense Treaty Act",
+       "The Six Assurances Act"
+      ],
+      "answer": 1,
+      "explain": "Congress passed the Taiwan Relations Act in 1979 after the US shifted recognition to Beijing. The Taiwan Travel Act dates from 2018 and the Six Assurances were 1982 statements, not a statute."
+     },
+     "essay": "Should the US press Southeast Asian states to choose sides between Washington and Beijing, or accept their hedging? Argue for or against."
+    },
+    {
+     "story": 5,
+     "areas": [
+      "U.S. Government, History, and Society",
+      "Economics",
+      "World History and Geography"
+     ],
+     "angle": "US interests include Venezuela's political transition, regional stability, migration and access to energy. Treasury's OFAC administers US sanctions under IEEPA and related authorities, and State coordinates with allies on aligning measures. An EU split shows the limits of transatlantic sanctions coordination, since EU measures need unanimity while the US can act executively.",
+     "static": "EU sanctions are adopted under the Common Foreign and Security Policy: a Council decision by unanimity (TEU Art. 29, 31), implemented by regulation under TFEU Art. 215. They are time-limited and must be renewed, so one member state can force delay or lapse.",
+     "facts": [
+      "EU CFSP decisions, including sanctions, generally require unanimity among the member states in the Council.",
+      "The EU first imposed restrictive measures on Venezuela in 2017, including an arms embargo and targeted listings.",
+      "Venezuela holds some of the world's largest proven oil reserves, concentrated in the Orinoco Belt.",
+      "OFAC, part of the Treasury, administers US sanctions programs, and many rest on the International Emergency Economic Powers Act of 1977."
+     ],
+     "mcq": {
+      "question": "How are EU sanctions decisions under the Common Foreign and Security Policy generally adopted?",
+      "options": [
+       "By unanimity in the Council",
+       "By qualified majority in the Council",
+       "By a majority vote in the European Parliament",
+       "By the European Commission alone"
+      ],
+      "answer": 0,
+      "explain": "CFSP decisions, including sanctions, are adopted by unanimity in the Council, so one state can block or delay. The Parliament and Commission do not decide them alone."
+     },
+     "essay": "Should the US push the EU to keep sanctions on Venezuela's current leadership, or ease pressure to encourage a transition? Argue for or against."
+    },
+    {
+     "story": 6,
+     "areas": [
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "Heritage lists are a soft-power arena where China gains prestige. The US rejoined UNESCO in July 2023, but in July 2025 announced its withdrawal, due to take effect on 31 December 2026. State's Bureau of International Organization Affairs manages UN-system membership and funding.",
+     "static": "UNESCO's 2003 Convention for the Safeguarding of the Intangible Cultural Heritage, in force from 2006, differs from the 1972 World Heritage Convention, which covers sites. The US is a party to the 1972 convention but not the 2003 one.",
+     "facts": [
+      "UNESCO, the UN Educational, Scientific and Cultural Organization, was founded in 1945 and is headquartered in Paris.",
+      "The 1972 World Heritage Convention covers natural and cultural sites; the 2003 Convention covers intangible heritage such as traditions and practices.",
+      "The United States is not a party to the 2003 Intangible Cultural Heritage Convention.",
+      "The US withdrew from UNESCO at the end of 2018 and rejoined in July 2023."
+     ],
+     "mcq": {
+      "question": "Which international instrument underpins UNESCO's Representative List of the Intangible Cultural Heritage of Humanity?",
+      "options": [
+       "The 1972 World Heritage Convention",
+       "The 2003 Convention for the Safeguarding of the Intangible Cultural Heritage",
+       "The 1954 Hague Convention",
+       "The 2001 Convention on Underwater Cultural Heritage"
+      ],
+      "answer": 1,
+      "explain": "The Representative List is created under the 2003 Convention. The 1972 Convention covers physical sites, the 1954 Hague Convention protects property in armed conflict."
+     },
+     "essay": "Should the United States remain in UNESCO to counter Chinese influence, or withdraw over policy disagreements? Argue for or against."
+    },
+    {
+     "story": 7,
+     "areas": [
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "There is little direct policy stake, but cultural property is part of US public diplomacy and law. The State Department's Cultural Property Advisory Committee reviews import restrictions under the 1983 Convention on Cultural Property Implementation Act, and the US has a bilateral cultural property agreement with Egypt. State's Ambassadors Fund for Cultural Preservation has also funded heritage projects abroad.",
+     "static": "Ancient Egypt chronology: the 17th Dynasty ruled Thebes in the Second Intermediate Period while the Hyksos held the north. Ahmose I expelled the Hyksos and began the 18th Dynasty and the New Kingdom, whose rulers include Hatshepsut.",
+     "facts": [
+      "The 17th Dynasty ruled from Thebes (modern Luxor) in the Second Intermediate Period, roughly 1580-1550 BCE.",
+      "Ahmose I, a 17th-Dynasty successor, expelled the Hyksos and founded the 18th Dynasty, starting the New Kingdom.",
+      "Hatshepsut, an 18th-Dynasty female pharaoh, built her mortuary temple at Deir el-Bahari on Luxor's west bank.",
+      "The 1970 UNESCO Convention targets illicit trade in cultural property; the US implemented it through the 1983 CPIA."
+     ],
+     "mcq": {
+      "question": "Ahmose I, who expelled the Hyksos and began Egypt's New Kingdom, founded which dynasty?",
+      "options": [
+       "The 12th Dynasty",
+       "The 17th Dynasty",
+       "The 18th Dynasty",
+       "The 26th Dynasty"
+      ],
+      "answer": 2,
+      "explain": "Ahmose I founded the 18th Dynasty, ushering in the New Kingdom. The 17th Dynasty preceded it, and the 12th belongs to the Middle Kingdom."
+     },
+     "essay": "Should the US make cultural property repatriation and antiquities protection a priority in its bilateral relations with Egypt? Argue for or against."
+    }
+   ],
+   "desk": [],
+   "notes": "The Washington desk is not included today. Verifiable US government and policy coverage dated 26-28 December was too thin, and sources conflicted on items such as the December Federal Reserve decision. Check state.gov, congress.gov, supremecourt.gov and federalreserve.gov directly."
+  }
+ },
+ "counsel": {
+  "overview": "Today's stories share one pattern: deadlock over who moves first. In Ukraine, Russia and Kyiv's backers disagree on territory and guarantees, and no new round is scheduled (story 1). In the Gulf, Iran and the US each want the other to act first on Hormuz (story 2), and in Sudan the army demands the RSF disarm before any truce (story 3). Past cases such as the Korean armistice talks and the Bosnian ceasefires suggest such deadlocks break only when the military balance or the costs change. Around these wars, states hedge and seek prestige, from Southeast Asian capitals (story 4) and the EU's split over Venezuela (story 5) to UNESCO's heritage lists (story 6) and Egypt's tomb find (story 7).",
+  "omens": [
+   {
+    "title": "Sequencing deadlocks",
+    "detail": "Stories 1, 2 and 3 are all disputes over who moves first, with guarantees, a blockade and disarmament as the respective sticking points. Muninn's precedents (Korea 1951-53, Bosnia 1992-95, the 1988 Gulf ceasefire) suggest a face-saving sequence or a shift on the battlefield is usually what ends them."
+   },
+   {
+    "title": "Chokepoints and shadow trade",
+    "detail": "Hormuz (story 2) and the Malacca Strait (story 4) show how sea lanes carry both leverage and risk. Iran's leverage is the closed strait and Washington's is the blockade, while Russian tankers in Malacca show sanctioned trade rerouting through other waters."
+   },
+   {
+    "title": "One capital can stall many",
+    "detail": "The EU's Venezuela extension (story 5) shows unanimity letting one member state force delay. Hedging in Southeast Asia (story 4) and Ukraine's allies seeking a joint position (story 1) show that collective positions are slow to form."
+   },
+   {
+    "title": "Heritage as soft power",
+    "detail": "China's UNESCO cuisine listing at its own session (story 6) and Egypt's showcase tomb announcement (story 7) show states using the past for prestige and tourism, even as wars dominate the news."
+   }
+  ],
+  "method": "Huginn searched today's news first. Muninn then flew one memory flight per story, in parallel, to find what led up to it, while the UPSC and FSOT researchers wrote exam lenses and desks. Odin's counsel combines both ravens' reports. The ravens use live web search, so check early figures against the linked sources."
+ }
+}
