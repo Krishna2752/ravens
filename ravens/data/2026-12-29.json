@@ -1,0 +1,1184 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T00:35:25Z",
+  "huginn": {
+    "date": "2026-12-29",
+    "overview": "The world ends 2026 in a state of managed instability. The US-Iran war over Hormuz grinds on without a settlement. Ukraine's holiday truces are shadowed by warnings of new Russian strikes. Israel has a new government after Netanyahu's ouster. Heritage bodies and archaeologists are meanwhile closing the year with inventories of what the past has given up.",
+    "stories": [
+      {
+        "headline": "Zelenskiy warns of a mass Russian strike on infrastructure ahead of New Year ceasefire",
+        "category": "geopolitics",
+        "region": "Europe / Eastern Europe",
+        "summary": "On 28 December Zelenskiy said Ukrainian intelligence expects Russia to launch a mass attack on energy, critical infrastructure and water systems before the second of three holiday ceasefires, which fall around Christmas, New Year and Orthodox Christmas on 7 January. Reuters reported a figure of around 70 missiles. He told his negotiators to raise the matter with US counterparts.",
+        "analysis": "Russia has used winter strikes on the grid to break civilian morale and pressure Kyiv's negotiating position. Kyiv, for its part, wants talks held earlier rather than in April, saying Moscow only wants to prolong the war. Short, symbolic holiday truces let both sides claim goodwill while keeping military options open. The US-brokered Abu Dhabi format is the main diplomatic channel.",
+        "watch": "Whether a new Abu Dhabi round is scheduled for early January and whether the holiday truces hold.",
+        "sources": [
+          {
+            "name": "US News / Reuters",
+            "url": "https://www.usnews.com/news/world/articles/2026-12-28/zelenskiy-says-russia-gearing-up-for-new-mass-attacks-on-infrastructure"
+          },
+          {
+            "name": "Kyiv Independent",
+            "url": "https://kyivindependent.com/russia-wants-to-keep-the-war-going-peace-talks-should-not-be-put-off-until-april-zelensky-says/"
+          }
+        ]
+      },
+      {
+        "headline": "US blockade and Iranian counter-measures keep the Strait of Hormuz a live flashpoint",
+        "category": "geopolitics",
+        "region": "Middle East / Gulf",
+        "summary": "A US naval blockade of Iranian ports continues, and Iran says it is breaking it by tightening restrictions on the strait. Limited US strikes hit Qeshm Island after Iran fired at a US aircraft. Rubio says the war is no closer to ending. Estimates of tanker flows differ widely: about 60% of pre-war levels per Vortexa, versus 80% per Rubio around 20 December.",
+        "analysis": "The war began in late February 2026, and a June ceasefire collapsed. The conflict is now a contest of economic strangulation against maritime harassment, with about a fifth of the world's oil trade in the balance. Disputed mine and strike claims show how much of this is an information war. Energy prices and US midterm politics add pressure on Washington to find an exit.",
+        "watch": "Whether the new Israeli government and Washington coordinate on renewing or ending the war, and shipping flow data in January.",
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next"
+          }
+        ]
+      },
+      {
+        "headline": "Gadi Eisenkot's minority government settles in, reversing some Netanyahu policies",
+        "category": "geopolitics",
+        "region": "Middle East / Israel",
+        "summary": "Former IDF chief Gadi Eisenkot became Israel's prime minister after winning a 58-50 Knesset confidence vote on 10 December, ending Netanyahu's tenure. Elections were held on 27 October. His five-party minority coalition includes Avigdor Lieberman at Defence and Yair Lapid at Foreign Affairs. Reports say the government is softening tone and reversing some policies to ease Israel's isolation, while keeping old red lines.",
+        "analysis": "A fragile minority coalition limits how far Eisenkot can go on Gaza, where Israel had rejected Trump's plan in August. The earlier ceasefire is still marked by near-daily strikes. His government is likelier to cooperate with the US plan and with a role for the Palestinian Authority, but Netanyahu now leads the opposition and is pressing him to hold military positions in Gaza and southern Lebanon. The change also matters for how Washington handles Iran.",
+        "watch": "Whether the coalition survives its first budget and whether Israel allows more aid into Gaza.",
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+          },
+          {
+            "name": "SCMP",
+            "url": "https://scmp.com/week-asia/politics/article/3378251/israels-new-government-softens-tone-keeps-old-red-lines"
+          }
+        ]
+      },
+      {
+        "headline": "Japan approves record defence budget and five-year plan as East Asia tensions persist",
+        "category": "geopolitics",
+        "region": "East Asia",
+        "summary": "Japan's cabinet approved a record defence budget in mid-December alongside Prime Minister Sanae Takaichi's five-year defence plan. An early-December analysis argued the region's next crisis is more likely around Japan than in the Taiwan Strait. The China-Japan feud began in November 2025 when Takaichi suggested Japan could act militarily if China attacked Taiwan.",
+        "analysis": "Military hotlines between the two have proved unreliable, as in the December 2025 radar-lock incident. This raises the risk that an accident could escalate. Beijing frames Japan's stance as a challenge to the One-China principle and has denounced the build-up as 'neo-militarism', while Tokyo is rearming under US extended deterrence.",
+        "watch": "Any new Chinese drills around Taiwan or Japan's southwest islands, and any restoration of defence communication channels.",
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china"
+          },
+          {
+            "name": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/world/japans-cabinet-approves-record-defense-budget-aiming-to-deter-china-as-tensions-grow"
+          },
+          {
+            "name": "Lowy Institute Interpreter",
+            "url": "https://www.lowyinstitute.org/the-interpreter/when-it-comes-to-japan-china-finds-it-hard-to-think-straight"
+          }
+        ]
+      },
+      {
+        "headline": "RSF build-up near the Ethiopia border and Quintet talks in Kigali mark Sudan's unresolved war",
+        "category": "geopolitics",
+        "region": "Africa / Sudan",
+        "summary": "A Critical Threats update of 17 December says the RSF has massed forces around Metema on the Ethiopia-Sudan border since November. Sudanese civilian groups met under the Quintet Mechanism in Kigali on 15-16 December and agreed that a humanitarian truce should come first. A drone attack reported on about 20 December killed 13 civilians, according to a rights group.",
+        "analysis": "Sudan's war, now in its fourth year, is fought through drones and regional patrons, which makes a negotiated end harder. Neither armed side attended Kigali, which limits what it can deliver. A build-up on the Ethiopian frontier risks drawing neighbours in.",
+        "watch": "Whether the Kigali process yields a humanitarian truce and whether fighting spreads along the Ethiopian border.",
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa"
+          },
+          {
+            "name": "Asharq Al-Awsat",
+            "url": "https://english.aawsat.com/arab-world/5354083-sudanese-groups-agree-kigali-immediate-humanitarian-truce"
+          },
+          {
+            "name": "Africa Center for Strategic Studies",
+            "url": "https://africacenter.org/daily-media-review/africa-media-review-for-december-14-2026/"
+          }
+        ]
+      },
+      {
+        "headline": "UNESCO adds 60 living traditions, including Chinese cuisine and Barbadian road tennis",
+        "category": "culture",
+        "region": "Global / China",
+        "summary": "UNESCO's intangible heritage committee met in Xiamen, China, from 30 November to 5 December and inscribed 60 new elements, including Chinese cuisine, Barbados's road tennis, Spain's jota and Tanzania's Singeli. The combined lists now hold 903 elements across 161 countries.",
+        "analysis": "Intangible heritage listing is a form of soft power, and China hosted the session while its own cuisine was inscribed. The 2003 Convention emphasises living practice and community consent rather than monuments. Growth in the lists reflects both real safeguarding efforts and states' competition for cultural prestige.",
+        "watch": "Next year's nominations and whether the lists' growth prompts reform of the selection process.",
+        "sources": [
+          {
+            "name": "The Star (Malaysia)",
+            "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/05/unesco-adds-60-elements-to-intangible-cultural-heritage-lists"
+          },
+          {
+            "name": "UNESCO ICH",
+            "url": "https://ich.unesco.org/en/news/21com-wrap-up-13625"
+          }
+        ]
+      },
+      {
+        "headline": "Year-end reviews spotlight 2026's archaeology, led by 430,000-year-old wooden tools from Greece",
+        "category": "history",
+        "region": "Greece / Global",
+        "summary": "Year-end lists published 17-20 December rank Greece's Marathousa 1 site in the Megalopolis basin among 2026's top finds. A PNAS study published in January, led by Annemieke Milks and Katerina Harvati, identified wooden digging and cutting tools about 430,000 years old, preserved in waterlogged mud. Egypt also announced an intact tomb of the 17th Dynasty governor Teti-Nefer at Luxor in mid-December.",
+        "analysis": "Wood rarely survives, so the find shows early hominins relied on perishable technology that the stone-only record undercounts. The tools are the oldest known handheld wooden tools, though Kalambo Falls in Zambia has a wooden structure from about 476,000 years ago. Year-end lists are journalistic rankings, not peer review. They do show how heritage and archaeology are tied to national prestige and tourism.",
+        "watch": "Follow-up publications from Marathousa and the formal publication of the Teti-Nefer tomb.",
+        "sources": [
+          {
+            "name": "Greek Reporter",
+            "url": "https://greekreporter.com/2026/12/19/archaeological-discoveries-greece-2026-2/"
+          },
+          {
+            "name": "NBC News",
+            "url": "https://www.nbcnews.com/world/europe/oldest-tool-ever-found-greece-stick-shaped-humans-rcna256085"
+          },
+          {
+            "name": "University of Reading",
+            "url": "https://www.reading.ac.uk/news/2026/Research-News/Earliest-evidence-of-wooden-tools-used-by-humans"
+          }
+        ]
+      }
+    ],
+    "threads_to_watch": [
+      "Abu Dhabi Ukraine talks after New Year",
+      "Russian strikes on Ukrainian energy",
+      "US blockade vs Iran in Hormuz",
+      "Eisenkot coalition and Gaza policy",
+      "China-Japan military friction",
+      "RSF at the Ethiopia-Sudan border",
+      "UNESCO list growth and soft power"
+    ],
+    "notes": "Most stories are dated 28 December or are developing since early to mid-December, since few reports were dated exactly 29 December. The Marathousa tools were announced in January 2026 and are included because year-end reviews are revisiting them; they are not breaking news. The missile figure in the first story is as reported by Reuters and was not independently confirmed. Coverage gaps: South Asia, Latin America and Europe beyond Ukraine."
+  },
+  "muninn": {
+    "date": "2026-12-28",
+    "overview": "Almost every story today is a stalled or fragile truce. Ceasefires in Ukraine and Iran, and the Kigali talks on Sudan, were agreed or announced and then broken or undercut, so promises matter less than leverage. Meanwhile new governments and new defence plans, in Israel and Japan, are rearranging alliances for the coming year. The two culture items are a reminder that human continuity runs through tools and food.",
+    "on_this_day": {
+      "year": 1972,
+      "event": "On 29 December 1972, US B-52 bombing of Hanoi and Haiphong (the Christmas bombing) ended after eleven days. The pause came as Paris peace talks resumed, and a settlement was signed in January 1973.",
+      "why_it_matters": "It is the textbook case of heavy strikes timed to talks and holiday pauses, which echoes the Ukraine warning and the Hormuz standoff."
+    },
+    "memories": [
+      {
+        "story": 1,
+        "yesterday": "On 26 Dec Zelenskiy said Ukrainian military intelligence had clear information that Russia was preparing a large strike a few days before New Year, and Ukraine told partners. This followed a US-brokered two-day Christmas ceasefire, the first of three planned holiday truces (the others around New Year's Eve and Orthodox Christmas on 7 Jan). Both sides accused each other of thousands of violations, and heavy Russian missile and drone attacks resumed almost as soon as the first truce ended.",
+        "backstory": "US-brokered trilateral talks (Ukraine, Russia, US) began in Abu Dhabi in January 2026. They have run alongside Russian campaigns against Ukraine's power and heating. In January, Russia launched a massive strike while delegations were in Abu Dhabi, and Ukraine's foreign minister accused Putin of cynicism. In early February Russia ended a short, informal winter pause on energy strikes with one of its largest barrages of the winter, a day before talks resumed. The pattern since is that Moscow pairs negotiating gestures with heavy strikes on infrastructure, and Kyiv adjusts its negotiating line in response.",
+        "precedent": "The closest parallel is the Christmas 1972 bombing of Hanoi, which came after a diplomatic breakthrough seemed near and used force to shape the final bargaining position. Strikes timed around talks and truces tend to be used as leverage, and holiday ceasefires are fragile because each side expects the other to use them for preparation.",
+        "timeline": [
+          {
+            "date": "Jan 2026",
+            "event": "First US-brokered trilateral talks in Abu Dhabi; Russia strikes Kyiv and Kharkiv during them"
+          },
+          {
+            "date": "Early Feb 2026",
+            "event": "Russia ends a brief energy-strike pause with a large barrage a day before talks resume in Abu Dhabi; Ukraine adjusts its stance"
+          },
+          {
+            "date": "Late Dec 2026",
+            "event": "Three two-day holiday ceasefires announced (Christmas, New Year's Eve, Orthodox Christmas)"
+          },
+          {
+            "date": "26 Dec 2026",
+            "event": "Zelenskiy warns of a large Russian strike before New Year after the first truce ends in mutual violation claims"
+          },
+          {
+            "date": "28 Dec 2026",
+            "event": "Zelenskiy reiterates the warning of a mass strike on infrastructure"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Fox News: Zelenskyy warns of massive attack before New Year",
+            "url": "https://foxnews.com/world/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years"
+          },
+          {
+            "name": "Gulf News: Zelensky warns of possible massive strikes",
+            "url": "https://gulfnews.com/amp/story/world%2Feurope%2Fzelensky-warns-of-possible-massive-russian-strikes-before-new-year-1.500796909"
+          },
+          {
+            "name": "Euronews: Ukraine to change negotiating stance for Abu Dhabi talks",
+            "url": "https://www.euronews.com/2026/02/04/ukraine-to-change-negotiating-stance-for-abu-dhabi-talks-after-russias-massive-strike"
+          },
+          {
+            "name": "Al-Monitor: Putin cynically attacked during Abu Dhabi talks",
+            "url": "https://app.al-monitor.com/originals/2026/01/ukraines-foreign-minister-says-putin-cynically-attacked-during-abu-dhabi-talks"
+          }
+        ]
+      },
+      {
+        "story": 2,
+        "yesterday": "Mid-December coverage had Iran saying it had begun breaking the US naval blockade of its ports around Hormuz, while the carrier USS George H.W. Bush had its deployment extended a third time. Attacks on shipping and tit-for-tat strikes, including on Qeshm Island, keep the strait a live flashpoint rather than a settled front.",
+        "backstory": "The war began in late February 2026. In April, after talks in Pakistan failed, Trump threatened and then imposed a blockade, and both the US and Iran restricted traffic through the strait, trapping Gulf oil and gas. A ceasefire in June collapsed, and in July the US reimposed the blockade and stepped up strikes as Iran threatened to halt regional energy exports. By September the US military claimed the strait remained open despite the blockade, and in December Iranian attacks intensified in an effort to break the blockade without triggering all-out war.",
+        "precedent": "The 1980s Tanker War in the Gulf, when Iran and Iraq attacked shipping and the US reflagged and escorted Kuwaiti tankers (Operation Earnest Will), is the best parallel. It shows that a strait can stay contested for years in a limited-war equilibrium, with escalation risk from incidents such as the 1988 clash that ended in the shootdown of Iran Air 655.",
+        "timeline": [
+          {
+            "date": "Late Feb 2026",
+            "event": "War with Iran begins"
+          },
+          {
+            "date": "Apr 2026",
+            "event": "Pakistan talks fail; Trump threatens and imposes Hormuz blockade"
+          },
+          {
+            "date": "Jun 2026",
+            "event": "Ceasefire, later collapses"
+          },
+          {
+            "date": "Jul 2026",
+            "event": "US reimposes blockade and steps up strikes; Iran threatens regional energy exports"
+          },
+          {
+            "date": "Dec 2026",
+            "event": "Iran pushes back against blockade; Al Jazeera asks how long the US can hold out"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera: How long can US hold out in Hormuz",
+            "url": "https://aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade"
+          },
+          {
+            "name": "Al Jazeera: Why attacks are intensifying in Hormuz",
+            "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next"
+          },
+          {
+            "name": "PBS: US reimposes blockade",
+            "url": "https://pbs.org/newshour/world/u-s-reimposes-blockade-and-steps-up-strikes-as-iran-threatens-to-halt-all-energy-exports-from-the-region"
+          },
+          {
+            "name": "NPR: US and Iran block Strait of Hormuz",
+            "url": "https://www.npr.org/2026/04/16/nx-s1-5786608/u-s-and-iran-block-strait-of-hormuz-trapping-the-gulfs-oil-and-gas"
+          }
+        ]
+      },
+      {
+        "story": 3,
+        "yesterday": "Eisenkot's cabinet, sworn in after the 10 Dec vote, is in its third week. It is a minority government, so every Knesset vote depends on outside support. Its early test is how Lieberman at Defence and Lapid at Foreign Affairs handle the Gaza, Iran and Lebanon files.",
+        "backstory": "After the 27 October election, Gadi Eisenkot, the former army chief and war cabinet member who leads the Yashar party, assembled a coalition that ousted Benjamin Netanyahu. On 10 Dec the Knesset approved the government 58-50. Avigdor Lieberman returns to the Defence Ministry and Yair Lapid returns to Foreign Affairs. Reports differ on cabinet size (23 or 25 ministers).",
+        "precedent": "The Bennett-Lapid government of June 2021 is the obvious parallel: a broad, ideologically mixed coalition formed to end a long Netanyahu era, which passed by one vote and collapsed within a year. It shows that anti-incumbent coalitions struggle to govern once the unifying aim is achieved.",
+        "timeline": [
+          {
+            "date": "2021",
+            "event": "Bennett-Lapid government ends Netanyahu's 12-year run; Lapid is foreign minister"
+          },
+          {
+            "date": "27 Oct 2026",
+            "event": "Israeli election"
+          },
+          {
+            "date": "10 Dec 2026",
+            "event": "Knesset approves Eisenkot government 58-50"
+          },
+          {
+            "date": "11 Dec 2026",
+            "event": "Eisenkot sworn in as 15th prime minister; cabinet announced"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Anadolu: Knesset approves Eisenkot government",
+            "url": "https://www.anews.com.tr/middle-east/2026/12/11/israeli-knesset-approves-eisenkots-government-ending-netanyahus-rule"
+          },
+          {
+            "name": "JNS: Knesset approves Eisenkot government",
+            "url": "https://www.jns.org/news/israel-news/knesset-approves-eisenkot-government-ousting-netanyahu"
+          },
+          {
+            "name": "Euronews: Knesset to vote on new government",
+            "url": "https://euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu"
+          },
+          {
+            "name": "The JC: Eisenkot becomes Israel's 15th PM",
+            "url": "https://www.thejc.com/news/israel/gadi-eisenkot-becomes-israels-15th-prime-minister-ousting-benjamin-netanyahu-c0gsyft8"
+          }
+        ]
+      },
+      {
+        "story": 4,
+        "yesterday": "Japan's cabinet approved a record defence budget in mid-December and, around the same time, the five-year plan (about 66.3 trillion yen, roughly 50 percent more than the current plan; around 90 trillion yen with related security spending). China's defence ministry has called it Japanese 'neo-militarism'.",
+        "backstory": "The feud began in November 2025 when Prime Minister Sanae Takaichi said Japan's military could get involved if China acted against Taiwan. Beijing responded with diplomatic and economic measures. At the APEC summit in Shenzhen, Xi and Takaichi shook hands but held no bilateral talks. The new plan replaces the 2022 buildup plan, which first allowed counterstrike capabilities such as long-range cruise missiles, and is framed as deterrence against China, Russia and North Korea.",
+        "precedent": "The Anglo-German naval race before 1914 is a useful parallel. Each side's defensive build-up was read by the other as a threat, hardening alignments without a clear off-ramp. Japan's own 1930s experience also explains why Beijing uses the word 'militarism' so readily.",
+        "timeline": [
+          {
+            "date": "Dec 2022",
+            "event": "Japan adopts the 2022 buildup plan allowing counterstrike capability"
+          },
+          {
+            "date": "Nov 2025",
+            "event": "Takaichi's Taiwan remarks trigger the China-Japan feud"
+          },
+          {
+            "date": "2026",
+            "event": "Xi and Takaichi meet at APEC in Shenzhen without bilateral talks"
+          },
+          {
+            "date": "Dec 2026",
+            "event": "Cabinet approves record budget and five-year defence plan; China denounces it"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera: Is Japan's $410bn defence overhaul aimed at China",
+            "url": "https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china"
+          },
+          {
+            "name": "PBS: Japan's cabinet approves record defense budget",
+            "url": "https://www.pbs.org/newshour/world/japans-cabinet-approves-record-defense-budget-aiming-to-deter-china-as-tensions-grow"
+          },
+          {
+            "name": "NBC: Japan's Cabinet OKs record defense budget",
+            "url": "https://www.nbcnews.com/world/asia/japans-cabinet-oks-record-defense-budget-aims-deter-china-rcna250992"
+          },
+          {
+            "name": "Korea Times: Japan announces record defense spending",
+            "url": "https://koreatimes.co.kr/world/20261212/japan-announces-record-defense-spending-to-build-up-its-military"
+          }
+        ]
+      },
+      {
+        "story": 5,
+        "yesterday": "Sudan's army said on 2 Dec it had detected build-ups in Ethiopian border areas aimed at Gedaref state, and its foreign ministry asked the UN and African Union to intervene. The G7, EU and others urged de-escalation. Ethiopia has twice called the claims baseless.",
+        "backstory": "Sudan's war between the army and the RSF began in April 2023. In May 2026 Bloomberg reported Sudan adding forces near Ethiopia, and reports allege Ethiopian support for the RSF, which is unverified and denied. On 15-16 Dec, civilian and political groups meeting in Kigali under the Quintet Mechanism agreed that a humanitarian truce should come before wider political dialogue. Neither armed side attended, the RSF-linked Tasis alliance declined, and SPLM-RDC boycotted.",
+        "precedent": "The 1998-2000 Eritrea-Ethiopia war, and the proxy wars the two states then fought through each other's rebels, show how a Horn of Africa border can turn a civil conflict into an interstate one. Talks without the fighters present rarely hold, as the many failed Sudanese truces since the 2023 Jeddah declaration have shown.",
+        "timeline": [
+          {
+            "date": "Apr 2023",
+            "event": "War between army and RSF begins"
+          },
+          {
+            "date": "May 2026",
+            "event": "Bloomberg reports Sudan adding forces near Ethiopia"
+          },
+          {
+            "date": "2 Dec 2026",
+            "event": "Sudanese army says it detected build-ups on the Ethiopian side aimed at Gedaref"
+          },
+          {
+            "date": "15-16 Dec 2026",
+            "event": "Kigali consultations agree a humanitarian truce first"
+          },
+          {
+            "date": "Dec 2026",
+            "event": "G7 and others urge de-escalation on the border"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera: Could Sudan's war spill into the Horn of Africa",
+            "url": "https://aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa"
+          },
+          {
+            "name": "Asharq Al-Awsat: Sudanese groups agree in Kigali on truce",
+            "url": "https://english.aawsat.com/arab-world/5354083-sudanese-groups-agree-kigali-immediate-humanitarian-truce"
+          },
+          {
+            "name": "Horn Review: Can Kigali's truce lead to a political settlement",
+            "url": "https://hornreview.org/2026/12/21/can-kigalis-humanitarian-truce-for-sudan-lead-to-a-political-settlement/"
+          },
+          {
+            "name": "Ahram: G7 urges de-escalation on Ethiopia-Sudan border",
+            "url": "https://english.ahram.org.eg/News/586069.aspx"
+          }
+        ]
+      },
+      {
+        "story": 6,
+        "yesterday": "UNESCO's Intergovernmental Committee closed its 21st session in Xiamen on 5 Dec after adding the new elements. Chinese cuisine and Barbadian road tennis were among them, and the combined lists now stand at 903 elements across 161 countries.",
+        "backstory": "The 2003 Convention for the Safeguarding of the Intangible Cultural Heritage created the lists to protect living practices rather than monuments. China hosted this session, so its own cuisine's inscription carries soft-power weight. Growth in the lists reflects both genuine safeguarding efforts and states' competition for cultural prestige.",
+        "precedent": "The 2010 inscription of the French gastronomic meal and Mexican cuisine is the direct precedent. It established that culinary traditions could be recognised as heritage, and set off the national rivalry over food that continues now (kimchi, Neapolitan pizza-making and others).",
+        "timeline": [
+          {
+            "date": "2003",
+            "event": "UNESCO adopts the Convention for the Safeguarding of the Intangible Cultural Heritage"
+          },
+          {
+            "date": "2010",
+            "event": "French gastronomic meal and Mexican cuisine inscribed"
+          },
+          {
+            "date": "30 Nov-5 Dec 2026",
+            "event": "21st session in Xiamen inscribes Chinese cuisine, Barbadian road tennis and others"
+          }
+        ],
+        "sources": [
+          {
+            "name": "UNESCO ICH: 21.COM wrap-up",
+            "url": "https://ich.unesco.org/en/news/21com-wrap-up-13625"
+          },
+          {
+            "name": "The Star: UNESCO adds 60 elements",
+            "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/05/unesco-adds-60-elements-to-intangible-cultural-heritage-lists"
+          },
+          {
+            "name": "Wanderlust: from Chinese cuisine to Barbadian road tennis",
+            "url": "https://www.wanderlustmagazine.com/news/from-chinese-cuisine-to-barbadian-road-tennis-unesco-adds-60-living-traditions-to-its-intangible-cultural-heritage-lists/"
+          },
+          {
+            "name": "Travel Extra: Chinese cuisine leads list",
+            "url": "https://www.travelextra.ie/unesco-chinese-cuisine-intangible-cultural-heritage/"
+          }
+        ]
+      },
+      {
+        "story": 7,
+        "yesterday": "Year-end retrospectives are returning to the Marathousa 1 finds. The January 2026 PNAS paper remains the year's headline archaeological result.",
+        "backstory": "Marathousa 1, an ancient lake shore in the Megalopolis basin, Greece, had already yielded butchered elephant remains, worked bone and stone tools. The PNAS paper by Annemieke Milks, Katerina Harvati and colleagues identified two wooden objects, one of alder and one of willow or poplar. One is a larger digging or multipurpose stick, the other a very small, possibly finger-held tool. The wood survived because it was buried quickly in sediment that stayed wet. It is the earliest known handheld wooden tool and the first such evidence from southeastern Europe.",
+        "precedent": "The Schoeningen spears from Germany (about 300,000 years old, found in the 1990s) overturned the idea that early humans were scavengers who lacked sophisticated wooden technology. Marathousa pushes that back by roughly 130,000 years and again shows how much the stone-only record misses.",
+        "timeline": [
+          {
+            "date": "1990s",
+            "event": "Schoeningen spears found in Germany (about 300,000 years old)"
+          },
+          {
+            "date": "Pre-2026",
+            "event": "Kalambo Falls, Zambia, wood (about 476,000 years old) is the older structural find, not a tool"
+          },
+          {
+            "date": "26 Jan 2026",
+            "event": "PNAS publishes Marathousa 1 wooden tools"
+          },
+          {
+            "date": "Dec 2026",
+            "event": "Year-end reviews rank the find among 2026's top archaeology stories"
+          }
+        ],
+        "sources": [
+          {
+            "name": "University of Reading: Earliest evidence of wooden tools",
+            "url": "https://www.reading.ac.uk/news/2026/Research-News/Earliest-evidence-of-wooden-tools-used-by-humans"
+          },
+          {
+            "name": "University of Tubingen press release",
+            "url": "https://www.uni-tuebingen.de/en/university/news-and-publications/press-releases/press-releases/article/earliest-evidence-of-wooden-tools-used-by-humans/"
+          },
+          {
+            "name": "NBC News: 430,000-year-old wooden tools",
+            "url": "https://www.nbcnews.com/world/europe/oldest-tool-ever-found-greece-stick-shaped-humans-rcna256085"
+          },
+          {
+            "name": "Smithsonian: 430,000-year-old stick",
+            "url": "https://www.smithsonianmag.com/smart-news/archaeologists-unearthed-a-430000-year-old-stick-after-careful-analysis-they-say-it-could-be-the-oldest-wooden-tool-ever-discovered-180988073/"
+          }
+        ]
+      }
+    ],
+    "notes": "The missile figure for story 1 and some details of the Qeshm strikes were not independently confirmed by Muninn. Reports differ on the number of UNESCO elements added (56 or 60) and on the size of Israel's cabinet (23 or 25 ministers). Historical precedents and the 'on this day' entry come from background knowledge rather than live searches."
+  },
+  "exam": {
+    "upsc": {
+      "lenses": [
+        {
+          "story": 1,
+          "papers": [
+            "GS2"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Important International institutions, agencies and fora"
+          ],
+          "angle": "India has avoided condemning Russia, abstaining on UN votes while urging dialogue, so every escalation tests its balancing act. Energy infrastructure strikes and ceasefire diplomacy affect crude, fertiliser and defence-supply pricing and India's claim to be a credible peace voice.",
+          "static": "Budapest Memorandum 1994; India's strategic autonomy; UNGA/UNSC abstentions; 'this is not an era of war' (Samarkand, 2022)",
+          "facts": [
+            "Under the 1994 Budapest Memorandum, Ukraine gave up Soviet-era nuclear weapons and joined the NPT as a non-nuclear state.",
+            "The memorandum's security assurances came from Russia, the US and the UK.",
+            "Modi told Putin at the Samarkand SCO summit in September 2022 that 'today's era is not of war'.",
+            "India has repeatedly abstained on UN resolutions on the Russia-Ukraine war since February 2022."
+          ],
+          "mcq": {
+            "question": "The 1994 Budapest Memorandum is associated with which of the following?",
+            "options": [
+              "Ukraine's accession to the NPT as a non-nuclear-weapon state, with security assurances from Russia, the US and the UK",
+              "The creation of the NATO-Russia Council",
+              "Ukraine's membership of the Commonwealth of Independent States",
+              "A ceasefire framework for Donbas between Russia and Ukraine"
+            ],
+            "answer": 0,
+            "explain": "In 1994 Ukraine surrendered its nuclear arsenal and joined the NPT in return for assurances of its sovereignty and territorial integrity. It is not a ceasefire or NATO document."
+          },
+          "mains": "India has maintained 'strategic autonomy' on the Russia-Ukraine war. Examine how prolonged strikes on energy infrastructure test this posture and what India's role in peacemaking could be. (150 words)"
+        },
+        {
+          "story": 2,
+          "papers": [
+            "GS2",
+            "GS3"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Indian Economy: infrastructure - energy"
+          ],
+          "angle": "India imports roughly 85 percent of its crude, and a large share of that, plus LPG and LNG, comes from the Gulf, mostly through Hormuz. A prolonged blockade raises oil prices, insurance and freight, strains the rupee and the current account, and endangers Indians working in the Gulf. It also affects Indian Navy escort missions and Chabahar.",
+          "static": "Strait of Hormuz geography; India's energy security and Strategic Petroleum Reserves; Chabahar port; Indian Navy's Operation Sankalp",
+          "facts": [
+            "The Strait of Hormuz links the Persian Gulf with the Gulf of Oman and is bordered by Iran and Oman.",
+            "It is about 33 km wide at its narrowest, with shipping lanes roughly 3 km wide each way.",
+            "Roughly one-fifth of global oil consumption passes through the strait.",
+            "India's Strategic Petroleum Reserves are at Visakhapatnam, Mangaluru and Padur."
+          ],
+          "mcq": {
+            "question": "The Strait of Hormuz connects which two water bodies?",
+            "options": [
+              "Red Sea and Gulf of Aden",
+              "Persian Gulf and Gulf of Oman",
+              "Arabian Sea and Red Sea",
+              "Persian Gulf and Gulf of Aqaba"
+            ],
+            "answer": 1,
+            "explain": "Hormuz lies between Iran and Oman and links the Persian Gulf to the Gulf of Oman and the Arabian Sea. Bab-el-Mandeb joins the Red Sea and Gulf of Aden."
+          },
+          "mains": "Analyse how a prolonged disruption of the Strait of Hormuz threatens India's energy and economic security. Suggest a multi-pronged mitigation strategy. (250 words)"
+        },
+        {
+          "story": 3,
+          "papers": [
+            "GS2"
+          ],
+          "topics": [
+            "India and its neighbourhood- relations",
+            "Effect of policies and politics of developed and developing countries on India's interests"
+          ],
+          "angle": "The link to India is indirect but real. Israel is a major defence and technology partner, and a new Israeli coalition's Gaza and Iran policy shapes West Asian stability and the India-Middle East-Europe Corridor. The episode is also a useful case study in coalition and minority governance.",
+          "static": "Knesset and Israel's parliamentary system; India-Israel ties since 1992; I2U2; IMEC",
+          "facts": [
+            "India and Israel established full diplomatic relations in January 1992.",
+            "Narendra Modi became the first Indian PM to visit Israel, in July 2017.",
+            "The Knesset has 120 members elected by nationwide proportional representation.",
+            "The electoral threshold for Knesset seats is 3.25 percent of valid votes."
+          ],
+          "mcq": {
+            "question": "India and Israel established full diplomatic relations in which year?",
+            "options": [
+              "1948",
+              "1962",
+              "1992",
+              "2003"
+            ],
+            "answer": 2,
+            "explain": "India recognised Israel in 1950 but full diplomatic relations began only in 1992, under the Narasimha Rao government."
+          },
+          "mains": "Israel's recent coalition politics show how domestic instability can shape foreign policy. Discuss the implications for India's West Asia policy. (150 words)"
+        },
+        {
+          "story": 4,
+          "papers": [
+            "GS2"
+          ],
+          "topics": [
+            "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests",
+            "Effect of policies and politics of developed and developing countries on India's interests"
+          ],
+          "angle": "Japan is among India's closest partners: a Quad member, a source of Mumbai-Ahmedabad bullet train finance and a Special Strategic and Global Partner. A Japan-China confrontation would unsettle Indo-Pacific supply chains and push Tokyo toward deeper defence cooperation with India.",
+          "static": "Article 9 of Japan's Constitution; Japan's 2022 National Security Strategy; Quad; India-Japan Special Strategic and Global Partnership (2014)",
+          "facts": [
+            "Article 9 of Japan's 1947 Constitution renounces war as a sovereign right and limits armed forces.",
+            "Japan's December 2022 strategy set a goal of defence spending at 2 percent of GDP by fiscal 2027.",
+            "The Quad comprises India, Japan, Australia and the US.",
+            "India-Japan ties were upgraded to a Special Strategic and Global Partnership in 2014."
+          ],
+          "mcq": {
+            "question": "Which provision of Japan's post-war Constitution renounces war as a sovereign right of the nation?",
+            "options": [
+              "Article 1",
+              "Article 9",
+              "Article 14",
+              "Article 20"
+            ],
+            "answer": 1,
+            "explain": "Article 9 of the 1947 Constitution renounces war and the threat or use of force to settle international disputes. Article 1 concerns the Emperor."
+          },
+          "mains": "Japan's defence build-up is changing the Indo-Pacific security landscape. Examine its implications for India and the scope of India-Japan strategic cooperation. (250 words)"
+        },
+        {
+          "story": 5,
+          "papers": [
+            "GS2"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Important International institutions, agencies and fora"
+          ],
+          "angle": "The link is indirect. India's stakes are the safety of its nationals, humanitarian and peacekeeping commitments in Africa, and the Africa outreach through India-Africa Forum Summits. Operation Kaveri (2023) showed India's evacuation capacity during the war's start.",
+          "static": "Sudan's geography and history; African Union and IGAD; India-Africa partnership; evacuation operations",
+          "facts": [
+            "The war between the Sudanese Armed Forces and the Rapid Support Forces began on 15 April 2023.",
+            "Sudan has borders with seven countries, including Ethiopia, Eritrea, Chad and South Sudan.",
+            "South Sudan became independent from Sudan in July 2011.",
+            "India evacuated its nationals from Sudan in 2023 under Operation Kaveri."
+          ],
+          "mcq": {
+            "question": "Which one of the following countries does NOT share a land border with Sudan?",
+            "options": [
+              "Ethiopia",
+              "Chad",
+              "Eritrea",
+              "Kenya"
+            ],
+            "answer": 3,
+            "explain": "Sudan borders Egypt, Libya, Chad, the Central African Republic, South Sudan, Ethiopia and Eritrea. Kenya borders South Sudan, not Sudan."
+          },
+          "mains": "Protracted civil wars in Africa, such as Sudan's, have regional and global spillovers. Discuss how India can balance humanitarian, strategic and economic interests in Africa. (150 words)"
+        },
+        {
+          "story": 6,
+          "papers": [
+            "Prelims",
+            "GS1"
+          ],
+          "topics": [
+            "Indian culture - salient aspects of Art Forms, Literature and Architecture from ancient to modern times",
+            "Important International institutions, agencies and fora"
+          ],
+          "angle": "India has many entries on UNESCO's intangible heritage lists, including Kumbh Mela, Durga Puja, Garba and Diwali, so how the lists work is directly examinable. Each year's inscriptions also show cultural diplomacy and soft power at work.",
+          "static": "2003 UNESCO Convention for the Safeguarding of the Intangible Cultural Heritage; Representative List and Urgent Safeguarding List; Indian elements",
+          "facts": [
+            "The Convention for the Safeguarding of the Intangible Cultural Heritage was adopted in 2003 and came into force in 2006.",
+            "India ratified the convention in 2005.",
+            "Kumbh Mela (2017), Durga Puja (2021) and Garba (2023) are inscribed on the Representative List.",
+            "UNESCO's intangible lists include the Representative List and the List of Intangible Cultural Heritage in Need of Urgent Safeguarding."
+          ],
+          "mcq": {
+            "question": "The UNESCO Convention for the Safeguarding of the Intangible Cultural Heritage was adopted in which year?",
+            "options": [
+              "1972",
+              "2003",
+              "2005",
+              "2015"
+            ],
+            "answer": 1,
+            "explain": "The convention dates from 2003. 1972 is the World Heritage Convention and 2005 is the Convention on the Diversity of Cultural Expressions."
+          },
+          "mains": "Distinguish between tangible and intangible cultural heritage. How does UNESCO recognition help in safeguarding India's living traditions? (150 words)"
+        },
+        {
+          "story": 7,
+          "papers": [
+            "Prelims",
+            "GS1"
+          ],
+          "topics": [
+            "Indian culture - salient aspects of Art Forms, Literature and Architecture from ancient to modern times",
+            "History of the world"
+          ],
+          "angle": "The link is indirect. The Greek find revises ideas about early human technology. It connects to Indian prehistory, since Attirampakkam in Tamil Nadu and Bhimbetka in Madhya Pradesh show similarly deep Palaeolithic occupation. Prelims often asks about Palaeolithic sites and tools.",
+          "static": "Palaeolithic, Mesolithic and Neolithic ages in India; Attirampakkam; Bhimbetka rock shelters; Hunsgi",
+          "facts": [
+            "Marathousa 1 lies in the Megalopolis basin of the Peloponnese, Greece.",
+            "Wood survives only in rare waterlogged or anoxic sites, so wooden tools are seldom found.",
+            "Bhimbetka rock shelters in Madhya Pradesh were inscribed as a UNESCO World Heritage Site in 2003.",
+            "Attirampakkam in Tamil Nadu has yielded Middle Palaeolithic tools dated to about 385,000 years ago."
+          ],
+          "mcq": {
+            "question": "The Bhimbetka rock shelters, a UNESCO World Heritage Site known for Palaeolithic and Mesolithic paintings, are located in which state?",
+            "options": [
+              "Rajasthan",
+              "Karnataka",
+              "Madhya Pradesh",
+              "Chhattisgarh"
+            ],
+            "answer": 2,
+            "explain": "Bhimbetka is in Raisen district of Madhya Pradesh, near Bhopal, and was inscribed in 2003."
+          },
+          "mains": "Discuss the significance of Palaeolithic sites for reconstructing early human life, with examples from India. (150 words)"
+        }
+      ],
+      "desk": [
+        {
+          "headline": "Parliament's Winter Session 2026 scheduled for 21-30 December",
+          "category": "polity",
+          "papers": [
+            "Prelims",
+            "GS2"
+          ],
+          "summary": "PRS Legislative Research's session alert lists the Winter Session 2026 as running from 21 December to 30 December 2026, so it closes tomorrow. The legislative agenda was not available to confirm.",
+          "why": "Parliamentary sessions, sittings and productivity data are staple Prelims and GS2 material. Revise Articles 85 (summoning, prorogation, dissolution) and how bills pass through the two Houses.",
+          "facts": [
+            "PRS lists the Winter Session 2026 as 21-30 December 2026.",
+            "The President summons each House of Parliament under Article 85.",
+            "Six months must not separate two sessions of Parliament (Article 85).",
+            "PRS publishes a session wrap with bills passed and sitting hours after each session."
+          ],
+          "mcq": {
+            "question": "Under which Article of the Constitution does the President summon each House of Parliament?",
+            "options": [
+              "Article 74",
+              "Article 85",
+              "Article 108",
+              "Article 123"
+            ],
+            "answer": 1,
+            "explain": "Article 85 empowers the President to summon and prorogue the Houses and to dissolve Lok Sabha. Article 108 is the joint sitting, Article 123 is ordinance-making power and Article 74 is the Council of Ministers."
+          },
+          "sources": [
+            {
+              "name": "PRS Legislative Research - Winter Session 2026 session alert",
+              "url": "https://prsindia.org/sessiontrack/winter-session-2026/session-alert"
+            }
+          ]
+        },
+        {
+          "headline": "RBI raises FY27 growth forecast to 7.5%; December Bulletin flags broad-based inflationary pressure",
+          "category": "economy",
+          "papers": [
+            "Prelims",
+            "GS3"
+          ],
+          "summary": "The RBI's 4 December 2026 policy statement revised its GDP growth forecast for 2026-27 up to 7.5 per cent. The December Bulletin reports real GDP growth of 7.9 per cent in Q2 of 2026-27, with the current account deficit at 2.0 per cent of GDP. It also says inflationary pressures are becoming more broad-based.",
+          "why": "Growth, inflation and external-sector data feed GS3 answers on macroeconomic management and Prelims questions on monetary policy. Revise the monetary policy framework (inflation targeting, MPC) and the components of the balance of payments.",
+          "facts": [
+            "RBI's 4 December 2026 policy raised its 2026-27 GDP growth forecast to 7.5 per cent.",
+            "Real GDP growth was 7.9 per cent in Q2 of 2026-27, per the RBI Bulletin.",
+            "The current account deficit was 2.0 per cent of GDP in Q2 2026-27, against 2.1 per cent a year earlier.",
+            "The Governor flagged volatile crude prices and tighter global financial conditions as growth risks."
+          ],
+          "mcq": {
+            "question": "How many members does the Monetary Policy Committee (MPC) of the RBI have?",
+            "options": [
+              "4",
+              "5",
+              "6",
+              "7"
+            ],
+            "answer": 2,
+            "explain": "The RBI Act, 1934 (as amended in 2016) provides for a six-member MPC: three RBI officials, including the Governor as chair, and three external members appointed by the Centre."
+          },
+          "sources": [
+            {
+              "name": "RBI Governor's Statement, 4 December 2026",
+              "url": "https://images.assettype.com/banco-news/2026-12-04/8nwp4z5s/Governor_s_Statement__December_4__2026.pdf"
+            },
+            {
+              "name": "RBI Bulletin",
+              "url": "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=23911"
+            }
+          ]
+        },
+        {
+          "headline": "PM Modi's Canada visit: CEPA negotiations concluded, 21 outcomes",
+          "category": "international",
+          "papers": [
+            "Prelims",
+            "GS2"
+          ],
+          "summary": "Modi made an official visit to Canada on 11-12 December 2026. The sides concluded negotiations on the Comprehensive Economic Partnership Agreement (CEPA) and announced a package of 21 agreements, arrangements and initiatives. These include a Defence Cooperation Arrangement, a classified-information agreement and an Authorised Economic Operator mutual recognition arrangement.",
+          "why": "Bilateral visits and trade agreements are core GS2 material, and CEPA terminology also appears in the GS3 trade section. Revise India's FTA architecture and the difference between a CEPA and a CECA.",
+          "facts": [
+            "PM Modi's Canada visit took place on 11-12 December 2026.",
+            "CEPA negotiations were concluded, and 21 agreements, arrangements and initiatives were announced.",
+            "A Defence Cooperation Arrangement creates a standing forum for defence policy dialogue.",
+            "Oil India Ltd signed a Master Service Agreement with Canada's Petroleum Technology Research Centre."
+          ],
+          "mcq": {
+            "question": "Which of these was among the outcomes of the India-Canada engagement of 11-12 December 2026?",
+            "options": [
+              "Conclusion of CEPA negotiations",
+              "Signing of a Free Movement Regime treaty",
+              "Creation of a joint Indo-Pacific naval command",
+              "A currency swap agreement"
+            ],
+            "answer": 0,
+            "explain": "Per MEA and All India Radio reports, negotiations on the CEPA were concluded. The other options do not appear among the reported outcomes."
+          },
+          "sources": [
+            {
+              "name": "All India Radio - India, Canada agree to expand strategic engagement",
+              "url": "https://newsonair.gov.in/mea-india-canada-agree-to-expand-strategic-engagement/"
+            },
+            {
+              "name": "MEA document",
+              "url": "https://www.mea.gov.in/doc/cd620f87-3d72-409d-84f2-b3d2179afe6d"
+            }
+          ]
+        },
+        {
+          "headline": "Barabar and Nagarjuni rock-cut caves added to India's UNESCO Tentative List",
+          "category": "culture",
+          "papers": [
+            "Prelims",
+            "GS1"
+          ],
+          "summary": "Ministry of Culture sources say the Barabar and Nagarjuni Hills rock-cut caves in Bihar have been added to India's UNESCO Tentative List, with UNESCO recording the submission on 8 December 2026. Separately, Sarnath was inscribed on the World Heritage List in July 2026, taking India's tally to 45.",
+          "why": "UNESCO listings and Mauryan art are frequent Prelims and GS1 topics. Revise Mauryan rock-cut architecture and the difference between the Tentative List and the World Heritage List.",
+          "facts": [
+            "UNESCO recorded the Barabar-Nagarjuni submission on 8 December 2026, per Ministry of Culture sources.",
+            "Sarnath was inscribed in July 2026, making India's 45th World Heritage Site.",
+            "The Barabar caves are in Bihar and date to the Mauryan period.",
+            "A site must be on the Tentative List before it can be nominated for World Heritage status."
+          ],
+          "mcq": {
+            "question": "A site must first be placed on a country's Tentative List before it can be nominated for which UNESCO list?",
+            "options": [
+              "Representative List of Intangible Cultural Heritage",
+              "World Heritage List",
+              "Memory of the World Register",
+              "Creative Cities Network"
+            ],
+            "answer": 1,
+            "explain": "Under the World Heritage Convention, a property must be on the State Party's Tentative List before it can be nominated for the World Heritage List."
+          },
+          "sources": [
+            {
+              "name": "Deccan Herald - Barabar and Nagarjuni caves added to tentative list",
+              "url": "https://www.deccanherald.com/india/barabar-nagarjuni-hills-rock-cut-caves-added-to-indias-tentative-unesco-heritage-list-4262967"
+            },
+            {
+              "name": "DD News - Sarnath joins UNESCO World Heritage List",
+              "url": "https://ddnews.gov.in/en/sarnath-joins-unesco-world-heritage-list-taking-indias-heritage-tally-to-45/"
+            }
+          ]
+        }
+      ],
+      "notes": "Few Indian stories were dated within the last 48 hours, so this desk uses the freshest verified items from 4 to 22 December. Check the Parliament session dates and the Barabar listing date against official sources before memorising. A Kaziranga hotel case before the NGT was left out because its reporting could not be confirmed."
+    },
+    "fsot": {
+      "lenses": [
+        {
+          "story": 1,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "Washington's interests are ending the war on terms that deter renewed Russian aggression, sustaining Ukraine's air defence, and managing escalation with a nuclear power. The State Department and the White House envoy channel lead the diplomacy. DoD and Congress control military aid through appropriations and sanctions law.",
+          "static": "Security assurances versus security guarantees: the 1994 Budapest Memorandum. Also how ceasefires differ from armistices and peace settlements, and why partial or holiday truces are hard to verify.",
+          "facts": [
+            "Russia launched its full-scale invasion of Ukraine on 24 February 2022, after annexing Crimea in 2014.",
+            "The 1994 Budapest Memorandum gave Ukraine security assurances from the US, UK and Russia when it gave up Soviet-era nuclear weapons.",
+            "Ukraine joined the Non-Proliferation Treaty as a non-nuclear-weapon state in 1994.",
+            "The Budapest Memorandum is a political commitment, not a treaty requiring Senate ratification or mutual defence."
+          ],
+          "mcq": {
+            "question": "In the 1994 Budapest Memorandum, Ukraine agreed to which of the following?",
+            "options": [
+              "Accede to the NPT as a non-nuclear-weapon state and remove Soviet-era nuclear warheads from its territory",
+              "Join NATO's Partnership for Peace in exchange for a binding US defence treaty",
+              "Recognise Russian sovereignty over Crimea in exchange for debt relief",
+              "Station US troops permanently on its territory as a deterrent"
+            ],
+            "answer": 0,
+            "explain": "Ukraine acceded to the NPT as a non-nuclear state and transferred warheads to Russia. In return it received political security assurances, not a binding defence guarantee."
+          },
+          "essay": "Should the United States offer Ukraine a binding security guarantee as part of any ceasefire settlement? Argue for or against."
+        },
+        {
+          "story": 2,
+          "areas": [
+            "U.S. Government, History, and Society",
+            "World History and Geography",
+            "Economics"
+          ],
+          "angle": "Freedom of navigation and energy-price stability are core US interests in the Gulf. The Navy's Fifth Fleet (based in Bahrain, under CENTCOM) operates there. The War Powers Resolution of 1973 and Congress's war-declaration power are central to the domestic debate. A blockade is generally treated in international law as an act of war, so legal justification matters.",
+          "static": "UNCLOS transit passage through international straits (Part III), the War Powers Resolution, and oil as a global commodity whose price shocks spread through inflation and trade.",
+          "facts": [
+            "The Strait of Hormuz links the Persian Gulf to the Gulf of Oman and carries roughly a fifth of world oil consumption.",
+            "The strait is about 21 nautical miles wide at its narrowest, with shipping lanes only a few miles wide.",
+            "The US is not a party to UNCLOS but treats its navigation provisions, including transit passage, as customary law.",
+            "The US Navy's Fifth Fleet is headquartered in Manama, Bahrain."
+          ],
+          "mcq": {
+            "question": "Under the War Powers Resolution of 1973, within what period must the President notify Congress after introducing US armed forces into hostilities?",
+            "options": [
+              "24 hours",
+              "48 hours",
+              "7 days",
+              "30 days"
+            ],
+            "answer": 1,
+            "explain": "Section 4(a)(1) requires a written report within 48 hours. The 60-day clock for withdrawal (plus a 30-day extension) begins from that report."
+          },
+          "essay": "Should Congress have to authorise a sustained US naval blockade of Iran? Argue for or against."
+        },
+        {
+          "story": 3,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "The US-Israel relationship rests on shared security interests, the 2016 ten-year MOU (about $3.8 billion a year, FY2019-2028), and regional diplomacy on Gaza, Iran and normalisation. The State Department's Near Eastern Affairs bureau and DoD engage the new ministers. Congress holds the purse and Foreign Military Financing oversight.",
+          "static": "Parliamentary systems and investiture votes. Israel has no single written constitution, only Basic Laws, and uses nationwide closed-list proportional representation, which produces coalitions.",
+          "facts": [
+            "The Knesset has 120 seats, so 61 is an absolute majority.",
+            "Knesset members are elected by nationwide closed-list proportional representation, with an electoral threshold of 3.25%.",
+            "Israel has no single codified constitution; Basic Laws serve as its constitutional framework.",
+            "The 2016 US-Israel MOU provides $38 billion in military aid over FY2019-2028."
+          ],
+          "mcq": {
+            "question": "Which describes the electoral system used to elect Israel's Knesset?",
+            "options": [
+              "Single-member districts with first-past-the-post voting",
+              "Nationwide closed-list proportional representation",
+              "A mixed system in which half the seats are district-based",
+              "An electoral college of regional delegates"
+            ],
+            "answer": 1,
+            "explain": "Israel is a single nationwide constituency using closed party lists, with a minimum threshold. This tends to produce multi-party coalition or minority governments."
+          },
+          "essay": "Should US security assistance to Israel be conditioned on policy outcomes? Argue for or against."
+        },
+        {
+          "story": 4,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society",
+            "Economics"
+          ],
+          "angle": "Japan is the keystone of US alliance architecture in the Indo-Pacific, hosting Yokosuka and Okinawa-based forces under the 1960 Treaty of Mutual Cooperation and Security. Washington has repeatedly said Article 5 covers the Senkaku Islands and welcomes higher allied defence spending. The State Department's East Asian bureau, INDOPACOM and DoD lead.",
+          "static": "Article 9 of Japan's constitution, the US-Japan alliance, and the Senkaku dispute. Defence spending is also an economics question: share of GDP, fiscal constraints and Japan's high public debt.",
+          "facts": [
+            "Article 9 of Japan's 1947 constitution renounces war as a sovereign right and the maintenance of war potential.",
+            "The US-Japan Treaty of Mutual Cooperation and Security was signed in 1960, revising the 1951 pact.",
+            "Japan's 2022 strategy set a goal of defence-related spending at 2% of GDP by fiscal 2027.",
+            "The Senkaku (Diaoyu) Islands are administered by Japan and claimed by China and Taiwan."
+          ],
+          "mcq": {
+            "question": "Which provision of Japan's postwar constitution renounces war as a sovereign right?",
+            "options": [
+              "Article 1",
+              "Article 9",
+              "Article 25",
+              "Article 96"
+            ],
+            "answer": 1,
+            "explain": "Article 9 renounces war and the threat or use of force to settle disputes. Japan interprets it as allowing the Self-Defense Forces for defence."
+          },
+          "essay": "Should the United States press Japan to raise defence spending further? Argue for or against."
+        },
+        {
+          "story": 5,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "US interests are humanitarian relief, atrocity prevention, limiting external arms flows, and Red Sea stability. State (the African Affairs bureau and the Special Envoy) and Treasury sanctions (OFAC) are the main tools. In January 2025 the US determined that the RSF and allied militias committed genocide in Darfur, and Washington has sanctioned leaders on both sides.",
+          "static": "Sudan's history: the 2005 Comprehensive Peace Agreement, South Sudan's 2011 independence, the Darfur conflict from 2003, and the 2019 fall of al-Bashir. Also the difference between a state army and a paramilitary force that grew from the Janjaweed.",
+          "facts": [
+            "The war between the Sudanese army and the RSF began on 15 April 2023.",
+            "South Sudan became independent from Sudan on 9 July 2011 after a January 2011 referendum.",
+            "The 2005 Comprehensive Peace Agreement ended Sudan's second north-south civil war.",
+            "The Rapid Support Forces grew out of the Janjaweed militias used in Darfur from 2003."
+          ],
+          "mcq": {
+            "question": "South Sudan became an independent state in 2011 following which process?",
+            "options": [
+              "A referendum provided for in the 2005 Comprehensive Peace Agreement",
+              "A UN Security Council partition resolution",
+              "A military coup against Omar al-Bashir",
+              "A decision of the International Court of Justice"
+            ],
+            "answer": 0,
+            "explain": "The CPA of 2005 ended the second civil war and provided for a self-determination referendum. Southerners voted overwhelmingly for independence in January 2011."
+          },
+          "essay": "Should the US use sanctions on Gulf partners' support for Sudanese factions to push a ceasefire? Argue for or against."
+        },
+        {
+          "story": 6,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "Cultural diplomacy and soft power are a State Department interest. The US has a complicated record with UNESCO: it left in 1984, rejoined in 2003, left again in 2018 and rejoined in 2023. In July 2025 it announced a further withdrawal due to take effect on 31 December 2026. The US is not a party to the 2003 intangible heritage convention.",
+          "static": "UNESCO's heritage regimes: the 1972 World Heritage Convention (sites) versus the 2003 Convention for the Safeguarding of the Intangible Cultural Heritage (living traditions, with Representative List and Urgent Safeguarding List).",
+          "facts": [
+            "UNESCO was founded in 1945 and is headquartered in Paris.",
+            "The Convention for the Safeguarding of the Intangible Cultural Heritage was adopted in 2003 and entered into force in 2006.",
+            "The 1972 World Heritage Convention governs listing of cultural and natural sites, a separate mechanism from intangible heritage.",
+            "The US withdrew from UNESCO in 1984 and 2018, and rejoined in 2003 and 2023."
+          ],
+          "mcq": {
+            "question": "Which UNESCO instrument created the World Heritage List of cultural and natural sites?",
+            "options": [
+              "The 2003 Convention for the Safeguarding of the Intangible Cultural Heritage",
+              "The 1954 Hague Convention",
+              "The 1972 Convention Concerning the Protection of the World Cultural and Natural Heritage",
+              "The 1970 Convention on illicit trafficking of cultural property"
+            ],
+            "answer": 2,
+            "explain": "The 1972 World Heritage Convention established the World Heritage List. The 2003 convention covers living traditions, and the 1970 convention covers illicit trade in cultural property."
+          },
+          "essay": "Is US membership in UNESCO worth its cost and political friction? Argue for or against."
+        },
+        {
+          "story": 7,
+          "areas": [
+            "World History and Geography",
+            "Mathematics and Statistics"
+          ],
+          "angle": "This is mainly a science and culture story with a modest US policy angle. The State Department's Cultural Heritage Center implements the 1983 Convention on Cultural Property Implementation Act, which enforces import restrictions under the 1970 UNESCO Convention. Scientific cooperation and archaeological diplomacy build ties with Greece, a NATO ally.",
+          "static": "Dating methods and the Paleolithic. Radiocarbon dating works only to about 50,000 years, so older material needs other methods such as uranium-series, luminescence or paleomagnetism, which rely on exponential decay and half-life.",
+          "facts": [
+            "Carbon-14 has a half-life of about 5,730 years, so radiocarbon dating is practical only to roughly 50,000 years.",
+            "The Schöningen spears in Germany, about 300,000 years old, are among the oldest known wooden hunting tools.",
+            "The Paleolithic is the longest period of human prehistory, beginning with the earliest stone tools.",
+            "Marathousa 1 is in the Megalopolis basin in the Peloponnese, Greece."
+          ],
+          "mcq": {
+            "question": "Why can radiocarbon dating not be used directly on 430,000-year-old wooden tools?",
+            "options": [
+              "Wood never absorbs carbon-14",
+              "Carbon-14 has a half-life of about 5,730 years, so too little remains after roughly 50,000 years",
+              "Carbon-14 decays linearly, reaching zero after 10,000 years",
+              "Radiocarbon dating works only on bone"
+            ],
+            "answer": 1,
+            "explain": "Radioactive decay is exponential, so after many half-lives almost no carbon-14 is left to measure. Much older samples need other methods such as uranium-series or luminescence dating."
+          },
+          "essay": "Should the US do more to fund archaeological and cultural-heritage diplomacy abroad? Argue for or against."
+        }
+      ],
+      "desk": [
+        {
+          "headline": "State Department revokes visas of nine Latin Americans accused of aiding China",
+          "category": "Foreign policy",
+          "areas": [
+            "U.S. Government, History, and Society",
+            "World History and Geography"
+          ],
+          "summary": "On Monday, 21 December 2026 (reported 22 December), the State Department said Secretary Rubio took action against nine people, citizens of Belize, Jamaica, Panama and Trinidad and Tobago. They are described as former officials and business executives. The department alleged they worked with Beijing against US interests and national security in the Western Hemisphere.",
+          "why": "Visa revocation is a routine State Department tool, and this action shows Western Hemisphere and China competition shaping policy. Revise the Monroe Doctrine tradition, the consular visa powers of the Secretary of State under the Immigration and Nationality Act, and the Bureau of Western Hemisphere Affairs.",
+          "facts": [
+            "The nine people are citizens of Belize, Jamaica, Panama and Trinidad and Tobago.",
+            "The State Department announced the action; Secretary Marco Rubio is named as the official who took it.",
+            "The stated rationale is protecting US national security interests in the Western Hemisphere."
+          ],
+          "mcq": {
+            "question": "Which US cabinet official was reported to have taken the December 2026 action revoking visas of nine Latin American nationals accused of aiding China?",
+            "options": [
+              "The Secretary of State",
+              "The Secretary of Commerce",
+              "The Chair of the Federal Reserve",
+              "The US Trade Representative"
+            ],
+            "answer": 0,
+            "explain": "The AP report names Secretary of State Marco Rubio as taking the action. Visa issuance and revocation are State Department functions."
+          },
+          "sources": [
+            {
+              "name": "AP via Chattanooga Times Free Press",
+              "url": "https://www.timesfreepress.com/news/2026/dec/22/us-revokes-visas-of-9-latin-americans-accused-of-helping-china-undermine-american-interests/"
+            }
+          ]
+        },
+        {
+          "headline": "Supreme Court weighs Venezuelan TPS and third-country deportations over the holiday recess",
+          "category": "Society",
+          "areas": [
+            "U.S. Government, History, and Society"
+          ],
+          "summary": "The Court has a fully briefed emergency application, Mullin v. National TPS Alliance, on ending Temporary Protected Status for Venezuelans, and a ruling could come at any time. It heard argument on 9 December in DHS v. D.V.D. on deporting immigrants to third countries not named in their removal orders. The Court is closed on 24 December, 25 December and 1 January, and the next opinions may come on 8 January 2027.",
+          "why": "Immigration powers and the Court's interim (emergency) docket are recurring exam topics. Revise the Immigration Act of 1990 that created TPS, executive versus judicial authority over removal, and how administrative stays work.",
+          "facts": [
+            "DHS v. D.V.D. was argued on 9 December 2026 and concerns removal to third countries.",
+            "Mullin v. National TPS Alliance is the only administration emergency application pending, per SCOTUSblog.",
+            "The Court may release opinions at 10 a.m. EST on Friday, 8 January 2027."
+          ],
+          "mcq": {
+            "question": "What is the central legal question in DHS v. D.V.D., argued 9 December 2026?",
+            "options": [
+              "Whether the US may remove immigrants to countries not named in their removal orders",
+              "Whether TPS may be granted to Cuban nationals",
+              "Whether states may ban AR-15-style rifles",
+              "Whether Congress may impose 18-year justice term limits by statute"
+            ],
+            "answer": 0,
+            "explain": "SCOTUSblog describes D.V.D. as the third-country deportation case. The other options refer to other matters."
+          },
+          "sources": [
+            {
+              "name": "SCOTUSblog, Heading into Christmas break",
+              "url": "https://scotusblog.com/2026/12/heading-into-christmas-break"
+            }
+          ]
+        },
+        {
+          "headline": "Fed raises federal funds target range to 4 to 4-1/4 percent in unanimous vote",
+          "category": "Economy",
+          "areas": [
+            "Economics"
+          ],
+          "summary": "At its 8-9 December 2026 meeting the FOMC voted 12-0 to raise the target range by a quarter point to 4 to 4-1/4 percent. The statement says activity is expanding at a strong pace and inflation remains elevated. Press reports say the Fed signalled more hikes in 2027.",
+          "why": "The Fed's dual mandate and policy tools are core Economics content. Revise the FOMC's structure (12 voting members), how the federal funds rate transmits to the economy, and the 2 percent inflation target.",
+          "facts": [
+            "The FOMC vote was 12-0 on 9 December 2026.",
+            "The target range was raised by 1/4 percentage point to 4 to 4-1/4 percent.",
+            "The Fed's stated inflation goal is 2 percent."
+          ],
+          "mcq": {
+            "question": "After the 9 December 2026 quarter-point hike to a 4 to 4-1/4 percent target range, what was the range before the hike?",
+            "options": [
+              "3-3/4 to 4 percent",
+              "3-1/2 to 3-3/4 percent",
+              "4-1/4 to 4-1/2 percent",
+              "4 to 4-1/4 percent"
+            ],
+            "answer": 0,
+            "explain": "A quarter-point increase to 4-4.25 means the prior range was 3.75-4.00 percent."
+          },
+          "sources": [
+            {
+              "name": "Federal Reserve press release, 9 December 2026",
+              "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+            }
+          ]
+        },
+        {
+          "headline": "November inflation eases slightly to 3.8% but core price growth is the highest since 2023",
+          "category": "Economy",
+          "areas": [
+            "Economics",
+            "Mathematics and Statistics"
+          ],
+          "summary": "A Commerce Department report released 23 December 2026 showed prices up 3.8% from a year earlier, down from 3.9% in October. Prices rose 0.1% in the month as gasoline fell sharply. Core prices (excluding food and energy) rose 0.2% in the month and 3.4% year over year, the largest annual rise since November 2023.",
+          "why": "Reading headline versus core inflation and month-on-month versus year-on-year changes is tested in the statistics area. Revise how core measures strip out volatile food and energy, and how inflation feeds Fed rate decisions.",
+          "facts": [
+            "Headline inflation was 3.8% year over year for November 2026, down from 3.9% in October.",
+            "Monthly price growth was 0.1%, driven down by falling gasoline prices.",
+            "Core inflation was 3.4% year over year, the highest since November 2023."
+          ],
+          "mcq": {
+            "question": "Headline inflation was 3.8% and core was 3.4% year over year. Which statement is correct?",
+            "options": [
+              "Headline exceeded core by 0.4 percentage points",
+              "Core exceeded headline by 0.4 percentage points",
+              "Headline exceeded core by 4 percent",
+              "Headline and core were equal"
+            ],
+            "answer": 0,
+            "explain": "3.8 minus 3.4 is 0.4 percentage points, with headline higher. The third option confuses percentage points and percent."
+          },
+          "sources": [
+            {
+              "name": "WCAX (AP), Inflation eases slightly, but prices remain high as Fed signals more rate hikes",
+              "url": "https://www.wcax.com/2026/12/23/inflation-eases-slightly-prices-remain-high-fed-signals-more-rate-hikes/?outputType=amp"
+            }
+          ]
+        }
+      ],
+      "notes": "Few Washington items were dated within the last 48 hours, so this desk uses the freshest verified items from 9 to 23 December. The inflation report does not name its index in the source, so treat the measure as unspecified. No world-affairs item was verified for this desk; see the main stories for that. A House bill on stock trading was left out because its details could not be confirmed."
+    }
+  },
+  "counsel": {
+    "overview": "Today's stories share one pattern: truces and settlements that are announced but not secured. Ukraine's holiday ceasefires are shadowed by warnings of a mass strike on infrastructure, the Hormuz blockade grinds on after June's ceasefire collapsed, and Sudan's Kigali truce was agreed without either armed side present. New leaders and new plans, Eisenkot's minority government in Israel and Japan's five-year defence build-up, are reshaping alliances as the year ends. Muninn's precedents, from the 1972 Christmas bombing to the 1980s Tanker War, show that force is often timed to bargaining. The two heritage stories, UNESCO's new listings and the Greek wooden tools, close the year on a quieter note of continuity.",
+    "omens": [
+      {
+        "title": "Talks and strikes travel together",
+        "detail": "Stories 1 and 2: Russian warnings of a mass strike before the holiday truces and the continuing Hormuz blockade both fit the pattern in which pressure is applied alongside negotiation, as in the 1972 Hanoi bombing."
+      },
+      {
+        "title": "New governments, same red lines",
+        "detail": "Stories 3 and 4: Eisenkot's minority coalition and Japan's five-year defence plan show new leadership adjusting tone while keeping core security positions; both depend on US backing and affect how Washington handles Iran and China."
+      },
+      {
+        "title": "Truces without the fighters",
+        "detail": "Stories 1 and 5: Kigali's humanitarian truce was agreed without either armed side, and the Ukraine holiday truces drew thousands of violation claims. Agreements need the armed actors to be at the table."
+      },
+      {
+        "title": "Heritage as prestige",
+        "detail": "Stories 6 and 7: UNESCO's listings in Xiamen and the year-end archaeology rankings show states and institutions using culture and discovery for prestige, while the Greek tools show how much perishable evidence the stone record misses."
+      }
+    ],
+    "method": "Huginn searched today's news first. Muninn then flew one memory flight per story, in parallel, to find what led up to it, while the UPSC and FSOT researchers wrote exam lenses and desks. Odin's counsel combines both ravens' reports. The ravens use live web search, so check early figures against the linked sources."
+  }
+}
