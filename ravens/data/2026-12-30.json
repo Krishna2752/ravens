@@ -1,0 +1,1075 @@
+{
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T00:35:18Z",
+ "huginn": {
+  "date": "2026-12-30",
+  "overview": "The year closes with diplomacy stalled and violence continuing. Ukraine braces for a Russian strike before a New Year truce, Gaza's ceasefire holds on paper while its international force slips to February, and Sudan's drone war keeps hitting civilians. Beijing and Washington are trading symbolism, with no substance, over Taiwan and chips.",
+  "stories": [
+   {
+    "headline": "Zelensky warns Russia is preparing a mass missile strike before the New Year truce",
+    "category": "geopolitics",
+    "region": "Eastern Europe",
+    "summary": "Zelensky said on 30 December that intelligence shows Russia has readied about 70 missiles for a large strike on Ukrainian cities just before a New Year ceasefire. This follows a heavy attack on Kyiv ahead of the Christmas truce. Separately, a phased prisoner exchange is meant to bring total releases above 3,400 by the end of the month.",
+    "analysis": "Short holiday truces let both sides claim a wish for peace while they reposition and strike before and after. The larger deadlock is over terms. Zelensky has said he would refuse a US-mediated deal that makes Ukraine 'pay', though he could accept a ceasefire along current front lines. Trump has said he doubts Kyiv wants a deal, which Zelensky called 'nonsense'. Exchanges of prisoners continue even without a political breakthrough, which is typical of long wars.",
+    "watch": "Whether the New Year ceasefire holds, and whether US-brokered talks resume in January.",
+    "sources": [
+     {
+      "name": "TheJournal.ie",
+      "url": "https://thejournal.ie/zelenskyy-says-russia-is-planning-massive-strike-ahead-of-new-year-ceasefire-7270996-Dec2026"
+     },
+     {
+      "name": "CBS News",
+      "url": "https://www.cbsnews.com/news/zelenskyy-trump-russia-ukraine-war-putin-peace/"
+     },
+     {
+      "name": "The Hill",
+      "url": "https://thehill.com/policy/international/6246517-ukraine-russia-diplomacy-talks/"
+     }
+    ]
+   },
+   {
+    "headline": "Gaza stabilisation force now expected by February as ceasefire strains",
+    "category": "geopolitics",
+    "region": "Middle East",
+    "summary": "A senior Board of Peace adviser, Josh Gruenbaum, told Al Jazeera on 23 December that the International Stabilisation Force should deploy by February 2027. On 4 December the Board's head, Nickolay Mladenov, had suggested 30 to 60 days. On 17 December the Board and Gaza's National Committee signed an agreement with Egypt to train police recruits. Al Jazeera reports at least 1,700 Palestinians killed since the ceasefire began.",
+    "analysis": "The Board of Peace is Trump's framework for overseeing the Gaza ceasefire. Its force cannot deploy without Israeli consent, and Israel has opposed Turkish and Qatari participation. The central dispute is sequencing: Hamas disarmament, Israeli withdrawal and reconstruction each depend on the others. Hamas accuses the Board of siding with Israel. More than $10bn has been pledged but reconstruction has not started, and the Board speaks of a three-to-five-year horizon.",
+    "watch": "Whether Israel lets the committee into Gaza, and whether the February deployment date holds.",
+    "sources": [
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official"
+     },
+     {
+      "name": "House of Commons Library",
+      "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10492/"
+     },
+     {
+      "name": "AP via KSAT",
+      "url": "https://www.ksat.com/news/world/2026/12/04/international-force-could-enter-gaza-in-a-month-board-of-peace-head-tells-the-ap/"
+     }
+    ]
+   },
+   {
+    "headline": "Trump and Xi's Doral dinner ends with symbolism, not agreements",
+    "category": "geopolitics",
+    "region": "United States / China",
+    "summary": "Trump hosted Xi Jinping for a two-and-a-half-hour dinner at Trump National Doral in Miami on 15 December, at the close of the G20 summit. AP reported no formal agreements on major disputes. Chinese state media said Trump signalled openness to expanding chip exports to China and affirmed the US position on Taiwan.",
+    "analysis": "Both leaders gain from visible stability. Washington wants calm on trade and rare earths, and Beijing wants easier access to advanced chips. The unresolved issues are chip export controls, a trade truce said to expire next month, and AI governance. It is not confirmed whether the truce has been extended. Analysts quoted by SCMP warn that the chip and Taiwan positions may be tested quickly, including by the new Congress.",
+    "watch": "Whether the trade truce is extended, and any change in chip export licensing, in January.",
+    "sources": [
+     {
+      "name": "AP via WSOC",
+      "url": "https://www.wsoctv.com/news/politics/trump-gives-xi-vip/OZVZRBTSG452LLZSWUFAASRQOM/"
+     },
+     {
+      "name": "SCMP",
+      "url": "https://scmp.com/news/china/diplomacy/article/3378269/xi-trump-talk-chip-exports-and-taiwan-dinner-our-g20-takeaways"
+     },
+     {
+      "name": "Korea Times",
+      "url": "https://koreatimes.co.kr/world/20261216/trump-gives-xi-vip-treatment-at-g20-but-little-substance-followed-meetings"
+     }
+    ]
+   },
+   {
+    "headline": "Gray-zone pressure on Taiwan stays high into year-end",
+    "category": "geopolitics",
+    "region": "East Asia",
+    "summary": "A US-China Commission chapter says China expanded the scale and sophistication of coercive gray-zone activity around Taiwan in 2026 and rehearsed blockade operations. A mid-December tracker citing Taiwan's defence ministry counts 294 PLA aircraft sorties around the island in November, 202 of them in the air defence identification zone. About $29.7bn of approved US arms sales to Taiwan was still undelivered as of June.",
+    "analysis": "Beijing's approach is to raise costs through steady pressure rather than invasion: air incursions, coast guard patrols and blockade rehearsals that wear down Taiwan's forces and normalise Chinese control of nearby waters. The arms backlog shows the strain on US industry. Taiwan matters globally because it dominates advanced semiconductor manufacturing. Trump's warm tone toward Xi leaves Taipei uncertain about US reliability.",
+    "watch": "PLA exercise activity early in 2027 and deliveries from the US arms backlog.",
+    "sources": [
+     {
+      "name": "US-China Economic and Security Review Commission",
+      "url": "https://www.uscc.gov/sites/default/files/2026-11/Chapter_9--Taiwan_A_Crucial_Window_for_a_Critical_Partner.pdf"
+     },
+     {
+      "name": "China-Taiwan briefing, 15 Dec 2026",
+      "url": "https://political.org/china-taiwan-archive/cn-briefing-2026-12-15/"
+     }
+    ]
+   },
+   {
+    "headline": "Drone strikes on Nyala markets kill dozens in Sudan's Darfur",
+    "category": "geopolitics",
+    "region": "Africa / Sudan",
+    "summary": "On the evening of 19 December, drone strikes hit the Dereig displacement camp market and the Tunkunj night market in Nyala, South Darfur. MSF said at least 43 people died, 10 of them children. Other counts differ widely, from 13 to over 100. Reports attribute the strikes to the Sudanese army, and the RSF-led alliance made the same accusation.",
+    "analysis": "Nyala is the RSF's main stronghold in Darfur, so the army is using drones against paramilitary-held territory, and civilians in markets and camps pay the price. Cheap armed drones have turned Sudan's war, now in its fourth year, into a conflict with no safe zones. Casualty figures are contested because access is limited and both sides control the narrative. Foreign suppliers of drones and money keep both armies going.",
+    "watch": "Any renewed push for a humanitarian truce, and further strikes on Nyala.",
+    "sources": [
+     {
+      "name": "Al Jazeera",
+      "url": "https://aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says"
+     },
+     {
+      "name": "The National",
+      "url": "https://thenationalnews.com/news/mena/2026/12/20/sudan-army-drones-target-refugee-camp-and-market-in-deadly-darfur-attack/"
+     },
+     {
+      "name": "Sudan Tribune",
+      "url": "https://sudantribune.com/article/322526"
+     }
+    ]
+   },
+   {
+    "headline": "Chinese cuisine inscribed on UNESCO's intangible heritage list",
+    "category": "culture",
+    "region": "East Asia",
+    "summary": "UNESCO's Intergovernmental Committee, meeting in Xiamen from 30 November to 5 December, inscribed Chinese cuisine on the Representative List of the Intangible Cultural Heritage of Humanity on 1 December. It reviewed 64 nominations from 82 countries, and it was the first time the session was held in China. The committee also inscribed a pilgrimage to the Black Christ of Esquipulas, nominated by Guatemala and Panama.",
+    "analysis": "UNESCO's intangible list protects practices, skills and knowledge rather than buildings. China now has more elements than any other country, 45 or 46 depending on the source. For Beijing, hosting the session and winning the inscription adds to its cultural soft power. For students, note the difference between this list and the World Heritage List, which covers sites. The World Heritage Committee added 25 sites at its 48th session in Busan in October.",
+    "watch": "Reactions from other culinary traditions, and the 2027 session's host and nominations.",
+    "sources": [
+     {
+      "name": "UNESCO ICH",
+      "url": "https://ich.unesco.org/en/news/21com-wrap-up-13625"
+     },
+     {
+      "name": "People's Daily",
+      "url": "https://en.people.cn/n3/2026/1202/c90000-20525085.html"
+     },
+     {
+      "name": "Asian News Network",
+      "url": "https://asianews.network/chinese-cuisine-inscribed-on-unesco-intangible-cultural-heritage-list/"
+     }
+    ]
+   },
+   {
+    "headline": "Intact 17th Dynasty tomb of governor Teti-Nefer found at Deir el-Bahari",
+    "category": "history",
+    "region": "Egypt",
+    "summary": "On 12 December Egypt's Ministry of Tourism and Antiquities announced the 3,500-year-old tomb of Teti-Nefer, a local governor of the 17th Dynasty. A mission led by Zahi Hawass found it in Eastern Asasif at Deir el-Bahari, near Hatshepsut's temple on Luxor's West Bank. Finds include his coffin, four canopic jars and rare wooden furniture. The mummy was damaged by humidity.",
+    "analysis": "The 17th Dynasty ruled from Thebes while the Hyksos held the north, and its rulers began the war of liberation that led to the New Kingdom. An intact burial from this period is rare and helps show how provincial elites lived before the empire. The announcement also serves Egypt's tourism strategy, as the ministry noted around 300 active missions.",
+    "watch": "Publication of the inscriptions and any more tombs in the Asasif area.",
+    "sources": [
+     {
+      "name": "Greek Reporter",
+      "url": "https://greekreporter.com/2026/12/15/tomb-teti-nefer-rare-egyptian-burial-treasures/"
+     },
+     {
+      "name": "Archaeology Magazine",
+      "url": "https://archaeologymag.com/2026/12/tomb-of-egyptian-governor-near-hatshepsuts-temple/"
+     },
+     {
+      "name": "Archaeology Wiki",
+      "url": "https://www.archaeology.wiki/blog/2026/12/14/intact-tomb-of-a-17th-dynasty-official-discovered/"
+     }
+    ]
+   }
+  ],
+  "threads_to_watch": [
+   "Ukraine New Year truce and US-brokered talks",
+   "Gaza stabilisation force deployment by February",
+   "Hamas disarmament deadline",
+   "US-China trade truce expiry in January",
+   "US chip export policy toward China",
+   "PLA pressure and blockade rehearsals around Taiwan",
+   "Darfur drone war and humanitarian access"
+  ],
+  "notes": "Only the Ukraine item is dated today (30 December). The other stories are from 1 to 23 December and are still developing. Casualty figures for Nyala are contested, and it is not confirmed whether the US-China trade truce was extended. Coverage was thin for Latin America, South Asia, Europe and Africa beyond Sudan. Early figures should be checked against the linked sources."
+ },
+ "muninn": {
+  "date": "2026-12-29",
+  "overview": "Today's stories share a pattern of pauses and symbols that do not resolve underlying disputes: holiday truces in Ukraine, a Gaza force still undeployed, a Trump-Xi dinner without deals, and gray-zone pressure around Taiwan. History suggests ceasefires and summits last only as long as the armed parties' incentives, while civilians in Sudan and Ukraine pay for the gaps.",
+  "on_this_day": {
+   "year": "1922",
+   "event": "The Union of Soviet Socialist Republics was formally established on 30 December 1922 when delegates approved the treaty of union.",
+   "why_it_matters": "The Soviet collapse in 1991 left the unresolved borders and grievances that underlie today's war in Ukraine."
+  },
+  "memories": [
+   {
+    "story": 1,
+    "yesterday": "Zelensky said Russia hit Ukraine with missiles and drones soon after a short Christmas truce lapsed, and warned of large attacks before a New Year pause. The first of three US-brokered pauses (Christmas, New Year's Eve, Orthodox Christmas in January) has already passed, and Ukrainian officials say another big prisoner exchange was provisionally agreed before year-end.",
+    "backstory": "Russia's full-scale invasion began in February 2022. Since then, large missile salvos on energy infrastructure each winter have alternated with talks, with US envoys Witkoff and Kushner shuttling between the sides. Prisoner swaps have been the one dependable channel of cooperation, and a record two-day exchange on 15-16 December took the cumulative total past 3,400. Territory remains the sticking point, and Kyiv rejects a US-mediated framework that would make Ukraine bear the cost.",
+    "precedent": "The Christmas truce of 1914 shows that holiday ceasefires tend to be brief pauses rather than steps toward peace: the fighting resumed within days.",
+    "timeline": [
+     {
+      "date": "Feb 2022",
+      "event": "Russia launches full-scale invasion of Ukraine"
+     },
+     {
+      "date": "Oct 2022",
+      "event": "Russia begins systematic missile campaign against Ukraine's power grid"
+     },
+     {
+      "date": "15-16 Dec 2026",
+      "event": "Record prisoner exchange runs while Russian ballistic missiles kill at least seven in Kyiv"
+     },
+     {
+      "date": "25-27 Dec 2026",
+      "event": "Christmas truce expires; Russia strikes again; Zelensky warns of a mass attack before New Year"
+     }
+    ],
+    "sources": [
+     {
+      "name": "Al Jazeera, biggest prisoner swap",
+      "url": "https://aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
+     },
+     {
+      "name": "Hurriyet Daily News",
+      "url": "https://www.hurriyetdailynews.com/zelensky-warns-of-russian-strikes-before-new-year-231065"
+     },
+     {
+      "name": "Philstar, 27 Dec",
+      "url": "https://www.philstar.com/world/2026/12/27/2579406/zelensky-warns-russia-strikes-new-year-thousands-without-heating-kyiv"
+     }
+    ]
+   },
+   {
+    "story": 2,
+    "yesterday": "Board of Peace adviser Josh Gruenbaum said on 23 December that the stabilisation force is now expected by February, slipping past the earlier 30-60 day estimate. Egypt agreed on 17 December to train Palestinian police, while the ceasefire shows strain.",
+    "backstory": "The October 2025 ceasefire under Trump's plan led to UN Security Council Resolution 2803 in November 2025, which endorsed a Board of Peace and an International Stabilization Force (ISF). Contributors and mandate have been slow to settle: Israel approved only a limited pilot mission, and Hamas disarmament remains the central dispute. Kosovo, Albania and Morocco have been reported as signing on.",
+    "precedent": "The Multinational Force in Beirut (1982-84) deployed into a ceasefire that had not settled who would disarm whom, and withdrew after the 1983 barracks bombing. It shows that peacekeepers without the consent of armed parties can become targets.",
+    "timeline": [
+     {
+      "date": "Oct 2025",
+      "event": "Gaza ceasefire takes effect under Trump's plan"
+     },
+     {
+      "date": "Nov 2025",
+      "event": "UNSC Resolution 2803 endorses the Board of Peace and ISF"
+     },
+     {
+      "date": "29-30 Nov 2026",
+      "event": "Israel approves a limited ISF pilot mission; further states sign on"
+     },
+     {
+      "date": "17 Dec 2026",
+      "event": "Egypt police training agreement"
+     },
+     {
+      "date": "23 Dec 2026",
+      "event": "Gruenbaum says force expected by February"
+     }
+    ],
+    "sources": [
+     {
+      "name": "Al Jazeera, 30 Nov 2026",
+      "url": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force"
+     },
+     {
+      "name": "Star Advertiser, Israel approves limited ISF mission",
+      "url": "https://www.staradvertiser.com/2026/11/29/breaking-news/israel-approves-limited-international-stabilization-force-mission-to-enter-gaza/"
+     },
+     {
+      "name": "Carnegie Emissary, Dec 2026",
+      "url": "https://carnegieendowment.org/emissary/2026/12/board-of-peace-gaza-breakthrough-isf-new-path"
+     }
+    ]
+   },
+   {
+    "story": 3,
+    "yesterday": "Xi left Miami after the G20 summit. The two-and-a-half-hour Doral dinner on 15 December produced no formal announcements. Chinese readouts said Trump was willing to export more chips to China and that he does not back Taiwan's leader, but the White House readout was silent on the trade truce, rare earths and AI safeguards.",
+    "backstory": "After the tariff escalation of 2025 and the truce reached at the Trump-Xi meeting in South Korea in October 2025, relations settled into managed rivalry: chips, rare earths, soybeans and fentanyl tariffs traded against one another. The truce is due to expire next month, so the dinner was framed in advance as a stocktaking. Taiwan arms sales and export controls on advanced chips remain the structural irritants.",
+    "precedent": "Nixon's 1972 Beijing visit and the Shanghai Communique used deliberately ambiguous language on Taiwan to enable trade and strategic cooperation. The lesson is that symbolism can be the deliverable when core disagreements are unbridgeable.",
+    "timeline": [
+     {
+      "date": "Oct 2025",
+      "event": "Trump-Xi meeting in South Korea produces a one-year trade truce"
+     },
+     {
+      "date": "15 Dec 2026",
+      "event": "Private Trump-Xi dinner at Doral; no announcements"
+     },
+     {
+      "date": "Jan 2027",
+      "event": "Trade truce due to expire"
+     }
+    ],
+    "sources": [
+     {
+      "name": "SCMP, dinner takeaways",
+      "url": "https://scmp.com/news/china/diplomacy/article/3378269/xi-trump-talk-chip-exports-and-taiwan-dinner-our-g20-takeaways"
+     },
+     {
+      "name": "AP via WSOC, little substance followed",
+      "url": "https://www.wsoctv.com/news/politics/trump-gives-xi-vip/OZVZRBTSG452LLZSWUFAASRQOM/"
+     },
+     {
+      "name": "HNGN, Taiwan leader readout",
+      "url": "https://www.hngn.com/articles/274145/20261216/trump-tells-xi-he-doesnt-back-taiwan-leader-beijing-says.htm"
+     }
+    ]
+   },
+   {
+    "story": 4,
+    "yesterday": "A US-China Economic and Security Review Commission chapter and monthly tallies (294 PLA aircraft sorties in November) show continued coast guard, air and maritime pressure on Taiwan. This follows a Xi-Trump dinner at which Taiwan was reportedly raised.",
+    "backstory": "Since the 2022 Pelosi visit, Beijing has normalised median-line crossings, large named exercises and coast guard patrols around Kinmen and Pratas, deliberately staying under the threshold of war. A backlog of about $29.7bn in approved but undelivered US arms reflects production delays. Taipei under President Lai Ching-te has raised defence spending, while Beijing treats him as a separatist.",
+    "precedent": "The 1954-58 Taiwan Strait crises used shelling of offshore islands to probe US commitment without full-scale attack. Gray-zone pressure works by making each step small enough that responding looks disproportionate.",
+    "timeline": [
+     {
+      "date": "Aug 2022",
+      "event": "Pelosi visit triggers large PLA drills and a new normal of median-line crossings"
+     },
+     {
+      "date": "Nov 2026",
+      "event": "294 PLA aircraft sorties recorded"
+     },
+     {
+      "date": "15 Dec 2026",
+      "event": "Taiwan raised at Trump-Xi dinner"
+     }
+    ],
+    "sources": [
+     {
+      "name": "SCMP, Trump-Xi dinner",
+      "url": "https://scmp.com/news/china/diplomacy/article/3378269/xi-trump-talk-chip-exports-and-taiwan-dinner-our-g20-takeaways"
+     }
+    ]
+   },
+   {
+    "story": 5,
+    "yesterday": "On 18 December a drone struck a food market in Nyala's Domaya neighbourhood. On 19 December drones hit the Dereig camp market and the Tunkunj night market, killing at least 43 people, including 10 children, and wounding more than 150, according to MSF-supported Nyala Teaching Hospital.",
+    "backstory": "War between the army (SAF) and the Rapid Support Forces began in April 2023. The RSF took El Fasher in October 2025 and consolidated control of much of Darfur, with Nyala as its de facto capital for a parallel government. The army has increasingly used drones against RSF-held towns. Nyala markets have been hit at least four times since mid-October, including strikes on 27 October that killed at least 21 people.",
+    "precedent": "The 1990s Sarajevo market shellings showed how repeated mass-casualty attacks on civilians can shift international attention but not necessarily battlefield behaviour without enforcement. Here, as there, disputes over who is responsible blunt accountability.",
+    "timeline": [
+     {
+      "date": "Apr 2023",
+      "event": "SAF-RSF war erupts"
+     },
+     {
+      "date": "Oct 2025",
+      "event": "RSF captures El Fasher"
+     },
+     {
+      "date": "27 Oct 2026",
+      "event": "Drone strike in Nyala kills at least 21"
+     },
+     {
+      "date": "18-19 Dec 2026",
+      "event": "Successive market strikes; MSF reports at least 43 dead"
+     }
+    ],
+    "sources": [
+     {
+      "name": "MSF, condemns drone attack in Nyala",
+      "url": "https://msf.org/sudan-msf-condemns-drone-attack-nyala-killed-least-43-people"
+     },
+     {
+      "name": "Al Jazeera, 27 Oct 2026",
+      "url": "https://aljazeera.com/news/2026/10/27/drone-strike-kills-at-least-21-and-injures-40-in-sudans-nyala"
+     }
+    ]
+   },
+   {
+    "story": 6,
+    "yesterday": "UNESCO's intangible heritage committee, meeting in Xiamen, inscribed Chinese cuisine on 1 December, a decision that is still circulating in food and cultural-diplomacy coverage.",
+    "backstory": "The 2003 Convention shifted heritage policy from monuments to living practice. China is among the most prolific holders of inscriptions, including the Spring Festival and acupuncture. Culinary inscriptions have also been politically charged, as with the French gastronomic meal (2010) and Korean kimjang, the making and sharing of kimchi.",
+    "precedent": "The 2010 inscription of the French gastronomic meal showed that a nation can brand a whole cuisine as heritage, with soft-power payoffs. It also showed that such claims can invite disputes with neighbours over shared traditions.",
+    "timeline": [
+     {
+      "date": "2003",
+      "event": "UNESCO adopts the Intangible Heritage Convention"
+     },
+     {
+      "date": "2010",
+      "event": "French gastronomic meal inscribed"
+     },
+     {
+      "date": "1 Dec 2026",
+      "event": "Chinese cuisine inscribed at the Xiamen session"
+     }
+    ],
+    "sources": []
+   },
+   {
+    "story": 7,
+    "yesterday": "Egypt's Ministry of Tourism and Antiquities announced the find on 12 December: a joint mission of the Supreme Council of Antiquities and the Zahi Hawass Foundation uncovered the largely intact tomb of Teti-Nefer, a local governor, in Eastern Asasif beside Hatshepsut's temple. It held a rishi-style coffin with a mummy, four canopic jars, and rare wooden furniture, including a bathing seat and carved chair.",
+    "backstory": "Excavation at the site began in October 2022. The 17th Dynasty (c. 1580-1550 BCE) was the Theban line that ruled Upper Egypt while the Hyksos held the north, and its material is scarce. Rishi coffins are characteristic of the period. Egypt's frequent announcements also serve tourism, notably around the Grand Egyptian Museum.",
+    "precedent": "The 1922 discovery of Tutankhamun's near-intact tomb showed that untouched context, not gold, is what transforms knowledge. Similarly, Teti-Nefer's in-place objects matter for a poorly documented period.",
+    "timeline": [
+     {
+      "date": "c. 1580-1550 BCE",
+      "event": "17th Dynasty rules Thebes while Hyksos hold the north"
+     },
+     {
+      "date": "Oct 2022",
+      "event": "Excavation begins in Eastern Asasif"
+     },
+     {
+      "date": "12 Dec 2026",
+      "event": "Ministry announces Teti-Nefer tomb"
+     }
+    ],
+    "sources": [
+     {
+      "name": "Archaeology Magazine",
+      "url": "https://archaeologymag.com/2026/12/tomb-of-egyptian-governor-near-hatshepsuts-temple/"
+     },
+     {
+      "name": "The History Blog",
+      "url": "https://www.thehistoryblog.com/archives/date/2026/12/13"
+     },
+     {
+      "name": "Gizmodo",
+      "url": "https://gizmodo.com/archaeologists-found-a-3500-year-old-egyptian-governors-tomb-heres-whats-inside-2000852308"
+     }
+    ]
+   }
+  ],
+  "notes": "Memories for the Taiwan and UNESCO stories draw on background knowledge more than fresh searches. The prisoner-exchange total, the missile figure and the attribution of the Nyala strikes were not independently confirmed."
+ },
+ "exam": {
+  "upsc": {
+   "lenses": [
+    {
+     "story": 1,
+     "papers": [
+      "GS2",
+      "Prelims"
+     ],
+     "topics": [
+      "Effect of policies and politics of developed and developing countries on India's interests",
+      "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests"
+     ],
+     "angle": "India has kept a balanced stance on the Russia-Ukraine war, abstaining on UN votes and urging dialogue, while buying Russian oil and defence supplies. Any US-brokered deal or a fresh escalation affects India's energy costs, sanctions exposure, fertiliser and defence supply chains. Prisoner exchanges and truces strengthen the case for India's diplomacy-first line.",
+     "static": "Strategic autonomy and non-alignment in Indian foreign policy; Budapest Memorandum (1994); India's abstentions in UNGA/UNSC on Ukraine; sanctions and secondary tariffs.",
+     "facts": [
+      "Budapest Memorandum (1994): Ukraine gave up Soviet nuclear weapons for security assurances from Russia, the UK and the US.",
+      "Russia's full-scale invasion of Ukraine began on 24 February 2022.",
+      "Modi told Putin at the 2022 SCO Samarkand summit that 'today's era is not of war'.",
+      "Modi visited Kyiv in August 2024, the first Indian PM visit to independent Ukraine."
+     ],
+     "mcq": {
+      "question": "With reference to the Budapest Memorandum of 1994, consider the following statements:\n1. Ukraine agreed to give up the nuclear weapons inherited from the Soviet Union.\n2. Russia, the United Kingdom and the United States gave security assurances to Ukraine.\n3. India was a signatory to the memorandum.\nWhich of the statements given above are correct?",
+      "options": [
+       "1 and 2 only",
+       "2 and 3 only",
+       "1 and 3 only",
+       "1, 2 and 3"
+      ],
+      "answer": 0,
+      "explain": "Ukraine joined the NPT as a non-nuclear state and received assurances from Russia, the UK and the US. India was not a party."
+     },
+     "mains": "India's position on the Russia-Ukraine war reflects strategic autonomy rather than neutrality. Examine how a US-mediated settlement or continued escalation would affect India's interests. (15 marks, 250 words)"
+    },
+    {
+     "story": 2,
+     "papers": [
+      "GS2",
+      "Prelims"
+     ],
+     "topics": [
+      "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests",
+      "Effect of policies and politics of developed and developing countries on India's interests"
+     ],
+     "angle": "India supports a two-state solution and welcomed the October 2025 ceasefire. An international stabilisation force and a transitional Board of Peace raise questions about UN-led peacekeeping versus ad hoc arrangements, and India is a major UN peacekeeping contributor. Gulf stability matters for India's energy, diaspora remittances and the India-Middle East-Europe Economic Corridor.",
+     "static": "Israel-Palestine conflict and two-state solution; UN peacekeeping (Chapter VI/VII, Security Council mandates); India's West Asia policy including the Link West policy and I2U2/IMEC.",
+     "facts": [
+      "India has long backed a sovereign, independent Palestine living side by side with Israel in secure borders.",
+      "UN peacekeeping operations are mandated by the UN Security Council, with troops contributed voluntarily by member states.",
+      "India has been among the largest troop contributors to UN peacekeeping since the 1950s.",
+      "India recognised the State of Palestine in 1988 and opened a representative office in Gaza in 1996."
+     ],
+     "mcq": {
+      "question": "Which one of the following best describes UN peacekeeping operations?",
+      "options": [
+       "They are established by the UN Security Council and rely on troops voluntarily contributed by member states",
+       "They are established by the UN General Assembly and use a standing UN army",
+       "They are established by the Secretary-General without Security Council approval",
+       "They are mandated only under Chapter VII and always authorise enforcement action"
+      ],
+      "answer": 0,
+      "explain": "Peacekeeping missions need a Security Council mandate, and the UN has no standing army, so member states supply troops. Many missions rely on consent of parties and are not restricted to Chapter VII."
+     },
+     "mains": "Discuss the challenges of deploying an international stabilisation force in Gaza and evaluate India's interests and options in post-conflict West Asia. (15 marks, 250 words)"
+    },
+    {
+     "story": 3,
+     "papers": [
+      "GS2",
+      "Prelims"
+     ],
+     "topics": [
+      "Effect of policies and politics of developed and developing countries on India's interests",
+      "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests"
+     ],
+     "angle": "A US-China thaw on tariffs, chips and Taiwan shapes India's export opportunities, supply-chain diversification (China+1) and its bargaining space with both. A superpower understanding that sidelines others could reduce India's leverage, while a trade truce eases global growth risks. The link is indirect but significant for India's trade and technology strategy.",
+     "static": "G20 (founded 1999; India presidency 2023, New Delhi declaration admitted the African Union); US-China trade war; semiconductors and critical minerals; China+1 strategy.",
+     "facts": [
+      "G20 was founded in 1999 after the Asian financial crisis; leaders' summits began in 2008.",
+      "India held the G20 presidency from December 2022 to November 2023.",
+      "The 2023 New Delhi summit made the African Union a permanent G20 member.",
+      "India launched the India Semiconductor Mission in 2021 to build a domestic chip ecosystem."
+     ],
+     "mcq": {
+      "question": "Which of the following statements about the G20 is correct?",
+      "options": [
+       "The African Union became a permanent member at the 2023 New Delhi Summit",
+       "The G20 has a permanent secretariat in Geneva",
+       "The G20 was formed in 1945 along with the Bretton Woods institutions",
+       "India has never held the G20 presidency"
+      ],
+      "answer": 0,
+      "explain": "The AU joined as a permanent member in 2023 under India's presidency. The G20 has no permanent secretariat and was founded in 1999."
+     },
+     "mains": "US-China summitry increasingly sets the terms of global trade and technology. Analyse the opportunities and risks this poses for India's economic and strategic interests. (15 marks, 250 words)"
+    },
+    {
+     "story": 4,
+     "papers": [
+      "GS2",
+      "GS3"
+     ],
+     "topics": [
+      "Effect of policies and politics of developed and developing countries on India's interests",
+      "Security challenges and their management in border areas"
+     ],
+     "angle": "Pressure on Taiwan is a test of the Indo-Pacific order that India depends on for sea lanes and trade. Taiwan produces most advanced semiconductors, so a Strait crisis would hit India's electronics and digital economy. India has no formal diplomatic ties with Taiwan, but has expanding trade, technology and people-to-people links.",
+     "static": "Taiwan Relations Act 1979; One China policy versus One China principle; gray-zone warfare; Indo-Pacific and Quad; semiconductor supply chains.",
+     "facts": [
+      "The US Taiwan Relations Act (1979) commits the US to provide Taiwan with defensive arms.",
+      "India has no formal diplomatic relations with Taiwan but maintains the India-Taipei Association in Taipei.",
+      "Gray-zone tactics fall below the threshold of open war, such as air incursions, coast guard patrols and cyber operations.",
+      "Taiwan hosts TSMC, the world's largest contract chipmaker."
+     ],
+     "mcq": {
+      "question": "The Taiwan Relations Act, often seen in news on the Taiwan Strait, is a law enacted by the",
+      "options": [
+       "United States Congress in 1979",
+       "United Nations Security Council in 1971",
+       "People's Republic of China in 2005",
+       "Japanese Diet in 1952"
+      ],
+      "answer": 0,
+      "explain": "The TRA was passed by the US Congress in 1979 after Washington switched recognition to Beijing. China's 2005 Anti-Secession Law is a different measure."
+     },
+     "mains": "What is gray-zone warfare? Examine its implications for the Indo-Pacific and India's security and economic interests. (15 marks, 250 words)"
+    },
+    {
+     "story": 5,
+     "papers": [
+      "GS2",
+      "GS1"
+     ],
+     "topics": [
+      "Effect of policies and politics of developed and developing countries on India's interests",
+      "Role of External State and Non-State Actors in creating challenges to internal security"
+     ],
+     "angle": "India's link to Sudan is mainly humanitarian and diaspora-related: it ran Operation Kaveri in 2023 to evacuate its nationals. Attacks on civilians show the weakness of the international response and the spread of cheap drone warfare, which also matters for India's own security thinking. India has been a UN peacekeeper in Africa and a development partner there.",
+     "static": "Sudan civil war between the Sudanese Armed Forces and the Rapid Support Forces (since April 2023); Darfur; international humanitarian law; Operation Kaveri; India-Africa Forum Summit.",
+     "facts": [
+      "Sudan's war began in April 2023 between the army under Burhan and the paramilitary RSF under Hemedti.",
+      "Nyala is the capital of South Darfur and has been under RSF control.",
+      "India evacuated its nationals from Sudan in 2023 under Operation Kaveri.",
+      "Targeting civilians and markets violates the principle of distinction in international humanitarian law."
+     ],
+     "mcq": {
+      "question": "The 2023 evacuation of Indian nationals from Sudan was carried out under",
+      "options": [
+       "Operation Kaveri",
+       "Operation Ganga",
+       "Operation Devi Shakti",
+       "Operation Raahat"
+      ],
+      "answer": 0,
+      "explain": "Operation Kaveri evacuated Indians from Sudan in 2023. Ganga was for Ukraine, Devi Shakti for Afghanistan and Raahat for Yemen."
+     },
+     "mains": "Humanitarian crises in Africa test the credibility of the international system. Discuss India's role and interests in responding to the conflict in Sudan. (10 marks, 150 words)"
+    },
+    {
+     "story": 6,
+     "papers": [
+      "Prelims",
+      "GS1"
+     ],
+     "topics": [
+      "Indian culture - salient aspects of Art Forms, Literature and Architecture from ancient to modern times",
+      "History of Art and culture (Prelims)"
+     ],
+     "angle": "The link to India is indirect: it shows how UNESCO recognition builds cultural soft power, a field where India has also sought listings. India's Durga Puja (2021) and Garba (2023) are on the Representative List, and its entries can be compared in answers on heritage diplomacy and safeguarding.",
+     "static": "UNESCO 2003 Convention for the Safeguarding of the Intangible Cultural Heritage; its three lists; Intergovernmental Committee; Indian entries such as Kutiyattam, Yoga, Kumbh Mela, Durga Puja and Garba.",
+     "facts": [
+      "The UNESCO Convention for the Safeguarding of the Intangible Cultural Heritage was adopted in 2003.",
+      "India's Kolkata Durga Puja was inscribed in 2021 and Garba of Gujarat in 2023.",
+      "The Kumbh Mela was inscribed on the Representative List in 2017.",
+      "Yoga was inscribed on the Representative List in 2016."
+     ],
+     "mcq": {
+      "question": "Which one of the following has NOT been inscribed on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity?",
+      "options": [
+       "Konark Sun Temple",
+       "Kumbh Mela",
+       "Garba of Gujarat",
+       "Kutiyattam Sanskrit theatre"
+      ],
+      "answer": 0,
+      "explain": "Konark Sun Temple is a World Heritage Site (a monument under the 1972 Convention), not an intangible heritage element. The other three are intangible heritage listings."
+     },
+     "mains": "Cultural heritage is an instrument of soft power. Discuss with reference to UNESCO's intangible heritage framework and India's listed elements. (10 marks, 150 words)"
+    },
+    {
+     "story": 7,
+     "papers": [
+      "Prelims",
+      "GS1"
+     ],
+     "topics": [
+      "Indian culture - salient aspects of Art Forms, Literature and Architecture from ancient to modern times",
+      "Ancient history and world heritage (Prelims)"
+     ],
+     "angle": "This is an indirect link. It matters for comparative archaeology and for how states protect heritage and use it in tourism. Egypt's Luxor West Bank sites offer a parallel to India's own heritage management by the ASI and UNESCO World Heritage listings such as Dholavira.",
+     "static": "Ancient Egyptian chronology (Middle Kingdom, Second Intermediate Period, New Kingdom); Thebes necropolis; UNESCO World Heritage Convention 1972; ASI.",
+     "facts": [
+      "Deir el-Bahari lies on the west bank of the Nile at Luxor, ancient Thebes.",
+      "Hatshepsut's mortuary temple, built in the 18th Dynasty, stands at Deir el-Bahari.",
+      "The 17th Dynasty ruled Thebes in the Second Intermediate Period before the New Kingdom.",
+      "UNESCO's World Heritage Convention was adopted in 1972; India's Dholavira was inscribed in 2021."
+     ],
+     "mcq": {
+      "question": "The mortuary temple of Queen Hatshepsut, a well-known monument of ancient Egypt, is located at",
+      "options": [
+       "Deir el-Bahari",
+       "Abu Simbel",
+       "Giza",
+       "Saqqara"
+      ],
+      "answer": 0,
+      "explain": "Hatshepsut's temple is at Deir el-Bahari in Luxor. Abu Simbel is in Nubia, and Giza and Saqqara are near Cairo."
+     },
+     "mains": "How do archaeological discoveries and their management help in reconstructing history and promoting heritage tourism? Illustrate with examples from India. (10 marks, 150 words)"
+    }
+   ],
+   "desk": [
+    {
+     "headline": "Drought states seek extra 50 days of work under VB-G RAM G (successor to MGNREGA)",
+     "category": "economy",
+     "papers": [
+      "Prelims",
+      "GS2",
+      "GS3"
+     ],
+     "summary": "Karnataka's Rural Development minister has asked the Centre for 50 additional days of work under VB-G RAM G because of drought, which would raise the FY2026-27 ceiling from 125 to 175 days. The Deccan Chronicle reports 226 drought-affected taluks in Karnataka. A claim that the Centre has approved extra days for five states is unconfirmed.",
+     "why": "Rural employment guarantees, centre-state fiscal sharing and drought relief are recurring GS2 and GS3 themes. Revise the MGNREGA 2005 framework (demand-driven, statutory right to work) and compare it with the new Act.",
+     "facts": [
+      "The Act replaced MGNREGA on 1 July 2026, per AffairsCloud (aggregator).",
+      "Karnataka's request would lift the limit from 125 to 175 days (Deccan Chronicle).",
+      "Centre-state funding is 60:40 for most states, per AffairsCloud."
+     ],
+     "mcq": {
+      "question": "Under the original MGNREGA 2005, how many days of guaranteed wage employment per rural household per financial year were provided?",
+      "options": [
+       "50 days",
+       "100 days",
+       "125 days",
+       "150 days"
+      ],
+      "answer": 1,
+      "explain": "MGNREGA 2005 guaranteed at least 100 days of unskilled manual work to each rural household that volunteers for it."
+     },
+     "sources": [
+      {
+       "name": "Deccan Chronicle: Drought, Karnataka minister seeks 50 additional days under VB-G RAM G",
+       "url": "https://www.deccanchronicle.com/amp/southern-states/karnataka/drought-ktaka-minister-seek-50-additional-days-of-employment-under-vb-g-ram-g-2008228"
+      },
+      {
+       "name": "AffairsCloud, Current Affairs 29 December 2026",
+       "url": "https://affairscloud.com/current-affairs-29-december-2026/"
+      }
+     ]
+    },
+    {
+     "headline": "Karnataka inaugurates Apsarakonda-Mugali Marine Wildlife Sanctuary, its first marine sanctuary",
+     "category": "environment",
+     "papers": [
+      "Prelims",
+      "GS3"
+     ],
+     "summary": "Karnataka has inaugurated the Apsarakonda-Mugali Marine Wildlife Sanctuary in Honnavar taluk, Uttara Kannada district, with about 5,959.32 hectares of sea and land. The sources date the inauguration to 24 December 2026 by Minister Ramalinga Reddy. It protects coral reefs, dolphins and fish diversity. The state Cabinet had approved it in June 2025.",
+     "why": "Protected areas, marine biodiversity and coastal ecology are standard Prelims topics. Revise the Wildlife (Protection) Act 1972 categories of protected areas and the Western Ghats-coast ecology.",
+     "facts": [
+      "Located in Honnavar taluk, Uttara Kannada district, Karnataka.",
+      "Area about 5,959.32 ha: 5,124.30 ha marine and 835.02 ha land (Deccan Herald-linked reports).",
+      "State Cabinet approved the proposal in June 2025."
+     ],
+     "mcq": {
+      "question": "Under the Wildlife (Protection) Act 1972, who declares an area (including marine areas within state territorial waters) as a wildlife sanctuary?",
+      "options": [
+       "The State Government, by notification",
+       "The National Board for Wildlife",
+       "The Union Ministry of Environment alone",
+       "The Supreme Court"
+      ],
+      "answer": 0,
+      "explain": "Section 26A empowers the State Government to notify a sanctuary. The NBWL only advises, and marine areas need prior consultation with the Chief Naval Hydrographer."
+     },
+     "sources": [
+      {
+       "name": "Deccan Herald: Karnataka's first marine wildlife sanctuary opens",
+       "url": "https://deccanherald.com/india/karnataka/from-coral-reefs-to-dolphins-karnatakas-first-marine-wildlife-sanctuary-opens-today-4265760"
+      },
+      {
+       "name": "GKToday: Apsarakonda-Mugali, Karnataka's first marine sanctuary",
+       "url": "https://www.gktoday.in/apsarakonda-mugali-karnatakas-first-marine-sanctuary/"
+      }
+     ]
+    },
+    {
+     "headline": "7th National Water Awards (2025) conferred by President Murmu; Uttar Pradesh named Best State",
+     "category": "culture",
+     "papers": [
+      "Prelims",
+      "GS1",
+      "GS3"
+     ],
+     "summary": "President Droupadi Murmu was scheduled to confer the 7th National Water Awards (2025) at Vigyan Bhawan, New Delhi, on 28 December, with 69 winners reported. News On AIR and aggregator reports name Uttar Pradesh Best State in water resource management, ahead of Haryana and Gujarat. Andhra Pradesh topped the Jal Sanchay Jan Bhagidari (JSJB) category, per the aggregator.",
+     "why": "Water governance, community participation and conservation schemes are common in GS1 and GS3 and in Prelims scheme questions. Revise the Jal Shakti Ministry's schemes (Jal Jeevan Mission, Catch the Rain) and the Constitutional position of water (State List Entry 17).",
+     "facts": [
+      "Ceremony on 28 December 2026, Plenary Hall, Vigyan Bhawan, New Delhi.",
+      "Uttar Pradesh first, Haryana second, Gujarat third for Best State (water resource management).",
+      "Reports say 69 winners across categories.",
+      "The previous (6th) awards were presented on 18 November 2025."
+     ],
+     "mcq": {
+      "question": "The National Water Awards are given by which Union Ministry?",
+      "options": [
+       "Ministry of Environment, Forest and Climate Change",
+       "Ministry of Jal Shakti",
+       "Ministry of Rural Development",
+       "Ministry of Agriculture and Farmers Welfare"
+      ],
+      "answer": 1,
+      "explain": "The National Water Awards are instituted by the Ministry of Jal Shakti (Department of Water Resources, RD and GR) to encourage water conservation."
+     },
+     "sources": [
+      {
+       "name": "News On AIR: President Murmu to confer 7th National Water Awards 2025 (27 Dec 2026)",
+       "url": "https://newsonair.gov.in/president-murmu-to-confer-7th-national-water-awards-2025-tomorrow/"
+      },
+      {
+       "name": "Adda247: 7th National Water Awards 2025 winners list",
+       "url": "https://currentaffairs.adda247.com/7th-national-water-awards-2025-complete-winners-list-categories-and-selection-process/"
+      },
+      {
+       "name": "AffairsCloud, Current Affairs 29 December 2026",
+       "url": "https://affairscloud.com/current-affairs-29-december-2026/"
+      }
+     ]
+    }
+   ],
+   "notes": "India desk coverage was thin and mostly from secondary outlets, so only three items are carried, some dated before the last 48 hours. Two further items resting on a single aggregator source were left out. Verify details against PIB and primary sources before memorising."
+  },
+  "fsot": {
+   "lenses": [
+    {
+     "story": 1,
+     "areas": [
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "Washington's interests are limiting escalation, protecting its credibility as a mediator, and managing the cost of aid to Ukraine. The State Department, the White House special envoys and the Pentagon lead on diplomacy and security assistance, while Congress controls appropriations and sanctions legislation. Zelensky's refusal of a deal in which Ukraine bears the cost shows the gap between US mediation and Kyiv's red lines. Check current US statements before the interview.",
+     "static": "The 1994 Budapest Memorandum and the limits of security assurances; the laws of war on prisoners (Geneva Convention III); why Ukraine is a partner but not a NATO treaty ally.",
+     "facts": [
+      "Ukraine gave up the Soviet-era nuclear weapons on its soil under the 1994 Budapest Memorandum and joined the NPT as a non-nuclear state.",
+      "The Budapest Memorandum offered security assurances from the US, UK and Russia, not binding defense guarantees.",
+      "Russia annexed Crimea in 2014 and launched its full-scale invasion of Ukraine in February 2022.",
+      "Geneva Convention III (1949) requires humane treatment of prisoners of war and their release after active hostilities end."
+     ],
+     "mcq": {
+      "question": "Under the 1994 Budapest Memorandum, Ukraine agreed to:",
+      "options": [
+       "Join NATO as a founding member of a new security pact",
+       "Give up the nuclear weapons inherited from the Soviet Union and join the NPT as a non-nuclear state",
+       "Accept Russian basing rights in Crimea in return for debt relief",
+       "Cede the Donbas region in return for US troop deployments"
+      ],
+      "answer": 1,
+      "explain": "Ukraine transferred its Soviet-era nuclear warheads and acceded to the NPT, receiving assurances of its sovereignty and borders from Russia, the US and the UK."
+     },
+     "essay": "Should the US make continued military aid to Ukraine conditional on Kyiv accepting a negotiated settlement? Argue for or against."
+    },
+    {
+     "story": 2,
+     "areas": [
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "The US wants a durable Gaza ceasefire, the return of remaining hostages and remains, and a security arrangement that keeps Hamas from governing without a long US troop commitment. State (Near Eastern Affairs), the Pentagon (CENTCOM) and the White House envoys coordinate with Egypt, Israel and Gulf states. The framework rests on UN Security Council Resolution 2803 of November 2025, which endorsed the Board of Peace and an international stabilization force.",
+     "static": "UN Security Council powers (Chapter VII), the role of the P5 veto, and the Egypt-Israel peace framework from Camp David (1978) and the 1979 treaty.",
+     "facts": [
+      "The UN Security Council can authorize binding enforcement measures under Chapter VII of the UN Charter.",
+      "The five permanent Security Council members, each with a veto, are the US, UK, France, Russia and China.",
+      "Egypt and Israel signed a peace treaty in 1979 after the 1978 Camp David Accords.",
+      "Egypt has long been among the largest recipients of US foreign military financing, at about $1.3 billion a year."
+     ],
+     "mcq": {
+      "question": "Which provision of the UN Charter allows the Security Council to authorize binding enforcement measures, including the use of force, to restore international peace and security?",
+      "options": [
+       "Chapter VI",
+       "Chapter VII",
+       "Chapter XI",
+       "Chapter XIV"
+      ],
+      "answer": 1,
+      "explain": "Chapter VII covers threats to the peace, breaches of the peace and acts of aggression. Chapter VI covers only peaceful settlement of disputes."
+     },
+     "essay": "Should the US contribute troops to a Gaza stabilization force, or limit itself to funding, training and diplomacy? Argue your position."
+    },
+    {
+     "story": 3,
+     "areas": [
+      "Economics",
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "The US-China relationship is managed through a trade truce on tariffs and export controls, with Taiwan and advanced semiconductors the sharpest flashpoints. USTR, Treasury and Commerce (BIS) lead on trade and controls, State handles diplomacy, and Congress shapes policy through legislation and the China select committee. The administration prefers leader-level deals, while Congress pushes for tougher chip controls. Verify the details of the dinner before citing them.",
+     "static": "Tariffs and retaliation, export controls on dual-use technology, supply-chain concentration in semiconductors, and the one-China policy framework.",
+     "facts": [
+      "The Bureau of Industry and Security in the Commerce Department administers US export controls on advanced semiconductors.",
+      "The CHIPS and Science Act (2022) authorized about $52.7 billion to boost US semiconductor manufacturing and research.",
+      "The US one-China policy rests on three communiqués (1972, 1978, 1982), the Taiwan Relations Act and the Six Assurances.",
+      "The US-China tariff war began in 2018 with Section 301 tariffs under the Trade Act of 1974."
+     ],
+     "mcq": {
+      "question": "Which US agency is primarily responsible for administering export controls on advanced semiconductors and other dual-use technology?",
+      "options": [
+       "Office of the US Trade Representative",
+       "Bureau of Industry and Security, Department of Commerce",
+       "Federal Trade Commission",
+       "Office of Foreign Assets Control, Department of the Treasury"
+      ],
+      "answer": 1,
+      "explain": "BIS administers the Export Administration Regulations. OFAC administers financial sanctions, and USTR negotiates trade agreements and runs Section 301 investigations."
+     },
+     "essay": "Is a trade truce with China worth it if it means easing technology export controls? Argue for or against."
+    },
+    {
+     "story": 4,
+     "areas": [
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "The US aims to deter coercion or conflict across the Taiwan Strait without changing its long-standing one-China policy. Washington's tools include arms sales (State, DSCA and Congress notification), Indo-Pacific Command presence, and the Taiwan Relations Act. A large backlog of undelivered arms shows that industrial capacity, not just political will, constrains deterrence. The USCC is a congressional advisory body, so its findings are recommendations rather than policy.",
+     "static": "Gray-zone coercion (air and maritime pressure below the threshold of war), the Taiwan Relations Act, the Six Assurances, and strategic ambiguity.",
+     "facts": [
+      "The Taiwan Relations Act (1979) commits the US to make available to Taiwan defense articles needed for self-defense.",
+      "The Taiwan Relations Act does not include a treaty-style commitment to defend Taiwan.",
+      "Congress created the US-China Economic and Security Review Commission in 2000 to advise it on US-China trade and security.",
+      "The US ended its 1954 Mutual Defense Treaty with Taiwan in 1979 when it recognized the PRC."
+     ],
+     "mcq": {
+      "question": "Which 1979 US statute governs unofficial relations with Taiwan and states that the US will provide Taiwan with defense articles for its self-defense?",
+      "options": [
+       "Taiwan Relations Act",
+       "War Powers Resolution",
+       "Mutual Security Act",
+       "Case-Zablocki Act"
+      ],
+      "answer": 0,
+      "explain": "Congress passed the Taiwan Relations Act after the US switched recognition to Beijing. It underpins US arms sales and the policy of strategic ambiguity."
+     },
+     "essay": "Should the US clear its Taiwan arms backlog faster even if it risks harming relations with Beijing? Argue for or against."
+    },
+    {
+     "story": 5,
+     "areas": [
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "The US interest is ending atrocities, protecting humanitarian access and preventing regional spillover into Chad, South Sudan and the Red Sea area. State (African Affairs, PRM), USAID functions now folded into State, and Treasury (OFAC) use diplomacy, sanctions and humanitarian funding. In January 2025 the US determined that the RSF had committed genocide and imposed sanctions. The US also works with Quad partners (US, Saudi Arabia, UAE, Egypt) on a truce.",
+     "static": "The Sudan conflict (SAF versus RSF since April 2023), the Darfur history, the Genocide Convention (1948), and the ICC's role in Darfur.",
+     "facts": [
+      "The war between the Sudanese army (SAF) and the Rapid Support Forces (RSF) began in April 2023.",
+      "Nyala is the capital of South Darfur and a major RSF-held city.",
+      "UN Security Council Resolution 1593 (2005) referred the Darfur situation to the International Criminal Court.",
+      "Sudan is not a party to the Rome Statute, so the ICC's Darfur jurisdiction rests on the Security Council referral."
+     ],
+     "mcq": {
+      "question": "How did the International Criminal Court obtain jurisdiction over crimes committed in Darfur beginning in 2003?",
+      "options": [
+       "Sudan ratified the Rome Statute in 2002",
+       "A UN Security Council resolution referred the situation to the ICC",
+       "The UN General Assembly voted to extend the ICC's mandate",
+       "The African Union transferred its own court's jurisdiction"
+      ],
+      "answer": 1,
+      "explain": "Sudan is not a party to the Rome Statute. Security Council Resolution 1593 (2005) referred Darfur to the ICC, with the US abstaining."
+     },
+     "essay": "Should the US impose secondary sanctions on third-country suppliers of arms to Sudan's warring parties? Argue for or against."
+    },
+    {
+     "story": 6,
+     "areas": [
+      "World History and Geography",
+      "U.S. Government, History, and Society"
+     ],
+     "angle": "Cultural heritage listings are a soft-power arena where China gains prestige. The US has weak direct leverage here because it is not a party to the 2003 Intangible Heritage Convention. The US has left UNESCO repeatedly, in 1984, 2018 and again under an announcement in 2025 due to take effect at the end of 2026, which shapes its influence over such decisions. State's Bureau of International Organization Affairs manages UN agency policy.",
+     "static": "UNESCO's heritage systems (the 1972 World Heritage Convention and the 2003 Intangible Cultural Heritage Convention) and the history of US membership in UNESCO.",
+     "facts": [
+      "UNESCO adopted the Convention for the Safeguarding of the Intangible Cultural Heritage in 2003.",
+      "The US has never ratified the 2003 Intangible Cultural Heritage Convention.",
+      "The US first left UNESCO in 1984 and rejoined in 2003 under President George W. Bush.",
+      "The US left again at the end of 2018 and rejoined in July 2023."
+     ],
+     "mcq": {
+      "question": "Which president oversaw the US return to UNESCO in 2003, after its 1984 withdrawal?",
+      "options": [
+       "Ronald Reagan",
+       "Bill Clinton",
+       "George W. Bush",
+       "Barack Obama"
+      ],
+      "answer": 2,
+      "explain": "The Reagan administration withdrew in 1984 over concerns about mismanagement and politicization. Bush announced the return in 2002 and it took effect in 2003."
+     },
+     "essay": "Is US participation in UNESCO worth its cost in dues and political friction? Argue for or against."
+    },
+    {
+     "story": 7,
+     "areas": [
+      "World History and Geography"
+     ],
+     "angle": "US interest is modest but real. Cultural diplomacy and antiquities protection support the US-Egypt relationship and counter looting and trafficking. The State Department's Cultural Heritage Center and the Ambassadors Fund for Cultural Preservation support Egyptian conservation work. The US also restricts imports of certain Egyptian archaeological material under an agreement made pursuant to the Cultural Property Implementation Act of 1983.",
+     "static": "Ancient Egypt's chronology: the Second Intermediate Period, the Hyksos, the 17th Dynasty at Thebes, and the start of the New Kingdom under Ahmose I; Deir el-Bahari is on the Nile's west bank near Luxor.",
+     "facts": [
+      "The 17th Dynasty ruled from Thebes during the Second Intermediate Period, while the Hyksos controlled northern Egypt.",
+      "Ahmose I expelled the Hyksos and founded the 18th Dynasty, beginning the New Kingdom.",
+      "Deir el-Bahari, on the west bank at Luxor, hosts the mortuary temple of Hatshepsut, an 18th Dynasty ruler.",
+      "The 1970 UNESCO Convention is the key international treaty on illicit trade in cultural property."
+     ],
+     "mcq": {
+      "question": "Which pharaoh expelled the Hyksos from Egypt and founded the 18th Dynasty, starting the New Kingdom?",
+      "options": [
+       "Ahmose I",
+       "Thutmose III",
+       "Ramesses II",
+       "Akhenaten"
+      ],
+      "answer": 0,
+      "explain": "Ahmose I, a Theban ruler at the end of the 17th Dynasty, drove out the Hyksos and reunified Egypt. The others ruled later in the New Kingdom."
+     },
+     "essay": "Should the US prioritize antiquities protection and cultural diplomacy funding in an era of tight foreign affairs budgets? Argue for or against."
+    }
+   ],
+   "desk": [
+    {
+     "headline": "Fed raises rates to 4.00%-4.25%; December minutes due Dec 30 as inflation stays above 3%",
+     "category": "Economy",
+     "areas": [
+      "Economics",
+      "Mathematics and Statistics"
+     ],
+     "summary": "The FOMC unanimously raised the federal funds target range by 0.25 percentage points to 4.00%-4.25% on Dec 9, 2026, its second hike in three meetings. Officials signalled further hikes in 2027, and the minutes are due Dec 30. Coverage says every inflation measure is above 3%, while payrolls fell by 6,000 in November and unemployment was 4.0%.",
+     "why": "The FSOT economics section tests the Fed's dual mandate, the federal funds rate and how monetary policy responds to inflation. Revise the policy tools, the neutral rate and the difference between a percentage-point change and a percent change.",
+     "facts": [
+      "FOMC raised the target range by 0.25 points to 4.00%-4.25% on Dec 9, 2026, by unanimous vote.",
+      "The previous move was to 3.75%-4.00% in September, followed by an October pause.",
+      "Participants do not expect PCE inflation to reach 2% until 2029.",
+      "Unemployment edged down to 4.0% in November while payrolls fell by 6,000."
+     ],
+     "mcq": {
+      "question": "The Fed moved its target range from 3.75%-4.00% to 4.00%-4.25%. By what percent did the LOWER bound of the range rise, to the nearest tenth?",
+      "options": [
+       "0.25%",
+       "2.5%",
+       "6.7%",
+       "25%"
+      ],
+      "answer": 2,
+      "explain": "The lower bound rose from 3.75 to 4.00, an increase of 0.25. 0.25/3.75 = 6.67%, or 6.7%. The change is 0.25 percentage points, not 0.25 percent."
+     },
+     "sources": [
+      {
+       "name": "KPMG, December 2026 FOMC meeting",
+       "url": "https://kpmg.com/us/en/articles/2026/december-2026-fomc-meeting.html"
+      },
+      {
+       "name": "Boston Globe/AP, Dec 26, 2026",
+       "url": "https://www.bostonglobe.com/2026/12/26/business/inflation-fight-federal-reserve-holiday-shortened-week/"
+      }
+     ]
+    },
+    {
+     "headline": "Supreme Court term review: Humphrey's Executor overturned, IEEPA tariffs and birthright order struck down",
+     "category": "Government",
+     "areas": [
+      "U.S. Government, History, and Society"
+     ],
+     "summary": "A Constitution Center review dated Dec 29, 2026 recaps October Term 2025, which ended June 30, 2026. The Court overturned Humphrey's Executor in Trump v. Slaughter (6-3). It also held in Learning Resources v. Trump that IEEPA does not authorize tariffs, and it struck down the birthright citizenship order in Trump v. Barbara.",
+     "why": "Separation of powers, presidential removal power and limits on emergency economic authority are core FSOT civics topics. Revise Humphrey's Executor (1935), the independent-agency debate and the major questions idea.",
+     "facts": [
+      "Trump v. Slaughter overturned Humphrey's Executor by 6-3, upholding the removal of an FTC commissioner.",
+      "Learning Resources v. Trump held IEEPA did not authorize the president to impose tariffs; Roberts wrote the opinion.",
+      "Trump v. Cook (5-4) held Trump could not fire Fed Governor Lisa Cook while litigation continues.",
+      "Term OT2025 ended June 30, 2026; the current term should end in late June 2027."
+     ],
+     "mcq": {
+      "question": "Which 1935 precedent did the Court overturn in Trump v. Slaughter, which concerned removal of a Federal Trade Commission member?",
+      "options": [
+       "Marbury v. Madison",
+       "Humphrey's Executor v. United States",
+       "Myers v. United States",
+       "Youngstown Sheet & Tube v. Sawyer"
+      ],
+      "answer": 1,
+      "explain": "Humphrey's Executor (1935) allowed Congress to limit presidential removal of FTC commissioners. Slaughter overturned it. Myers (1926) was an earlier case on removal power."
+     },
+     "sources": [
+      {
+       "name": "National Constitution Center, Supreme Court year in review",
+       "url": "https://constitutioncenter.org/blog/the-supreme-court-year-in-review-a-tale-of-two-dockets"
+      }
+     ]
+    },
+    {
+     "headline": "Congress funds most agencies through March 19, 2027 with a stopgap, averting a holiday shutdown",
+     "category": "Government",
+     "areas": [
+      "U.S. Government, History, and Society"
+     ],
+     "summary": "Congress passed and the President signed a stopgap bill funding most federal agencies through March 19, 2027. It also gave full-year FY2027 funding to the legislative branch and to military construction and VA. Ten of twelve FY2027 spending bills remain unfinished, and a $1.5 trillion defense request is a central dispute.",
+     "why": "The appropriations process, continuing resolutions and shutdown risk are standard civics content. Revise Congress's power of the purse (Article I, Section 9) and the fiscal year running Oct 1 to Sept 30.",
+     "facts": [
+      "The stopgap funds most agencies through March 19, 2027.",
+      "Legislative branch and military construction/VA received full-year FY2027 funding.",
+      "Ten of twelve FY2027 appropriations bills remain open.",
+      "The fiscal year ends on Sept 30 each year."
+     ],
+     "mcq": {
+      "question": "Which constitutional provision underpins Congress's control over federal spending, the basis for appropriations bills and stopgap funding?",
+      "options": [
+       "The Appropriations (Power of the Purse) Clause, Article I, Section 9",
+       "The Take Care Clause, Article II",
+       "The Supremacy Clause, Article VI",
+       "The Commerce Clause, Article I, Section 8"
+      ],
+      "answer": 0,
+      "explain": "Article I, Section 9 says no money may be drawn from the Treasury except by appropriations made by law."
+     },
+     "sources": [
+      {
+       "name": "The Daily Record (Dec 14, 2026; page blocked on fetch, search snippet only)",
+       "url": "https://thedailyrecord.com/2026/12/14/congress-avoids-shutdown-stopgap-funding-march/"
+      },
+      {
+       "name": "GovConWire, Trump signs stopgap",
+       "url": "https://www.govconwire.com/articles/trump-stopgap-funding-march-19-va-military-construction"
+      }
+     ]
+    }
+   ],
+   "notes": "Washington desk coverage was thin and mostly secondary. Items on the Fed decision (9 December), the stopgap funding bill and the Supreme Court term review are older than 48 hours or recaps. Two further items, on Guatemala and the Iran war, were left out for weak sourcing. Verify against primary sites before relying on them."
+  }
+ },
+ "counsel": {
+  "overview": "Today's stories show how pauses and symbols stand in for settlements. Ukraine's New Year truce is shadowed by warnings of a mass missile strike, and Gaza's stabilisation force has slipped to February while the ceasefire strains. In Washington and Beijing, a long dinner produced chip and Taiwan signals but no agreements, even as gray-zone pressure around Taiwan continues. In Sudan, cheap drones keep killing civilians in markets with no truce in sight. Beside the conflicts, the Chinese cuisine listing and the Teti-Nefer tomb show states using heritage as prestige and soft power.",
+  "omens": [
+   {
+    "title": "Truces that pause rather than end wars",
+    "detail": "Stories 1, 2 and 5: Ukraine's holiday truce, Gaza's ceasefire and Sudan's drone war all show that pauses hold only while the armed parties' incentives allow."
+   },
+   {
+    "title": "Summit symbolism without substance",
+    "detail": "Stories 3 and 4: the Doral dinner produced no deals, while PLA pressure on Taiwan and the arms backlog continue. The trade truce due in January is the next test."
+   },
+   {
+    "title": "Heritage as soft power",
+    "detail": "Stories 6 and 7: China's cuisine inscription and Egypt's tomb announcement both turn the past into prestige and tourism."
+   },
+   {
+    "title": "Mediators short of leverage",
+    "detail": "Stories 1, 2 and 3: US envoys and the Board of Peace broker talks, but deployment dates slip and the parties' red lines have not moved."
+   }
+  ],
+  "method": "Huginn searched today's news first. Muninn then flew one memory flight per story, in parallel, to find what led up to it, while the UPSC and FSOT researchers wrote exam lenses and desks. Odin's counsel combines both ravens' reports. The ravens use live web search, so check early figures against the linked sources."
+ }
+}
