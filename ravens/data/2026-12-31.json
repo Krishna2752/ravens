@@ -1,0 +1,459 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T00:45:00Z",
+  "huginn": {
+    "date": "2026-12-31",
+    "overview": "The year ends on edge. The US has struck Cuba and Cuba has cut diplomatic ties. The Gulf is still gridlocked over Hormuz and a US naval blockade of Iran. Ukraine and Russia are bargaining over territory while trading record numbers of prisoners. Amid this, culture and archaeology offer quieter, longer-view stories.",
+    "stories": [
+      {
+        "headline": "US strikes on Cuba draw UN condemnation; Havana cuts remaining ties with Washington",
+        "category": "geopolitics",
+        "region": "Americas / Caribbean",
+        "summary": "On about 27-28 December the US struck what the Pentagon called a naval shipyard in Havana. Washington says the target was linked to a Cuban drone or weapons programme that threatened military sites and two nuclear plants in Florida. UN Secretary-General Guterres called the strikes a violation of international law and urged maximum restraint. Cuba denies the allegations, asked for an emergency Security Council meeting and ordered US diplomats out of Havana. Macron also urged restraint.",
+        "analysis": "This is the sharpest US-Cuba confrontation in decades, and it revives the Monroe Doctrine logic of US primacy in the hemisphere. The US argument rests on a pre-emptive self-defence claim, which sits uneasily with Article 2(4) of the UN Charter. A Security Council response is likely to be blocked by the US veto, so the main arena will be the General Assembly and regional bodies. Cuba's economic distress and the question of who Havana turns to for support (Russia, China) deepen the stakes. Compare the 1962 missile crisis, though the scale here is far smaller.",
+        "watch": "Whether the Security Council or General Assembly meets, and whether Havana retaliates or seeks Russian or Chinese support.",
+        "sources": [
+          {"name": "Associated Press via Washington Times", "url": "https://www.washingtontimes.com/news/2026/dec/28/un-secretary-general-guterres-condemns-us-strikes-cuba/"},
+          {"name": "Cyprus Mail", "url": "https://cyprus-mail.com/2026/12/28/un-chief-guterres-condemns-us-strikes-on-cuba-calls-for-de-escalation"},
+          {"name": "ITV News", "url": "https://www.itv.com/news/2026-12-28/cubas-ambassador-to-un-calls-us-military-attack-unacceptable-assault-on-cubas-sovereignty"}
+        ]
+      },
+      {
+        "headline": "Iran refuses talks until US naval blockade ends, even as Washington seeks direct contact",
+        "category": "geopolitics",
+        "region": "Middle East / Persian Gulf",
+        "summary": "On 28 December Iran said it would not negotiate with the US until the naval blockade of its ports ends. A senior Iranian official told Reuters that Washington, through a Vance invitation also signed by Treasury Secretary Bessent, had asked for direct talks about three weeks earlier. On 15 December Iran's foreign minister described a two-day sequence: the US meets its commitments on day one, the Strait of Hormuz reopens on day two and peace talks resume. Hundreds of vessels were reported stranded in the strait.",
+        "analysis": "The Strait of Hormuz carries a large share of the world's seaborne oil, so the standoff reaches well beyond the region. Each side wants the other to move first: Iran wants the blockade lifted, and the US wants shipping restored and nuclear concessions. Pakistan, Oman and Qatar have acted as intermediaries. The gap over Iran's nuclear programme and security guarantees remains wide. This is a case study in coercive diplomacy and the limits of mediation.",
+        "watch": "Whether the blockade is eased or the direct-talks invitation is accepted in early 2027.",
+        "sources": [
+          {"name": "bdnews24 (Reuters-based, 28 Dec)", "url": "https://bdnews24.com/world/efva3rfymi"},
+          {"name": "Africanews, 15 Dec", "url": "https://www.africanews.com/amp/2026/12/15/iran-says-strait-of-hormuz-could-reopen-if-us-abides-by-pakistan-brokered-deal/"}
+        ]
+      },
+      {
+        "headline": "Russia and Ukraine prepare another large prisoner swap as peace talks stall on territory",
+        "category": "geopolitics",
+        "region": "Eastern Europe",
+        "summary": "Ukrainian negotiator David Arakhamia said about 700 Ukrainians would return from Russian captivity on 30 December, with a similar number going the other way. That follows the largest swap of the war in mid-December, when 1,002 prisoners per side were exchanged. Al Jazeera reported on 10 December that Ukraine, the US and Europe were weighing talks with Russia, and Ukraine has proposed a new round in Abu Dhabi after the holidays.",
+        "analysis": "Prisoner exchanges are one of the few areas where Moscow and Kyiv still cooperate, usually with UAE mediation. The unresolved core issues are territory, above all Russia's demand that Ukraine withdraw from the part of Donetsk it still holds, and security guarantees for Kyiv. Putin has also questioned the legitimacy of Ukraine's leadership, which is a way to delay any signature. Humanitarian progress should not be read as a sign of a settlement.",
+        "watch": "Confirmation that the swap was completed, and whether the Abu Dhabi round takes place in January.",
+        "sources": [
+          {"name": "Kyiv Independent", "url": "https://kyivindependent.com/700-ukrainian-pows-to-return-home-in-dec-30-exchange-top-negotiator-says/"},
+          {"name": "Meduza", "url": "https://meduza.io/en/news/2026/12/16/russia-and-ukraine-complete-largest-prisoner-exchange-of-the-war"},
+          {"name": "Al Jazeera", "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"}
+        ]
+      },
+      {
+        "headline": "Sudan war spills toward the Ethiopian border as RSF builds up near Metema",
+        "category": "geopolitics",
+        "region": "Africa / Horn of Africa",
+        "summary": "On 26 December Ethiopia's foreign ministry called for a ceasefire in eastern Sudan, and the regional bloc IGAD voiced concern over rising tension on the Ethiopia-Sudan border. Critical Threats reports that the RSF has been massing forces around Metema district since at least November. Sudan's army says it is fighting RSF fighters who crossed from Ethiopia into Gedaref state, and Khartoum has accused Addis Ababa of aiding the RSF, which Ethiopia denies.",
+        "analysis": "Sudan's war between the army and the RSF is now a regional problem. A border clash would pull Ethiopia into a conflict already drawing in Gulf and other outside backers. The fertile al-Fashaga border area has been disputed for decades. The humanitarian toll, with mass displacement and famine risk, continues to grow while diplomacy stays fragmented.",
+        "watch": "Any clash on the Ethiopia-Sudan frontier and outcomes from IGAD and Quintet mediation.",
+        "sources": [
+          {"name": "Horn Review Weekly Geopolitical Report No. 52", "url": "https://hornreview.org/wp-content/uploads/2026/12/Weekly-Geopolitical-Report-Issue-No-52.pdf"},
+          {"name": "Africa Center Media Review, 14 Dec", "url": "https://africacenter.org/daily-media-review/africa-media-review-for-december-14-2026/"},
+          {"name": "Al Jazeera, 26 Dec", "url": "https://aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border"}
+        ]
+      },
+      {
+        "headline": "Houthis say Saudi airstrike killed 37 in Mocha, Yemen",
+        "category": "geopolitics",
+        "region": "Middle East / Yemen",
+        "summary": "Reuters, via The Standard's 30 December recap, reports that the Houthis say a Saudi airstrike killed 37 people in Mocha. Reuters could not independently verify the toll. Other Houthi-run outlets reported lower figures for strikes in the area, so the number should be treated as a claim. Earlier items in 2026 describe Houthi attacks on Saudi Arabia and a rift between Saudi Arabia and the UAE over Yemen.",
+        "analysis": "If confirmed, this marks a breakdown of the informal truce between Riyadh and the Houthis that held since 2022. It would also tie Yemen into the wider Gulf confrontation involving Iran. Mocha is on the Red Sea coast near the Bab al-Mandab strait, so shipping risk rises alongside the Hormuz crisis.",
+        "watch": "Independent verification of the casualty figure and any Houthi retaliation against Saudi territory or Red Sea shipping.",
+        "sources": [
+          {"name": "The Standard (HK), Morning Recap 30 Dec 2026", "url": "https://www.thestandard.com.hk/news/article/352649/Morning-Recap-December-30-2026"},
+          {"name": "Devdiscourse: Houthi-run Saba reports 10+ killed in Mocha strike", "url": "https://www.devdiscourse.com/article/international/4026425-houthi-run-saba-says-more-than-10-killed-in-reported-saudi-strike-on-yemens-mocha"}
+        ]
+      },
+      {
+        "headline": "UNESCO's Xiamen session adds new traditions to the Intangible Cultural Heritage lists",
+        "category": "culture",
+        "region": "Global / China",
+        "summary": "The 21st session of UNESCO's Intergovernmental Committee for the Safeguarding of Intangible Cultural Heritage met in Xiamen, China, from 30 November to 5 December. It inscribed 60 elements, the largest session so far according to UNESCO's wrap-up. Additions include Chinese cuisine, the Esquipulas Black Christ pilgrimage (Guatemala and Panama), Barbados road tennis, Spain's jota and Tanzania's Singeli.",
+        "analysis": "Intangible heritage covers living practices such as festivals, crafts, foodways and oral traditions, under the 2003 Convention. Inscription brings prestige and tourism, and it also feeds soft-power competition and national-identity politics, particularly when several states claim the same tradition. Shared multinational nominations like the Esquipulas one show the list can be a diplomatic tool as well. For UPSC, note the distinction from the World Heritage List, which is run under the 1972 Convention.",
+        "watch": "How the new inscriptions affect disputed-heritage debates and which nominations are queued for 2027.",
+        "sources": [
+          {"name": "UNESCO ICH: 21COM wrap-up", "url": "https://ich.unesco.org/en/news/21com-wrap-up-13625"},
+          {"name": "The Star: UNESCO adds 60 elements", "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/05/unesco-adds-60-elements-to-intangible-cultural-heritage-lists"},
+          {"name": "GKToday", "url": "https://www.gktoday.in/unesco-adds-cultural-traditions-to-its-intangible-heritage-lists/"}
+        ]
+      },
+      {
+        "headline": "Intact tomb of 17th Dynasty governor Teti-Nefer found beside Hatshepsut's temple",
+        "category": "history",
+        "region": "Egypt / Luxor",
+        "summary": "Egypt's Ministry of Tourism and Antiquities announced on 12 December the discovery of the tomb of Teti-Nefer, a local governor (haty-a). It lies in the Eastern Asasif necropolis near Deir el-Bahari, after excavations that began in October 2022. It held a damaged rishi coffin, canopic jars with Four Sons of Horus lids, a wooden chair and a rare wooden bathing seat. An exhibition is planned at the Egyptian Museum in Tahrir.",
+        "analysis": "The 17th Dynasty (roughly 1580-1550 BCE, dating varies by source) was the Theban line that fought the Hyksos and set up the reunified New Kingdom under the 18th. Little survives from it with such a complete context, so the furniture and burial goods give a rare view of provincial elite life on the eve of empire. Announcements like this also support Egypt's tourism and cultural diplomacy ahead of its museum projects.",
+        "watch": "Publication of the inscriptions and the Egyptian Museum exhibition date.",
+        "sources": [
+          {"name": "Archaeology Magazine", "url": "https://archaeology.org/news/2026/12/15/local-governors-tomb-uncovered-in-egypt/"},
+          {"name": "Greek Reporter", "url": "https://greekreporter.com/2026/12/15/tomb-teti-nefer-rare-egyptian-burial-treasures/"},
+          {"name": "The History Blog", "url": "https://www.thehistoryblog.com/archives/date/2026/12/13"}
+        ]
+      }
+    ],
+    "threads_to_watch": [
+      "US-Cuba confrontation and UN response",
+      "Hormuz reopening versus US naval blockade",
+      "Abu Dhabi round of Russia-Ukraine talks",
+      "Donetsk territory demand",
+      "Ethiopia-Sudan border and RSF at Metema",
+      "Saudi-Houthi truce breakdown",
+      "UNESCO heritage politics"
+    ],
+    "notes": "News dated 31 December itself was scarce, so most stories come from 26-30 December or are still developing; two anchors are older (the UNESCO session, 30 Nov-5 Dec, and the Luxor tomb, announced 12 Dec). The Cuba story rests on 28 December reports, and it is not yet known whether the Security Council has met. The Mocha toll is a Houthi claim and unverified. The 30 December prisoner swap is an announced plan; completion was not confirmed. East and South Asia and Europe-wide news are thinly covered today."
+  },
+  "muninn": {
+    "date": "2026-12-30",
+    "overview": "Coercion hardens positions instead of forcing talks: the Cuba oil blockade and strike and the Iran naval blockade have produced entrenchment, and the only things that move are humanitarian, such as prisoner swaps and ceasefire appeals. Civil wars in Sudan and Yemen are spilling over borders and into wider regional rivalries. Cultural and archaeological news (UNESCO lists, Teti-Nefer) offers a counterweight, recording what outlasts these conflicts.",
+    "on_this_day": {
+      "year": "1999",
+      "event": "Boris Yeltsin resigned as president of Russia on 31 December 1999 and handed power to Vladimir Putin as acting president.",
+      "why_it_matters": "It started the Putin era whose war in Ukraine and prisoner swaps are in today's news."
+    },
+    "memories": [
+      {
+        "story": 1,
+        "yesterday": "On Monday 28 Dec the Pentagon said US fighter jets carried out precision strikes on a naval shipyard in Havana. Trump said the target was a site building drones and missiles. Díaz-Canel called the attack totally unjustified and said one person was wounded. UN Secretary-General Guterres called it a violation of international law and urged de-escalation. Cuba's UN envoy asked for emergency Security Council and General Assembly meetings. Havana cut its remaining diplomatic ties and ordered US diplomats out. Reports say Germany demanded an explanation and other governments condemned the strike.",
+        "backstory": "The strike ended a year of escalating US pressure. In January US forces captured Nicolas Maduro in Venezuela. Cuba's last oil shipment had arrived in December, and Trump told Havana to make a deal before it was too late. By February oil imports had stopped under what amounted to a US energy blockade, and blackouts and food shortages followed. In March Díaz-Canel confirmed initial talks with the US, while Trump spoke of taking the island. Sanctions then hit GAESA, CUPET, the defence ministry and banks. Raul Castro was indicted, and Díaz-Canel himself was sanctioned in June. Analysts quoted by CFR and Al Jazeera say US aims include removing Díaz-Canel.",
+        "precedent": "The closest parallel is the 1961 Bay of Pigs invasion and the 1962 missile crisis, when Washington treated Cuban military capability as an intolerable threat on its doorstep. Those episodes show that Havana tends to answer pressure with entrenchment and outside alignment rather than capitulation. They also show that crises over Cuba can pull in third powers quickly.",
+        "timeline": [
+          {"date": "2026-01-03", "event": "US forces capture Maduro in Venezuela. Cuba's last oil shipment had arrived in December."},
+          {"date": "2026-02", "event": "Oil imports to Cuba stop, producing severe blackouts and shortages."},
+          {"date": "2026-03-13", "event": "Díaz-Canel confirms initial talks with Washington."},
+          {"date": "2026-06-05", "event": "US sanctions Díaz-Canel personally."},
+          {"date": "2026-12-28", "event": "US strikes a Havana naval shipyard. Guterres condemns it and Cuba cuts ties."}
+        ],
+        "sources": [
+          {"name": "Washington Times/AP: Guterres condemns US strikes on Cuba", "url": "https://www.washingtontimes.com/news/2026/dec/28/un-secretary-general-guterres-condemns-us-strikes-cuba/"},
+          {"name": "Al Jazeera: Cuba warns it will respond forcefully", "url": "https://www.aljazeera.com/amp/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"},
+          {"name": "CFR: Trump's maximum pressure campaign on Cuba", "url": "https://www.cfr.org/articles/trumps-maximum-pressure-campaign-on-cuba-explained"},
+          {"name": "PBS: Timeline of US-Cuba tensions", "url": "https://pbs.org/newshour/world/whats-happening-between-u-s-and-cuba-heres-a-timeline-of-recent-tensions"}
+        ]
+      },
+      {
+        "story": 2,
+        "yesterday": "At his weekly briefing on 28 Dec, Iranian Foreign Ministry spokesman Esmaeil Baghaei said Tehran will not negotiate until sanctions are lifted and the US naval blockade ends. He was responding to a US message proposing direct talks that excluded the blockade. Hormuz traffic remains gridlocked.",
+        "backstory": "The US and Israel attacked Iran on 28 Feb, killing Khamenei. Iran declared Hormuz closed to international shipping. Pakistan brokered a ceasefire in April, but Islamabad talks failed. On 13 April the US Navy began blockading traffic to and from Iranian ports. Iran reopened the strait briefly, then closed it again, and Trump said the blockade would stay until a deal was reached. June brought the downing of a US helicopter and retaliatory strikes. A preliminary deal reported in early July collapsed. Through September Iranian officials repeated the same conditions: end the blockade, lift oil sanctions and release frozen assets.",
+        "precedent": "The 1980s Tanker War and the 1951 Abadan crisis are the nearest parallels, in which control of oil exports became the central bargaining chip. Both showed that economic strangulation tends to harden the target's preconditions for talks rather than bring it to the table.",
+        "timeline": [
+          {"date": "2026-02-28", "event": "US-Israeli attack on Iran begins. Iran declares Hormuz closed."},
+          {"date": "2026-04-07", "event": "Pakistan-brokered ceasefire takes effect (reported as 7-8 April)."},
+          {"date": "2026-04-13", "event": "Islamabad talks end without a deal and the US announces a blockade of Iranian ports."},
+          {"date": "2026-06-27", "event": "Iran re-closes Hormuz after US strikes."},
+          {"date": "2026-12-28", "event": "Iran rejects a US direct-talks offer that excludes the blockade."}
+        ],
+        "sources": [
+          {"name": "Pakistan Observer: Iran rejects US talks unless sanctions, blockade lifted", "url": "https://pakobserver.net/iran-rejects-us-talks-unless-sanctions-naval-blockade-are-lifted/"},
+          {"name": "Anadolu: Timeline of the war over 108 days", "url": "https://aa.com.tr/en/us-israel-iran-war/timeline-how-the-us-israel-war-with-iran-unfolded-over-108-days/3967739"},
+          {"name": "Al Jazeera: Trump vows to maintain Iran blockade", "url": "https://www.aljazeera.com/news/2026/04/29/trump-vows-to-maintain-iran-blockade-tehran-threaten-practical-action"},
+          {"name": "CFR Global Conflict Tracker", "url": "https://www.cfr.org/global-conflict-tracker/conflict/confrontation-between-united-states-and-iran"}
+        ]
+      },
+      {
+        "story": 3,
+        "yesterday": "Following the mid-December swap, both sides are reported to be preparing another exchange, with about 700 prisoners each announced for 30 December; completion has not been confirmed. Russia declared three 48-hour holiday truces covering Christmas and New Year.",
+        "backstory": "US-mediated talks, including Abu Dhabi rounds, have produced prisoner swaps but no settlement. The deal behind the mid-December exchange was reached in Abu Dhabi in November, and details were announced on 11 December after a Trump-Putin call. The swap ran across 15-16 December in Belarus, with 500 and then 502 prisoners from each side (about 1,002 each). Wire reports describe it as the largest swap of the war, with US and UAE mediation. The sticking point is territory: Russia demands Ukraine withdraw from all of Donetsk region, including the fortified cities that anchor Ukraine's defence.",
+        "precedent": "The Korean War armistice talks of 1951-53 ran in parallel with prisoner-of-war exchanges and a dispute over lines on the map. They show that humanitarian swaps can proceed while political settlement stalls, and sometimes build the trust that eventually unlocks it.",
+        "timeline": [
+          {"date": "2026-02-05", "event": "Abu Dhabi talks produce a 314-prisoner swap."},
+          {"date": "2026-11", "event": "Talks end without a breakthrough but agree a large swap."},
+          {"date": "2026-12-11", "event": "Swap details announced after a Trump-Putin call."},
+          {"date": "2026-12-15", "event": "First stage: 500 prisoners each, in Belarus."},
+          {"date": "2026-12-16", "event": "Second stage: 502 each, overseen by US envoys."}
+        ],
+        "sources": [
+          {"name": "Al Jazeera: Largest prisoner swap of the war", "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war"},
+          {"name": "OPB/AP: Russia and Ukraine swap hundreds more prisoners", "url": "https://opb.org/article/2026/12/16/russia-and-ukraine-swap-hundreds-more-prisoners-in-biggest-release-overseen-by-us-envoys"},
+          {"name": "Anadolu: swap returns 1,002 people each", "url": "https://aa.com.tr/en/world/russia-ukraine-complete-large-prisoner-exchange-returning-1-002-people-each/4161549"},
+          {"name": "Times Free Press/AP: talks end with no major breakthrough", "url": "https://www.timesfreepress.com/news/2026/nov/11/russia-and-ukraine-agree-to-a-large-prisoner-exchange-as-talks-end-with-no-major-breakthrough/"}
+        ]
+      },
+      {
+        "story": 4,
+        "yesterday": "On 28 Dec the African Union and IGAD separately urged an immediate halt to hostilities and restraint along the border. The Sudanese army says it is fighting RSF fighters who crossed from Ethiopia into Gedaref state. About 5,000 people a day are reported fleeing Gallabat, the Sudanese side opposite Metema, and Sudan has reportedly closed the Gallabat crossing.",
+        "backstory": "Sudan's war between the army and the RSF has run since April 2023. Port Sudan's government now accuses Addis Ababa of letting the RSF operate from Ethiopian territory. Al Jazeera on 26 Dec quoted Khartoum calling this a declaration of war. Ethiopia denies backing the RSF, pledges to stop either party using its soil, and calls for a ceasefire. Abiy offered to host talks.",
+        "precedent": "The Darfur conflict spilling into Chad in 2005-10 is the closest model, with proxy accusations across a porous border. It shows how internal wars become interstate when each side believes a neighbour shelters its enemy.",
+        "timeline": [
+          {"date": "2023-04-15", "event": "War between Sudan's army and the RSF begins."},
+          {"date": "2026-12-25", "event": "Sudan says its army is clashing with RSF fighters who crossed from Ethiopia."},
+          {"date": "2026-12-26", "event": "Khartoum calls alleged Ethiopian aggression via the RSF a declaration of war. Ethiopia denies it and urges a ceasefire."},
+          {"date": "2026-12-27", "event": "Thousands flee Gallabat as fighting continues."},
+          {"date": "2026-12-28", "event": "AU and IGAD call for de-escalation."}
+        ],
+        "sources": [
+          {"name": "Al Jazeera: What's happening along the Sudan-Ethiopia border", "url": "https://aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border"},
+          {"name": "Al Jazeera: Sudan army clashing with RSF who crossed from Ethiopia", "url": "https://aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"},
+          {"name": "Al Jazeera: Thousands flee Gallabat", "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"},
+          {"name": "Eastleigh Voice: Ethiopia denies backing RSF", "url": "https://eastleighvoice.co.ke/news/438455/ethiopia-denies-backing-rsf-urges-ceasefire-as-sudan-border-tensions-rise"}
+        ]
+      },
+      {
+        "story": 5,
+        "yesterday": "Houthi outlets report fresh Saudi strikes on Mocha and elsewhere in late December. Houthi-run Saba reported more than 10 dead in one reported strike on Mocha, and Al-Masirah reported 11 killed in a Taiz market strike. The 37-dead claim is Houthi-sourced and unverified.",
+        "backstory": "The Houthis seized the Red Sea port of Mocha in September 2026. That gave them a hand on the Bab el-Mandeb strait. Yemeni government forces, backed by Saudi Arabia, have fought to retake it, and Houthi strikes on southern Saudi Arabia and Saudi retaliation have followed. The renewed fighting ended a long lull in the Yemen war. It is also entangled with the Iran-US confrontation and Red Sea shipping risk.",
+        "precedent": "The 2015 Saudi-led coalition air campaign included mass-casualty strikes, such as the dairy factory strike near Hodeidah in April 2015 that killed at least 37. That history shows that civilian-casualty claims in Yemen are contested, yet they recur and harden positions on both sides.",
+        "timeline": [
+          {"date": "2015-03", "event": "Saudi-led coalition intervenes in Yemen."},
+          {"date": "2026-08-14", "event": "Houthi attack on al-Makha reported by the Yemeni government to kill at least four."},
+          {"date": "2026-09", "event": "Houthis seize Mocha and Mayun island, controlling the Bab el-Mandeb approaches."},
+          {"date": "2026-12-26", "event": "Coalition says it hit vessels at Ras Isa port."},
+          {"date": "2026-12-30", "event": "Houthis claim a Saudi strike kills 37 in Mocha (unverified)."}
+        ],
+        "sources": [
+          {"name": "Devdiscourse: Houthi-run Saba reports 10+ killed in Mocha strike", "url": "https://www.devdiscourse.com/article/international/4026425-houthi-run-saba-says-more-than-10-killed-in-reported-saudi-strike-on-yemens-mocha"},
+          {"name": "SCMP: Houthis seize Mocha", "url": "https://www.scmp.com/news/world/middle-east/article/3367067/yemens-houthis-seize-port-city-mocha-closing-control-bab-el-mandeb-strait"},
+          {"name": "Al Jazeera: Fighting continues between Yemeni forces and Houthis", "url": "https://aljazeera.com/news/2026/9/13/fighting-continues-between-yemen-govt-forces-houthis-what-is-the-latest"},
+          {"name": "Tribune: Eleven killed in Saudi strike, Houthi TV says", "url": "https://tribune.com.pk/story/2647627/1"}
+        ]
+      },
+      {
+        "story": 6,
+        "yesterday": "The committee's session closed on 5 December in Xiamen, so the news is now several weeks old, but the lists are fresh: UNESCO now records 903 elements across 161 countries.",
+        "backstory": "The 2003 Convention for the Safeguarding of the Intangible Cultural Heritage created the lists, and the Committee meets yearly to inscribe elements. The 21st session was the largest ever and added 60 elements. Chinese cuisine was one, taking China to 46 entries, the most of any country. Other additions include Barbados road tennis, Spain's jota and Tanzania's Singeli. Eswatini, Lesotho, South Sudan and Tanzania got their first inscriptions.",
+        "precedent": "The 2010 inscription of the French gastronomic meal on the Representative List set the template for national cuisines as heritage. It shows how recognition doubles as soft power and national branding.",
+        "timeline": [
+          {"date": "2003-10", "event": "UNESCO adopts the Intangible Heritage Convention."},
+          {"date": "2010-11", "event": "French gastronomic meal inscribed."},
+          {"date": "2026-11-30", "event": "21st Committee opens in Xiamen."},
+          {"date": "2026-12-05", "event": "Session ends with 60 inscriptions."}
+        ],
+        "sources": [
+          {"name": "UNESCO ICH: 21COM wrap-up", "url": "https://ich.unesco.org/en/news/21com-wrap-up-13625"},
+          {"name": "The Star: UNESCO adds 60 elements", "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/05/unesco-adds-60-elements-to-intangible-cultural-heritage-lists"},
+          {"name": "UNESCO ICH: 21COM opening ceremony", "url": "https://ich.unesco.org/en/news/21com-kicks-off-in-xiamen-opening-ceremony-13623"}
+        ]
+      },
+      {
+        "story": 7,
+        "yesterday": "Egypt's antiquities ministry announced the find on 12 Dec, and coverage has continued since. The tomb belonged to Teti-Nefer, a Haty-a (local governor) of the 17th Dynasty. It lies in East Asasif near Hatshepsut's temple at Deir el-Bahari. The mummy lay in a rishi coffin beside a chest with four canopic jars. Furniture was intact, including a wooden bathing seat, a chair and an offering table with a mat.",
+        "backstory": "A joint mission of the Supreme Council of Antiquities and the Zahi Hawass Foundation began excavating in October 2022. The 17th Dynasty ruled Thebes in the Second Intermediate Period, when Egypt was divided and the Hyksos held the north. Theban kings of the dynasty began the campaigns that led to the expulsion of the Hyksos and the New Kingdom. Hatshepsut's temple was built roughly a century after this burial.",
+        "precedent": "Tutankhamun's 1922 tomb is the standard comparison for an intact burial. Teti-Nefer's modest, undisturbed assemblage matters for the same reason, because it shows ordinary elite life in an obscure era rather than royal splendour.",
+        "timeline": [
+          {"date": "c. 1580-1550 BC", "event": "17th Dynasty rules Thebes (approximate range)."},
+          {"date": "c. 1479-1458 BC", "event": "Hatshepsut reigns, and her temple is built about a century after this burial (approximate)."},
+          {"date": "2022-10", "event": "Excavation begins in East Asasif."},
+          {"date": "2026-12-12", "event": "Egypt announces the intact tomb."}
+        ],
+        "sources": [
+          {"name": "Archaeology Magazine: Tomb of Egyptian governor near Hatshepsut's temple", "url": "https://archaeologymag.com/2026/12/tomb-of-egyptian-governor-near-hatshepsuts-temple/"},
+          {"name": "Greek Reporter: Tomb of Teti Nefer", "url": "https://greekreporter.com/2026/12/15/tomb-teti-nefer-rare-egyptian-burial-treasures/"},
+          {"name": "The History Blog: Fully furnished tomb found in Luxor", "url": "https://www.thehistoryblog.com/archives/date/2026/12/13"},
+          {"name": "The Archaeologist: Teti Nefer tomb", "url": "https://www.thearchaeologist.org/blog/teti-nefer-tomb-luxor-17th-dynasty"}
+        ]
+      }
+    ],
+    "notes": "The 30 December prisoner swap of about 700 each could not be confirmed; only the mid-December swaps were found, and counts differ by outlet (1,002 each per Anadolu, just over 2,000 combined per AP). The 37-dead Mocha claim is unverified; other reports give lower figures. Sources on Sudan describe RSF fighters crossing into Gedaref and fighting near Gallabat rather than a confirmed buildup at Metema. The scale of the Cuba strike and any Cuban response come from early wire reports. Counts for the UNESCO session vary slightly by list. One outlet places the Luxor find near the Valley of the Kings, which conflicts with other reports of East Asasif. The Yeltsin item and the historical precedents are from general knowledge. BC dates are approximate."
+  },
+  "exam": {
+    "upsc": {
+      "lenses": [
+        {
+          "story": 1,
+          "papers": ["Prelims", "GS2"],
+          "topics": ["Important International institutions, agencies and fora, their structure, mandate", "Effect of policies and politics of developed and developing countries on India's interests"],
+          "angle": "India has historically backed Cuba (NAM ties, annual UNGA votes against the US embargo) and insists on sovereignty and the UN Charter. The strikes test India's balancing of its US partnership against its stated respect for international law, though direct economic exposure is small. It is also a case study for UN Security Council paralysis because of the P5 veto.",
+          "static": "UN Charter Article 2(4) (ban on threat or use of force), Article 51 (self-defence), Article 27 (voting and veto) and the Security Council's Chapter VII powers.",
+          "facts": ["Article 2(4) of the UN Charter prohibits the threat or use of force against the territorial integrity or political independence of any state.", "Article 51 preserves the inherent right of self-defence only if an armed attack occurs, until the Security Council acts.", "Each of the five permanent Security Council members (US, UK, France, Russia, China) can veto substantive resolutions.", "The first Non-Aligned Movement summit was held at Belgrade in 1961; India and Cuba are both NAM members."],
+          "mcq": {"question": "Which provision of the UN Charter contains the core prohibition on the threat or use of force by member states against other states?", "options": ["Article 2(4)", "Article 27", "Article 51", "Article 99"], "answer": 0, "explain": "Article 2(4) prohibits the threat or use of force against another state's territorial integrity or political independence. Article 51 is the self-defence exception, Article 27 deals with Council voting and Article 99 with the Secretary-General's powers."},
+          "mains": "Unilateral military action by major powers is eroding the UN Charter order. Examine, with reference to recent events in the Caribbean, and suggest how India should position itself. (150 words)"
+        },
+        {
+          "story": 2,
+          "papers": ["Prelims", "GS2", "GS3"],
+          "topics": ["India and its neighbourhood- relations", "Effect of policies and politics of developed and developing countries on India's interests", "Infrastructure: Energy"],
+          "angle": "India imports most of its crude oil, and a large share of it and of its LNG comes from the Gulf, so a gridlocked Hormuz means price spikes, a wider current account deficit and risks to Indian seafarers and the diaspora. India has ties with both Iran (Chabahar, INSTC) and the US, which makes neutrality difficult. Pakistan's role as intermediary is a diplomatic irritant.",
+          "static": "Geography of the Strait of Hormuz, India's energy security and strategic petroleum reserves, Chabahar port and the International North-South Transport Corridor (INSTC).",
+          "facts": ["The Strait of Hormuz lies between Iran and Oman and links the Persian Gulf with the Gulf of Oman.", "Roughly one-fifth of global oil consumption normally passes through the Strait of Hormuz.", "Chabahar port lies in Iran's Sistan-Baluchestan province on the Gulf of Oman, outside the Strait of Hormuz.", "India's strategic petroleum reserves are held in underground caverns at Visakhapatnam, Mangaluru and Padur."],
+          "mcq": {"question": "Consider the following statements.\n1. The Strait of Hormuz lies between Iran and Oman.\n2. Chabahar port is located on the Gulf of Oman.\n3. The Strait of Hormuz connects the Persian Gulf with the Red Sea.\nWhich of the statements given above are correct?", "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"], "answer": 0, "explain": "Hormuz separates Iran from Oman's Musandam peninsula, and Chabahar is on the Gulf of Oman. Hormuz joins the Persian Gulf to the Gulf of Oman, not the Red Sea, so statement 3 is wrong."},
+          "mains": "A prolonged disruption of the Strait of Hormuz poses a multi-dimensional challenge to India. Analyse the impact on India's energy security and suggest a mitigation strategy. (250 words)"
+        },
+        {
+          "story": 3,
+          "papers": ["Prelims", "GS2"],
+          "topics": ["Effect of policies and politics of developed and developing countries on India's interests", "Important International institutions, agencies and fora, their structure, mandate"],
+          "angle": "The link to India is indirect. India has avoided condemning Russia, calls for dialogue and diplomacy ('this is not an era of war') and offers to support peace efforts. Prisoner swaps show humanitarian law still works even as the political talks stall, which supports India's stress on dialogue. India's concerns are mainly energy, defence supplies and its students and nationals in the conflict zone.",
+          "static": "Geneva Conventions 1949 and the treatment of prisoners of war, India's strategic autonomy, and India's stance on the Russia-Ukraine war.",
+          "facts": ["The Third Geneva Convention (1949) governs the treatment of prisoners of war.", "The International Committee of the Red Cross has a mandate under the Geneva Conventions to visit detainees and POWs.", "In the 1994 Budapest Memorandum, Ukraine gave up its Soviet nuclear arsenal in return for security assurances.", "Modi told Putin at the 2022 SCO Samarkand summit that 'today's era is not an era of war'."],
+          "mcq": {"question": "Which of the four Geneva Conventions of 1949 specifically deals with the treatment of prisoners of war?", "options": ["First Convention", "Second Convention", "Third Convention", "Fourth Convention"], "answer": 2, "explain": "The Third Geneva Convention covers prisoners of war. The First covers wounded and sick soldiers in the field, the Second covers shipwrecked forces at sea, and the Fourth protects civilians."},
+          "mains": "India's policy of strategic autonomy has been tested by the Russia-Ukraine war. Evaluate India's stance and discuss the role it can play in peace-building. (150 words)"
+        },
+        {
+          "story": 4,
+          "papers": ["Prelims", "GS2"],
+          "topics": ["India and its neighbourhood- relations", "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests"],
+          "angle": "India's stake in the Horn of Africa is real but indirect. The country has growing ties with Ethiopia and the African Union (which became a permanent G20 member at the 2023 New Delhi summit), and India ran Operation Kaveri in 2023 to evacuate its nationals from Sudan. A wider war threatens Indian peacekeepers, traders and Red Sea trade routes.",
+          "static": "IGAD, the African Union, India-Africa Forum Summit, Operation Kaveri (2023), and the origins of the Sudan conflict (SAF vs RSF, from April 2023).",
+          "facts": ["The Sudan conflict between the army (SAF) and the Rapid Support Forces (RSF) began in April 2023.", "IGAD (Intergovernmental Authority on Development) has its headquarters in Djibouti and was set up in its present form in 1996.", "The African Union became a permanent member of the G20 at the New Delhi Summit in 2023.", "India's Operation Kaveri (2023) evacuated Indian nationals from Sudan."],
+          "mcq": {"question": "The Intergovernmental Authority on Development (IGAD), which is working on the Sudan crisis, has its headquarters at", "options": ["Addis Ababa", "Nairobi", "Djibouti", "Khartoum"], "answer": 2, "explain": "IGAD is headquartered in Djibouti City. Addis Ababa hosts the African Union, not IGAD."},
+          "mains": "Regional organisations in Africa have struggled to stop the Sudan conflict. Examine the reasons and discuss how India can engage with Africa in conflict resolution and humanitarian response. (150 words)"
+        },
+        {
+          "story": 5,
+          "papers": ["Prelims", "GS2"],
+          "topics": ["Effect of policies and politics of developed and developing countries on India's interests", "India and its neighbourhood- relations"],
+          "angle": "The claim is unverified and links to India only through the Red Sea and Gulf of Aden shipping lane. Houthi attacks and the wider Yemen conflict have forced Indian Navy deployments and raised freight and insurance costs for India's trade with Europe through the Suez route. India also evacuated its nationals from Yemen in 2015 under Operation Rahat.",
+          "static": "Yemen conflict (Houthis vs the Saudi-led coalition), the Bab-el-Mandeb strait, Suez route and Operation Rahat (2015).",
+          "facts": ["Mocha is a port city on Yemen's Red Sea coast, near the Bab-el-Mandeb strait.", "The Bab-el-Mandeb strait links the Red Sea with the Gulf of Aden and separates Yemen from Djibouti and Eritrea.", "The Saudi-led coalition began its intervention in Yemen in March 2015.", "India evacuated over 4,000 Indians from Yemen in 2015 under Operation Rahat."],
+          "mcq": {"question": "Consider the following statements about the Bab-el-Mandeb strait.\n1. It separates Yemen from Djibouti and Eritrea.\n2. It connects the Red Sea with the Gulf of Aden.\n3. It lies at the northern end of the Red Sea.\nWhich of the statements given above are correct?", "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"], "answer": 0, "explain": "Bab-el-Mandeb lies at the southern end of the Red Sea, joining it to the Gulf of Aden, between Yemen and the Horn of Africa. The northern end is linked to the Mediterranean by the Suez Canal, so statement 3 is wrong."},
+          "mains": "The security of the Red Sea and Gulf of Aden sea lanes is vital to India's trade and energy interests. Discuss India's response and the challenges it faces. (150 words)"
+        },
+        {
+          "story": 6,
+          "papers": ["Prelims", "GS1"],
+          "topics": ["Indian culture - the salient aspects of Art Forms, Literature and Architecture from ancient to modern times", "Important International institutions, agencies and fora, their structure, mandate"],
+          "angle": "India is one of the most active users of the UNESCO ICH Convention, with elements such as Kumbh Mela, Durga Puja and Garba on the Representative List. Each new inscription tests India's soft power and its safeguarding record. This session was held in China, so it matters only indirectly.",
+          "static": "UNESCO 2003 Convention for the Safeguarding of the Intangible Cultural Heritage, its lists (Representative List, Urgent Safeguarding List, Register of Good Safeguarding Practices) and India's inscribed elements.",
+          "facts": ["The Convention for the Safeguarding of the Intangible Cultural Heritage was adopted in 2003 and entered into force in 2006.", "The Kumbh Mela was inscribed on the Representative List in 2017.", "Durga Puja in Kolkata (2021) and Garba of Gujarat (2023) are on the Representative List.", "The Intergovernmental Committee for the Safeguarding of the ICH decides on inscriptions; the World Heritage Committee handles the 1972 Convention."],
+          "mcq": {"question": "Consider the following statements.\n1. The UNESCO Convention for the Safeguarding of the Intangible Cultural Heritage was adopted in 2003.\n2. Kumbh Mela is inscribed on the Representative List of the Intangible Cultural Heritage of Humanity.\n3. Inscriptions on the ICH lists are decided by the World Heritage Committee.\nWhich of the statements given above are correct?", "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"], "answer": 0, "explain": "The ICH Convention dates from 2003 and Kumbh Mela was inscribed in 2017. ICH inscriptions are decided by the Intergovernmental Committee for the Safeguarding of the ICH, not the World Heritage Committee."},
+          "mains": "Intangible cultural heritage is a living tradition and not a monument. Discuss the challenges in safeguarding it in India, using the UNESCO framework. (150 words)"
+        },
+        {
+          "story": 7,
+          "papers": ["Prelims", "GS1"],
+          "topics": ["Indian culture - the salient aspects of Art Forms, Literature and Architecture from ancient to modern times", "History of the world will include events from 18th century such as industrial revolution, world wars, re-drawition of national boundaries, colonization, decolonization, political philosophies"],
+          "angle": "The link to India is indirect: this is a general-awareness story on ancient civilisations. It does allow a comparison with the Indus Valley Civilisation, which had trade links with Mesopotamia. Egyptian archaeology is also a useful lens for how India's own heritage sites are managed and protected.",
+          "static": "Ancient Egyptian chronology (Old, Middle and New Kingdoms), the Theban necropolis, Hatshepsut and the Rosetta Stone.",
+          "facts": ["Luxor stands on the site of ancient Thebes; the Theban necropolis lies on the Nile's west bank.", "Hatshepsut's mortuary temple is at Deir el-Bahri and dates from the 18th Dynasty, in the New Kingdom.", "The Rosetta Stone carries a decree in hieroglyphic, Demotic and Greek; Champollion deciphered hieroglyphs in 1822.", "The 17th Dynasty ruled Thebes just before the New Kingdom, at the end of the Second Intermediate Period."],
+          "mcq": {"question": "The Rosetta Stone, which helped decipher Egyptian hieroglyphs, carries the same decree in which set of scripts or languages?", "options": ["Hieroglyphic, Demotic and Greek", "Hieroglyphic, Hieratic and Latin", "Cuneiform, Demotic and Greek", "Hieroglyphic, Aramaic and Persian"], "answer": 0, "explain": "The Rosetta Stone has the same decree in Egyptian hieroglyphic, Demotic and Ancient Greek. The Greek text let Champollion decipher the hieroglyphs in 1822."},
+          "mains": "Compare the Indus Valley Civilisation with ancient Egyptian civilisation in terms of urban planning, trade and social organisation. (150 words)"
+        }
+      ],
+      "desk": [],
+      "notes": "Today's India desk is empty. Items dated 29-31 December could not be confirmed against primary sources such as PIB, MEA, RBI or the major national dailies, and unverified facts are not turned into exam answers. Check those sources directly for the day's India news."
+    },
+    "fsot": {
+      "lenses": [
+        {
+          "story": 1,
+          "areas": ["U.S. Government, History, and Society", "World History and Geography"],
+          "angle": "Unilateral US force against a state with no congressional authorization raises War Powers Resolution and Article I versus Article II questions at home. Abroad it invites Charter Article 2(4) charges, and the US will likely invoke self-defense under Article 51 and use its Security Council veto. The State Department (WHA bureau, Legal Adviser) would manage the diplomatic fallout, including embassy staffing. Treat details as reported, not confirmed.",
+          "static": "Jus ad bellum: UN Charter Articles 2(4) and 51, Security Council powers, and the US-Cuba history of rupture (1961), thaw (2015) and embargo.",
+          "facts": ["UN Charter Article 2(4) bars the threat or use of force against another state's territorial integrity or political independence.", "Article 51 preserves a state's inherent right of self-defense against an armed attack, subject to reporting to the Security Council.", "The War Powers Resolution (1973) requires a report to Congress within 48 hours of introducing forces into hostilities.", "The US broke diplomatic relations with Cuba in January 1961 and restored them in July 2015."],
+          "mcq": {"question": "Which provision of the UN Charter prohibits member states from the threat or use of force against the territorial integrity of another state?", "options": ["Article 2(4)", "Article 27", "Article 51", "Article 99"], "answer": 0, "explain": "Article 2(4) is the core prohibition on the use of force. Article 51 is the self-defense exception, Article 27 governs Security Council voting, and Article 99 lets the Secretary-General raise matters with the Council."},
+          "essay": "Should the President be required to obtain congressional authorization before striking a state that has not attacked the United States? Argue for or against."
+        },
+        {
+          "story": 2,
+          "areas": ["World History and Geography", "Economics", "U.S. Government, History, and Society"],
+          "angle": "Freedom of navigation and energy-price stability in the Gulf are core US interests, handled by the Navy (Fifth Fleet, Bahrain and US Central Command) alongside State's NEA bureau and Treasury sanctions authorities (OFAC). Washington lacks diplomatic relations with Iran, so messages move through intermediaries such as Pakistan, Oman and Qatar. Whether a blockade is lawful and who authorized it are live legal questions. Washington's stated position is that it wants direct contact.",
+          "static": "Maritime chokepoints, oil supply shocks and sanctions or blockade as coercive tools. Includes the 1979 break in US-Iran relations and the JCPOA (2015, US exit 2018).",
+          "facts": ["The Strait of Hormuz links the Persian Gulf to the Gulf of Oman and the Arabian Sea.", "Roughly a fifth of global oil consumption normally transits the Strait of Hormuz.", "The US and Iran have had no diplomatic relations since 1980; Switzerland is the US protecting power in Tehran.", "The 2015 JCPOA limited Iran's nuclear program; the US withdrew in 2018."],
+          "mcq": {"question": "The Strait of Hormuz connects the Persian Gulf with which body of water?", "options": ["Gulf of Oman", "Red Sea", "Gulf of Aden", "Mediterranean Sea"], "answer": 0, "explain": "Hormuz opens from the Persian Gulf into the Gulf of Oman, then the Arabian Sea. The Red Sea and Gulf of Aden are linked by Bab el-Mandeb."},
+          "essay": "Is a naval blockade an effective tool for forcing Iran to negotiate, or does it raise the risk of wider war? Argue for or against."
+        },
+        {
+          "story": 3,
+          "areas": ["World History and Geography", "U.S. Government, History, and Society"],
+          "angle": "The US backs Ukraine's sovereignty and has pushed for a negotiated end to the war through the White House and State Department envoys, while Congress controls aid appropriations. POW exchanges, often mediated by third parties such as the UAE, are a rare channel of cooperation that is useful for humanitarian diplomacy. Territory in Donetsk oblast remains the central sticking point.",
+          "static": "The law of armed conflict on prisoners of war (Geneva Convention III, 1949), the Donbas region, and the Minsk agreements and Budapest Memorandum as background to Ukraine's status.",
+          "facts": ["Geneva Convention III (1949) governs the treatment of prisoners of war and requires humane treatment and eventual repatriation.", "Donetsk and Luhansk oblasts together make up the Donbas, where fighting began in 2014.", "Under the 1994 Budapest Memorandum, Ukraine gave up Soviet-era nuclear weapons in return for security assurances, including from the US.", "Russia launched its full-scale invasion of Ukraine in February 2022."],
+          "mcq": {"question": "Which of the 1949 Geneva Conventions specifically governs the treatment of prisoners of war?", "options": ["First Convention", "Second Convention", "Third Convention", "Fourth Convention"], "answer": 2, "explain": "The Third Convention covers POWs. The First covers wounded on land, the Second covers maritime wounded and shipwrecked, and the Fourth protects civilians."},
+          "essay": "Should the US press Ukraine to accept territorial concessions in Donetsk in return for a ceasefire? Argue for or against."
+        },
+        {
+          "story": 4,
+          "areas": ["World History and Geography", "U.S. Government, History, and Society"],
+          "angle": "The US treats Sudan's war as a humanitarian and regional-stability crisis handled by State's Africa bureau, with sanctions and diplomacy through the Quad and other partners. In January 2025 the US determined the RSF committed genocide in Darfur and sanctioned its leader. Spillover into Ethiopia would endanger a major regional partner already facing internal tensions.",
+          "static": "The Sudanese Armed Forces versus Rapid Support Forces conflict (since April 2023), the Horn of Africa's regional bodies (IGAD, African Union), and state fragility and refugee flows.",
+          "facts": ["The Sudan war began in April 2023 between the army under Burhan and the Rapid Support Forces under Hemedti.", "IGAD is the Horn of Africa's regional bloc and is headquartered in Djibouti.", "Metema in Ethiopia faces Gallabat on the Sudanese side, and the crossing is a key trade and refugee route.", "South Sudan became independent from Sudan in July 2011."],
+          "mcq": {"question": "Where is the headquarters of the Intergovernmental Authority on Development (IGAD)?", "options": ["Addis Ababa", "Nairobi", "Djibouti", "Khartoum"], "answer": 2, "explain": "IGAD is headquartered in Djibouti. The African Union, not IGAD, is based in Addis Ababa."},
+          "essay": "What should be the US priority in Sudan: sanctions on belligerents, humanitarian access, or support for regional mediation? Argue for your choice."
+        },
+        {
+          "story": 5,
+          "areas": ["World History and Geography", "U.S. Government, History, and Society"],
+          "angle": "The claim is an unverified Houthi account and should be treated cautiously. The US designated the Houthis (Ansar Allah) a Foreign Terrorist Organization in 2025 and has prioritized Red Sea shipping security, working with Saudi Arabia and UN envoy efforts. Any renewed Saudi-Houthi fighting would threaten the UN-backed truce framework and the Bab el-Mandeb route.",
+          "static": "Yemen's civil war: the Houthi takeover of Sanaa (2014), the Saudi-led coalition (2015), the 2022 truce, and the Bab el-Mandeb chokepoint.",
+          "facts": ["Houthis seized Sanaa in 2014; a Saudi-led coalition intervened in March 2015 to back the internationally recognized government.", "A UN-brokered truce began in April 2022 and largely reduced fighting even after formally lapsing in October 2022.", "Mocha is a Red Sea port in Yemen's Taiz governorate, near the Bab el-Mandeb strait.", "Bab el-Mandeb connects the Red Sea to the Gulf of Aden."],
+          "mcq": {"question": "The Bab el-Mandeb strait, off Yemen's coast, connects which two bodies of water?", "options": ["Red Sea and Gulf of Aden", "Persian Gulf and Gulf of Oman", "Mediterranean Sea and Red Sea", "Black Sea and Mediterranean Sea"], "answer": 0, "explain": "Bab el-Mandeb links the Red Sea with the Gulf of Aden. The Suez Canal links the Mediterranean and Red Sea."},
+          "essay": "Should the US treat the Houthis mainly as a terrorist group or as a party to be engaged in Yemen's peace process? Argue for or against."
+        },
+        {
+          "story": 6,
+          "areas": ["World History and Geography", "U.S. Government, History, and Society"],
+          "angle": "This is soft-power and institutional-engagement territory. The State Department's IO bureau and the US National Commission for UNESCO deal with the agency, and the US has repeatedly left and rejoined UNESCO (left 1984, rejoined 2003, left 2018, rejoined 2023). The US announced in 2025 another withdrawal, reported to take effect at the end of 2026. The US is also not a party to the 2003 Intangible Heritage Convention.",
+          "static": "UNESCO's heritage conventions: 1972 World Heritage (tangible sites), 2003 Intangible Cultural Heritage (living traditions), and the 1970 convention on illicit trafficking in cultural property.",
+          "facts": ["UNESCO was founded in 1945 and is headquartered in Paris.", "The 2003 Convention for the Safeguarding of the Intangible Cultural Heritage entered into force in 2006.", "The 2003 Convention covers living traditions such as oral traditions, performing arts, rituals and traditional crafts.", "The US ratified the 1972 World Heritage Convention in 1973 but is not a party to the 2003 Convention."],
+          "mcq": {"question": "What does UNESCO's 2003 Convention primarily protect?", "options": ["Living traditions, practices and expressions", "Objects stolen from museums", "Underwater wrecks", "Natural landscapes of outstanding value"], "answer": 0, "explain": "The 2003 Convention safeguards intangible heritage. Illicit trade is the 1970 Convention, underwater heritage is 2001, and natural and cultural sites are the 1972 Convention."},
+          "essay": "Is US membership in UNESCO worth its cost in political friction? Argue for or against."
+        },
+        {
+          "story": 7,
+          "areas": ["World History and Geography", "U.S. Government, History, and Society"],
+          "angle": "US interest is mostly cultural diplomacy and antiquities protection. The Cultural Property Implementation Act (1983) implements the 1970 UNESCO Convention through import restrictions, and State's ECA bureau runs the Ambassadors Fund for Cultural Preservation. Egypt is a long-standing partner receiving about $1.3 billion in annual US military financing.",
+          "static": "Ancient Egyptian chronology: the Second Intermediate Period, the 17th Dynasty at Thebes, the expulsion of the Hyksos under Ahmose I, and the start of the New Kingdom.",
+          "facts": ["The 17th Dynasty ruled from Thebes during Egypt's Second Intermediate Period, roughly 1580 to 1550 BCE.", "Ahmose I expelled the Hyksos and founded the 18th Dynasty, beginning the New Kingdom.", "Hatshepsut's mortuary temple stands at Deir el-Bahari on Luxor's west bank.", "Howard Carter found Tutankhamun's tomb in 1922."],
+          "mcq": {"question": "The 17th Dynasty, centered on Thebes, belongs to which period of ancient Egyptian history?", "options": ["Old Kingdom", "Middle Kingdom", "Second Intermediate Period", "Late Period"], "answer": 2, "explain": "The 17th Dynasty was a Theban dynasty in the Second Intermediate Period, resisting the Hyksos. Its successors in the 18th Dynasty began the New Kingdom."},
+          "essay": "Should the US restrict imports of antiquities from source countries like Egypt, or does this harm legitimate collectors and museums? Argue for or against."
+        }
+      ],
+      "desk": [
+        {
+          "headline": "Supreme Court year in review: tariffs, birthright citizenship and removal power rulings",
+          "category": "Government",
+          "areas": ["U.S. Government, History, and Society"],
+          "summary": "A 29 December 2026 National Constitution Center review of the October Term 2025 says the Court struck down the birthright citizenship order in Trump v. Barbara. It also held that IEEPA does not authorize tariffs (Learning Resources v. Trump) and overturned Humphrey's Executor in Trump v. Slaughter (6-3). In Trump v. Cook (5-4) it barred the president from firing Fed Governor Lisa Cook while litigation continued.",
+          "why": "The FSOT tests separation of powers, judicial review and the limits of executive authority. Revise the 14th Amendment citizenship clause, the major questions idea, Humphrey's Executor and Fed independence.",
+          "facts": ["Trump v. Barbara struck down the birthright citizenship executive order; Roberts wrote the opinion.", "Learning Resources v. Trump held IEEPA did not authorize the president to impose tariffs.", "Trump v. Slaughter overturned Humphrey's Executor by a 6-3 vote.", "Trump v. Cook (5-4) kept Governor Lisa Cook in office while her removal was litigated."],
+          "mcq": {"question": "In Learning Resources v. Trump, the Supreme Court held that which statute did NOT authorize the president to impose tariffs?", "options": ["Trade Expansion Act of 1962, Section 232", "International Emergency Economic Powers Act", "Smoot-Hawley Tariff Act", "Trade Act of 1974, Section 301"], "answer": 1, "explain": "Per the National Constitution Center summary, the Court ruled that the International Emergency Economic Powers Act (IEEPA) did not authorize the tariffs."},
+          "sources": [{"name": "National Constitution Center", "url": "https://constitutioncenter.org/blog/the-supreme-court-year-in-review-a-tale-of-two-dockets"}]
+        },
+        {
+          "headline": "Fed raised rates in December as inflation stays above 3%; minutes due Dec. 30",
+          "category": "Economy",
+          "areas": ["Economics", "Mathematics and Statistics"],
+          "summary": "The FOMC, chaired by Kevin Warsh, voted unanimously on Dec. 8-9 to raise the fed funds target by 0.25 points to 4.00%-4.25%. AP reports every inflation measure is above 3% against a 2% target. AP says the war with Iran, which began in February, disrupted Hormuz oil shipments, and the trade war also added to prices. Employers cut 6,000 jobs in November, and the Fed minutes were due Wednesday, Dec. 30.",
+          "why": "The FSOT Economics area tests monetary policy tools, the dual mandate and inflation or supply shocks. Revise the fed funds rate, the FOMC and the Phillips curve trade-offs.",
+          "facts": ["FOMC met Dec. 8-9, 2026, and raised the target range a quarter point to 4.00%-4.25%.", "The December rate-hike vote was unanimous.", "AP says all inflation measures are above 3%, well above the Fed's 2% target.", "Employers cut 6,000 jobs in November, and September and October payrolls were revised lower."],
+          "mcq": {"question": "The Fed's target range rose by 0.25 points to 4.00%-4.25%. What was the range before the hike?", "options": ["3.50%-3.75%", "3.75%-4.00%", "4.25%-4.50%", "3.00%-3.25%"], "answer": 1, "explain": "Subtracting 0.25 points from both bounds of 4.00%-4.25% gives 3.75%-4.00%."},
+          "sources": [{"name": "KPMG, December 2026 FOMC meeting", "url": "https://kpmg.com/us/en/articles/2026/december-2026-fomc-meeting.html"}, {"name": "AP via ABC News", "url": "https://abcnews.com/Business/wireStory/federal-reserve-minutes-dominate-holiday-shortened-week-providing-139184244"}]
+        },
+        {
+          "headline": "State Department revokes or refuses visas for 20 Guatemalans in narco-linked politics push",
+          "category": "Foreign policy",
+          "areas": ["U.S. Government, History, and Society", "World History and Geography"],
+          "summary": "A State Department media note dated Dec. 23, 2026 says the department revoked or refused visas for 20 named individuals in Guatemala, citing threats to public safety or national security. It calls the list non-exhaustive and states a policy of zero tolerance for narco-linked politicians and campaign financing. It says the US will use all tools, including visa restrictions, to keep Guatemala's elections free of narco influence.",
+          "why": "Visa restrictions are a routine State Department tool, and consular and Western Hemisphere policy often feature in FSOT-adjacent material. Revise visa sanctions and the role of the Bureau of Western Hemisphere Affairs.",
+          "facts": ["The Dec. 23, 2026 media note covers 20 named individuals in Guatemala.", "The note says the list is 'not exhaustive'.", "It cites a policy of 'zero tolerance for narco-linked politicians and narco campaign financing'.", "The US says it supports independence of Guatemala's electoral authorities, courts and central bank."],
+          "mcq": {"question": "Which tool did the State Department use against 20 named individuals in Guatemala in its Dec. 23, 2026 media note?", "options": ["Trade tariffs", "Revocation or refusal of visas", "Freezing central bank reserves", "Withdrawal of the ambassador"], "answer": 1, "explain": "The note says visas were revoked or refused for people seen as threats to public safety or national security."},
+          "sources": [{"name": "State Department media note (mirror on defconlevel.com)", "url": "https://www.defconlevel.com/alert/2026-12-23-statement-from-deputy-secretary-landau-on-combatting-narcoterrorism-in-guatemala"}]
+        },
+        {
+          "headline": "120th Congress convenes Jan. 3, 2027 under the 20th Amendment",
+          "category": "Government",
+          "areas": ["U.S. Government, History, and Society"],
+          "summary": "Reports say the 120th Congress convenes at noon Eastern on Sunday, Jan. 3, 2027, with Democrats set to take over the House. House Democrats nominated Hakeem Jeffries for Speaker 251-11 in a Nov. 18 caucus vote, and the full House elects the Speaker on Jan. 3. The Speaker is elected before members are sworn in.",
+          "why": "The FSOT tests congressional structure and the Constitution. Revise the 20th Amendment, the Speaker's role and how a change of majority affects committees and oversight.",
+          "facts": ["The 20th Amendment sets Congress's start at noon on Jan. 3.", "Jan. 3, 2027 falls on a Sunday.", "The House elects its Speaker before members are sworn in.", "House Democrats nominated Jeffries 251-11 on Nov. 18, per the cited source."],
+          "mcq": {"question": "Which constitutional amendment fixes noon on January 3 as the start of a new Congress's term?", "options": ["12th Amendment", "17th Amendment", "20th Amendment", "22nd Amendment"], "answer": 2, "explain": "The 20th Amendment moved the start of congressional terms to Jan. 3."},
+          "sources": [{"name": "IBTimes Singapore", "url": "https://www.ibtimes.sg/when-does-new-congress-get-sworn-date-time-what-happens-january-3-98180"}]
+        },
+        {
+          "headline": "Iran war fallout: Strait of Hormuz disruption still driving US prices",
+          "category": "World",
+          "areas": ["World History and Geography", "Economics"],
+          "summary": "AP (Dec. 24, 2026) says the US war with Iran began in February and disrupted oil shipments through the Strait of Hormuz, pushing up gasoline prices. Earlier reporting from July to September 2026 describes Iran-Oman and Gulf talks on reopening or managing the strait. No late-December diplomatic breakthrough has been confirmed.",
+          "why": "Choke points and Gulf geography are core World Geography topics. Revise the Strait of Hormuz's location, the Gulf states bordering it and how supply shocks feed inflation.",
+          "facts": ["AP says the US war with Iran began in February 2026.", "The war disrupted oil shipments through the Strait of Hormuz.", "AP says the disruption pushed up US gasoline prices.", "AP says the US trade war also contributed to higher prices."],
+          "mcq": {"question": "Which waterway's disruption, per AP, pushed up oil and gasoline prices after the US-Iran war began?", "options": ["Strait of Malacca", "Bosphorus", "Strait of Hormuz", "Suez Canal"], "answer": 2, "explain": "AP says the war disrupted oil shipments through the Strait of Hormuz."},
+          "sources": [{"name": "AP via ABC News", "url": "https://abcnews.com/Business/wireStory/federal-reserve-minutes-dominate-holiday-shortened-week-providing-139184244"}]
+        }
+      ],
+      "notes": "No source dated exactly 30 December was found, so desk items run from 21-29 December and some fall slightly outside the 48-hour window. The Guatemala note was read through a mirror site, so check it against state.gov. The Congress item rests on secondary sources; verify the Jeffries vote and the 3 January Speaker election outcome. Only facts confirmed on fetched pages were used."
+    }
+  },
+  "counsel": {
+    "overview": "Today's stories show coercion and pauses standing in for settlements. The US strike on Cuba and its naval blockade of Iran have hardened positions rather than opened talks, while the only things that move are humanitarian, such as the prisoner swaps between Russia and Ukraine. Civil wars in Sudan and Yemen are spilling across borders and into wider regional rivalries, with Ethiopia and the Red Sea now in play. Several of these fronts touch maritime chokepoints, Hormuz and Bab el-Mandeb, so local fighting becomes a global trade risk. Beside the conflicts, UNESCO's heritage lists and the Teti-Nefer tomb show states and scholars turning the past into prestige.",
+    "omens": [
+      {"title": "Coercion that hardens rather than breaks", "detail": "Stories 1 and 2: the US energy squeeze and strike on Cuba and its blockade of Iranian ports have drawn refusals and entrenchment, not talks."},
+      {"title": "Humanitarian channels outlast politics", "detail": "Stories 3 and 4: prisoner swaps continue while Donetsk talks stall, and AU and IGAD appeals for restraint are the main movement on Sudan's border."},
+      {"title": "Chokepoints link distant wars", "detail": "Stories 2 and 5: Hormuz and Bab el-Mandeb, where Mocha sits, tie the Iran blockade and Yemen's fighting to shipping risk and prices."},
+      {"title": "Heritage as prestige", "detail": "Stories 6 and 7: UNESCO's 60 new inscriptions, including Chinese cuisine, and Egypt's tomb announcement both convert the past into soft power and tourism."}
+    ],
+    "method": "Huginn searched today's news first. Muninn then flew one memory flight per story, in parallel, to find what led up to it, while the UPSC and FSOT researchers wrote exam lenses and desks. Odin's counsel combines both ravens' reports. The ravens use live web search, so check early figures against the linked sources."
+  }
+}
