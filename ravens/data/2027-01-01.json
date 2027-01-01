@@ -1,0 +1,1236 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T00:36:02Z",
+  "huginn": {
+    "date": "2027-01-01",
+    "overview": "The world enters 2027 with two wars paused rather than ended. Russia and Ukraine are in a 48-hour New Year truce, and the US and Iran are stalled over the Strait of Hormuz, with Washington reportedly weighing renewed strikes. In Gaza, a fragile ceasefire depends on a stabilisation force that has barely begun to deploy. In Asia, Taiwan and the India-China border are rhetorical flashpoints.",
+    "stories": [
+      {
+        "headline": "US-Iran standoff over Hormuz hardens as Trump reportedly weighs resuming strikes",
+        "category": "geopolitics",
+        "region": "Middle East / Gulf",
+        "summary": "CNBC reported on 31 December that Trump discussed options for resuming strikes on Iran, and that Tehran says it is ready to return to war. On 28 December an Iranian security official said Iran would start talks and reopen the Strait of Hormuz only if seven conditions were met, including an end to the US naval blockade and oil sanctions and the release of frozen assets. Foreign Minister Araghchi called the strike reports an attempt to undermine diplomacy. The US blockade of Iranian ports began in April, was lifted in June after a preliminary deal, and was restored in July when that deal collapsed.",
+        "analysis": "Hormuz carries a large share of the world's seaborne oil, so each week of closure or mining raises energy prices and strains import-dependent economies, including India. Both sides want leverage before any talks. Washington uses blockade and sanctions, and Tehran uses control of the strait. Each side's opening demand is the other's stated red line, so the sequencing of any deal is the real dispute. Regional actors such as the Houthis, Iraqi militias and the Gulf states are being pulled in as the conflict spreads.",
+        "watch": "Whether the US and Iran agree a date and format for talks, or Washington resumes strikes, in the first days of January.",
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://cnbc.com/2026/12/31/trump-mulls-resuming-iran-strikes.html"
+          },
+          {
+            "name": "Modern Diplomacy",
+            "url": "https://moderndiplomacy.eu/2026/12/28/iran-sets-conditions-for-us-talks-demands-end-to-sanctions-and-naval-blockade/"
+          },
+          {
+            "name": "Al Jazeera liveblog",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz"
+          }
+        ]
+      },
+      {
+        "headline": "Russia and Ukraine hold a 48-hour New Year ceasefire and swap prisoners",
+        "category": "geopolitics",
+        "region": "Eastern Europe",
+        "summary": "NPR and UPI reported that the two sides entered a two-day New Year ceasefire, with no significant violations reported on Thursday morning. The sides exchanged prisoners on Wednesday, with a second phase of the swap set for Thursday; reports differ on the numbers. Trump said he had spoken with Putin. US envoys Witkoff and Kushner plan another round of talks in Abu Dhabi in January.",
+        "analysis": "Short truces and prisoner swaps are the one area where the two sides keep cooperating, even as the core issues stay unresolved. Russia presses Ukraine to withdraw from the rest of Donbas, and Kyiv says it will not accept that. The US is mediating, but earlier Abu Dhabi and Geneva rounds produced exchanges and no breakthrough. A holiday truce also gives each side a chance to show Washington that it is flexible.",
+        "watch": "Whether the truce lapses on schedule and whether the January Abu Dhabi round is confirmed.",
+        "sources": [
+          {
+            "name": "NPR",
+            "url": "https://npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
+          },
+          {
+            "name": "UPI",
+            "url": "https://upi.com/Top_News/World-News/2026/12/31/Ukraine-Russia-cease-fire-holding/3281798708845"
+          }
+        ]
+      },
+      {
+        "headline": "Gaza stabilisation force: a limited first deployment approved, full force still to come",
+        "category": "geopolitics",
+        "region": "Middle East / Palestine",
+        "summary": "In late November, Israel agreed to let an initial pilot of the International Stabilisation Force enter Gaza. Morocco and Uganda troops were named for it, and Indonesia, Kazakhstan, Kosovo, Albania and Turkey have also pledged contributions. The force's commander, Maj Gen Jasper Jeffers, has spoken of 20,000 soldiers and 12,000 police. The UN Security Council mandate runs only through 2027, and an Al Jazeera blog in December cited an adviser expecting deployment by February 2027.",
+        "analysis": "The force is central to the US-backed ceasefire plan, because the plan depends on Hamas disarming and on Israeli forces withdrawing in stages. Each side blames the other for delays, as Board of Peace chief Nickolay Mladenov has said. A time-limited UN mandate adds pressure, and contributing states are wary of being drawn into fighting Hamas. Whether the force is peacekeeping or enforcement is the unresolved question.",
+        "watch": "Whether troops actually enter Gaza by February, and what Hamas says about disarmament.",
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force"
+          },
+          {
+            "name": "ITV News",
+            "url": "https://www.itv.com/news/2026-11-30/board-of-peace-officials-brief-trump-and-un-on-gaza"
+          }
+        ]
+      },
+      {
+        "headline": "Taiwan's Lai accuses Beijing of changing the Strait status quo; China calls independence a 'dead end'",
+        "category": "geopolitics",
+        "region": "East Asia",
+        "summary": "On 31 December Taiwan's president, William Lai, accused China of trying to change the status quo in the Taiwan Strait unilaterally through military drills and gray-zone activity. A day earlier, China's Taiwan Affairs Office called Taiwan independence a dead end and warned against seeking foreign support.",
+        "analysis": "Both statements sit inside the annual New Year political cycle, when Beijing restates that reunification is its goal. Gray-zone pressure means coast guard patrols, drills and cyber or economic tactics that stay below the threshold of open conflict. Taipei is using the language of the status quo to present itself as the defender of stability, and Beijing uses 'separatism' to justify its drills. The US position on Taiwan is closely linked to wider US-China bargaining.",
+        "watch": "Any large PLA exercise around Taiwan in the opening weeks of 2027.",
+        "sources": [
+          {
+            "name": "The Tribune (India)",
+            "url": "https://tribuneindia.com/news/world/taiwan-president-accuses-china-of-unilaterally-changing-taiwan-strait-status-quo-through-military-activities"
+          },
+          {
+            "name": "The Tribune (India)",
+            "url": "https://tribuneindia.com/news/china-philippines-disputes/china-calls-taiwan-independence-a-dead-end-warns-against-seeking-foreign-support-amid-tensions"
+          }
+        ]
+      },
+      {
+        "headline": "China renews claim to Arunachal Pradesh even as it eases troop levels on the India border",
+        "category": "geopolitics",
+        "region": "South Asia",
+        "summary": "A report dated 29 December noted that Beijing has sought better ties with India by reducing troop deployments along the border. China has nonetheless again laid claim to Arunachal Pradesh, and New Delhi has rejected the claim.",
+        "analysis": "China keeps the territorial claim alive as a standing position while it normalises trade and travel with India. India's response is to reject the claim and keep engaging. Both governments have reasons to keep the border quiet: India wants stable supply chains, and China wants to keep India from moving closer to the US. Claiming Arunachal, which China calls 'South Tibet', ties into the question of the Dalai Lama's succession and the McMahon Line of 1914.",
+        "watch": "Any new round of border talks, and whether the Arunachal claim leads to renamings or maps.",
+        "sources": [
+          {
+            "name": "The Tribune (India)",
+            "url": "https://tribuneindia.com/news/india/china-lays-claim-to-arunachal-yet-again"
+          }
+        ]
+      },
+      {
+        "headline": "Egyptian archaeologists report a Ptolemaic-Roman burial complex in Alexandria",
+        "category": "history",
+        "region": "Egypt / Mediterranean",
+        "summary": "Archaeology magazine reported on 31 December that Egyptian archaeologists uncovered a burial complex of the Ptolemaic and Roman periods in the western necropolis of ancient Alexandria. It has rock-cut tombs, sarcophagi and mixed burial styles. Separately, a claim that an archaeologist has found Alexander the Great's tomb complex rests on a self-published article and awaits peer review.",
+        "analysis": "Alexandria was founded by Alexander in 331 BC and became the Ptolemaic capital, so its necropolis shows how Greek and Egyptian funerary customs blended. Mixed burial styles are evidence of that cultural fusion under the Ptolemies and later Rome. Claims about Alexander's tomb recur often and are not confirmed, because the city's ancient layers lie under the modern city and the sea. Treat the tomb claim with caution until there is a peer-reviewed publication.",
+        "watch": "Whether the Egyptian Ministry of Tourism and Antiquities publishes details on the dating and finds.",
+        "sources": [
+          {
+            "name": "Archaeology Magazine",
+            "url": "https://archaeology.org/news/2026/12/31/burial-complex-uncovered-in-alexandria/"
+          }
+        ]
+      },
+      {
+        "headline": "Istanbul museum shows 100 antiquities repatriated from the US as restitution efforts continue",
+        "category": "culture",
+        "region": "Turkiye / global",
+        "summary": "The Istanbul Archaeological Museums are showing 100 antiquities repatriated from the US in an exhibition titled 'No Way Out: Boubon', which The Art Newspaper reports opened on 2 November 2026. Turkey's culture ministry says the total it has recovered since 2018 is now 9,259 artefacts. The return followed an investigation by the Manhattan District Attorney's office. Other outlets render the exhibition title differently.",
+        "analysis": "Restitution has moved from moral appeal to legal action, with prosecutors tracing looted objects through auction houses and collectors. Source countries such as Turkey and Egypt now combine that with public exhibitions to build domestic support. Europe's Benin Bronzes and the African case show the same trend: over a million African artefacts are held abroad, and fewer than 1,000 have been returned.",
+        "watch": "Further restitution announcements and exhibitions in 2027.",
+        "sources": [
+          {
+            "name": "October Gallery",
+            "url": "https://octobergallery.com/istanbul-archaeological-museum-showcases-100-repatriated-antiquities-in-new-exhibition/"
+          },
+          {
+            "name": "The Art Newspaper",
+            "url": "https://www.theartnewspaper.com/2026/12/16/istanbul-archaeological-museum-shows-off-100-repatriated-antiquities-in-new-exhibition"
+          },
+          {
+            "name": "Restitution Matters",
+            "url": "https://restitutionmatters.org/rm-events/"
+          }
+        ]
+      }
+    ],
+    "threads_to_watch": [
+      "US-Iran talks versus renewed strikes",
+      "Strait of Hormuz shipping and mines",
+      "Abu Dhabi round on Ukraine in January",
+      "Donbas withdrawal demand",
+      "Gaza stabilisation force deployment by February",
+      "PLA drills around Taiwan",
+      "China-India border and Arunachal",
+      "Sudan famine risk in Darfur and Kordofan"
+    ],
+    "notes": "Coverage of 1 January itself was thin, so most items are dated 29-31 December 2026. The Gaza story dates from late November with a December update. Summaries rest largely on news-search snippets, and early figures, especially for Iran and the prisoner swap, should be checked against the linked sources. The India-China item comes from a short report and the underlying article was not read in full."
+  },
+  "muninn": {
+    "date": "2026-12-31",
+    "overview": "Almost every story today is a temporary arrangement sitting on an unresolved core: a blockade with no deal, holiday truces with no peace, a Gaza force without its troops, a Taiwan status quo contested by both sides, and a border thaw alongside an open claim. The recent past says pauses and deployments matter mostly for what they enable next, while the cultural stories show slow, legal, patient work paying off.",
+    "on_this_day": {
+      "year": "1999",
+      "event": "On 31 December 1999 Boris Yeltsin resigned and named Vladimir Putin acting president of Russia.",
+      "why_it_matters": "It started the quarter-century Putin era whose war in Ukraine is today's New Year truce."
+    },
+    "memories": [
+      {
+        "story": 1,
+        "yesterday": "Mid-December saw a sharp escalation at sea: Al Jazeera reported at least 15 vessels struck between 13 and 17 December, including eight tankers in one 24-hour span, as Iran said it had begun breaking the US blockade. Trump has called the blockade the 'most effective in history' and is said to be no longer seeking a deal, while the USS George HW Bush's deployment was extended a third time. Iran's 28 December seven-condition list and reports of renewed strike options sit on top of this.",
+        "backstory": "The confrontation grew out of the 2025-26 war with Iran. After talks in Pakistan failed in April 2026, Trump announced a naval blockade of Iranian ports. It was lifted in June after a preliminary deal and a 60-day truce, then reimposed on 13-14 July after Iranian attacks on Hormuz shipping, with a wave of US strikes on dozens of targets. Since then Iran's attacks appear aimed at breaking the blockade without triggering full-scale war, and the US carried out 'defensive' strikes on Qeshm Island in early November.",
+        "precedent": "The 1987-88 Tanker War, when the US reflagged and escorted Kuwaiti tankers (Operation Earnest Will) and struck Iranian platforms and ships, is the closest analogue. It shows that a maritime contest can stay below full war for a long time, but ends only when one side's costs become unbearable, as in Iran's acceptance of a ceasefire in 1988.",
+        "timeline": [
+          {
+            "date": "June 2025",
+            "event": "Twelve-day Israel-Iran war with US strikes on Iranian nuclear sites"
+          },
+          {
+            "date": "April 2026",
+            "event": "Talks in Pakistan end without a deal; Trump announces a blockade of Iranian ports"
+          },
+          {
+            "date": "June 2026",
+            "event": "Blockade lifted after a preliminary deal and 60-day truce"
+          },
+          {
+            "date": "13-14 July 2026",
+            "event": "US reimposes blockade after Iranian attacks on ships and launches new strikes"
+          },
+          {
+            "date": "13-17 Dec 2026",
+            "event": "At least 15 vessels reportedly struck; Iran says it is breaking the blockade"
+          },
+          {
+            "date": "28 Dec 2026",
+            "event": "Iran sets out seven conditions for talks"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera, How long can US hold out in Hormuz",
+            "url": "https://aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade"
+          },
+          {
+            "name": "Al Jazeera, Why attacks are intensifying in Hormuz",
+            "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next"
+          },
+          {
+            "name": "NPR, US strikes Iran after renewed blockade",
+            "url": "https://npr.org/2026/07/13/nx-s1-5891746/us-iran-strait-of-hormuz-updates"
+          },
+          {
+            "name": "Al Jazeera, Trump's threat to blockade Hormuz",
+            "url": "https://www.aljazeera.com/news/2026/4/13/trumps-threat-to-blockade-hormuz-why-its-wars-latest-major-escalation"
+          }
+        ]
+      },
+      {
+        "story": 2,
+        "yesterday": "Russia's military announced a pause covering the New Year, and Trump said Putin had agreed to holiday ceasefires tied to New Year and Orthodox Christmas, with the Kremlin saying Putin proposed the terms. The 48-hour truce began at 00:01 Moscow time on 31 December alongside a prisoner swap. Such truces have previously been followed by mutual accusations of violations.",
+        "backstory": "Since February 2022 the war has produced many short, symbolic truces and a steady channel of prisoner exchanges, often mediated by the UAE. Abu Dhabi hosted US-mediated Russia-Ukraine-US talks in 2026, the first trilateral format in months, which delivered large prisoner swaps but no settlement. A December 2026 swap was described as the largest of the war. Trump has pushed for a deal while Moscow keeps military pressure and territorial demands in play. US envoys now plan further Abu Dhabi talks in January.",
+        "precedent": "The 1914 Christmas Truce and the brief Orthodox Christmas ceasefire Putin ordered in January 2023 both show that holiday pauses are real but fragile, and do not alter the strategic logic of a war. Humanitarian exchanges are the one lane that tends to survive them.",
+        "timeline": [
+          {
+            "date": "24 Feb 2022",
+            "event": "Russia launches full-scale invasion of Ukraine"
+          },
+          {
+            "date": "30 Dec 2024",
+            "event": "UAE-mediated swap of over 300 POWs before New Year"
+          },
+          {
+            "date": "Feb 2026",
+            "event": "Ukraine and Russia agree in Abu Dhabi on a 314-prisoner swap"
+          },
+          {
+            "date": "15 Dec 2026",
+            "event": "Largest prisoner swap of the war reported after Abu Dhabi talks"
+          },
+          {
+            "date": "31 Dec 2026",
+            "event": "48-hour New Year ceasefire begins"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera, Russia, Ukraine agree holiday ceasefire",
+            "url": "https://aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
+          },
+          {
+            "name": "Al Jazeera, Largest prisoner swap of war",
+            "url": "https://www.aljazeera.com/amp/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war"
+          },
+          {
+            "name": "Gulf News, Abu Dhabi talks lead to largest swap",
+            "url": "https://gulfnews.com/uae/abu-dhabi-talks-lead-to-largest-russia-ukraine-prisoner-swap-since-start-of-war-1.500784929"
+          },
+          {
+            "name": "The National, Trump says 1,400 prisoners to be swapped",
+            "url": "https://thenationalnews.com/news/2026/12/29/trump-says-russia-and-ukraine-to-swap-1400-prisoners-before-new-year"
+          }
+        ]
+      },
+      {
+        "story": 3,
+        "yesterday": "Following commander Maj Gen Jasper Jeffers' 3 December briefing, a first tranche of up to 500 troops was expected within about 60 days, with Morocco, Albania and Kosovo reported to have signed and Uganda also expected. Reuters reporting indicated troops could enter Gaza as early as January. Jeffers said the deadline was 'not a critical factor'.",
+        "backstory": "The force grows out of the October 2025 Gaza ceasefire and Trump's Board of Peace, with a UN Security Council mandate running through 2027. The force was meant to reach about 20,000 troops but commitments remain far short. Uganda's parliament approved sending troops in August 2026, and Ugandan and Burundian officers visited Israel to discuss the deployment. Jeffers said a base would be built in Rafah. Contributors are wary of fighting Hamas, so the mandate's scope is the crux.",
+        "precedent": "The Multinational Force in Beirut (1982-84) deployed into an unresolved conflict with a vague mandate and ended after the 1983 barracks bombings. It teaches that stabilisation forces without a clear peace to keep get dragged into being a party to the conflict.",
+        "timeline": [
+          {
+            "date": "Oct 2025",
+            "event": "Gaza ceasefire under Trump's plan"
+          },
+          {
+            "date": "Nov 2025",
+            "event": "UNSC authorises the stabilisation force and Board of Peace through 2027"
+          },
+          {
+            "date": "Aug 2026",
+            "event": "Uganda's parliament approves troop deployment"
+          },
+          {
+            "date": "3 Dec 2026",
+            "event": "Jeffers says up to 500 troops could deploy within 60 days"
+          },
+          {
+            "date": "Jan 2027",
+            "event": "First troops expected to enter Gaza"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera, 500 troops to deploy within two months",
+            "url": "https://www.aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months"
+          },
+          {
+            "name": "Ahram Online, ISF commander on 500 troops",
+            "url": "https://english.ahram.org.eg/News/585026.aspx"
+          },
+          {
+            "name": "PBS, Uganda approves sending troops",
+            "url": "https://pbs.org/newshour/world/uganda-approves-sending-troops-to-gaza-for-international-force-proposed-by-trumps-board-of-peace"
+          }
+        ]
+      },
+      {
+        "story": 4,
+        "yesterday": "On 30 and 31 December, China's Taiwan Affairs Office called Taiwan independence a dead end, and President Lai accused Beijing of trying to change the Strait status quo unilaterally through drills and gray-zone activity. The exchange fits the usual New Year pattern of leaders restating their positions.",
+        "backstory": "Lai took office in May 2024 on a platform of maintaining the status quo but rejecting Beijing's claim that Taiwan is part of the PRC. Beijing has answered with large-scale drills around the island and denounced him as a separatist. Lai's stance is that the Republic of China and the PRC are not subordinate to each other, and that talks must be on equal terms. He has pushed for higher defence spending. The US posture of ambiguity backs the status quo without an irreversible commitment.",
+        "precedent": "The 1995-96 Taiwan Strait crisis followed Lee Teng-hui's US visit: Chinese missile tests were met by two US carrier groups. It taught Beijing to build military capability and Washington that signalling can deter, shaping decades of mutual ambiguity.",
+        "timeline": [
+          {
+            "date": "May 2024",
+            "event": "Lai inaugurated president"
+          },
+          {
+            "date": "2024-25",
+            "event": "Beijing stages repeated large drills around Taiwan"
+          },
+          {
+            "date": "1 Jan 2026",
+            "event": "Lai's New Year speech; Beijing calls it full of lies and hostility"
+          },
+          {
+            "date": "30-31 Dec 2026",
+            "event": "Lai accuses Beijing of changing the Strait status quo; China says independence is a dead end"
+          }
+        ],
+        "sources": [
+          {
+            "name": "SCMP, Beijing slams Lai's New Year speech (Jan 2026)",
+            "url": "https://www.scmp.com/news/china/politics/article/3338396/beijing-slams-taiwanese-leader-lais-new-years-speech-lies-and-malice"
+          },
+          {
+            "name": "China Daily (Jan 2026)",
+            "url": "https://www.chinadaily.com.cn/a/202601/01/WS69564f83a310d6866eb318cb.html"
+          },
+          {
+            "name": "CTV, Lai vows to defend sovereignty after China drills",
+            "url": "https://www.ctvnews.ca/world/article/taiwans-president-vows-to-steadfastly-defend-sovereignty-after-china-drills/"
+          }
+        ]
+      },
+      {
+        "story": 5,
+        "yesterday": "China repeated its claim to Arunachal Pradesh, which it calls Zangnan, and India again rejected it, even as reports describe Beijing easing troop levels along the border. In August 2026 India's foreign ministry stressed peace on the border remained of utmost importance while Indian officials denied reports of a Chinese intrusion.",
+        "backstory": "The dispute traces to the McMahon Line of 1914, which China never accepted, and the 1962 war. The June 2020 Galwan clash killed 20 Indian and four Chinese soldiers and led both sides to mass troops. China renamed 11 places in Arunachal in April 2023 and about 30 in 2024, which India called senseless. An October 2024 patrolling deal and the Modi-Xi meeting at Kazan began a thaw. Thus de-escalation and claim-making coexist.",
+        "precedent": "The 1993 and 1996 India-China border peace agreements froze the boundary question while building confidence measures. They show both governments can normalise relations without resolving sovereignty, but the unresolved claim resurfaces whenever politics demands.",
+        "timeline": [
+          {
+            "date": "1914",
+            "event": "McMahon Line drawn at Simla Convention"
+          },
+          {
+            "date": "1962",
+            "event": "Sino-Indian war"
+          },
+          {
+            "date": "June 2020",
+            "event": "Galwan clash"
+          },
+          {
+            "date": "April 2023",
+            "event": "China renames 11 places in Arunachal; India rejects"
+          },
+          {
+            "date": "Oct 2024",
+            "event": "Patrolling arrangement and Modi-Xi meeting"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Dawn, India says China's claims over Arunachal absurd",
+            "url": "https://www.dawn.com/news/1822539/chinas-claims-over-arunachal-pradesh-state-absurd-india"
+          },
+          {
+            "name": "Al Jazeera, India rejects China's renaming",
+            "url": "https://www.aljazeera.com/amp/news/2023/4/4/india-rejects-chinas-attempt-to-rename-places-in-disputed-areas"
+          },
+          {
+            "name": "Khaleej Times, India rejects intrusion reports",
+            "url": "https://www.khaleejtimes.com/asia/india-rejects-china-reports-intrusion-border"
+          }
+        ]
+      },
+      {
+        "story": 6,
+        "yesterday": "Egyptian archaeologists announced Ptolemaic and Roman tombs in Alexandria's Western Necropolis, with burial chambers, cremation vessels, figurines, a large alabaster burial vessel, sealed niche slabs, lamps, amphorae and small perfume or oil containers. Greek Reporter had carried news of further Alexandria tombs on 29 December.",
+        "backstory": "Alexandria, founded by Alexander in 331 BC, had a western necropolis used through Ptolemaic, Roman and Christian periods, including the Kom el-Shuqafa catacombs. Ptolemaic burial shafts were found in the western cemetery in 2018. In July 2026, 18 tombs were reported near Alexandria, and on 24 November 2026 Egypt announced monumental limestone foundations at Shallalat Gardens that a Greek archaeologist argues is the Sema, the royal tomb complex of Alexander and the Ptolemies. That claim is unproven and concerns the Royal Quarter, not the necropolis.",
+        "precedent": "The 2018 Alexandria black granite sarcophagus, opened amid a global frenzy about a 'curse', showed how Alexandria's finds feed the centuries-old hunt for Alexander's tomb, while mostly revealing ordinary residents' burial customs. The ordinary dead tell us more about the city than any single royal find.",
+        "timeline": [
+          {
+            "date": "331 BC",
+            "event": "Alexander founds Alexandria"
+          },
+          {
+            "date": "2018",
+            "event": "Ptolemaic tombs found in Alexandria's western cemetery"
+          },
+          {
+            "date": "July 2026",
+            "event": "18 tombs reported near Alexandria"
+          },
+          {
+            "date": "24 Nov 2026",
+            "event": "Limestone foundations at Shallalat Gardens announced"
+          },
+          {
+            "date": "31 Dec 2026",
+            "event": "Burial complex in Western Necropolis reported"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Greek Reporter, More tombs in Alexandria",
+            "url": "https://greekreporter.com/2026/12/29/royal-tomb-alexandria-royal-quarter/"
+          },
+          {
+            "name": "Ahram Online, Alexandria dig and Alexander's tomb",
+            "url": "https://english.ahram.org.eg/News/584985.aspx"
+          },
+          {
+            "name": "Archaeology Wiki, 2018 western cemetery tombs",
+            "url": "https://www.archaeology.wiki/blog/2018/09/10/ptolemaic-period-tombs-discovered-in-alexandrias-western-cemetery/"
+          }
+        ]
+      },
+      {
+        "story": 7,
+        "yesterday": "The Istanbul Archaeological Museums are showing 100 antiquities returned from the US in an exhibition given as 'No Way Out: Boubon' by The Art Newspaper (other outlets use 'No Escape'). It opened on 2 November 2026, and coverage continues into year end.",
+        "backstory": "Boubon was a Lycian city in south-west Turkey, whose looted bronze imperial statues ended up abroad and were returned in stages, including 28 objects earlier and a December 2025 return bringing the Boubon total to 18 pieces, six of them monumental emperor statues. The latest return followed a Manhattan District Attorney investigation, with further pieces from Horoztepe in Tokat and the Getty Museum also involved. Excavations at Boubon resumed in 2023. Turkey says it has recovered 9,259 artefacts since 2018.",
+        "precedent": "Italy's campaign against the Met and the Getty, which brought back the Euphronios krater in 2008, set the model for forcing US museums to give up looted objects. It teaches that legal pressure and provenance research can succeed where diplomacy alone does not.",
+        "timeline": [
+          {
+            "date": "2018",
+            "event": "Start of Turkey's recovery count of 9,259 artefacts"
+          },
+          {
+            "date": "2023",
+            "event": "Boubon excavations resume"
+          },
+          {
+            "date": "Dec 2025",
+            "event": "Earlier repatriation brings Boubon-origin total to 18"
+          },
+          {
+            "date": "2 Nov 2026",
+            "event": "Exhibition opens at Istanbul Archaeological Museums"
+          }
+        ],
+        "sources": [
+          {
+            "name": "The Art Newspaper",
+            "url": "https://www.theartnewspaper.com/2026/12/16/istanbul-archaeological-museum-shows-off-100-repatriated-antiquities-in-new-exhibition"
+          },
+          {
+            "name": "Anadolu, Türkiye repatriates 100 cultural artifacts from US",
+            "url": "https://aa.com.tr/en/turkiye/turkiye-repatriates-100-cultural-artifacts-from-us/4108777"
+          },
+          {
+            "name": "Daily Sabah, Boubon sculptures reunited",
+            "url": "https://www.dailysabah.com/arts/events/turkiye-recovers-100-artifacts-from-us-reunites-boubon-sculptures"
+          }
+        ]
+      }
+    ],
+    "notes": "Reports differ on the size of the New Year prisoner swap, so no figure is given. Coverage of the Iran conditions of 28 December and of Chinese troop easing on the Indian border was thin, so those points rest on the linked sources and background. Sources for the Taiwan story include the January 2026 exchange, which is shown as background. The Alexandria find is dated from a 29 December report. The Istanbul exhibition title varies by outlet. Some timeline entries come from the ravens' background knowledge rather than a search."
+  },
+  "exam": {
+    "upsc": {
+      "lenses": [
+        {
+          "story": 1,
+          "papers": [
+            "Prelims",
+            "GS2",
+            "GS3"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests",
+            "Infrastructure: Energy"
+          ],
+          "angle": "A large share of India's crude oil and LNG imports from the Gulf transits Hormuz. Any blockade or strike raises freight, insurance and oil prices, which hits the current account, inflation and the fiscal position. India also has a stake in Chabahar and in the safety of Indians living in the Gulf.",
+          "static": "UNCLOS 1982: the transit passage regime (Arts 37-44) for straits used for international navigation. Also India's energy security and strategic petroleum reserves, and Chabahar port.",
+          "facts": [
+            "Hormuz links the Persian Gulf with the Gulf of Oman and the Arabian Sea; it is about 33 km wide at its narrowest.",
+            "Roughly one-fifth of world oil consumption passes through the Strait of Hormuz.",
+            "UNCLOS Art 44: States bordering straits shall not hamper or suspend transit passage. Iran signed UNCLOS in 1982 but has not ratified it.",
+            "The US has not ratified UNCLOS. India Ports Global signed a 10-year contract for Iran's Chabahar Shahid Beheshti terminal in May 2024."
+          ],
+          "mcq": {
+            "question": "With reference to the law of the sea, consider the following statements:\n1. Under UNCLOS, States bordering a strait used for international navigation cannot suspend transit passage.\n2. The United States is a party to UNCLOS 1982.\nWhich of the statements given above is/are correct?",
+            "options": [
+              "1 only",
+              "2 only",
+              "Both 1 and 2",
+              "Neither 1 nor 2"
+            ],
+            "answer": 0,
+            "explain": "Article 44 bars bordering States from hampering or suspending transit passage, so statement 1 is correct. The US follows UNCLOS as customary law but has not ratified it, so statement 2 is wrong."
+          },
+          "mains": "The security of the Strait of Hormuz is central to India's energy security. Examine the vulnerabilities this creates and the measures India can take to mitigate them. (150 words)"
+        },
+        {
+          "story": 2,
+          "papers": [
+            "Prelims",
+            "GS2"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Important International institutions, agencies and fora, their structure, mandate"
+          ],
+          "angle": "A short truce and a prisoner swap show that negotiation channels are still open. This supports India's consistent line of 'dialogue and diplomacy'. Any durable settlement would affect India's Russian oil and defence supplies, its balance between the West and Russia, and global food and fertiliser prices.",
+          "static": "Budapest Memorandum 1994 and Ukraine's accession to the NPT as a non-nuclear-weapon state. Also India's abstentions on UNGA and UNSC resolutions on Ukraine, and the strategic autonomy doctrine.",
+          "facts": [
+            "Under the 1994 Budapest Memorandum, Ukraine gave up the Soviet nuclear weapons on its soil and joined the NPT as a non-nuclear-weapon state.",
+            "The Memorandum gave Ukraine security assurances from Russia, the US and the UK.",
+            "India has abstained on most UNGA and UNSC votes on Ukraine and calls for dialogue and diplomacy.",
+            "Russia became one of India's largest crude oil suppliers after 2022."
+          ],
+          "mcq": {
+            "question": "Under the Budapest Memorandum of 1994, Ukraine agreed to give up nuclear weapons inherited from the Soviet Union and accede to which of the following?",
+            "options": [
+              "Comprehensive Nuclear-Test-Ban Treaty as a nuclear-weapon state",
+              "Treaty on the Non-Proliferation of Nuclear Weapons as a non-nuclear-weapon state",
+              "Treaty on the Prohibition of Nuclear Weapons",
+              "Missile Technology Control Regime as a founding member"
+            ],
+            "answer": 1,
+            "explain": "Ukraine acceded to the NPT as a non-nuclear-weapon state in exchange for security assurances. The TPNW did not exist until 2017."
+          },
+          "mains": "India has refused to condemn Russia over Ukraine while calling for dialogue. Critically examine how far this position serves its strategic autonomy and national interest. (250 words)"
+        },
+        {
+          "story": 3,
+          "papers": [
+            "Prelims",
+            "GS2"
+          ],
+          "topics": [
+            "Important International institutions, agencies and fora, their structure, mandate",
+            "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests"
+          ],
+          "angle": "India backs a two-state solution and has long contributed to UN peacekeeping, but it is not named among the ISF contributors. The force is a non-UN, coalition-style mission authorised by the UNSC. It shows a new model of stabilisation that India may be asked to join or judge. India also has a stake in West Asia stability, the IMEC corridor and the safety of its diaspora.",
+          "static": "UNSC powers under Chapter VII of the UN Charter, including voting under Article 27. Also UN peacekeeping principles and India's position on Palestine, which it recognised in 1988.",
+          "facts": [
+            "UNSC Resolution 2803 (November 2025) endorsed the Gaza peace plan and authorised an International Stabilisation Force and a Board of Peace.",
+            "Russia and China abstained on Resolution 2803 and it was adopted. Abstention is not a veto.",
+            "India recognised the State of Palestine in 1988 and supports a negotiated two-state solution.",
+            "India is among the largest historical troop contributors to UN peacekeeping."
+          ],
+          "mcq": {
+            "question": "Consider the following statements about voting in the UN Security Council:\n1. A substantive resolution needs at least nine affirmative votes and no negative vote from a permanent member.\n2. Abstention by a permanent member is treated as a veto.\nWhich of the statements given above is/are correct?",
+            "options": [
+              "1 only",
+              "2 only",
+              "Both 1 and 2",
+              "Neither 1 nor 2"
+            ],
+            "answer": 0,
+            "explain": "Article 27 requires nine votes with no permanent-member veto on substantive matters. By long practice an abstention is not a veto."
+          },
+          "mains": "The Gaza International Stabilisation Force is authorised by the UNSC but is not a UN peacekeeping mission. Discuss its legitimacy and challenges, and India's possible role. (250 words)"
+        },
+        {
+          "story": 4,
+          "papers": [
+            "Prelims",
+            "GS2"
+          ],
+          "topics": [
+            "Effect of policies and politics of developed and developing countries on India's interests",
+            "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests"
+          ],
+          "angle": "The link is indirect but real. Taiwan supplies most of the world's advanced chips, and a Strait crisis would disrupt supply chains that India's semiconductor mission relies on. It would also test India's Indo-Pacific posture and its One-China language. India keeps trade and technology ties with Taiwan without formal diplomatic relations.",
+          "static": "One-China policy versus the One-China principle. China's Anti-Secession Law 2005, the US Taiwan Relations Act 1979, and India's Act East and Indo-Pacific policy.",
+          "facts": [
+            "The Taiwan Strait connects the East China Sea and the South China Sea.",
+            "China's Anti-Secession Law (2005) authorises 'non-peaceful means' if Taiwan secedes.",
+            "The US Taiwan Relations Act (1979) governs unofficial US-Taiwan ties and arms supplies.",
+            "India has no formal diplomatic ties with Taiwan. It keeps the Taipei Economic and Cultural Centre in New Delhi."
+          ],
+          "mcq": {
+            "question": "The Taiwan Strait connects which of the following two water bodies?",
+            "options": [
+              "Yellow Sea and East China Sea",
+              "East China Sea and South China Sea",
+              "South China Sea and Philippine Sea",
+              "Sea of Japan and East China Sea"
+            ],
+            "answer": 1,
+            "explain": "The Taiwan Strait lies between Taiwan and mainland China and links the East China Sea in the north with the South China Sea in the south."
+          },
+          "mains": "A conflict in the Taiwan Strait would have serious economic and strategic consequences for India. Analyse, and suggest how India should calibrate its Taiwan policy. (150 words)"
+        },
+        {
+          "story": 5,
+          "papers": [
+            "Prelims",
+            "GS1",
+            "GS2"
+          ],
+          "topics": [
+            "India and its neighbourhood - relations",
+            "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests"
+          ],
+          "angle": "This bears directly on India's territorial integrity. China's claim to Arunachal, which it calls 'Zangnan', continues even as de-escalation and patrolling arrangements on the LAC ease tensions. India's rejection is consistent: Arunachal is an integral part of India. Aspirants should separate the diplomatic thaw from the unresolved boundary question.",
+          "static": "McMahon Line and the Simla Convention 1914. The 55th Constitutional Amendment and Article 371H for Arunachal. The 1962 war and the LAC.",
+          "facts": [
+            "The McMahon Line was drawn at the Simla Convention of 1914 between British India and Tibet; China repudiated it.",
+            "Arunachal became a full State on 20 February 1987 under the 55th Constitution Amendment Act.",
+            "Article 371H gives the Governor of Arunachal Pradesh special responsibility for law and order.",
+            "India puts the LAC length at about 3,488 km."
+          ],
+          "mcq": {
+            "question": "Consider the following statements about Arunachal Pradesh:\n1. It became a State of the Indian Union in 1987 through the 55th Constitution Amendment Act.\n2. Article 371H gives the Governor special responsibility regarding law and order.\nWhich of the statements given above is/are correct?",
+            "options": [
+              "1 only",
+              "2 only",
+              "Both 1 and 2",
+              "Neither 1 nor 2"
+            ],
+            "answer": 2,
+            "explain": "Both are correct. Statehood took effect on 20 February 1987, and Article 371H gives the Governor a special responsibility for law and order."
+          },
+          "mains": "Despite recent de-escalation, China's claim on Arunachal Pradesh persists. Examine the historical basis of the boundary dispute and the challenges in building trust with China. (250 words)"
+        },
+        {
+          "story": 6,
+          "papers": [
+            "Prelims",
+            "GS1"
+          ],
+          "topics": [
+            "Indian culture - salient aspects of Art Forms, Literature and Architecture from ancient to modern times",
+            "History of the world will include events from 18th century such as industrial revolution, world wars, redrawing of national boundaries, colonization, decolonization"
+          ],
+          "angle": "The link to India is indirect and cultural. Ptolemaic Egypt was a hub of Indian Ocean trade, and Ashoka's edicts mention its ruler. Prelims often asks about Indo-Greek and Indo-Roman contacts, so this is a useful hook for revising them.",
+          "static": "Hellenistic world after Alexander. Ashoka's Rock Edict XIII and Indo-Roman trade through Muziris and Arikamedu, described in the Periplus of the Erythraean Sea.",
+          "facts": [
+            "Alexander the Great founded Alexandria in 331 BCE. The Ptolemaic dynasty ruled Egypt from 305 BCE until Cleopatra VII in 30 BCE.",
+            "Ashoka's Rock Edict XIII names Turamaya, identified with Ptolemy II of Egypt, among rulers who received his Dhamma missions.",
+            "Muziris in Kerala and Arikamedu near Puducherry were major Indo-Roman trade centres.",
+            "The Periplus of the Erythraean Sea is a Greco-Roman mariner's guide to Indian Ocean trade."
+          ],
+          "mcq": {
+            "question": "In Ashoka's Rock Edict XIII, the Hellenistic ruler named 'Turamaya' is identified with the king of which of the following?",
+            "options": [
+              "Egypt",
+              "Syria",
+              "Macedonia",
+              "Epirus"
+            ],
+            "answer": 0,
+            "explain": "Turamaya is identified with Ptolemy II Philadelphus of Egypt. Amtiyoka is Antiochus II of Syria, Amtekina is Antigonus of Macedonia, and Alikasudara is Alexander of Epirus."
+          },
+          "mains": "Discuss the nature of India's maritime contacts with the Mediterranean world in the early historical period, with reference to archaeological and literary evidence. (150 words)"
+        },
+        {
+          "story": 7,
+          "papers": [
+            "Prelims",
+            "GS1",
+            "GS2"
+          ],
+          "topics": [
+            "Indian culture - salient aspects of Art Forms, Literature and Architecture from ancient to modern times",
+            "Important International institutions, agencies and fora, their structure, mandate"
+          ],
+          "angle": "India is also working to recover trafficked antiquities from the US and elsewhere. Turkey's record shows how bilateral diplomacy, legal action and museum cooperation can work. It is a useful comparison for India's cultural heritage diplomacy and for the law on illicit trafficking.",
+          "static": "UNESCO 1970 Convention on illicit trafficking in cultural property, which India ratified in 1977. Also the Antiquities and Art Treasures Act 1972 and Article 49 of the Constitution.",
+          "facts": [
+            "The 1970 UNESCO Convention targets the illicit import, export and transfer of ownership of cultural property. India ratified it in 1977.",
+            "Under the Antiquities and Art Treasures Act 1972, an antiquity must be at least 100 years old.",
+            "Article 49 (DPSP) makes the State responsible for protecting monuments and objects of national importance.",
+            "Article 51A(f) makes it a fundamental duty to value and preserve India's composite cultural heritage."
+          ],
+          "mcq": {
+            "question": "Under the Antiquities and Art Treasures Act, 1972, an object of artistic or archaeological interest is generally classed as an 'antiquity' if it has been in existence for not less than how many years?",
+            "options": [
+              "50 years",
+              "75 years",
+              "100 years",
+              "150 years"
+            ],
+            "answer": 2,
+            "explain": "The Act sets 100 years for antiquities. The 75-year limit applies only to manuscripts, records or documents of scientific, historical, literary or aesthetic value."
+          },
+          "mains": "Repatriation of stolen antiquities has become an important tool of cultural diplomacy. Discuss the legal and institutional challenges India faces in recovering its heritage. (150 words)"
+        }
+      ],
+      "desk": [
+        {
+          "headline": "Bharatiya Vayuyan Niyam, 2026 replaces Aircraft Rules, 1937 from 1 January 2027",
+          "category": "polity",
+          "papers": [
+            "Prelims",
+            "GS2",
+            "GS3"
+          ],
+          "summary": "The Ministry of Civil Aviation notified the Bharatiya Vayuyan Niyam, 2026 on 31 October 2026, and it takes effect on 1 January 2027. It has 220 rules in eight chapters and six schedules. The rules cover aircraft registration, airworthiness, personnel licensing, aerodromes, air navigation services and operations. They replace the Aircraft Rules, 1937.",
+          "why": "This is a standard example of delegated legislation under a new statute, and it fits the government's drive to replace colonial-era laws. Revise the Union List (civil aviation), delegated legislation, and the Bharatiya Vayuyan Adhiniyam, 2024 against the Aircraft Act, 1934.",
+          "facts": [
+            "Notified by the Ministry of Civil Aviation; effective 1 January 2027.",
+            "Comprises 220 rules, eight chapters and six schedules.",
+            "Replaces the Aircraft Rules, 1937.",
+            "Made under the Bharatiya Vayuyan Adhiniyam, 2024, which Parliament passed in December 2024."
+          ],
+          "mcq": {
+            "question": "The Bharatiya Vayuyan Niyam, 2026, effective 1 January 2027, is framed under which parent law?",
+            "options": [
+              "Aircraft Act, 1934",
+              "Bharatiya Vayuyan Adhiniyam, 2024",
+              "Airports Authority of India Act, 1994",
+              "Carriage by Air Act, 1972"
+            ],
+            "answer": 1,
+            "explain": "The Niyam derives its authority from the Bharatiya Vayuyan Adhiniyam, 2024, which replaced the Aircraft Act, 1934. It replaces the Aircraft Rules, 1937."
+          },
+          "sources": [
+            {
+              "name": "Newsonair (AIR)",
+              "url": "https://newsonair.gov.in/govt-notifies-new-set-of-rules-governing-indias-civil-aviation-sector-replacing-colonial-era-aircraft-rules-1937/"
+            },
+            {
+              "name": "The Hans India",
+              "url": "https://www.thehansindia.com/business/market-compass/govt-notifies-new-aviation-rules-bharatiya-vayuyan-niyam-effective-jan-1-2027-1138423"
+            },
+            {
+              "name": "Maheshwari & Co",
+              "url": "https://www.maheshwariandco.com/blog/bharatiya-vayuyan-niyam-2026/"
+            }
+          ]
+        },
+        {
+          "headline": "Consumer Protection (E-Commerce) Amendment Rules, 2026 come into force on 1 January",
+          "category": "economy",
+          "papers": [
+            "Prelims",
+            "GS2",
+            "GS3"
+          ],
+          "summary": "The Consumer Protection (E-Commerce) (Amendment) Rules, 2026 take effect on 1 January 2027 and replace the Consumer Protection (E-Commerce) Rules, 2020. Platforms that display discounts must show both the new and the previous price. Experts say the rules may raise compliance costs for small sellers.",
+          "why": "This is relevant to consumer protection, digital markets and regulation of e-commerce. Revise the Consumer Protection Act, 2019, the CCPA and the 2020 E-Commerce Rules.",
+          "facts": [
+            "Rules are the Consumer Protection (E-Commerce) (Amendment) Rules, 2026.",
+            "Effective 1 January 2027; replace the 2020 E-Commerce Rules.",
+            "Discount displays must show both the new and the previous price."
+          ],
+          "mcq": {
+            "question": "The e-commerce rules that take effect on 1 January 2027 replace which earlier rules?",
+            "options": [
+              "Consumer Protection (E-Commerce) Rules, 2020",
+              "Information Technology (Intermediary Guidelines) Rules, 2021",
+              "Legal Metrology (Packaged Commodities) Rules, 2011",
+              "Consumer Protection (Direct Selling) Rules, 2021"
+            ],
+            "answer": 0,
+            "explain": "Reports state the 2026 amendment rules replace the Consumer Protection (E-Commerce) Rules, 2020."
+          },
+          "sources": [
+            {
+              "name": "Digit",
+              "url": "https://www.digit.in/news/general/new-rules-from-january-1-2027-whatsapp-banking-aadhaar-and-vehicle-related-changes-you-should-know.html"
+            },
+            {
+              "name": "Free Press Journal",
+              "url": "https://www.freepressjournal.in/business/online-shopping-rules-tighten-from-january-1-heres-what-sellers-can-no-longer-hide"
+            },
+            {
+              "name": "Digital Policy Alert",
+              "url": "https://digitalpolicyalert.org/event/43650-consumer-protection-e-commerce-amendment-rules-2026-including-organisational-requirements-enter-into-force"
+            }
+          ]
+        },
+        {
+          "headline": "India's tiger reserves rise to 58 as sixth All India Tiger Estimation cycle continues",
+          "category": "environment",
+          "papers": [
+            "Prelims",
+            "GS3"
+          ],
+          "summary": "The environment ministry's year-end review says India now has 58 Tiger Reserves covering about 85,000 sq km, up from 46 in 2014. The sixth cycle of the All India Tiger Estimation is under way, with Sikkim and Gujarat taking part for the first time.",
+          "why": "Project Tiger and tiger estimation are recurring Prelims topics. Revise the Wildlife (Protection) Act, 1972, the NTCA and tiger reserve management.",
+          "facts": [
+            "58 Tiger Reserves cover about 85,000 sq km, against 46 in 2014.",
+            "Sixth All India Tiger Estimation cycle is ongoing.",
+            "Sikkim and Gujarat participate in the estimation for the first time."
+          ],
+          "mcq": {
+            "question": "According to the environment ministry's 2026 year-end figures, how many Tiger Reserves does India have?",
+            "options": [
+              "46",
+              "53",
+              "58",
+              "62"
+            ],
+            "answer": 2,
+            "explain": "The ministry reports 58 Tiger Reserves covering about 85,000 sq km, up from 46 in 2014."
+          },
+          "sources": [
+            {
+              "name": "IANS Year Ender via SocialNews",
+              "url": "https://www.socialnews.xyz/2026/12/25/ians-year-ender-green-push-gathers-momentum-373-crore-saplings-planted-under-ek-ped-maa-ke-naam/amp/"
+            },
+            {
+              "name": "PIB (Environment ministry)",
+              "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2210100"
+            }
+          ]
+        },
+        {
+          "headline": "India-Canada conclude CEPA negotiations during PM Modi's December tour",
+          "category": "international",
+          "papers": [
+            "Prelims",
+            "GS2"
+          ],
+          "summary": "During PM Modi's 10-17 December four-nation tour (Czech Republic, Canada, US, Belgium), India and Canada concluded negotiations on the Comprehensive Economic Partnership Agreement (CEPA). A package of 21 agreements and initiatives was announced, including a Defence Cooperation Arrangement. The two sides aim to sign CEPA in 2027 and raise trade to C$70 billion by 2030. In Belgium, Modi met EU leaders, and the India-EU FTA was reported to be nearing signing.",
+          "why": "India's trade agreements and its relations with Canada and the EU feature in GS2. Revise FTA versus CEPA and the India-EU FTA timeline.",
+          "facts": [
+            "Modi's tour ran 10-17 December and covered four countries.",
+            "CEPA negotiations concluded; signing targeted in 2027.",
+            "Trade target is C$70 billion by 2030.",
+            "Package includes 21 agreements, arrangements and initiatives."
+          ],
+          "mcq": {
+            "question": "In the December tour outcomes, India and Canada aim to take bilateral trade to what level by 2030?",
+            "options": [
+              "C$30 billion",
+              "C$50 billion",
+              "C$70 billion",
+              "C$100 billion"
+            ],
+            "answer": 2,
+            "explain": "Both sides set a target of C$70 billion in bilateral trade by 2030 and plan to sign CEPA in 2027."
+          },
+          "sources": [
+            {
+              "name": "Newsonair (MEA-India Canada)",
+              "url": "https://newsonair.gov.in/mea-india-canada-agree-to-expand-strategic-engagement/"
+            },
+            {
+              "name": "Morung Express (IANS)",
+              "url": "https://www.morungexpress.com/pm-modis-dec-10-17-four-nation-tour-to-deepen-indias-bilateral-partnerships-mea"
+            }
+          ]
+        },
+        {
+          "headline": "UNESCO inscribes henna rituals; India's ICH tally reaches 17",
+          "category": "culture",
+          "papers": [
+            "Prelims",
+            "GS1"
+          ],
+          "summary": "UNESCO inscribed henna rituals and practices on the Representative List of the Intangible Cultural Heritage of Humanity on 3 December. The listing was an extension of a multinational inscription led by the UAE, adopted at the 21st session of the Intergovernmental Committee in Xiamen, China. The Culture Ministry says India now has 17 elements on UNESCO's ICH lists.",
+          "why": "UNESCO heritage lists and intangible heritage are frequent Prelims questions. Revise the 2003 Convention for the Safeguarding of Intangible Cultural Heritage and the earlier Indian entries such as Deepavali (2025).",
+          "facts": [
+            "Henna was inscribed on 3 December 2026 at the 21st Intergovernmental Committee session, Xiamen.",
+            "The inscription is a multinational extension led by the UAE.",
+            "India now has 17 elements on UNESCO ICH lists."
+          ],
+          "mcq": {
+            "question": "After the December 2026 henna inscription, how many Indian elements are on UNESCO's intangible cultural heritage lists, per the Culture Ministry?",
+            "options": [
+              "15",
+              "16",
+              "17",
+              "18"
+            ],
+            "answer": 2,
+            "explain": "The Culture Ministry said henna made it India's 17th element."
+          },
+          "sources": [
+            {
+              "name": "Newsonair",
+              "url": "https://newsonair.gov.in/unesco-inscribes-henna-rituals-and-practices-on-representative-list-of-intangible-cultural-heritage-of-humanity/"
+            },
+            {
+              "name": "Swarajya",
+              "url": "https://swarajyamag.com/news-brief/unesco-inscribes-henna-traditions-on-intangible-heritage-list-taking-indias-global-cultural-tally-to-17"
+            }
+          ]
+        }
+      ],
+      "notes": "Few items fell strictly within the last 48 hours: the henna inscription (3 December), the Canada CEPA (mid-December) and the Vayuyan notification (31 October, in force from today) are older but current. The e-commerce and Vayuyan items come from secondary outlets rather than the official notifications, and the tiger item comes from a year-end review, so check the official sources before memorising figures."
+    },
+    "fsot": {
+      "lenses": [
+        {
+          "story": 1,
+          "areas": [
+            "U.S. Government, History, and Society",
+            "Economics",
+            "World History and Geography"
+          ],
+          "angle": "Washington's core interests are freedom of navigation, stable oil flows and preventing an Iranian nuclear weapon. The Pentagon (CENTCOM, Fifth Fleet) enforces any blockade, Treasury (OFAC) runs sanctions under IEEPA, and State leads diplomacy. Any resumed strikes raise the constitutional question of presidential Article II power versus Congress's war powers. The blockade dates and Iran's seven conditions are as reported by the linked sources.",
+          "static": "Strait of Hormuz as a chokepoint; UNCLOS transit passage; War Powers Resolution (1973); sanctions versus blockade as tools of coercion.",
+          "facts": [
+            "The US Navy's Fifth Fleet, under NAVCENT, is headquartered in Bahrain and covers the Persian Gulf and Gulf of Oman.",
+            "Roughly one-fifth of world petroleum liquids consumption passes through the Strait of Hormuz, per US EIA estimates.",
+            "UNCLOS (1982) guarantees transit passage through international straits; the US has not ratified it but treats its navigation rules as customary law.",
+            "The War Powers Resolution (1973) requires notifying Congress within 48 hours of deploying forces into hostilities and sets a 60-day clock."
+          ],
+          "mcq": {
+            "question": "The US Navy's Fifth Fleet, which operates in the Persian Gulf region, is headquartered in which country?",
+            "options": [
+              "Qatar",
+              "Bahrain",
+              "Kuwait",
+              "United Arab Emirates"
+            ],
+            "answer": 1,
+            "explain": "NAVCENT and the Fifth Fleet are based in Manama, Bahrain. Qatar hosts Al Udeid Air Base, which is an air facility."
+          },
+          "essay": "Argue for or against the claim that a naval blockade of Iranian ports is a more effective and lower-risk tool than military strikes for protecting Gulf shipping."
+        },
+        {
+          "story": 2,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "The US is acting as mediator and pressure-holder: special envoys Witkoff and Kushner work under the President with State and the NSC, rather than through the traditional bureau structure. US interests include limiting escalation, NATO cohesion and the terms of any security guarantees. Congress retains leverage through sanctions and appropriations for Ukraine.",
+          "static": "Post-Soviet security order: Budapest Memorandum (1994), Crimea annexation (2014), Minsk agreements, Russia's full-scale invasion (2022), and Geneva Convention rules on prisoners of war.",
+          "facts": [
+            "Russia launched its full-scale invasion of Ukraine on 24 February 2022, after annexing Crimea in 2014.",
+            "Under the 1994 Budapest Memorandum, Ukraine gave up Soviet-era nuclear weapons; the US, UK and Russia gave security assurances.",
+            "The Third Geneva Convention (1949) governs treatment of prisoners of war, including humane treatment and repatriation after hostilities.",
+            "Temporary truces differ from armistices or peace treaties: they pause fighting without settling territory or political status."
+          ],
+          "mcq": {
+            "question": "Under the 1994 Budapest Memorandum, Ukraine agreed to:",
+            "options": [
+              "Join NATO within ten years",
+              "Give up the nuclear weapons inherited from the Soviet Union and accede to the NPT",
+              "Recognise Crimea as Russian territory",
+              "Cede the Donbas region in exchange for sanctions relief"
+            ],
+            "answer": 1,
+            "explain": "Ukraine transferred Soviet-era warheads to Russia and joined the NPT as a non-nuclear state, receiving assurances from Russia, the US and the UK."
+          },
+          "essay": "Should the US prioritise a quick ceasefire or insist on firm security guarantees for Ukraine before agreeing to a deal? Argue one side."
+        },
+        {
+          "story": 3,
+          "areas": [
+            "U.S. Government, History, and Society",
+            "World History and Geography"
+          ],
+          "angle": "The ISF is part of the US-backed Gaza plan, and Washington has sought partner troops rather than committing US ground forces. The State Department and Pentagon (CENTCOM) coordinate with partners; US funding and Senate attitudes to peacekeeping assessments shape support. Troop contributors such as Indonesia and Turkey carry differing implications for Israel and for regional diplomacy.",
+          "static": "UN Charter Chapter VII (enforcement), peacekeeping versus authorised multinational forces, and the role of the P5 veto and abstention in the Security Council.",
+          "facts": [
+            "Chapter VII of the UN Charter lets the Security Council authorise measures, including force, against threats to international peace.",
+            "UNSC Resolution 2803 (November 2025) endorsed the Gaza peace plan and authorised an International Stabilization Force.",
+            "Security Council resolutions need nine affirmative votes and no veto by a permanent member; abstention does not block adoption.",
+            "Indonesia has the world's largest Muslim-majority population and is a long-standing UN peacekeeping contributor."
+          ],
+          "mcq": {
+            "question": "Which chapter of the UN Charter provides the basis for the Security Council to authorise enforcement action, including the use of force, in response to threats to international peace?",
+            "options": [
+              "Chapter I",
+              "Chapter VI",
+              "Chapter VII",
+              "Chapter XII"
+            ],
+            "answer": 2,
+            "explain": "Chapter VII covers action with respect to threats to the peace, breaches of the peace and acts of aggression. Chapter VI covers peaceful settlement of disputes."
+          },
+          "essay": "Is an authorised multinational stabilisation force without US ground troops a credible way to secure postwar Gaza? Argue for or against."
+        },
+        {
+          "story": 4,
+          "areas": [
+            "U.S. Government, History, and Society",
+            "World History and Geography"
+          ],
+          "angle": "US policy rests on the Taiwan Relations Act (1979), the Three Joint Communiqués and the Six Assurances. It is a one-China policy: the US acknowledges but does not endorse Beijing's position, opposes unilateral change to the status quo, and provides defensive arms. State (EAP bureau), DoD, and the American Institute in Taiwan implement it, and Congress shapes arms sales.",
+          "static": "Taiwan Relations Act, the three communiqués (1972, 1978, 1982), Six Assurances, strategic ambiguity, and the PRC's 2005 Anti-Secession Law.",
+          "facts": [
+            "The Taiwan Relations Act (1979) commits the US to make available defensive arms and maintain capacity to resist coercion against Taiwan.",
+            "The US and PRC established diplomatic relations on 1 January 1979; the US ended formal ties with the Republic of China.",
+            "The American Institute in Taiwan (AIT) handles unofficial US relations with Taiwan in place of an embassy.",
+            "The PRC's Anti-Secession Law (2005) authorises 'non-peaceful means' if Taiwan secedes."
+          ],
+          "mcq": {
+            "question": "Which 1979 US law governs unofficial relations with Taiwan and provides for the sale of defensive arms?",
+            "options": [
+              "Taiwan Travel Act",
+              "Taiwan Relations Act",
+              "Anti-Secession Law",
+              "Foreign Assistance Act"
+            ],
+            "answer": 1,
+            "explain": "The Taiwan Relations Act (1979) is the US statute. The Anti-Secession Law is a PRC law (2005), and the Taiwan Travel Act (2018) concerns official visits."
+          },
+          "essay": "Should the US move from strategic ambiguity to an explicit commitment to defend Taiwan? Argue for or against."
+        },
+        {
+          "story": 5,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "Washington treats India as a key Indo-Pacific partner (Quad, defence cooperation) and has said it recognises Arunachal Pradesh as Indian territory. State's South and Central Asian Affairs and East Asian Pacific bureaus track the border thaw. US interest is in a stable India balancing China without the US taking a formal side in the boundary dispute.",
+          "static": "The 1914 Simla Convention and McMahon Line, the 1962 Sino-Indian War, the Line of Actual Control (LAC), and Tibet's status.",
+          "facts": [
+            "The McMahon Line, drawn at the 1914 Simla Convention, is India's basis for its boundary with Tibet; China rejects the convention.",
+            "China calls Arunachal Pradesh 'Zangnan' (South Tibet); India has governed it as a state since 1987.",
+            "India and China fought a border war in October-November 1962.",
+            "The Line of Actual Control is a de facto line, not an agreed boundary, separating Indian- and Chinese-held territory."
+          ],
+          "mcq": {
+            "question": "The McMahon Line, central to the India-China dispute over Arunachal Pradesh, originates from which agreement?",
+            "options": [
+              "The 1893 Durand Agreement",
+              "The 1914 Simla Convention",
+              "The 1947 Radcliffe Award",
+              "The 1962 ceasefire"
+            ],
+            "answer": 1,
+            "explain": "Henry McMahon negotiated the line at the 1914 Simla Convention. The Durand Line is Afghanistan-Pakistan and the Radcliffe Line is India-Pakistan."
+          },
+          "essay": "Should the US take an explicit public position on the India-China boundary, or stay neutral? Argue one side."
+        },
+        {
+          "story": 6,
+          "areas": [
+            "World History and Geography",
+            "U.S. Government, History, and Society"
+          ],
+          "angle": "This is a soft-power story for US-Egypt ties: the US supports heritage preservation through the State Department's Ambassadors Fund for Cultural Preservation and partnerships with the American Research Center in Egypt. The Cultural Property Implementation Act (1983) and a bilateral cultural property agreement with Egypt restrict import of illicit antiquities. Egypt is a major US security partner and Camp David treaty party.",
+          "static": "Alexander's founding of Alexandria (331 BC), the Ptolemaic dynasty (305-30 BC), Cleopatra VII, Actium (31 BC), and Egypt's Roman province status.",
+          "facts": [
+            "Alexander the Great founded Alexandria in 331 BC; it became the Ptolemaic capital.",
+            "The Ptolemaic dynasty ruled Egypt from 305 BC until Cleopatra VII's death in 30 BC.",
+            "Octavian defeated Antony and Cleopatra at Actium in 31 BC, and Egypt then became a Roman province.",
+            "The Pharos lighthouse of Alexandria was one of the Seven Wonders of the Ancient World."
+          ],
+          "mcq": {
+            "question": "Ptolemaic Egypt became a Roman province after Cleopatra VII and Mark Antony were defeated by forces led by whom?",
+            "options": [
+              "Julius Caesar",
+              "Octavian",
+              "Pompey",
+              "Marcus Brutus"
+            ],
+            "answer": 1,
+            "explain": "Octavian (later Augustus) won at Actium in 31 BC and took Alexandria in 30 BC. Julius Caesar was assassinated in 44 BC."
+          },
+          "essay": "Should the US fund cultural heritage preservation abroad as a core tool of public diplomacy? Argue for or against."
+        },
+        {
+          "story": 7,
+          "areas": [
+            "U.S. Government, History, and Society",
+            "World History and Geography"
+          ],
+          "angle": "The Manhattan District Attorney's Antiquities Trafficking Unit, working with Homeland Security Investigations, seizes looted items and returns them. Federally, the Cultural Property Implementation Act (1983) implements the 1970 UNESCO Convention, and State's Cultural Heritage Center negotiates bilateral agreements. Repatriation supports relations with NATO ally Turkey.",
+          "static": "1970 UNESCO Convention on illicit trafficking in cultural property, the US Cultural Property Implementation Act (1983), the National Stolen Property Act, and provenance.",
+          "facts": [
+            "The 1970 UNESCO Convention targets illicit import, export and transfer of ownership of cultural property.",
+            "The US Cultural Property Implementation Act (1983) implements the 1970 UNESCO Convention, enabling import restrictions through bilateral agreements.",
+            "The Manhattan DA's Antiquities Trafficking Unit was created in 2017 and has returned thousands of looted objects worldwide.",
+            "Turkey is a NATO member, having joined in 1952."
+          ],
+          "mcq": {
+            "question": "The US Cultural Property Implementation Act of 1983 implements which international instrument?",
+            "options": [
+              "1954 Hague Convention",
+              "1970 UNESCO Convention",
+              "1972 World Heritage Convention",
+              "1995 UNIDROIT Convention"
+            ],
+            "answer": 1,
+            "explain": "The CPIA implements Articles 7(b) and 9 of the 1970 UNESCO Convention. The US has not joined the UNIDROIT Convention."
+          },
+          "essay": "Should museums return all antiquities lacking clear provenance to their countries of origin? Argue for or against."
+        }
+      ],
+      "desk": [
+        {
+          "headline": "US strikes on Havana prompt Trump to say Rubio is delivering US 'terms' to Cuba",
+          "category": "Foreign policy",
+          "areas": [
+            "U.S. Government, History, and Society",
+            "World History and Geography"
+          ],
+          "summary": "US forces struck port facilities in Havana on 28 December 2026. The administration says the sites held attack drones that threatened the US. On 29-30 December Trump said Secretary of State Marco Rubio was in constant contact with Havana to deliver US terms, at a 'Shield of the Americas' meeting. Democrats say they have seen no evidence of an imminent threat. Reports differ on the exact strike date (28 or 29 December).",
+          "why": "The FSOT tests US foreign policy in the Western Hemisphere and the division of war powers between the President and Congress. Revise the Monroe Doctrine, the Cuba embargo and the 1973 War Powers Resolution.",
+          "facts": [
+            "Reported strikes hit Havana port facilities, per UPI via Yahoo, datelined 29 December 2026.",
+            "Trump said Rubio had been told to deliver US 'terms' to Cuba.",
+            "Rubio also serves as national security adviser, per the UPI report.",
+            "Sen. Mark Warner said he had seen no intelligence of an imminent threat."
+          ],
+          "mcq": {
+            "question": "Which Cabinet officer did President Trump say was delivering US terms to Cuba after the December 2026 strikes?",
+            "options": [
+              "Secretary of Defense",
+              "Secretary of State",
+              "Secretary of the Treasury",
+              "Director of National Intelligence"
+            ],
+            "answer": 1,
+            "explain": "Trump said Secretary of State Marco Rubio was in daily contact with Havana, which is the State Department's diplomatic role."
+          },
+          "sources": [
+            {
+              "name": "UPI via Yahoo: Trump says Rubio delivering U.S. 'terms' to Cuba",
+              "url": "https://www.yahoo.com/news/politics/articles/trump-says-rubio-delivering-u-055815885.html"
+            },
+            {
+              "name": "Al Jazeera: Trump says Rubio holding talks with Cuba after US strikes",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226"
+            }
+          ]
+        },
+        {
+          "headline": "Cuba strikes set up a war powers fight as Democrats prepare to take Congress on 3 January",
+          "category": "Government",
+          "areas": [
+            "U.S. Government, History, and Society"
+          ],
+          "summary": "Congressional leaders were notified only shortly before or as the Cuba strikes began. Democrats, who take control of both chambers on 3 January 2027, say they will advance war powers resolutions. Some Republicans, including Sen. John Curtis, also said Congress must reassert its role.",
+          "why": "Separation of powers and Congress's power to declare war are core FSOT government topics. Revise the War Powers Resolution of 1973, including the veto dynamic for joint resolutions.",
+          "facts": [
+            "The War Powers Resolution requires notifying Congress within 48 hours of introducing forces into hostilities.",
+            "Forces must withdraw within 60 days without congressional authorization.",
+            "The new Congress is sworn in on 3 January 2027.",
+            "Jeffries said House Democrats will 'immediately advance' a Cuba war powers resolution."
+          ],
+          "mcq": {
+            "question": "Under the 1973 War Powers Resolution, within how many hours must the President notify Congress after introducing US forces into hostilities?",
+            "options": [
+              "24",
+              "48",
+              "72",
+              "96"
+            ],
+            "answer": 1,
+            "explain": "The resolution requires written notification within 48 hours."
+          },
+          "sources": [
+            {
+              "name": "NPR via WUNC: Will strikes on Cuba pressure the new Congress to reassert its power over war?",
+              "url": "https://www.wunc.org/2026-12-28/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war"
+            }
+          ]
+        },
+        {
+          "headline": "Fed raised rates to 4.00-4.25% in December",
+          "category": "Economy",
+          "areas": [
+            "Economics",
+            "Mathematics and Statistics"
+          ],
+          "summary": "On 9 December 2026 the FOMC raised the federal funds target range by a quarter point to 4% to 4.25%, by a 12-0 vote. The statement says inflation remains elevated.",
+          "why": "Monetary policy, the dual mandate and inflation are staple FSOT economics topics. Revise the fed funds rate as the main policy tool and how tightening affects inflation and growth.",
+          "facts": [
+            "The FOMC raised the target range by 0.25 percentage point to 4%-4.25% on 9 December 2026.",
+            "The vote was 12-0, per the Fed press release.",
+            "The statement says inflation remains elevated and targets a 2 percent goal."
+          ],
+          "mcq": {
+            "question": "The FOMC raised the target range by 25 basis points to 4.00%-4.25%. What was the range's lower bound before the hike?",
+            "options": [
+              "3.50%",
+              "3.75%",
+              "3.95%",
+              "4.25%"
+            ],
+            "answer": 1,
+            "explain": "A 25 bp hike moves each bound up 0.25 points, so the prior range was 3.75%-4.00%."
+          },
+          "sources": [
+            {
+              "name": "Federal Reserve press release, 9 December 2026",
+              "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Medicaid work requirements take effect nationally on 1 January 2027",
+          "category": "Society",
+          "areas": [
+            "U.S. Government, History, and Society",
+            "Mathematics and Statistics"
+          ],
+          "summary": "The 2025 reconciliation law requires states to enforce Medicaid work requirements from 1 January 2027. Expansion adults must work, volunteer or study at least 80 hours a month. CMS let states delay disenrollment until 30 June 2027, and KFF reports 31 states including DC chose this option (counts vary by source).",
+          "why": "Federalism and social-safety-net policy come up in FSOT society questions. Revise Medicaid as a joint federal-state program and how reconciliation laws change entitlements.",
+          "facts": [
+            "Requirement is at least 80 hours a month of work, volunteering or education.",
+            "The CMS hold-harmless option runs to 30 June 2027.",
+            "KFF's tracker reports 31 states including DC elected the hold-harmless option.",
+            "A 29 October court ruling partly vacated the CMS rule but kept the 1 January date."
+          ],
+          "mcq": {
+            "question": "If an enrollee must meet 80 hours a month, what percentage of 160 hours worked in a month is that requirement?",
+            "options": [
+              "40%",
+              "50%",
+              "60%",
+              "80%"
+            ],
+            "answer": 1,
+            "explain": "80/160 = 0.5, or 50%."
+          },
+          "sources": [
+            {
+              "name": "KFF: Medicaid work requirements tracker",
+              "url": "https://www.kff.org/medicaid/medicaid-work-requirements-tracker-1115-waivers/"
+            },
+            {
+              "name": "Morgan Lewis: Medicaid work requirements remain on track despite partial vacatur",
+              "url": "https://www.morganlewis.com/ru/pubs/2026/11/medicaid-work-requirements-remain-on-track-despite-partial-vacatur"
+            }
+          ]
+        }
+      ],
+      "notes": "Only the two Cuba items come from the last 48 hours. The Fed decision (9 December) and the Medicaid deadline (1 January) are older but current. The Cuba strike date is reported as 28 or 29 December by different outlets, and the Medicaid state count varies by source. A fifth item on Iran diplomacy was dropped because it rested on a weak source and duplicates story 1."
+    }
+  },
+  "counsel": {
+    "overview": "Today's stories share one pattern: pauses that have not become settlements. The US-Iran blockade, the Russia-Ukraine New Year truce and the Gaza ceasefire each rest on an arrangement that has not yet produced a deal, and each depends on a next step, such as talks in Abu Dhabi or troops entering Gaza. In Asia, Taiwan and the India-China border show the same logic, with both sides restating claims while keeping the peace. Muninn's precedents, from the 1987-88 Tanker War to the Beirut force of 1982-84, say such pauses matter mostly for what they enable next. The heritage stories, Alexandria's tombs and Istanbul's repatriated antiquities, show slower, legal and patient work paying off.",
+    "omens": [
+      {
+        "title": "Hormuz and Gaza both hinge on whose conditions come first",
+        "detail": "Stories 1 and 3: Iran's seven conditions and the Gaza force's disarmament question are both disputes over sequencing. Muninn's Tanker War precedent suggests such contests last until one side's costs become unbearable."
+      },
+      {
+        "title": "Holiday truces are real but fragile",
+        "detail": "Story 2, with story 1: the Russia-Ukraine truce and prisoner swap show cooperation surviving in narrow lanes, while the core demands on Donbas stay unresolved. The January Abu Dhabi round is the next test."
+      },
+      {
+        "title": "Thaws with open claims",
+        "detail": "Stories 4 and 5: Beijing restates its positions on Taiwan and Arunachal while easing tension elsewhere. The 1993 and 1996 India-China agreements show normalisation can continue without settling sovereignty."
+      },
+      {
+        "title": "Law and patience recover the past",
+        "detail": "Stories 6 and 7: Alexandria's necropolis finds and Turkey's 9,259 recovered artefacts show heritage gains coming from excavation, investigation and legal pressure rather than from dramatic claims such as the unproven Alexander's tomb story."
+      }
+    ],
+    "method": "Huginn searched today's news first. Muninn then flew one memory flight per story, in parallel, to find what led up to it, while the UPSC and FSOT researchers wrote exam lenses and desks. Odin's counsel combines both ravens' reports. The ravens use live web search, so check early figures against the linked sources."
+  }
+}
