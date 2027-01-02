@@ -1,0 +1,640 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T06:10:00+05:30",
+  "huginn": {
+    "date": "2027-01-02",
+    "overview": "The world enters 2027 with three long wars or standoffs unresolved: Russia-Ukraine, the US-Israel war with Iran, and Gaza's fragile ceasefire. Diplomacy is the main activity, with new talks and a planned stabilisation force, while Europe's energy break with Russia becomes law in practice. Coverage of 1-2 January 2027 was thin, so several items below rest on late-December 2026 reporting that is still developing.",
+    "stories": [
+      {
+        "headline": "EU's ban on Russian LNG takes effect",
+        "category": "geopolitics",
+        "region": "Europe / Russia",
+        "summary": "The EU's ban on Russian liquefied natural gas imports, including cargoes under long-term contracts, applies from 1 January 2027 as the last contract with Moscow ends. The Council gave final approval to the phase-out regulation on 26 January 2026. Russian Deputy PM Alexander Novak said Russian firms had prepared to redirect European-bound LNG elsewhere.",
+        "analysis": "The ban is the end point of Europe's post-2022 effort to cut its dependence on Russian hydrocarbons, moving from voluntary reductions to binding law. It pushes Russia's Yamal LNG toward Asian buyers and Europe toward US and Qatari supply. Analysts note that exceptions and loopholes limit the immediate damage to Moscow, but the shift is structural. Europe also carries a risk: reports say gas storage is at a five-year low, so a cold winter could test the policy.",
+        "watch": "Watch European gas prices and storage through January, and whether the pipeline-gas restrictions due from 30 September 2027 hold or slip.",
+        "sources": [
+          {"name": "Eunews", "url": "https://www.eunews.it/en/2026/12/30/eu-to-halt-russian-lng-imports-from-1-january-as-last-contract-with-moscow-ends/"},
+          {"name": "S&P Global", "url": "https://www.spglobal.com/energy/en/news-research/latest-news/lng/012626-eu-finalizes-ban-on-russian-gas-lng-by-2027"}
+        ]
+      },
+      {
+        "headline": "US seeks a new round of Russia-Ukraine talks in Abu Dhabi",
+        "category": "geopolitics",
+        "region": "Eastern Europe / Gulf",
+        "summary": "Kremlin aide Yuri Ushakov said on 30 December 2026, after a Putin-Trump phone call, that Washington is working toward a new round of Russia-Ukraine talks in Abu Dhabi, possibly in January. US envoys Steve Witkoff and Jared Kushner are leading the effort. Putin told Trump that Russia wants a comprehensive settlement rather than a short-term ceasefire.",
+        "analysis": "Russia is holding out for a full settlement on its terms, and territory, especially the Donbas, remains the main sticking point. The US is acting as broker while also keeping contact with European and Ukrainian parties on security guarantees. Fighting and Russian strikes on energy infrastructure continue, so each side negotiates while trying to improve its position on the ground. Earlier Abu Dhabi rounds produced no breakthrough.",
+        "watch": "Watch whether a date for the Abu Dhabi round is announced and whether Kyiv and Moscow narrow their positions on territory and security guarantees.",
+        "sources": [
+          {"name": "The Star (Reuters)", "url": "https://www.thestar.com.my/news/world/2026/12/31/us-working-on-new-round-of-russia-ukraine-peace-talks-in-january-kremlin-says"},
+          {"name": "Al-Monitor", "url": "https://www.al-monitor.com/originals/2026/12/us-working-new-round-russia-ukraine-peace-talks-january-kremlin-says"}
+        ]
+      },
+      {
+        "headline": "Gaza stabilisation force is due to deploy by February",
+        "category": "geopolitics",
+        "region": "Middle East",
+        "summary": "Board of Peace adviser Josh Gruenbaum said on 23 December 2026 that the International Stabilisation Force should deploy to Gaza by February 2027. The force commander, US Maj. Gen. Jasper Jeffers, had earlier spoken of up to 500 troops within 60 days, starting in Rafah. Israel's security cabinet approved an initial deployment in late November. Reports say Indonesia, Morocco, Kazakhstan, Kosovo and Albania have pledged troops, and no US troops will go in.",
+        "analysis": "The force is meant to help disarm Hamas and police Gaza under the US-backed Board of Peace plan. Its authorisation comes from UN Security Council Resolution 2803 and runs to 31 December 2027 unless renewed. The timeline has already slipped from the earlier 60-day window, which shows how hard it is to get troop contributors to commit to a force whose mandate and rules of engagement are contested. Funding is voluntary and no cost estimate has been published.",
+        "watch": "Watch whether the first contingent reaches Rafah on schedule and how Hamas and Israel's government respond.",
+        "sources": [
+          {"name": "Al Jazeera", "url": "https://aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official"},
+          {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months"}
+        ]
+      },
+      {
+        "headline": "Iran war: Trump says no immediate plan as Gulf shipping stays tense",
+        "category": "geopolitics",
+        "region": "Middle East / Gulf",
+        "summary": "Al Jazeera's Iran war live pages in late December 2026 reported Trump saying the US had no immediate plan on Iran, and oil prices falling on that signal. The same coverage carried reports of Houthi missile and drone attacks on Saudi Arabia and of tanker fires near Hormuz; details of those incidents are not yet confirmed. The US-Israel war on Iran began with strikes on 28 February 2026.",
+        "analysis": "The conflict has lasted most of a year, with repeated US-Iran clashes, Houthi attacks on Gulf shipping and an on-off diplomatic track. Iran's leverage is the Strait of Hormuz, so any escalation moves oil prices immediately. Markets are reading Trump's statement as a pause, not a settlement. Regional states, including Saudi Arabia and Qatar, are both targets and intermediaries.",
+        "watch": "Watch oil prices, Hormuz incidents and any resumption of US-Iran contacts through Qatar or other mediators.",
+        "sources": [
+          {"name": "Al Jazeera live blog, 23 Dec 2026", "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response"},
+          {"name": "Al Jazeera live blog, 24 Dec 2026", "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz"}
+        ]
+      },
+      {
+        "headline": "Why 2027 is being called the year to watch for China and Taiwan",
+        "category": "geopolitics",
+        "region": "East Asia",
+        "summary": "Foreign Policy's China Brief of 29 December 2026 sets out what to watch in China in 2027, including the Communist Party congress, the AI race and the Taiwan question. Washington has long treated 2027 as a possible invasion date, after Adm. Philip Davidson's 2021 testimony that a threat could emerge within six years. In late December 2025, China ran blockade-style drills around Taiwan after a US arms package of about 11 billion dollars.",
+        "analysis": "2027 is the year by which Xi Jinping reportedly wants the PLA able to take Taiwan, and the party congress makes it a year of political signalling. That does not mean an invasion is planned. It does mean arms sales, sanctions on US defence firms and large exercises will be read as markers. Taiwan's defence budget, US policy under Trump and Japan-China tension all feed into this.",
+        "watch": "Watch for PLA exercises around Taiwan, new US arms sales and the date and agenda of China's party congress.",
+        "sources": [
+          {"name": "Foreign Policy China Brief", "url": "https://foreignpolicy.com/2026/12/29/china-predictions-2027-party-congress-ai-trump-taiwan-invasion/"},
+          {"name": "USNI News", "url": "https://news.usni.org/2025/12/29/china-launches-blockade-drills-around-taiwan-in-protest-of-u-s-arms-sales"}
+        ]
+      },
+      {
+        "headline": "Restitution of looted heritage moves from debate to law",
+        "category": "culture",
+        "region": "Europe / Africa",
+        "summary": "The Art Newspaper named France's long-awaited heritage restitution legislation the best new law of 2026. A French government source says scientific committees to handle requests from Benin, Cote d'Ivoire and Guinea are due to be set up by mid-January 2027. In the UK, a review of repatriation law is due in early 2027. Swedish museums returned objects to Nigeria and Bolivia in November 2026.",
+        "analysis": "French law long barred national museums from giving up items in their collections, so each return needed a special act of parliament. A general framework changes that and puts the decision in the hands of expert committees. This follows the 2018 Sarr-Savoy report on African heritage and the 2021 return of the Abomey treasures to Benin. The question now is whether the new process is quick, or whether it becomes another slow channel.",
+        "watch": "Watch for the first committee rulings on Benin, Cote d'Ivoire and Guinea claims and the UK review's findings.",
+        "sources": [
+          {"name": "The Art Newspaper", "url": "https://theartnewspaper.com/2026/12/21/the-best-new-law-of-2026-frances-long-awaited-heritage-restitution-legislation"},
+          {"name": "Museums Association", "url": "https://www.museumsassociation.org/museums-journal/news/2026/12/law-review-could-take-the-heat-out-of-repatriation-disputes-says-hunt/"},
+          {"name": "The Art Newspaper", "url": "https://www.theartnewspaper.com/2026/11/09/swedish-museums-restitute-objects-to-nigeria-and-bolivia"}
+        ]
+      },
+      {
+        "headline": "Archaeology magazine names the top 10 discoveries of 2026",
+        "category": "history",
+        "region": "Global",
+        "summary": "ARCHAEOLOGY magazine's January/February 2027 issue carries its Top 10 Discoveries of 2026, with items including a Saqqara tomb, the Herculaneum scrolls and the Kekova shipwreck. The issue also has a feature on a Roman firehouse and a piece on a technique for catching antiquities fraud. A separate roundup highlights elite women buried with functional weapons.",
+        "analysis": "Year-end lists show where the field's attention is going. The Herculaneum scrolls, carbonised by Vesuvius in AD 79, are being read using imaging and machine learning, which is changing what can be recovered without damaging the object. The weapon burials challenge the assumption that such graves were male. The antiquities fraud story links to the restitution debate, because provenance checks decide what can be returned.",
+        "watch": "Watch for new readings from the Herculaneum scrolls and further publication of the Saqqara and Kekova finds.",
+        "sources": [
+          {"name": "ARCHAEOLOGY magazine", "url": "https://archaeology.org/collection/top-10-discoveries-of-2026/"},
+          {"name": "ARCHAEOLOGY magazine, Jan/Feb 2027", "url": "https://archaeology.org/issues/january-february-2027/"}
+        ]
+      }
+    ],
+    "threads_to_watch": [
+      "Abu Dhabi Russia-Ukraine talks",
+      "EU gas storage after the LNG ban",
+      "Gaza stabilisation force deployment to Rafah",
+      "Hormuz shipping and Houthi attacks",
+      "PLA activity around Taiwan and 2027 party congress",
+      "France restitution committees",
+      "UK repatriation law review",
+      "Herculaneum scroll readings"
+    ],
+    "notes": "Little reporting dated 1-2 January 2027 was available, so no story is confirmed as breaking today. Most items rest on reporting from 21-31 December 2026 that is still developing. The Iran item's Houthi and Hormuz details, and Trump's 'no immediate plan' remark, are reported by Al Jazeera live pages and not independently confirmed. The China-Taiwan drill details are from December 2025. The EU LNG-ban start date of 1 January 2027 comes from Eunews. Coverage of Africa, South Asia and Latin America was thin."
+  },
+  "muninn": {
+    "date": "2027-01-01",
+    "overview": "Several of today's stories rest on choices made in 2025 and early 2026: the EU gas ban, the Abu Dhabi diplomacy, the Gaza force and the French restitution law. Each is now in a slow implementation phase where deadlines slip. The Iran war and the Taiwan question show how dates like 2027 act as focal points for fear and policy, whatever leaders have actually decided.",
+    "on_this_day": {
+      "year": "1492",
+      "event": "On 2 January 1492 Boabdil, the last Nasrid ruler, surrendered Granada to Ferdinand and Isabella, ending Muslim rule in Iberia.",
+      "why_it_matters": "It is a reminder that the movement of treasure, borders and populations after conquest shapes debates centuries later, including today's restitution laws and territorial negotiations."
+    },
+    "memories": [
+      {
+        "story": 1,
+        "yesterday": "The ban on Russian LNG under long-term contracts applied from 1 January 2027, as set by the regulation. The same regulation sets the matching pipeline-gas restriction for 30 September 2027. Commentary on the start date has stressed higher consumer gas prices and the exceptions that may limit the ban's reach.",
+        "backstory": "The Commission proposed phasing out Russian gas after the 2022 invasion, and the European Parliament approved the ban in December 2025. The Council gave final approval on 26 January 2026, and the regulation entered into force on 3 February 2026. It bans LNG imports from the start of 2027 and pipeline gas from autumn 2027. It includes a transition for existing contracts and lets the Commission suspend the ban for up to four weeks in certain conditions. Hungary and Slovakia announced court challenges. Oil is not covered, though the Commission plans separate legislation for the end of 2027.",
+        "precedent": "The 1973 Arab oil embargo pushed Western states to diversify energy suppliers and build strategic reserves. It also showed that energy cut-offs are costly for the side that imposes them as well as the side that supplies. Europe is repeating the lesson in reverse, cutting a supplier instead of being cut off.",
+        "timeline": [
+          {"date": "2022-02", "event": "Russia's full-scale invasion of Ukraine starts the EU's move away from Russian gas."},
+          {"date": "2025-12-17", "event": "European Parliament approves the Russian gas and LNG import ban."},
+          {"date": "2026-01-26", "event": "Council gives final approval to the stepwise ban."},
+          {"date": "2026-02-03", "event": "Regulation enters into force."},
+          {"date": "2027-01-01", "event": "Ban applies to Russian LNG under long-term contracts."},
+          {"date": "2027-09-30", "event": "Pipeline-gas long-term contract ban starts, no later than 1 November 2027 depending on storage targets."}
+        ],
+        "sources": [
+          {"name": "EEAS: Council gives final greenlight to a stepwise ban", "url": "https://www.eeas.europa.eu/delegations/ukraine/russian-gas-imports-council-gives-final-greenlight-stepwise-ban_en"},
+          {"name": "WAM: EU to ban all Russian LNG imports from January 2027", "url": "https://www.wam.ae/en/article/c3z9mea-ban-all-russian-lng-imports-from-january-2027"},
+          {"name": "OSW analysis", "url": "https://www.osw.waw.pl/en/publikacja/33732/pdf"},
+          {"name": "Kyiv Independent analysis", "url": "https://kyivindependent.com/structural-shift-eu-ban-on-russian-gas-set-to-harm-russia-long-term-despite-loopholes"}
+        ]
+      },
+      {
+        "story": 2,
+        "yesterday": "After a Putin-Trump phone call that the Kremlin said Russia initiated, Kremlin aide Yuri Ushakov said Witkoff and Kushner would work toward a new round of negotiations in Abu Dhabi as early as January. Interfax and Deccan Herald carried the report dated 30 December.",
+        "backstory": "Abu Dhabi became a venue in the US-led peace push in late 2025. Witkoff and Kushner met Putin in the Kremlin on 22 January 2026, and the first US-Ukraine-Russia trilateral talks of the war followed in Abu Dhabi on 23-24 January 2026. Ushakov said then that a lasting settlement could not come without resolving the territorial issue. That issue remains the central obstacle.",
+        "precedent": "The 1973 Paris Peace Accords produced a ceasefire and US exit while leaving the underlying political question unresolved, and the war resumed. A deal that skips the core territorial dispute can produce a pause instead of a settlement.",
+        "timeline": [
+          {"date": "2025-11", "event": "Ukraine reported to accept terms of a US peace plan framework; US talks held in Abu Dhabi."},
+          {"date": "2026-01-22", "event": "Witkoff and Kushner meet Putin for about four hours in the Kremlin."},
+          {"date": "2026-01-23/24", "event": "First trilateral US-Ukraine-Russia talks in Abu Dhabi."},
+          {"date": "2026-12-30", "event": "Putin-Trump call; Ushakov points to new Abu Dhabi round in January."}
+        ],
+        "sources": [
+          {"name": "Deccan Herald: Kremlin says Putin-Trump call at Russia's initiative", "url": "https://deccanherald.com/world/russia/kremlin-says-putin-trump-held-phone-call-at-russias-initiative-new-abu-dhabi-talks-possible-in-january-4272836"},
+          {"name": "Interfax-Ukraine", "url": "https://en.interfax.com.ua/news/general/1260171.html"},
+          {"name": "Axios: Trump's envoys meet Putin for four hours", "url": "https://www.axios.com/2026/01/23/putin-kushner-witkoff-meeting-ukraine-plan"},
+          {"name": "Fortune: three-way talks in Abu Dhabi", "url": "https://www.fortune.com/2026/01/24/three-way-talks-between-ukraine-russia-and-u-s-held-in-abu-dhabi-in-diplomatic-first"}
+        ]
+      },
+      {
+        "story": 3,
+        "yesterday": "Planning continues for the International Stabilization Force, with a first deployment targeted for Rafah. There is no confirmation yet that troops have entered Gaza.",
+        "backstory": "The force is meant to operate under the Board of Peace and UN Security Council Resolution 2803. Trump named US Maj. Gen. Jasper Jeffers as commander, a role Axios first reported in December 2025. Jeffers said up to 500 troops could deploy to Rafah within 60 days to build a temporary base. The long-term goal is 20,000 troops. Named contributors include Indonesia (8,000 pledged, deputy command), Kosovo, Morocco, Albania, Egypt and Jordan. Reporting says the Board of Peace has received under 2 percent of $17 billion pledged. Jeffers declined to set a timeline for Hamas disarmament.",
+        "precedent": "The Multinational Force in Lebanon (1982-84) went in as a neutral presence without a settled political deal and withdrew after the 1983 Beirut barracks bombing. Stabilisation forces without agreed answers on disarmament and withdrawal become targets.",
+        "timeline": [
+          {"date": "2025-12-11", "event": "Axios reports Trump plans to appoint a US general to lead the Gaza security force."},
+          {"date": "2026-02-19", "event": "Jeffers outlines security plans (Al Jazeera)."},
+          {"date": "2026-02", "event": "Jeffers says up to 500 troops could deploy to Rafah within 60 days (exact briefing date uncertain in reports)."},
+          {"date": "2027-02", "event": "Target for force deployment, per Board of Peace adviser Josh Gruenbaum."}
+        ],
+        "sources": [
+          {"name": "Times of Israel: 500 troops to deploy to Rafah", "url": "https://www.timesofisrael.com/chief-of-international-gaza-force-says-500-troops-to-deploy-to-rafah-within-60-days/"},
+          {"name": "Axios: Trump plans to appoint US general", "url": "https://www.axios.com/2025/12/11/gaza-security-force-trump-us-general"},
+          {"name": "Middle East Institute: New Questions on the ISF", "url": "https://mei.edu/wp-content/uploads/2026/02/New-Questions-on-the-International-Stabilization-Force-for-Gaza.pdf"}
+        ]
+      },
+      {
+        "story": 4,
+        "yesterday": "Shipping through Hormuz and the Red Sea remains tense. Trump's latest statement rests on Al Jazeera's live coverage and was not independently confirmed.",
+        "backstory": "The US and Israel began the war on Iran with joint strikes at the end of February 2026. Iran asserted control over Hormuz and said it would stay closed until its conditions are met. The IMO counted at least 17 mariners killed in 61 attacks in the strait. Mines laid during the war complicate any reopening. Later in the year the Houthis struck Saudi tankers in the Red Sea, and Trump threatened Iran and the Houthis. An MOU with Washington was reported and later said to have been violated by attacks on shipping.",
+        "precedent": "The 1980s Tanker War in the Gulf saw both sides attack shipping, and it ended with US naval escorts and the reflagging of Kuwaiti tankers. Such conflicts are hard to end by declaration because mines and harassment keep risk premiums high.",
+        "timeline": [
+          {"date": "2026-02-28", "event": "US-Israeli strikes begin the war on Iran."},
+          {"date": "2026-03-18", "event": "Al Jazeera analysis on Iran as Hormuz gatekeeper."},
+          {"date": "2026-07", "event": "Houthis strike two Saudi tankers; Trump vows punishment."},
+          {"date": "2026-08-12", "event": "Oil prices jump after new shipping attacks."}
+        ],
+        "sources": [
+          {"name": "Al Jazeera: Iran as Hormuz gatekeeper", "url": "https://www.aljazeera.com/news/2026/3/18/how-iran-defied-trump-threats-to-emerge-as-strait-of-hormuz-gatekeeper"},
+          {"name": "Chatham House: next Hormuz crisis", "url": "https://www.chathamhouse.org/2026/06/next-strait-hormuz-crisis-could-be-even-worse"},
+          {"name": "Business Recorder: Trump threatens Iranian infrastructure", "url": "https://www.brecorder.com/news/amp/40431373"}
+        ]
+      },
+      {
+        "story": 5,
+        "yesterday": "Commentary is pointing to 2027 as a risk year. Axios ran a piece on 30 December 2025 on China's 2027 target date, and US Army Pacific's commander said in October 2026 that the timeline is still valid.",
+        "backstory": "Adm. Philip Davidson told Congress in 2021 that China could threaten Taiwan within six years, which gave rise to the Davidson window. It fed into the Pacific Deterrence Initiative funding. The PLA's Justice Mission 2025 drills in December 2025 rehearsed seizing Penghu and amphibious assaults. A March 2026 US intelligence assessment said Chinese leaders do not currently plan to invade in 2027 and have no fixed timeline. A CSIS survey found 83 percent of China experts reject the idea of action by 2027. 2027 is also the PLA's centenary.",
+        "precedent": "A date marks when capability is reached, not when a decision is made. Analysts have repeatedly read calendars and capabilities as intent before major wars, and been right or wrong depending on how decision-makers saw the moment.",
+        "timeline": [
+          {"date": "2021-03", "event": "Davidson's Senate testimony on a six-year window."},
+          {"date": "2025-12", "event": "PLA Justice Mission 2025 drills around Taiwan."},
+          {"date": "2026-03-19", "event": "US intelligence report says no fixed 2027 invasion plan (USNI)."},
+          {"date": "2026-10", "event": "US Army Pacific commander says the 2027 timeline is still valid."}
+        ],
+        "sources": [
+          {"name": "Axios: Taiwan 2027", "url": "https://www.axios.com/2025/12/30/taiwan-2027-china-invade-trump-response"},
+          {"name": "USNI News: China not committed to 2027 invasion", "url": "https://news.usni.org/2026/03/19/china-not-committed-to-2027-taiwan-invasion-u-s-intel-report-says"},
+          {"name": "Axios: 2027 timeline still valid", "url": "https://axios.com/2026/11/03/taiwan-usarpac-davidson-window-technet"}
+        ]
+      },
+      {
+        "story": 6,
+        "yesterday": "No specific new reporting appeared in the last few days. The mid-January deadline for the committees comes from the French government source cited in the story.",
+        "backstory": "Macron's 2017 Ouagadougou speech opened the modern debate, and the 2018 Sarr-Savoy report pushed it forward. France's 2020 law returned the Benin treasures (26 objects, returned in 2021) and a drum to Senegal. Each return previously needed a separate act of parliament. Law No. 2026-351 of 9 May 2026 created a general framework instead. It requires the government to inform the culture and foreign affairs committees of both chambers within one month of a state's request. It excludes property seized by armed forces as military material. The Djidji Ayokwe drum was returned to Cote d'Ivoire in 2026.",
+        "precedent": "The 1970 UNESCO Convention set the principle against illicit trafficking but was not retroactive. Restitution of colonial-era loot has advanced through national laws because international law did not reach it.",
+        "timeline": [
+          {"date": "2017-11", "event": "Macron's Ouagadougou speech commits to returning African heritage."},
+          {"date": "2020", "event": "Law authorises returns to Benin and Senegal."},
+          {"date": "2021-11", "event": "Benin treasures returned to Cotonou."},
+          {"date": "2026-05-09", "event": "Framework law No. 2026-351 enacted."},
+          {"date": "2026", "event": "Djidji Ayokwe drum returned to Cote d'Ivoire."}
+        ],
+        "sources": [
+          {"name": "Cambridge Heritage: France's new restitution law", "url": "https://www.heritage.arch.cam.ac.uk/restitution-state-resource-frances-new-restitution-law"},
+          {"name": "Library of Congress: French bill on restitution", "url": "https://www.loc.gov/item/global-legal-monitor/2025-11-24/france-bill-would-facilitate-the-restitution-of-illicitly-appropriated-cultural-property-to-origin-states/"},
+          {"name": "French Foreign Ministry: return of cultural goods", "url": "https://www.diplomatie.gouv.fr/en/the-ministry-in-action/ensuring-the-presence-of-french-culture/cultural-diplomacy/return-of-cultural-goods"}
+        ]
+      },
+      {
+        "story": 7,
+        "yesterday": "The Top 10 Discoveries of 2026 appears in Archaeology's January/February 2027 issue, which marks 20 years of the list. It includes entries on Saqqara, Herculaneum, Kekova in Turkey, Xultun in Guatemala, Ashur in Iraq, and the earliest poison arrows in KwaZulu-Natal.",
+        "backstory": "Archaeology, published by the Archaeological Institute of America, has run the annual list for two decades. The list works as a public record of which finds shaped the field's conversation each year. This year's list spans Egypt, Italy, Turkey, Guatemala, Iraq and South Africa.",
+        "precedent": "Howard Carter's 1922 Tutankhamun discovery showed that one find can reshape public interest and ownership debates for a century. That link to restitution ties directly to story 6.",
+        "timeline": [
+          {"date": "2026-12", "event": "Archaeology publishes its Top 10 list online."},
+          {"date": "2027-01", "event": "January/February 2027 print issue marks 20 years of the list."}
+        ],
+        "sources": [
+          {"name": "Archaeology: Top 10 Discoveries of 2026", "url": "https://archaeology.org/collection/top-10-discoveries-of-2026/"},
+          {"name": "Archaeology: January/February 2027 issue", "url": "https://archaeology.org/issues/january-february-2027/"},
+          {"name": "Turkiye Today", "url": "https://www.turkiyetoday.com/culture/two-finds-from-turkiye-make-2026s-top-10-archaeology-list-3234229"}
+        ]
+      }
+    ],
+    "notes": "Trump's 'no immediate plan' remark on Iran (story 4) could not be traced beyond Al Jazeera's live pages, and the latest Iran sources Muninn found date from August 2026. The 30 December date for Ushakov's remarks comes from Deccan Herald and Interfax. No evidence was found that Gaza troops have deployed. Guinea's committee and the party-congress angle in story 5 were not verified. The exact date of Jeffers's 60-day briefing is uncertain. The historical precedents (1973 embargo, Paris Accords, Lebanon force, Tanker War, UNESCO 1970, Tutankhamun, Boabdil 1492) and the 2017 Macron and 2021 Benin details come from general knowledge rather than linked sources. For story 7 only part of the list was retrieved."
+  },
+  "exam": {
+    "upsc": {
+      "lenses": [
+        {
+          "story": 1,
+          "papers": ["GS2", "GS3"],
+          "topics": ["Effect of policies and politics of developed countries on India's interests", "Infrastructure: Energy"],
+          "angle": "The link to India is indirect. The EU ban tightens global LNG supply and may push Russian cargoes towards Asian buyers, and it raises competition for Qatari and US cargoes that India relies on. It also shows how sanctions-style trade rules shape India's gas-import strategy and its goal of a larger gas share in the energy mix.",
+          "static": "LNG chain and India's gas strategy: regasification terminals (Dahej, Hazira), target of 15% gas share in primary energy by 2030, Qatar as main supplier, and EU energy diversification (REPowerEU).",
+          "facts": [
+            "Story data: the EU regulation banning Russian LNG applies from 1 January 2027, including long-term contracts; the Council approved it on 26 January 2026.",
+            "LNG is natural gas cooled to about -162 degrees Celsius, shrinking its volume roughly 600 times for shipping.",
+            "India's stated target is to raise natural gas to 15% of its primary energy mix by 2030.",
+            "Qatar is India's largest LNG supplier; Petronet's Dahej in Gujarat is India's biggest LNG terminal."
+          ],
+          "mcq": {
+            "question": "With reference to Liquefied Natural Gas (LNG), which one of the following statements is correct?",
+            "options": [
+              "It is produced by compressing natural gas to very high pressure at ambient temperature",
+              "It is natural gas cooled to about -162 degrees Celsius, which reduces its volume about 600-fold",
+              "It consists mainly of propane and butane",
+              "It is converted back to gas at import terminals by further cooling"
+            ],
+            "answer": 1,
+            "explain": "LNG is mainly methane cooled to about -162 degrees Celsius, shrinking its volume about 600 times. Option (a) describes CNG, (c) describes LPG, and (d) is wrong because regasification uses heating."
+          },
+          "mains": "The EU's ban on Russian LNG is part of a wider shift in global gas trade. Examine its implications for India's energy security and gas-import strategy. (150 words)"
+        },
+        {
+          "story": 2,
+          "papers": ["GS2"],
+          "topics": ["Important International institutions, agencies and fora - their structure, mandate", "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests"],
+          "angle": "India has kept a neutral stance on the war. It has called for dialogue and diplomacy and abstained on several UN votes, while buying discounted Russian crude and keeping ties with both Moscow and Washington. A settlement would ease energy, fertiliser and shipping risks, but how it is reached also affects India's strategic autonomy and its ties with the US and Russia.",
+          "static": "Budapest Memorandum (1994), Minsk agreements (2014-15), India's strategic autonomy, and UNGA versus UNSC roles in a conflict.",
+          "facts": [
+            "Story data: Ushakov said on 30 December 2026 that the US seeks a new round of talks in Abu Dhabi, after a Putin-Trump call.",
+            "Ukraine inherited Soviet nuclear weapons and gave them up under the 1994 Budapest Memorandum, joining the NPT as a non-nuclear state.",
+            "The Budapest Memorandum gave Ukraine security assurances from Russia, the UK and the US, not a binding defence guarantee.",
+            "India has called for dialogue and diplomacy and has avoided condemning Russia by name in UN votes."
+          ],
+          "mcq": {
+            "question": "The 1994 Budapest Memorandum is associated with which one of the following?",
+            "options": [
+              "Ukraine giving up the nuclear weapons it inherited from the Soviet Union in return for security assurances",
+              "The Black Sea arrangement for exporting Ukrainian grain",
+              "The ceasefire framework for eastern Ukraine agreed in 2015",
+              "Ukraine's invitation to join NATO"
+            ],
+            "answer": 0,
+            "explain": "Under the 1994 Budapest Memorandum Ukraine joined the NPT as a non-nuclear state and gave up Soviet-era warheads, receiving assurances from Russia, the UK and the US. The 2015 ceasefire framework refers to the Minsk agreements."
+          },
+          "mains": "India's position on the Russia-Ukraine war is often described as 'strategic autonomy' rather than neutrality. Critically examine, in light of efforts towards a negotiated settlement. (150 words)"
+        },
+        {
+          "story": 3,
+          "papers": ["GS2"],
+          "topics": ["Effect of policies and politics of developed countries on India's interests, Indian diaspora", "Important International institutions, agencies and fora - their structure, mandate"],
+          "angle": "India backs a two-state solution and has a large stake in West Asian stability: its energy, trade routes, and about 9 million diaspora depend on it. It is also a major UN peacekeeping contributor, so the shape of the Gaza force is relevant. The force is not a standard UN peacekeeping mission, and India is not reported among the contributors here.",
+          "static": "UNSC composition and voting, peacekeeping versus UN-authorised coalitions, two-state solution, and India's Palestine policy (including the India-Israel-IMEC links).",
+          "facts": [
+            "Story data: UNSC Resolution 2803 authorises the stabilisation force and the Board of Peace to 31 December 2027; deployment starts in Rafah.",
+            "The UNSC has 15 members: five permanent with veto power, and ten non-permanent members elected for two-year terms.",
+            "A substantive UNSC resolution needs nine affirmative votes and no veto by a permanent member; abstention is not a veto.",
+            "India is historically among the largest troop contributors to UN peacekeeping and supports a two-state solution."
+          ],
+          "mcq": {
+            "question": "Regarding voting in the UN Security Council on a substantive (non-procedural) resolution, which one of the following is correct?",
+            "options": [
+              "It needs the unanimous affirmative vote of all five permanent members",
+              "It needs nine affirmative votes, and is not blocked by a permanent member merely abstaining",
+              "It needs a two-thirds majority of all UN member states",
+              "It needs eight affirmative votes including at least three permanent members"
+            ],
+            "answer": 1,
+            "explain": "Under Article 27 of the UN Charter, nine of 15 votes are needed, and a negative vote (veto) by a permanent member blocks adoption. Abstention by a permanent member does not block it."
+          },
+          "mains": "Discuss the challenges of deploying an international stabilisation force in Gaza and the implications for India's West Asia policy. (150 words)"
+        },
+        {
+          "story": 4,
+          "papers": ["GS2", "GS3"],
+          "topics": ["Effect of policies and politics of developed countries on India's interests", "Infrastructure: Energy"],
+          "angle": "This is among the most direct links for India. It imports over 80% of its crude oil, and much of its oil and LNG, plus Gulf remittances and shipping, passes through or near Hormuz. Disruption raises prices, insurance and freight, and threatens the Indian diaspora in the Gulf and the Chabahar connectivity project.",
+          "static": "Geography of the Persian Gulf and Red Sea chokepoints, India's energy import basket and Strategic Petroleum Reserves, Chabahar port, and India-Iran relations.",
+          "facts": [
+            "Story data: the war began with strikes on 28 February 2026; Trump says there is no immediate plan while Gulf shipping stays tense.",
+            "The Strait of Hormuz links the Persian Gulf with the Gulf of Oman, between Iran and Oman, and is about 33 km wide at its narrowest.",
+            "Roughly a fifth of global oil consumption passes through Hormuz; the Houthis target shipping near the Bab-el-Mandeb strait.",
+            "India's Strategic Petroleum Reserves are at Visakhapatnam, Mangaluru and Padur, run by ISPRL."
+          ],
+          "mcq": {
+            "question": "Which one of the following straits connects the Persian Gulf with the Gulf of Oman?",
+            "options": ["Bab-el-Mandeb", "Strait of Hormuz", "Strait of Malacca", "Strait of Bosporus"],
+            "answer": 1,
+            "explain": "The Strait of Hormuz lies between Iran and Oman and links the Persian Gulf to the Gulf of Oman. Bab-el-Mandeb links the Red Sea and Gulf of Aden."
+          },
+          "mains": "Disruption of shipping through the Strait of Hormuz poses a multi-dimensional challenge to India. Analyse the impact and suggest measures to strengthen India's energy and maritime security. (250 words)"
+        },
+        {
+          "story": 5,
+          "papers": ["GS2"],
+          "topics": ["Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests", "India and its neighbourhood - relations"],
+          "angle": "A Taiwan crisis would hit India through semiconductor supply chains (Taiwan is central to advanced chips), Indo-Pacific shipping, and the India-China border situation. India follows a One China stance in substance but has unofficial ties with Taipei, so it would face pressure from both the US and China and need to protect its chips and electronics ambitions.",
+          "static": "One China policy versus One China principle, Taiwan Relations Act 1979, Taiwan Strait geography, Quad and Indo-Pacific, India's Act East and semiconductor mission.",
+          "facts": [
+            "The Taiwan Relations Act (1979) is a US law that governs unofficial ties with Taiwan and provides for supplying defensive arms.",
+            "The PLA's centenary falls on 1 August 2027; the 21st CPC Party Congress is due in 2027.",
+            "India and Taiwan have no formal diplomatic ties but run the India-Taipei Association (set up in 1995) and Taipei Economic and Cultural Center.",
+            "Story data: drills in December 2025 resembled a blockade, following a US arms package of about $11 billion."
+          ],
+          "mcq": {
+            "question": "The Taiwan Relations Act of 1979 is best described as which one of the following?",
+            "options": [
+              "A bilateral treaty between the US and China on Taiwan",
+              "A US domestic law that guides unofficial relations with Taiwan and the supply of defensive arms",
+              "A UN General Assembly resolution recognising the People's Republic of China",
+              "China's law authorising force against Taiwan's secession"
+            ],
+            "answer": 1,
+            "explain": "The TRA is a US Congress statute passed after Washington switched recognition to Beijing. China's Anti-Secession Law dates from 2005, and UNGA Resolution 2758 (1971) seated the PRC."
+          },
+          "mains": "Why is the Taiwan question important for India despite the absence of formal diplomatic relations? Examine India's options. (150 words)"
+        },
+        {
+          "story": 6,
+          "papers": ["GS1", "GS2"],
+          "topics": ["Indian culture - salient aspects of art forms, literature and architecture from ancient to modern times", "Important International institutions, agencies and fora - their structure, mandate"],
+          "angle": "India has sought the return of artefacts taken during the colonial period, such as the Koh-i-Noor, and has recovered many smuggled antiquities from abroad in recent years. Europe's shift from debate to law on restitution sets precedents and strengthens India's case, but the laws so far cover specific countries and colonial-era objects, so the impact is indirect.",
+          "static": "UNESCO 1970 Convention on illicit trafficking of cultural property, 1954 Hague Convention, 1972 World Heritage Convention, Antiquities and Art Treasures Act 1972, and cultural diplomacy.",
+          "facts": [
+            "The Benin Bronzes were looted in 1897 when a British punitive expedition sacked the Kingdom of Benin, in present-day Nigeria.",
+            "The 1970 UNESCO Convention targets illicit import, export and transfer of ownership of cultural property.",
+            "India's Antiquities and Art Treasures Act, 1972 regulates trade in antiquities and bars their export.",
+            "Story data: France's framework law creates committees for Benin, Cote d'Ivoire and Guinea due mid-January 2027; a UK review follows in early 2027."
+          ],
+          "mcq": {
+            "question": "Which one of the following international instruments specifically deals with prohibiting and preventing the illicit import, export and transfer of ownership of cultural property?",
+            "options": [
+              "UNESCO Convention of 1970",
+              "UNESCO World Heritage Convention of 1972",
+              "UNESCO Convention for the Safeguarding of the Intangible Cultural Heritage, 2003",
+              "Hague Convention of 1954 only"
+            ],
+            "answer": 0,
+            "explain": "The 1970 UNESCO Convention addresses illicit trafficking in cultural property. The 1972 Convention protects World Heritage sites, the 2003 Convention covers intangible heritage, and the 1954 Hague Convention protects property in armed conflict."
+          },
+          "mains": "The restitution of colonial-era artefacts is both a legal and a moral question. Discuss with reference to India's efforts to retrieve its cultural property. (150 words)"
+        },
+        {
+          "story": 7,
+          "papers": ["GS1"],
+          "topics": ["Indian culture - salient aspects of art forms, literature and architecture from ancient to modern times", "Prelims: History of India and Indian National Movement"],
+          "angle": "The link to India is indirect. These are foreign discoveries, useful mainly as current-affairs hooks for the methods of archaeology and for how the Archaeological Survey of India works. Use them for art-and-culture and world-history revision, not as likely exam content.",
+          "static": "Archaeological Survey of India, AMASR Act 1958, principal excavation sites in India (Keeladi, Rakhigarhi, Sinauli), and dating methods such as radiocarbon dating.",
+          "facts": [
+            "The ASI, founded in 1861 with Alexander Cunningham as first Director General, functions under the Ministry of Culture.",
+            "Herculaneum was buried by the eruption of Mount Vesuvius in 79 CE, the same eruption that buried Pompeii.",
+            "The Herculaneum papyrus scrolls come from the Villa of the Papyri and were carbonised by the eruption.",
+            "Saqqara is the necropolis of ancient Memphis in Egypt and includes Djoser's Step Pyramid."
+          ],
+          "mcq": {
+            "question": "With reference to the Archaeological Survey of India (ASI), which one of the following statements is correct?",
+            "options": [
+              "It was established in 1861, with Alexander Cunningham as its first Director General",
+              "It functions under the Ministry of Tourism",
+              "It was established in 1947 after Independence",
+              "Its first Director General was John Marshall"
+            ],
+            "answer": 0,
+            "explain": "The ASI was set up in 1861 under Alexander Cunningham and works under the Ministry of Culture. John Marshall served as Director General from 1902 and led the Indus Valley discoveries."
+          },
+          "mains": "What is the role of archaeology in reconstructing India's ancient past? Illustrate with recent excavations. (150 words)"
+        }
+      ],
+      "desk": [],
+      "notes": "The India desk is empty today. Reporting dated 31 December 2026 to 2 January 2027 could not be verified from reliable sources, and unconfirmed facts are not published for aspirants to memorise. Items to confirm and revisit on the desk: the Supreme Court hearing on the Delimitation Act 2026 challenge (reported for 6 January 2027), Census 2027 phase II dates (reported as self-enumeration from 10 January and enumeration from 25 January; check the Registrar General or PIB), December 2026 GST collections, and ISRO's Gaganyaan G1 uncrewed mission (reported as targeted for Q1 2027)."
+    },
+    "fsot": {
+      "lenses": [
+        {
+          "story": 1,
+          "areas": ["Economics", "World History and Geography"],
+          "angle": "The ban deepens EU reliance on non-Russian LNG, of which the US is the largest supplier, so it serves Washington's aim of cutting Russian energy revenue while expanding US energy exports. Relevant actors are the Department of Energy (export authorisations), State's Bureau of Energy Resources and Treasury (sanctions). Washington has repeatedly urged European allies to end Russian energy purchases.",
+          "static": "Energy security and trade policy: the EU can adopt trade-based phase-outs by qualified majority, whereas sanctions packages need unanimity. Also, long-term supply contracts and LNG's role in diversifying away from pipeline dependence.",
+          "facts": [
+            "The EU launched REPowerEU in May 2022 to end dependence on Russian fossil fuels after the full-scale invasion of Ukraine.",
+            "The US became the world's largest LNG exporter in 2023, overtaking Qatar and Australia.",
+            "Under Section 3 of the Natural Gas Act (1938), DOE must authorise LNG exports to non-free-trade-agreement countries.",
+            "Nord Stream pipelines were damaged by explosions in September 2022, accelerating Europe's shift toward LNG."
+          ],
+          "mcq": {
+            "question": "Which US agency issues authorisations for exports of LNG to countries without a free trade agreement with the US?",
+            "options": ["Federal Energy Regulatory Commission", "Department of Energy", "Department of Commerce", "Environmental Protection Agency"],
+            "answer": 1,
+            "explain": "Under Section 3 of the Natural Gas Act, DOE authorises exports to non-FTA countries. FERC handles siting and approval of LNG terminals, not the export authorisation itself."
+          },
+          "essay": "Should the US press European allies to phase out Russian LNG even if this raises their energy costs? Argue for or against."
+        },
+        {
+          "story": 2,
+          "areas": ["U.S. Government, History, and Society", "World History and Geography"],
+          "angle": "Direct presidential diplomacy, run through special envoys Witkoff and Kushner, sits alongside the State Department's institutional role. The US interest is ending the war on terms that preserve European security and avoid escalation with a nuclear power. Any binding commitment would raise questions of Senate treaty consent and sanctions relief, which is governed by statute and Treasury/OFAC authorities.",
+          "static": "Constitutional treaty-making versus executive agreements: treaties require two-thirds of senators present; the 1994 Budapest Memorandum was a political assurance, not a Senate-approved treaty. Also background on Crimea 2014 and the 2022 invasion.",
+          "facts": [
+            "Russia annexed Crimea in March 2014, and launched its full-scale invasion of Ukraine on 24 February 2022.",
+            "In the 1994 Budapest Memorandum, Ukraine gave up Soviet-era nuclear weapons for security assurances from the US, UK and Russia.",
+            "The Constitution gives the President the power to make treaties with the advice and consent of two-thirds of senators present.",
+            "The Minsk agreements of 2014 and 2015 failed to end the fighting in eastern Ukraine."
+          ],
+          "mcq": {
+            "question": "What vote is required in the US Senate to give advice and consent to ratification of a treaty?",
+            "options": ["Simple majority of all senators", "Three-fifths of all senators", "Two-thirds of senators present", "Three-quarters of all senators"],
+            "answer": 2,
+            "explain": "Article II, Section 2 requires two-thirds of senators present. Executive agreements avoid this step but carry different legal standing."
+          },
+          "essay": "Should a Russia-Ukraine settlement be submitted to the Senate as a treaty rather than concluded as an executive arrangement? Argue for or against."
+        },
+        {
+          "story": 3,
+          "areas": ["World History and Geography", "U.S. Government, History, and Society"],
+          "angle": "The US championed the Gaza plan and Resolution 2803, so a functioning stabilisation force serves US goals of Israeli security, Hamas disarmament and reconstruction without US ground troops. State, Defense (CENTCOM) and the President's Board of Peace structure are the key channels. Washington's position is that partner states, not US forces, supply the troops.",
+          "static": "UN Security Council authorisation: resolutions need nine of 15 votes and no veto by a permanent member (US, UK, France, Russia, China). A UN-authorised multinational force differs from a UN peacekeeping operation, which is run by the UN itself.",
+          "facts": [
+            "The UN Security Council has 15 members, five of them permanent with veto power.",
+            "A substantive Security Council resolution needs at least nine affirmative votes and no permanent-member veto.",
+            "Rafah, in southern Gaza, borders Egypt and hosts the crossing between Gaza and Egypt.",
+            "Egypt and Israel signed a peace treaty in 1979, the first between Israel and an Arab state."
+          ],
+          "mcq": {
+            "question": "What is required for a substantive resolution to pass in the UN Security Council?",
+            "options": [
+              "A majority of the General Assembly",
+              "Nine of 15 votes with no veto from a permanent member",
+              "Unanimity among all 15 members",
+              "Two-thirds of members including at least three permanent members"
+            ],
+            "answer": 1,
+            "explain": "Article 27 of the UN Charter requires nine affirmative votes, including the concurring votes of permanent members, so a permanent-member veto blocks a resolution. Abstention is not treated as a veto."
+          },
+          "essay": "Should the US rely on partner-state troops rather than its own forces for Gaza stabilisation? Argue for or against."
+        },
+        {
+          "story": 4,
+          "areas": ["U.S. Government, History, and Society", "Economics", "World History and Geography"],
+          "angle": "US interests are freedom of navigation, stable oil flows, protecting Gulf partners and preventing an Iranian nuclear weapon. Key actors include the Department of Defense and CENTCOM, the Fifth Fleet, State, and Congress through war powers and appropriations. Trump's statement that there is no immediate plan signals caution about further escalation.",
+          "static": "War Powers Resolution (1973): the President must notify Congress within 48 hours of introducing forces into hostilities, with a 60-day clock (plus 30 days to withdraw). Also, transit passage through international straits and oil-supply chokepoints.",
+          "facts": [
+            "The Strait of Hormuz connects the Persian Gulf with the Gulf of Oman; roughly a fifth of world oil consumption passes through it.",
+            "The War Powers Resolution of 1973 requires a report to Congress within 48 hours of committing forces to hostilities.",
+            "The US Navy's Fifth Fleet is headquartered in Bahrain.",
+            "The Bab el-Mandeb strait links the Red Sea with the Gulf of Aden and has been a target of Houthi attacks."
+          ],
+          "mcq": {
+            "question": "Under the War Powers Resolution of 1973, within what period must the President report to Congress after introducing US forces into hostilities?",
+            "options": ["24 hours", "48 hours", "7 days", "30 days"],
+            "answer": 1,
+            "explain": "The resolution requires a written report within 48 hours. The 60-day limit on the operation then runs from that report, with an additional 30 days allowed for withdrawal."
+          },
+          "essay": "Should Congress take a stronger role in authorising sustained US military action against Iran? Argue for or against."
+        },
+        {
+          "story": 5,
+          "areas": ["World History and Geography", "U.S. Government, History, and Society"],
+          "angle": "US policy rests on the Taiwan Relations Act, the three communiques and the Six Assurances, keeping a one-China policy while opposing unilateral change of the status quo. Defense, State (including the American Institute in Taiwan) and Congress, which oversees arms sales, are the key actors. Major arms packages are notified to Congress under the Arms Export Control Act.",
+          "static": "Strategic ambiguity: the US has no mutual defence treaty with Taiwan, but the Taiwan Relations Act (1979) commits it to make available defensive arms and to maintain capacity to resist coercion. The 2027 date combines the CCP's expected 21st Party Congress and the PLA's centenary.",
+          "facts": [
+            "The Taiwan Relations Act was enacted in 1979 after the US switched diplomatic recognition from Taipei to Beijing.",
+            "Adm. Philip Davidson told the Senate in March 2021 that China could threaten Taiwan within six years.",
+            "The PLA was founded on 1 August 1927, so its centenary falls in 2027.",
+            "The Chinese Communist Party holds national congresses every five years; the 20th was in October 2022."
+          ],
+          "mcq": {
+            "question": "What does the Taiwan Relations Act of 1979 commit the United States to do?",
+            "options": [
+              "Defend Taiwan under a mutual defence treaty",
+              "Make available to Taiwan defence articles and services for its self-defence",
+              "Recognise Taiwan as a sovereign independent state",
+              "Station permanent US garrisons in Taiwan"
+            ],
+            "answer": 1,
+            "explain": "The TRA provides for supplying defensive arms and maintaining US capacity to resist coercion, but it is not a mutual defence treaty. The US ended its treaty with Taipei in 1979."
+          },
+          "essay": "Should the US move from strategic ambiguity to an explicit commitment to defend Taiwan? Argue for or against."
+        },
+        {
+          "story": 6,
+          "areas": ["World History and Geography", "U.S. Government, History, and Society"],
+          "angle": "Restitution trends shape US cultural diplomacy and museum practice, and give Washington a stake in partnerships with African and European states. Relevant US tools are State's Bureau of Educational and Cultural Affairs, the Cultural Property Advisory Committee and the Cultural Property Implementation Act, plus the Ambassadors Fund for Cultural Preservation. US policy generally favours returning illicitly trafficked items but has no statute on colonial-era acquisitions.",
+          "static": "Cultural property law: the 1970 UNESCO Convention targets illicit import, export and transfer of ownership; it is not retroactive. In France, heritage is held inalienable, so returns normally need a specific law, which is why a general framework law matters. The Benin Bronzes came from the 1897 British sack of Benin City.",
+          "facts": [
+            "British forces sacked Benin City in 1897, looting thousands of objects now known as the Benin Bronzes.",
+            "France returned 26 Abomey royal treasures to Benin in 2021 under a special law.",
+            "The 1970 UNESCO Convention addresses illicit trafficking of cultural property and is not retroactive.",
+            "The US implemented the 1970 UNESCO Convention through the Convention on Cultural Property Implementation Act of 1983."
+          ],
+          "mcq": {
+            "question": "Which US statute implements the 1970 UNESCO Convention on illicit trafficking in cultural property?",
+            "options": [
+              "Native American Graves Protection and Repatriation Act",
+              "Convention on Cultural Property Implementation Act",
+              "Antiquities Act of 1906",
+              "Lacey Act"
+            ],
+            "answer": 1,
+            "explain": "The CPIA (1983) implements the 1970 Convention, including bilateral import restrictions. NAGPRA concerns Native American remains and objects, and the Antiquities Act protects US federal land sites."
+          },
+          "essay": "Should Western governments adopt general laws requiring return of colonial-era looted heritage? Argue for or against."
+        },
+        {
+          "story": 7,
+          "areas": ["World History and Geography"],
+          "angle": "The US angle is cultural diplomacy and heritage protection rather than a live policy dispute. The State Department's Ambassadors Fund for Cultural Preservation and bilateral cultural property agreements under the Cultural Property Implementation Act support partner countries' archaeology and fight antiquities trafficking. Discoveries also bolster soft power through scientific collaboration with Egypt, Italy and Turkey.",
+          "static": "Ancient chronology and geography: Saqqara is the necropolis of Memphis with Djoser's Step Pyramid (Old Kingdom, 3rd Dynasty); Herculaneum was buried by the 79 CE eruption of Vesuvius; Kekova lies on Turkey's Lycian coast in the Mediterranean.",
+          "facts": [
+            "The Step Pyramid of Djoser at Saqqara dates to the Old Kingdom, around 2670 BCE.",
+            "Vesuvius erupted in 79 CE, burying Herculaneum and Pompeii.",
+            "The Herculaneum papyrus scrolls were carbonised by the eruption and discovered in the 18th century.",
+            "Kekova is on the Mediterranean coast of southwestern Turkey, in Antalya province."
+          ],
+          "mcq": {
+            "question": "The Step Pyramid of Djoser at Saqqara was built during which period of ancient Egyptian history?",
+            "options": ["Old Kingdom", "Middle Kingdom", "New Kingdom", "Ptolemaic period"],
+            "answer": 0,
+            "explain": "Djoser ruled in the 3rd Dynasty of the Old Kingdom, and his pyramid is among the earliest large stone structures. New Kingdom rulers were buried in the Valley of the Kings."
+          },
+          "essay": "Should the US government fund archaeological preservation abroad as a tool of diplomacy? Argue for or against."
+        }
+      ],
+      "desk": [
+        {
+          "headline": "Supreme Court weighs Trump administration bid to end Temporary Protected Status for Venezuelans",
+          "category": "Government",
+          "areas": ["U.S. Government, History, and Society"],
+          "summary": "On Dec 10, 2026 the Solicitor General asked the Supreme Court to overturn or pause a Ninth Circuit ruling that DHS unlawfully ended TPS for Venezuelans. Justice Kagan, circuit justice for the Ninth Circuit, granted an administrative stay on Dec 11 and ordered responses by Dec 18. As of Dec 24 the fully briefed application was undecided.",
+          "why": "The emergency (interim) docket and executive immigration authority are live topics in US government questions. Revise TPS (created by the Immigration Act of 1990), the role of circuit justices, and how administrative stays differ from rulings on the merits.",
+          "facts": [
+            "TPS is a DHS-administered status that shields nationals of designated countries from removal.",
+            "Kagan is the circuit justice for the Ninth Circuit.",
+            "The government told the Court about 2,000 Venezuelans in immigration detention could be affected.",
+            "SCOTUSblog said on Dec 24, 2026 that the dispute was fully briefed and undecided."
+          ],
+          "mcq": {
+            "question": "Which official first granted the temporary stay in the December 2026 Venezuela TPS emergency application?",
+            "options": ["Chief Justice Roberts", "Justice Kagan", "Justice Alito", "The Solicitor General"],
+            "answer": 1,
+            "explain": "Kagan, as circuit justice for the Ninth Circuit, granted the administrative stay on Dec 11, 2026. The Solicitor General filed the request."
+          },
+          "sources": [
+            {"name": "SCOTUSblog, Heading into Christmas break (Dec 24, 2026)", "url": "https://scotusblog.com/2026/12/heading-into-christmas-break"},
+            {"name": "SCOTUSblog, Trump administration asks justices to overturn or pause lower court ruling", "url": "https://scotusblog.com/2026/12/trump-administration-asks-justices-to-overturn-or-pause-lower-court-ruling-allowing-protections-/"}
+          ]
+        },
+        {
+          "headline": "Supreme Court reform debate returns as a new Congress is seated",
+          "category": "Government",
+          "areas": ["U.S. Government, History, and Society"],
+          "summary": "SCOTUSblog reported on Dec 24, 2026 that the incoming Democrat-led Congress will be seated within two weeks. Several top Democrats have backed changes such as adding justices or new ethics rules. The recently proposed Reform the Court Act would impose 18-year term limits and 75-year age limits.",
+          "why": "Court structure and separation of powers are core FSOT civics material. Revise Article III (good-behavior tenure), the fact that Court size is set by statute, and why term limits may need a constitutional amendment.",
+          "facts": [
+            "The Reform the Court Act proposes 18-year terms and a 75-year age limit for justices.",
+            "Ilya Somin argues 18-year terms would require a constitutional amendment, not ordinary legislation.",
+            "Erwin Chemerinsky says he would vote to expand the Court but cautions Democrats against focusing on it now.",
+            "The Court may release opinions on Jan 8, 2027 at 10 a.m. EST."
+          ],
+          "mcq": {
+            "question": "Under the US Constitution, Supreme Court justices hold office during what standard?",
+            "options": ["Eight-year renewable terms", "Good behavior", "Senate confirmation every ten years", "Presidential pleasure"],
+            "answer": 1,
+            "explain": "Article III provides that judges hold their offices during good behavior. This is why fixed terms are argued to need an amendment."
+          },
+          "sources": [
+            {"name": "SCOTUSblog, Heading into Christmas break (Dec 24, 2026)", "url": "https://scotusblog.com/2026/12/heading-into-christmas-break"}
+          ]
+        }
+      ],
+      "notes": "Only two desk items are published today, both on US government. Reporting dated 31 December 2026 to 2 January 2027 was scarce, so both items rest on coverage from 10 to 24 December and the Kagan stay details come from search summaries. Foreign policy, economy and society items are missing because they could not be verified. Items to add once confirmed: the December 2026 FOMC decision, the 3 January opening of the new Congress and Speaker vote, and the 8 January Supreme Court order list."
+    }
+  },
+  "counsel": {
+    "overview": "Today's stories share one pattern: arrangements that have started but not yet settled anything. Europe's Russian LNG ban is now law in practice, while the Abu Dhabi talks, the Gaza stabilisation force and the Iran war all depend on next steps that keep slipping or remain unconfirmed. Muninn's precedents, from the 1973 Paris Accords to the 1982-84 Beirut force and the 1980s Tanker War, suggest that pauses and deployments matter mostly for what they enable next. Taiwan shows the same logic in another form, because 2027 is a date that analysts treat as a marker of capability, not proof of a decision. The heritage stories, French restitution law and the year's archaeological finds, show slower, legal and patient work taking shape alongside the wars.",
+    "omens": [
+      {
+        "title": "Deadlines are slipping across the diplomatic stories",
+        "detail": "Stories 2 and 3: the Gaza force has already moved past its earlier 60-day window to a February target, and the Abu Dhabi talks are still described only as possible in January. Muninn notes that the central issues, territory and Hamas disarmament, remain unresolved in both."
+      },
+      {
+        "title": "Energy is the lever in both Europe and the Gulf",
+        "detail": "Stories 1 and 4: Europe is cutting a supplier by law while Iran's leverage over Hormuz keeps oil prices sensitive to each statement. Muninn's 1973 embargo and Tanker War precedents show that energy disputes are costly on both sides and hard to end by declaration."
+      },
+      {
+        "title": "Dates are focal points, not decisions",
+        "detail": "Stories 1 and 5: 1 January 2027 for Russian LNG is a legal date that has now arrived, while 2027 for Taiwan is a capability marker that the March 2026 US intelligence assessment said does not reflect a fixed invasion plan."
+      },
+      {
+        "title": "Law is replacing ad hoc deals on heritage",
+        "detail": "Stories 6 and 7: France's 2026 framework law replaces one-off acts of parliament, and the year's archaeology list shows why provenance and ownership questions keep growing. The first committee rulings are the next test."
+      }
+    ],
+    "method": "Huginn searched today's news first. Muninn then flew one memory flight per story, in parallel, to find what led up to it, while the UPSC and FSOT researchers wrote exam lenses and desks. Odin's counsel combines both ravens' reports. The ravens use live web search, so check early figures against the linked sources."
+  }
+}
